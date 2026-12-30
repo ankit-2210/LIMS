@@ -1,0 +1,206 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>RegisterProtocolSamp Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:28 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">RegisterProtocolSamp</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Interprets the Protocol for the specified Study and creates all the underlying Protocol structures.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_STUDYID"><DIV CLASS="p6"><SPAN CLASS="f6">studyid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of study ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if subjectid is passed to the action to find or create the participant.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_STUDYCODE"><DIV CLASS="p6"><SPAN CLASS="f6">studycode</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of study codes.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if study id is not known and subject id is passed to the action to find or create the participant.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ENROLLINGSITEID"><DIV CLASS="p6"><SPAN CLASS="f6">enrollingsiteid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Enrolling Site Ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if externalparticipantid is used to find or create the participant.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ENROLLINGDEPARTMENTID"><DIV CLASS="p6"><SPAN CLASS="f6">enrollingdepartmentid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Department IDs used to determine the Enrolling Site Ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if  siteid is unknown and externalparticipantid is used to find or create the participant.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ENROLLINGSITENAME"><DIV CLASS="p6"><SPAN CLASS="f6">enrollingsitename</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of site names (description) used to determine the Enrolling Site Ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if site id is unknown and external participant id is used to find or create the participant.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">protocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Protocol Revisions.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">When not supplied, the Protocol Revision of the Enrolling Site is used.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COHORTID"><DIV CLASS="p6"><SPAN CLASS="f6">cohortid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of cohort ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for participant enrollment.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">participantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Internal Participant Id(keyid1) of the Participant SDC.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for for visit events.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EXTERNALPARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">externalparticipantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Participant Aliases (identification of the participant at the site).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if subjectid and internalparticipantid are unknown.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">This is the identification of the Participant at the site (goes into Participant column).</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SUBJECTID"><DIV CLASS="p6"><SPAN CLASS="f6">subjectid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of subject ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if participant alias and internal participantid are unknown.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUTOPARTENROLLMENT"><DIV CLASS="p6"><SPAN CLASS="f6">autopartenrollment</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Participant auto enrollment (Y/N).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Enrolls the existing or new participant if the value is Y (default).</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PARTICIPANTENROLLMENTDT"><DIV CLASS="p6"><SPAN CLASS="f6">participantenrollmentdt</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of dates to indicate when the subject is enrolled.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Defaults to now if unknown.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTLABEL"><DIV CLASS="p6"><SPAN CLASS="f6">eventlabel</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of event labels to select the event definition.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTDEFID"><DIV CLASS="p6"><SPAN CLASS="f6">eventdefid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of event definition ids (ids of the events defined in the protocol).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Event is generated by the action for the specified event definition ids.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTDT"><DIV CLASS="p6"><SPAN CLASS="f6">eventdt</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of event dates as to when the visit occured</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for reccuring events.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTSTATUS"><DIV CLASS="p6"><SPAN CLASS="f6">eventstatus</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of event statuses. Defaults to Completed.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITEID"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsiteid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of visited sites.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDDEPARTMENTID"><DIV CLASS="p6"><SPAN CLASS="f6">visiteddepartmentid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of visited departments.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITENAME"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsitename</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of site descriptions. Used to determine visited site.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ADHOCEVTFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">adhocevtflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Adhoc Event flag.  Defaults to No.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">This indicates that the event definition may not be located as in case of adhoc events.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SAMPLEID"><DIV CLASS="p6"><SPAN CLASS="f6">sampleid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Sample ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if samplealias is not passed.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EXTERNALSAMPLEID"><DIV CLASS="p6"><SPAN CLASS="f6">externalsampleid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of external Sample ids as assigned by the site. These become the sample alias.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if sampleid is not passed</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_TIMEPOINTLABEL"><DIV CLASS="p6"><SPAN CLASS="f6">timepointlabel</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of timepoint labels.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_TIMEPOINTDEFID"><DIV CLASS="p6"><SPAN CLASS="f6">timepointdefid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of event definition ids (ids of the events defined in the protocol).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Event is generated by the action for the specified event definition ids.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALEVENT"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalevent</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of clinicalevents of the samplefamily.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COLLECTIONDATE"><DIV CLASS="p6"><SPAN CLASS="f6">collectiondate</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of collection dates.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SAMPLETYPEID"><DIV CLASS="p6"><SPAN CLASS="f6">sampletypeid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of sample types.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_RESTRICTCLASSID"><DIV CLASS="p6"><SPAN CLASS="f6">restrictclassid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of restriction classes.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITREASON"><DIV CLASS="p6"><SPAN CLASS="f6">auditreason</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITACTIVITY"><DIV CLASS="p6"><SPAN CLASS="f6">auditactivity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITSIGNEDFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">auditsignedflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KITID"><DIV CLASS="p6"><SPAN CLASS="f6">kitid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Kit ids.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KITTRACKITEMID"><DIV CLASS="p6"><SPAN CLASS="f6">kittrackitemid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of kit trackitems.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SPECIMENTYPE"><DIV CLASS="p6"><SPAN CLASS="f6">specimentype</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of specimen types.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SUPPRESSERROR"><DIV CLASS="p6"><SPAN CLASS="f6">suppresserror</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Determines whether or not (Y/N) an exception thrown by the action is suppressed. Defaults to Y.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">This Action interprets the Protocol for the specified Study and creates all the underlying Protocol structures. This includes the Participants, Subjects, Events, Samples, and Sample Families and adds the required tests to the respective Samples based on the Protocol definition. The action in turn calls the:<br>
+ 1. AddUpdateParticipant action to find/create/update participant<br>
+ 2. AddVisit action to find/create visit events<br>
+ 3. AddTimepoint action to find/create timepoint  events<br>
+ 4. AddUpdProtocolSample action to find/create Sample/SampleFamily<br>
+ 5. AddProtocolTests to add appropriate tests as per protocol defintion<br>
+ <p>Upon scanning the Tube Id, or the Sample Id [if the sample was pre-allocated], the TISM page prompts for additional clinical identification information.</p>
+ <p>Upon saving, the TISM page creates the sample and updates the trackitem via call to EditTrackItem.</p>
+ <p>The TrackItem business rule calls this action. This creates the participants, events and the sample family. This will also associate the samples to the sample family and their test methods.</p>
+ <p>All arguments are expressed to the same width, or a single value.  Example:<br>
+ studyid = HIV<br>
+ enrollingsiteid = STY-00001-1<br>
+ cohortid = HighDose<br>
+ externalparticipantid = NS-000001<br>
+ eventlabel = Second Week<br>
+ timepointlabel = First Hour<br>
+ eventdate = n<br>
+ specimentype = 10mg<br>
+ sampleid = S-00000001<br>
+ sampletype = Blood<br>
+ The action creates a Single Participant, Single Visit, Single Timepoint, Single Sample.</SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

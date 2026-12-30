@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Attachments</title>
+        <meta name="description" content="Configuration of Attachment Repositories for various attachment types." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style2
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Attachments</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a> </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#AttachmentTypes">Attachment Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#AttachmentTypesFile">File Types and Repositories</a>
+                                                </p>
+                                                <p class="index2"><a href="#AttachmentTypesPlainTextandRichText">Plain 
+                      Text and Rich Text</a>
+                                                </p>
+                                                <p class="index2"><a href="#AttachmentTypesURL">URL</a>
+                                                </p>
+                                                <p class="index2"><a href="#AttachmentTypesLinkedReference">Linked 
+                      Reference</a>
+                                                </p>
+                                                <p class="index2"><a href="#AttachmentTypesinSDIAttachment">Attachment 
+                      Types in SDIAttachment</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#AttachmentSecurity">Attachment Security</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td width="67" align="center" valign="middle">
+                                    <p style="margin-top: 0em;"> <img src="../../images/base/warnicon.jpg" width="40" height="35" alt="Warning Icon" /></p>
+                                </td>
+                                <td width="900" align="left" valign="middle">
+                                    <p style="margin-top: 0em;margin-bottom: 0.5em;">Attachment features 
+                implemented starting in LabVantage 8.4 use the latest HTML5 technology. 
+                Some browsers may block the use of a camera to create an attachment if the connection is not running 
+                under HTTPS (using a supported TLS protocol) or is using SSL without a valid certificate.                </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>Attachments are different types of objects (such as a file,  image or reference link) that are attached   to an SDI. Depending on the type, Attachments may be stored with the SDI or uploaded to an Attachment Repository. </p>
+            <p>Attachments are configured and maintained by these LabVantage components:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../policies/AttachmentPolicy.htm">Attachment Policy</a>, define policy settings that determine Attachment behavior. Establish rules that will evaluate certain characteristics of your attachments to determine the appropriate storage repository.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../wpd05/attachmentElement.htm">Attachment Element</a>, configures the Attachment Detail Element added to a Maintenance Page.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="#ConfigureanAttachmentRepository">Attachment Repositories</a> manage the upload locations for "File" type Attachments. Property trees are used to configure different repository options. </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>Depending on the configuration and view chosen, the attachment Element is 
+    rendered as a detail similar to the example shown below. </p>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/attachments/Attachments_004.png" width="666" height="191" alt="Attachments in LIMS" />
+                    </td>
+                </tr>
+            </table>
+            <p><a name="AttachmentTypes"></a> </p>
+            <p>&#160;</p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Attachment Types</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>An "Attachment Type" defines the type of object that is saved 
+        as an Attachment, as well as how it is saved. LabVantage provides the 
+  following Attachment Types: </p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>
+                        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td><a href="#AttachmentTypesFile">File</a>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td><a href="#AttachmentTypesPlainTextandRichText">Plain Text</a>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td><a href="#AttachmentTypesPlainTextandRichText">Rich Text</a>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td><a href="#AttachmentTypesURL">URL</a>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td><a href="#AttachmentTypesLinkedReference">Linked Reference</a>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>&#160;</p>
+                    </td>
+                    <td width="10">
+                    </td>
+                    <td>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>The OOB button configuration provides all Attachment Types except Linked 
+            Reference.</p>
+                                    <p>&#160;</p>
+                                    <p>
+                                        <img src="../../images/attachments/Attachments_005.png" width="297" height="205" alt="Attachment Types" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentTypesFile" id="AttachmentTypesFile">File Type Attachments</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>LabVantage provides several options for uploading and storing "File" type Attachments. A standard installation of LabVantage provides the following Attachment Repository types:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><strong>Network File Repository, </strong> manages files stored on the server's 
+    local file system.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><strong>Database File Repository</strong>, manages files stored in the LIMS database.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><strong>Amazon Web Services (AWS) Cloud File Repository</strong>, manages <a href="https://aws.amazon.com/s3/" title="Amazon Simple Storage Service (Amazon S3)" target="_blank">S3</a> objects stored on a cloud based system.</td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tbody>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#dcdcdc" class="linesblk"><b>NOTE:</b>
+                        </td>
+                        <td class="lines">The public API BaseAttachmentRepository can be used to create your own storage mechanisms.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Once configured, repositories can be specified in the following ways:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Using the "Attachment Classes and Rules" properties in the <a href="../policies/AttachmentPolicy.htm">Attachment Policy</a>. These rules determine (upon adding or editing an attachment) where the Attachment will be stored as well as any additional manipulation of that Attachment (such as zipping, hashing, or encrypting). These rules are used by the API (SDMS), and for Elements managing multiple file types.  These rules are based on either the attachment class, or size of the file. For example, you might want to store raw data file files in a different location than operating procedures and so forth.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Directly using the <a href="../wpd05/attachmentElement.htm">Attachment Element</a>. Any Attachments managed by that Element use the defined Repository. Each Element configuration can only reference one Attachment Repository.  Multiple repositories
+      would require multiple Element configurations. This  approach can be used to override any rules you may have defined in your  Attachment Policy.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td height="6">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfigureanAttachmentRepository" id="ConfigureanAttachmentRepository"></a>Configure an Attachment Repository</span> </h2>
+                    </td>
+                </tr>
+                <tr>
+                    <td height="4" bgcolor="#B5CEDE">
+                    </td>
+                </tr>
+            </table>
+            <p>Navigate to System Admin → Configuration → Attachment Repositories. The FileRepository List page displays.</p>
+            <p>
+                <img src="../../images/attachments/AttachmentFileRepositoryList.PNG" alt="Attachment File Repository List.png" />
+            </p>
+            <p>&#160;</p>
+            <p>Adding a new attachment repository to this list will involve writing your own Java class. This requires specialized programming skills. Contact LabVantage Professional Services for help with writing this code. See the JavaDoc topic for <a href="../../javadoc/sapphire/attachment/BaseAttachmentRepository.html">Base Attachment Repository</a>. This class can be extended to create your own repositories. You have a preEdit, preAdd, preDelete, preGet and a postAdd, postEdit, postDelete and postGet entry points where you are passed the attachment record and the binary data. You can then manage the storage and either get or set the external repository id (the unique id for your 3rd party) and the binary stream (input stream). </p>
+            <p>Use of the Delete button is restricted to Repositories that you have created. The three preconfigured Repositories supplied by LabVantage cannot be deleted. If you have the need to transfer your configuration to another system, use the Export button.</p>
+            <p>To modify the properties of your Repositories, click the hyperlinked identifier.</p>
+            <p>&#160;</p>
+            <table border="0" cellpadding="2" cellspacing="0">
+                <tr align="left" valign="top">
+                    <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Network File Repository</span></span></b> </td>
+                </tr>
+            </table>
+            <p>The Network File Repository controls how files are stored on a local network (file system based). These network paths will be relative to the machine that is hosting your LabVantage application. Each node of this tree addresses a different scenario. Most scenarios will refer to the “Managed Custom” node. If your Attachment Policy does not specifically address a node of this tree, the “Sapphire Custom” properties are used. For each network path you need to address, you will need to either identify that path in a node of this tree or add a new node of your own. The network path could be local to the application server.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/networkfilerep.PNG" alt="Network File Repository.png" />
+            </p><a name="Network File Repository properties" id="NetworkFileRepositoryProperties"></a>
+            <p>&#160;</p>
+            <p>Configure the Network File repository using the following properties:</p>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Managed</td>
+                    <td class="lines">Whether or not the repository file path is managed by the LIMS application.
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Yes </td><td class="lines style2"><p>If "Yes", files are managed 
+          entirely within LabVantage. The default is "Yes". Users will not be able to elect which directory will be the storage location for files. Files will automatically be renamed upon upload.  See the below Upload Renaming description. Files will be deleted automatically  when the attachment record is deleted. This includes attachment revisions. Files can be archived through LIMS.</p></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"><p>This choice is not recommended. If "No" LabVantage does not manage the renaming, deletion or archiving of files in this path. If you delete an attachment in LIMS, your file(s) will not be removed from the file system. The Serverside Browsing property below can allow users to choose a directory path for storage. The Upload Renaming property below will allow you to create your own file renaming pattern.</p></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Network Path</td>
+                    <td class="lines">Specify the desired upload path relative to the application server. This is where LabVantage looks for and saves files. It can be on the local host and may use relative variables like [labvantagehome]</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Upload Renaming</td>
+                    <td class="lines">
+                        <p>You can upload multiple files of the same name as different Attachments without 
+    overwriting files. Attachments can be automatically renamed such that each 
+    file has a unique name after upload. This will happen  when using a managed repository. When using an unmanaged repository, specify how (if at all) you would like to rename  files on upload.</p>
+                        <p>Managed repositories use a renaming format that cannot be altered. If you have set "Managed" to "Yes", this Upload Renaming property is not visible. The Managed renaming pattern is:</p>
+                        <p style="margin-left: 1em">SDCId_KeyId1_KeyId2_KeyId3_AttachmentNum_AuditSequence.ext</p>
+                        <p style="margin-left: 1em">where AttachmentNum and AuditSequence are the columns persisted in the SDIAttachment table (KeyId2 and KeyId3 are excluded for single-key SDCs).</p>
+                        <p>For unmanaged repositories, you have two options:</p>
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                            <tbody>
+                                <tr align="left" valign="top">
+                                    <td bgcolor="#dcdcdc" class="lines"><b>Value</b>
+                                    </td>
+                                    <td bgcolor="#dcdcdc" class="lines"><b>Description</b>
+                                    </td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">No Rename</td>
+                                    <td class="lines style2">Disables the File Rename feature</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Custom Rename</td>
+                                    <td class="lines style2">
+                                        <p>Allows you to provide a "Rename Pattern". When defining your own pattern, you may use the variables [sdcid] [keyid1] [keyid2] [keyid3] [currentuser] 
+                and [filename]. </p>
+                                        <p>For example, the filename when attaching image.png to a Sample with "Rename 
+                  Pattern" [sdcid]-[keyid1]-[currentuser]-[filename] would be:</p>
+                                        <p style="margin-left: 1em">Sample-S-120906-00001-UserA-image.png</p>
+                                        <p>The Attachment Extension is retained to resolve the Mime Type.</p>
+                                        <p>You can also create subdirectories using forward slashes. For example, if 
+                  the Network Path specifies C:\ATTACHMENTS and the "Rename Pattern" is [sdcid]/[keyid1]-[currentuser]-[filename], 
+                  Sample attachments are placed in the following directory:</p>
+                                        <p style="margin-left: 1em"> C:\ATTACHMENTS\Sample\S-120906-00001-UserA-image.png</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Serverside Browsing</td>
+                    <td class="lines">Determines whether or not server-side browsing of the server's file 
+      system is allowed.
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Allow Server-Side File Browsing</td><td class="lines">"Yes" allows the server's file system to 
+                be browsed using a LabVantage file dialog. The default is "No". If No, the Browsing Location Policy Node is hidden.</td></tr><tr align="left" valign="top"><td class="lines">Browsing Location Policy Node</td><td class="lines">Node in the File Location Policy that defines the 
+                server-side browse path. If left blank, this defaults to "Attachment 
+                Custom".</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">Leave server-side browsing disabled to maximize security.
+              <p>If you require server-side browsing, in the "Server-Side Browsing" property, set the "Browsing Location Policy Node" property to restrict file system access, and use the Security Policy "Server Side File Browser" property collection to restrict server-side file browsing. Note that the "Browsing Location Policy Node" specifies only where the server-side browser can navigate. The "File Locations" property collection for the relevant node in the File Location Policy specifies the file types and extensions to allow.</p><p>When server-side browsing is enabled and the attachment Element is configured to allow File Attachments, the "Browse File" option is available in the "Upload File" button options. Selecting this option opens a server-side file browser that defaults to the location you have provided. After selecting a file, a temporary row is added for the new Attachment and (similar to any File upload) the Attachment is not saved until the SDI is saved. Like any File Attachment, the selected server-side file can be saved in the "File System" or "Database", depending on the "Upload Attachment Storage Mode" defined in the Attachment Policy.</p></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Local Caching</td>
+                    <td class="lines">
+                        <p>When "Yes", each time an Attachment is viewed or downloaded it is cached locally on the application server.  If the Attachment is modified, the cache is cleared.  If the file is compressed, decompression is performed on the cache, keeping the optimized version available for use.</p>
+                        <p>Caching is particularly useful for repositories like AWS and database where there is an overhead to download the file from the external source. However, if the Network file repository is local to the server (stored on the same box), then caching is not recommended as you are getting nothing from it unless the files are zipped. However, if the network store is over a slower connection, then caching may be used to improve performance. The general recommendation is if it is a local file system then disable caching. If not, enable caching.</p>
+                        <p>Caching can be switched off globally in the Attachment Policy. This is a safety switch to disable any type of caching. Disabling all caching is recommended only when trying to optimize a system or debug an issue.
+</p>
+                    </td>
+                </tr>
+            </table>
+            <p>In the Attachment detail, clicking "Upload File" uploads the file and stores it on the server. </p>
+            <p>The Network File Repository is the default repository if no other repositories are configured.<br /></p>
+            <p>&#160;</p>
+            <table border="0" cellpadding="2" cellspacing="0">
+                <tr align="left" valign="top">
+                    <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Database File Repository</span></span></b> </td>
+                </tr>
+            </table>
+            <p>The Database File Repository controls how files are stored on a database or table. The default Mode will be "Attachment Store". This will place your attachment files into a database table called AttachmentStorge.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/databasefilerep.PNG" width="583" height="195" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Configure the Database File repository using the following properties:</p>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Mode</td>
+                    <td class="lines">Choose a mode:
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Attachment Table</td><td class="lines">Inside  the BLOB column on the SDIAttachment table.
+                <p>A BLOB 
+                  field in the Attachment column holds the content. No files are stored on the 
+                  server. </p><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/attachments/Attachments_002.png" width="677" height="55" alt="" /></td></tr></table>
+If the file already exists and revisioning is turned off, you are prompted to overwrite.</td></tr><tr align="left" valign="top"><td class="lines">Attachment Store </td><td class="lines style2"><p>Inside a BLOB column in a different AttachmentStorage table. This allows partitioning and better database management. This table contains two columns:</p><p><img src="../../images/attachments/attachment_storage_model.png" width="322" height="95" alt="" /></p><p>AttachmentStorageID is the primary key. This is a value generated automatically by LabVantage.  Example:</p><p><img src="../../images/attachments/attachment_storage_data.png" width="357" height="46" alt="" /></p><p>The AttachmentStorageID column is linked to the ExternalRepositoryID column in SDIAttachment.</p></td></tr><tr align="left" valign="top"><td class="lines">Custom Table</td><td class="lines">If using one existing table such as SDIAttachment or AttachmentStorage does not meet your needs, you can create your own tables. An example is provided below. Inside a BLOB column in your custom table, you can store attachment files. This allows for better database management. For example, you could choose to store images in one table and SOPs in another.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Table ID</td>
+                    <td class="lines">&#160;The name of the table you have created. Example: customattachment. See more details about this example below.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">ID Column</td>
+                    <td class="lines">&#160;The name of the column you have created in the above custom table for the purposes of having a unique ID. Exampe: attachmentstorageid</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Storage Column</td>
+                    <td class="lines">&#160;The name of the column that stores the attachment as a BLOB. Example: attachmentstorageblob</td>
+                </tr>
+            </table>
+            <p>In the Attachment Element, clicking 
+  "Upload File" uploads and stores the file in the database.</p>
+            <p>Example of a Custom Table Database File Repository:</p>
+            <ol>
+                <li type="1" value="1">Create a table. You will need to connect  directly to your database as the SCHEMA OWNER to run the below script. The  TABLESPACE clause is optional but you might consider creating a tablespace  specifically for attachments thereby allowing you to have more control over  storage.<br />
+      CREATE TABLE customattachment TABLESPACE labvantage_attachments<br />
+      (attachmentstorageid VARCHAR2(40) NOT NULL,<br />
+      attachmentstorageblob BLOB);</li>
+                <li type="1" value="2">In the LabVantage Database File Repository, select the mode (above) to be "Custom Table".</li>
+                <li type="1" value="3">Set values as follows:<br />
+      Table ID: customattachment<br />
+      ID Column: attachmentstorageid<br />
+      Storage Column: attachmentstorageblob</li>
+                <li type="1" value="4">Navigate to System Admin Menu &gt; Configuration &gt;       Policies &gt; AttachmentPolicy &gt; Sapphire Custom node and set File       Repository Id as 'DatabaseFileRepository'.</li>
+                <li type="1" value="5">Log a sample and add an attachment to it.</li>
+                <li type="1" value="6">Run the following query on your database:<br />
+      SELECT attachment, attachmentrepositoryid, externalrepository <br />
+      FROM sdiattachment WHERE keyid1='&lt;sampleid&gt;';<br /><br />
+      ATTACHMENT: the column should display 'null'.<br />
+      ATTACHMENTREPOSITORYID: DatabaseFileRepository<br />
+      EXTERNALREPOSITORY: &lt;value&gt;</li>
+                <li type="1" value="7">Run another query:<br />
+      select * from customattachment;</li>
+                <li type="1" value="8">Two columns should get displayed. ATTACHMENTSTORAGEID should match with the value displayed in your SDIATTACHMENT table for EXTERNALREPOSITORY.  ATTACHMENTSTORAGEBLOB column should show value as 'BLOB'.</li>
+            </ol>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <table border="0" cellpadding="2" cellspacing="0">
+                <tr align="left" valign="top">
+                    <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">AWS File Repository</span></span></b> </td>
+                </tr>
+            </table>
+            <p>This File Repository controls how files are stored in AWS S3 cloud storage.</p>
+            <p>
+                <img src="../../images/attachments/cloudfilerep.PNG" alt="Cloud File Repository" />
+            </p>
+            <p>Configure the repository using the following properties:</p>
+            <p>
+            </p>
+            <p>Refer to Amazon's <a href="https://docs.aws.amazon.com/AmazonS3/latest/gsg/GetStartedWithS3.html" title="Getting Started with Amazon Simple Storage Service" target="_blank">Simple Storage Service Guide</a> for details.</p>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Managed</td>
+                    <td class="lines">See the description for this property in <a href="#Network%20File%20Repository%20properties">Network File Repository properties</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Access Key</td>
+                    <td class="lines">Provide the access key for AWS.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Secret Access Key</td>
+                    <td class="lines">Provide the secret access key for AWS.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">AWS bucket region</td>
+                    <td class="lines">Identifies the AWS Region hosting servers to which you want to send your requests. This is typically the region closest to your users, but it can be any region. For example, you can type&#160;us-west-2&#160;to use US West (Oregon). The Region designators used  are the same names that you see in AWS Management Console URLs and service endpoints.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">AWS Bucket Name</td>
+                    <td class="lines">Identify the bucket in which you want to store the files.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Serverside Browsing</td>
+                    <td class="lines">If yes, a browse button is presented allowing a user to choose the directory on AWS into which they will store attachments.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">If File Exists</td>
+                    <td class="lines">If the repository is unmanaged, specify whether or not you would like to rename files on upload.
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Throw Error</td><td class="lines">File will not be uploaded and the user will need to provide a different file name if a file of this name already exists in the repository.
+                <p>&#160;</p></td></tr><tr align="left" valign="top"><td class="lines">Auto Rename</td><td class="lines style2">LabVantage will rename the file on upload using the previously described format of: SDCId_KeyId1_KeyId2_KeyId3_AttachmentNum_AuditSequence.ext</td></tr></tbody></table></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentTypesPlainTextandRichText">Plain 
+          Text and Rich Text</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"Add Plain Text" lets you enter or paste unformatted text directly 
+    against the Attachment without creating a file. A plain text dialog is provided 
+    as an editor.</p>
+            <p>"Add Rich Text" lets you enter or paste formatted text directly 
+    against the Attachment without creating a file. The <a href="../formattedtexteditor.htm#Attachments">Formatted 
+    Text Editor for Attachments</a> is provided.</p>
+            <p>Note that although these are not saved as files, thay are visible in the 
+    Element and attached to the SDI.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/attachments/Attachments_006.png" width="1189" height="218" alt="" />
+                    </td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentTypesURL">URL</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"URL"attaches a LabVantage URL or external URL to the SDI. This 
+    supports variable substitutions such as [sdcid], [keyid1], [keyid2], [keyid3].</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/attachments/Attachments_007.png" width="1233" height="213" alt="" />
+                    </td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentTypesLinkedReference">Linked Reference</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"Linked Reference" creates a pointer to an Attachment in another 
+    SDI. No physical Attachment is added to the current SDI. The pointer can also 
+    refer to another Linked Reference for another SDI to provide a multi-level 
+    Linked Reference. These Attachments are not editable. Note that actually selecting 
+    "Linked Reference" does not let you create a Linked Reference. You 
+    must use the "Copy Attachments" property in the <a href="../policies/CopyDownPolicy.htm">Copy-Down 
+    Policy</a> to actually create a Linked Reference. After the copy-down, the 
+    linked Attachment is deleted if the primary Attachment is deleted.</p>
+            <p>The <a href="../policies/CopyDownPolicy.htm">Copy-Down Policy</a> 
+    can also be used to copy actual Attachments or Linked References between SDIs 
+    linked by foreign key. For example, if you attach a data sheet to a Product 
+    SDI (ProductId is the primary key column), then create a Sample based on that 
+    Product (Sample has the foreign key column to ProductId), the Copy-Down Policy 
+    can copy the Attachment from Product to Sample. When you update the Product 
+  Attachment, the copied Sample Attachment is updated. This is identified as type "D" in the below table.</p>
+            <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentTypesinSDIAttachment">Attachment Types in SDIAttachment</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The below descriptions are provided for system administrators. These types are not shown to users through the LabVantage interface. This flag is maintained for backwards compatibility. LabVantage automatically populates this field when users add attachments based on the  attachment and its repository. Upgraded systems  honor the existing types until an attachment is changed/modified.</p>
+            <p>The "TypeFlag" columnin the SDIAttachment table identifies the types 
+    as follows:</p>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>TypeFlag</b> </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>Attachment Type</b>
+                    </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>LabVantage 8.5+</b>
+                    </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><strong>LabVantage 8.4-</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">S</td>
+                    <td class="lines">Stored File (Database)</td>
+                    <td class="lines">No longer used except  for backwards compatibility. This type will now be F or U.</td>
+                    <td class="lines">Stored as a BLOB  in the database SDIAttachment.Attachment</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">U</td>
+                    <td class="lines">Uploaded File (File System)</td>
+                    <td class="lines">Attachment file was <strong>uploaded</strong> from the client and stored in a <strong>managed</strong> repository.</td>
+                    <td class="lines">A file was uploaded and then referenced to that uploaded location with the reference in the FileName column. The full path to the uploaded file is in SDIAttachment.Filename.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">F</td>
+                    <td class="lines">File</td>
+                    <td class="lines">The attachment is stored in a managed repository.</td>
+                    <td class="lines">The file existed on the server and a direct link to the File using the FileName was created as a pointer to this file.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">R</td>
+                    <td class="lines">Referenced File</td>
+                    <td class="lines">Indicates the  attachment is a physical file stored in an <strong>unmanaged</strong> repository.</td>
+                    <td class="lines">File stored anywhere  in the system and linked by reference using the FileName column.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">P</td>
+                    <td class="lines">Plain Text</td>
+                    <td colspan="2" class="lines">An attachment created using the LabVantage plain text editor. Stored as a CLOB in SDIAttachment.AttachmentCLOB.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">D</td>
+                    <td class="lines">Linked Attachment</td>
+                    <td colspan="2" class="lines">A link to an attachment on another SDI which is mostly used in copy down. See Llinked References above.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">M</td>
+                    <td class="lines">Rich Text</td>
+                    <td colspan="2" class="lines">An attachment created using the LabVantage HTML editor which allows text to be marked up for font size, colors and more.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">L</td>
+                    <td class="lines">URL</td>
+                    <td colspan="2" class="lines">An  HREF hyperlink to a web page. Stored in the URL column  as a CLOB field in SDIAttachment.AttachmentCLOB.</td>
+                </tr>
+            </table><a name="AttachmentSecurity"></a>
+            <p>&#160;</p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Attachment Security</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>The ability to edit an attachment is predicated on the ability to edit an SDI. When viewing an SDI, the ability to control the attachments is already restricted. While in edit mode for an SDI, LabVantage allows you to further restrict who can view, add, edit, lock, unlock, create revisions, promote older revisions to current, and delete. Enabling revisions and revision management as well as releasing other user's locks are controlled by the <a href="../policies/AttachmentPolicy.htm">Attachment Policy</a>. In this section, we address the ability to control view, add, edit, delete, and lock through Departmental security. </p>
+            <p>&#160;</p>
+            <p>Navigate to System Admin &gt; Configuration &gt; SDCs. Edit the SDC to which you plan to add attachment security.</p>
+            <p>Begin by examining the settings on your Definition Options. Verify that "Allow attachments" is enabled.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/attachment_security01.png" width="376" height="298" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Next, examine your Security/Update Options. Verify that "Access Control" is set to: Departmental.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/attachment_security02.png" width="469" height="139" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Scroll to the bottom of this page to locate the Operations detail. Add the Operation(s) that you will restrict by Departmental membership.</p>
+            <p>The ManageAttachment operation will restrict add, edit, delete, and lock operations on attachments for this SDC. This could mean that a person will need to be an owner of the SDI to which this attachment is being made, a member of a Department, or will have unrestricted permissions that you will set in the next step of this configuration.</p>
+            <p>The ViewAttachment operation will restrict view permissions similarly to the ManageAttachment criteria. This includes the ability to view an attachment, see the thumbnail, and download.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/attachment_security03.png" width="359" height="154" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Save all changes. Navigate to System Admin &gt; Security &gt; Job Types. If you are not using Job Types, navigate to Security &gt; Users.</p>
+            <p>Select the User(s) or Job Type(s) for which you wish to grant access to attachment operations. Click <strong>SDC Access</strong>.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/attachment_security04.png" width="488" height="239" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Complete the grid. Any user or Job Type that is not granted O, M, or W will not be able to perform these operatons on SDIs in these SDCs.</p>
+            <p>&#160;</p>
+            <p>
+                <img src="../../images/attachments/attachment_security05.png" width="430" height="195" alt="" />
+            </p>
+            <p>&#160;</p>
+            <p>Save all changes. See <a href="../../concepts/concepts_security.htm#DepartmentalSecurityandSDCAccess" title="Concepts of Security">Departmental Security and SDC Access</a> for more details.</p><a name="AttachmentInterface"></a><a name="AttachmentInterfaceMechanics"></a><a name="AttachmentInterfaceViews"></a><a name="AttachmentInterfacePhotos"></a><a name="AttachmentInterfaceImageEditingandDrawingTools"></a><a name="Attachment Revisions" id="AttachmentRevisions"></a>
+            <p>Please see the <a href="../attachments/attachment-interface.htm" title="Jump to help for the Attachment Interface">Attachment Interface</a> help topic for more informaton about adding attachments to LabVantage.</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Attachment Policy</title>
+        <meta name="description" content="Describes the Attachment Policy, which determines Attachment behavior." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Attachment Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Attachment Policy contains all system wide settings for Attachments which determine <a href="../maint/attachments.htm">Attachment</a> 
+  behavior. Unless an Attachment Element specifically identifies a Repository, this Attachment Policy is examined across all nodes under the Custom node. Any node you create outside of the Custom node of this policy will not be considered.</p>
+        <p>These rules can qualify where a file will be stored depending on classification, type, size, department, and file name. The system uses a scoring mechanism to match your file to a storage repository. All rules are evaluated and scored. Each time a match is found it improves its score and then the system takes the one with the highest score. If multiple rules have the same score then it uses the order of your rules and chooses the first on the list. If no matches, it defaults to the network repository and sapphire custom node.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Property Name</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Attachment Classes and Rules</td>
+                <td class="lines"> Specify criteria for how, when and where to store Attachment files<span class="style1"></span>. Define rules with different criteria to control which repository is used to store different types of files.  
+      <p>For example, if the file is a video, store it on the local network and do not zip the file. If the file is a word document, store it in an AWS Repository and encrypt the file. </p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td width="73" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td><td width="257" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Rule Id</td><td class="lines"><p>Identifier of the rule.</p></td></tr><tr align="left" valign="top"><td class="lines">Match by Class</td><td class="lines">If an attachment has been associated to the specified classification, this is a match. As stated above, LabVantage scores by number of matches to determine the destination repository for each attachment.
+            <p>Attachment Classes are defined in the AttachmentClass <a href="../maint/referencetypes.htm">Reference Type</a>. Click the arrow to navigate to the Reference Type page where you can manage the AttachmentClass Reference Type.</p></td></tr><tr align="left" valign="top"><td class="lines">Match by File Type</td><td class="lines"><p>File Type for which you are defining this rule such as Image, PDF, PPT, Excel and others.</p></td></tr><tr align="left" valign="top"><td class="lines">Match by File Name</td><td class="lines"><p>The name of the file for which you are defining this rule. You can use <a href="https://en.wikipedia.org/wiki/Glob_%28programming%29" title="Definition of glob in programming by Wikipedia." target="_blank">glob syntax</a>.</p></td></tr><tr align="left" valign="top"><td class="lines">Match by Minimum File Size</td><td class="lines"><p>File Size in megabytes. Anything above the size entered will be matched.</p></td></tr><tr align="left" valign="top"><td class="lines">Match by Security Department</td><td class="lines"><p>When an attachment is created, the security department for the attachment is inherited from the record to which the attachment is being made. This happens only when departmental security is enabled on the primary record.</p><p>When copying down the department to a data capture, the security department of the instrument is used. If departmental security is not enabled (or not assigned) for the instrument, the testing department is used. If this is also null, the collector security department then the testing lab of the collector is used.</p></td></tr><tr align="left" valign="top"><td class="lines">File Repository Id</td><td class="lines"><p>If this rule is chosen according to the above matches, the <a href="../maint/attachments.htm#AttachmentTypesFile">File Repository</a> identified here is used for storage. </p></td></tr><tr align="left" valign="top"><td class="lines">File Repository Node</td><td class="lines"><p>The name of the node in the above File Repository Id. Example: "Sapphire Custom"</p></td></tr><tr align="left" valign="top"><td class="lines">Encrypt</td><td class="lines"><p>"Yes" encrypts the file. If the Repository does not suppport encryption, the Attachment is encrypted prior to storage.</p></td></tr><tr align="left" valign="top"><td class="lines">Zip</td><td class="lines"><p>"Yes" compresses the file prior to storage. </p></td></tr><tr align="left" valign="top"><td class="lines">Content Versioning</td><td class="lines"><p>"No" makes any attachments referencing this class non-editable in the Attachment Page.</p></td></tr></tbody></table><p>For information regarding this functionality, see <a href="../maint/attachments.htm#AttachmentTypesFile">Attachments 
+    → Attachment Types → File</a>.<font color="#FF0000"></font></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Phrases for Rich Text</td>
+                <td class="lines"> Allows <a href="../maint/phrases.htm">Phrases</a> to be 
+      used in "Rich Text" Attachment Types. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Phrase Type</td><td class="lines">Defines the Phrase Types that will be available through 
+            the "Insert → Insert Phrase" menu item in the <a href="../formattedtexteditor.htm#Attachments">Formatted 
+            Text Editor for Attachments</a>.</td></tr><tr align="left" valign="top"><td class="lines">Phrase Lookup</td><td class="lines">Lookup page that opens through the "Insert → 
+            Insert Phrase" menu item in the <a href="../formattedtexteditor.htm#Attachments">Formatted 
+            Text Editor for Attachments</a>.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Maximum Upload Size</td>
+                <td class="lines"> <p> Maximum size of an uploaded file (in MB). If this is not 
+      set, the servlet initialization parameters are used. If those are not set, 
+      this defaults to 10 MB. Set to -1 for unlimited size. </p><p>LabVantage advises against allowing very large files to be stored in the database. Carefully consider other storage options when increasing this cap beyond 100MB for database repositories. Keep in mind that your database may also have limits that are set independently of this LabVantage maximum.</p><p>This can be used to selectively restrict file size on a per-Element basis. 
+        For example, suppose an SDI Maintenance page contains two attachment Elements: 
+        one for SOPs, and another for Instrument files. You could then set the 
+        maximum size for SOPs to 1 MB, and the size of the Instrument files to 
+    10 MB assuming each leads to a different node of this attachment policy.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Thumbnails</td>
+                <td class="lines"> Determines if (or how) thumbnails are displayed:
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Value</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Generate and Store</td><td class="lines">Generates thumbnails and stores them against the Attachment 
+            for caching.</td></tr><tr align="left" valign="top"><td class="lines">Do Not Store</td><td class="lines">Generates thumbnails but does not store them against 
+            the Attachment for caching. This reduces viewing and download performance.</td></tr><tr align="left" valign="top"><td class="lines">Show if Available</td><td class="lines">Does not generate or store thumbnails, but will show 
+            a thumbnail if it is already available.</td></tr><tr align="left" valign="top"><td class="lines">Disabled</td><td class="lines">Does not generate or store thumbnails.</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"> <b>NOTE:</b></td><td>&#160;</td><td class="lines">The "Thumbnails" property is available in 
+            LabVantage 8.4.1 and higher LabVantage releases. Any migrations to LabVantage 8.4+ from earlier versions will not have a thumbnail image generated by default. One of the reasons for this is to preserve audit history. When thumbnails are added to SDIAttachments, the modification date is updated. You can either choose to  have these thumbnails generated during an upgrade (which affects the moddt), or  wait until a modification is made to an attachment which will also generate a  thumbnail.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Local Caching</td>
+                <td class="lines">
+                    <p>"No" prevents any local server from caching files. The default behavior is "Yes". Disabling caching here will override the setting you have in the Repositories that use this policy node. When "Yes", each time an Attachment is viewed or downloaded it is cached locally on the application server. If the Attachment is modified, the cache is cleared. If the file is compressed, decompression is performed on the cache, keeping the optimized version available for use.</p>
+                    <p>Caching is particularly useful for repositories like AWS and database where there is an overhead to download the file from the external source. However, if the Network file repository is local to the server (stored on the same box), then caching is not recommended as you are getting nothing from it unless the files are zipped. However, if the network store is over a slower connection, then caching may be used to improve performance. The general recommendation is if it is a local file system then disable caching. If not, enable caching.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB" nowrap="">User Role For Attachment Revisioning</td>
+                <td class="lines">Allows users who have this role to promote/copy an older version of an attachment to the next higher and current version of the attachment. If no role is identified, all users can make older versions of an attachment the current version. See <a href="../attachments/attachment-interface.htm#AttachmentRevisions" title="Attachment Revisions Help Topic">Attachment Revisions</a></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td nowrap="" class="lines" bgcolor="#EBEBEB">Admin Role For Attachment Revisioning</td>
+                <td class="lines">Role required for clearing a lock that was placed on an attachment by another user. If no role is identified then no role is required thus allowing all users to clear other user's locks. See <a href="../attachments/attachment-interface.htm#AttachmentRevisions" title="Attachment Revisions Help Topic">Attachment Revisions</a></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td nowrap="" class="lines" bgcolor="#EBEBEB">Max Hash Size</td>
+                <td class="lines">In MB. Defaults to 100 (megabytes). Any file larger than this will not be hashed. Set to 0 to stop hashing for all attachments using this policy node. Set to -1 to hash all files regardless of size.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

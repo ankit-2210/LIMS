@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Security">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Token Authentication for External Applications</title>
+        <meta name="description" content="Describes the process for Registering an External Application for systems integration with LabVantage." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.ener
+{
+	color: #FFFFFF;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF"><a name="Top" id="Top"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Token Authentication for External Applications</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span> </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Introduction">Introduction</a> </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Registering">Registering an External Application</a> </p>
+                                                <p class="index2"><a href="#The%20External%20Application%20List%20Page" title="The External App List Page">The External Application List Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#Adding%20an%20External%20App" title="Adding an External Application">Adding an External Application</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CreatingAnAccount" title="Creation of an External App User">Creation of an Account</a> </p>
+                                                <p class="index2"><a href="#Adding%20an%20External%20App%20User" title="Adding an External Application User">Adding an External Application User</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Generate%20an%20Authentication%20Token" title="Generate An Authentication Token">Generate An Authentication Token</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>&#160;</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p>
+            </p>
+        </div><a name="Introduction" id="Introduction"></a>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Introduction</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Token authentication for external applications is a set of features designed to permit the integration of various software solutions with LabVantage. Two example use cases are the Scientific Data Management (SDMS) and Configuration Management Tool (CMT). Features available within these modules include the option to use external collectors and to set up a remote checkout. These applications will require a connection to the LabVantage application for the purpose of both retrieving data from and providing data to LIMS. The overall process for this includes:</p>
+        <ol>
+            <li type="1" value="1">Registration of the external application</li>
+            <li type="1" value="2">Creation of a user account dedicated to this application</li>
+            <li type="1" value="3">Generation of an authentication token</li>
+        </ol>
+        <p>The advantages of using token authentication include:</p>
+        <ul>
+            <li value="1">Unlike connection IDs, sessions using tokens do not time out at the same frequency of a normal LabVantage user. A token can be set to expire on a given date.</li>
+            <li value="2">Tokens secure the application by allowing connections through the LabVantage API only. Usage of this account to access the LabVantage web application is blocked.</li>
+            <li value="3">The token can restrict an external application to being able to use only SOAP, REST or a Sapphire Controller.</li>
+            <li value="4">The token can further restrict an application to being able to leverage a limited number of LabVantage actions specific to that token.</li>
+            <li value="5">These types of connections do not occupy a named user or a concurrent user license.</li>
+            <li value="6">Usernames and passwords will not be stored within an external application.</li>
+        </ul><a name="Registering" id="Registering"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Registering an External Application</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Some external applications will be created for you when LabVantage is installed. No registration is necessary in order to configure these applications. If SDMS or CMT is your external application, you can move directly to the <a href="#Creation%20of%20an%20Account">creation of a user account</a>. External apps can be viewed and managed through the list page. Core applications are view only.</p>
+        <p>&#160;</p><a name="The External Application List Page" id="ExternalAppList"></a>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">The External Application List Page</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>System Admin &gt; Security &gt; External Apps</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/security/external_app_list.png" width="967" height="233" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>The CMT Remote Handler allows slave/remote systems to communicate with this master system. The SDMS Collector is intended for use with external collectors.
+TalendDeveloper is intended for use when you are building Jobs and want to test them prior to loading them into LabVantage.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Adding an External App" id="AddingAnExternalApp"></a>Adding an External App</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>When you click the Add button from the list page, LabVantage will check the number of External Applications you are allowed to create according to your licensed amount.</p>
+        <img src="../../images/security/add_external_app.png" width="609" height="366" alt="" />
+        <p>&#160;</p>
+        <p>
+        </p>
+        <ol>
+            <li type="1" value="1">Provide a unique identifier for your application. </li>
+            <li type="1" value="2">Optionally provide a description for your documentation purposes.</li>
+            <li type="1" value="3">Status can be Active or Disabled. Disable an application to block the flow of data. </li>
+            <li type="1" value="4">Requires REST WebServices: Representational State Transfer technology is preferred by many over SOAP. It is not normal to enable both this, a Servlet, and SOAP for one application. If enabled, choose a REST Policy Node. If no node is chosen, the default is Sapphire Custom. Creating and referencing other nodes gives you more security over your data traffic. Leave empty (unticked/No) to block the use of REST for this application. </li>
+            <li type="1" value="5">REST Policy Node: A token can be provided in one of three ways (as can a connectionid): </li>
+            <ol>
+                <li type="1" value="1">Via a Request parameter (token=xxx) - subject to the same restriction that connectionids have in the security policy property "Allow ConnectionId In Request" </li>
+                <li type="1" value="2">Via a cookie ( token=xxx) </li>
+                <li type="1" value="3">Via the HTTP header value: Authorization="Token xxxx"<br /><br />
+    
+    If a token is used for authentication (or if a connectionid is used that is derived for an External App user) then the External Application SDI for that token / user is consulted to see if REST commands are permitted for that application, and if they are, which RESTful policy node determines the REST resources available. Prior to 8.5, it was the Security Policy that was consulted to determine if Action processing was permitted, and if so, which actions could be executed. This list of actions has now been moved to the REST Policy, and the property in the Security Policy has been deprecated.</li>
+            </ol>
+            <li type="1" value="6"> Requires Servlet: A “Sapphire Controller” entry point can be used (sc). This servlet-based entry point may host a custom handler class for specialized function. The public API includes two new Java classes: sapphire.servlet.BaseExternalApp and sapphire.servlet.BaseExternalHandler. Used in conjunction, these classes allow an external Java application to communicate with the LIMS over HTTP and execute commands within the LIMS application. </li>
+            <li type="1" value="7">Servlet Handler Class: A Sapphire Controller entry point is available. This servlet-based entry point will host a custom handler class for specialized functions. The class defined here should inherit from the sapphire.servlet.BaseExternalHander. See the javadoc for these classes and more detailed information. </li>
+            <li type="1" value="8"> Requires SOAP WebServices: Some external applications will use SOAP. Enable this if you will permit your application to communicate with LIMS over SOAP. You may also need to adjust your Security Policy for this. </li>
+            <li type="1" value="9"> Default Token Expiry Days: Tokens can be given an expiration date. LabVantage can calculate an expiration date based on the creation date plus the number of days you enter here.</li>
+        </ol>
+        <p><a name="Creation of an Account" id="CreatingAnAccount"></a> </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Creation of an Account</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This section focuses on just the steps necessary for an external application to leverage the LabVantage APIs. Additional information about user security can be found <a href="../maint/usersroles.htm" title="User and Role Security">here</a>. 
+A User Type called "External App User" is available when adding an account to the system. When creating a user of this type, is it mandatory to define a corresponding External App. These connections do not consume a concurrent license. External operations authenticated with a Token will be executed on behalf of the user defined here. These users will create “internal” connection identifiers and operations will adopt their departments, roles and other security features of LabVantage. In the final step of this three-step process, you will create a token. The token will be for a specific user, an external app, and the allowed set of entry points for that application. External App users cannot login via the browser and must be associated with an external app which grants them access to the actions permitted in your policy.
+</p>
+        <p>&#160;</p><a name="Adding an External App User" id="ExternalAppUser"></a>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">Adding an External Application User</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>System Admin &gt; Security &gt;Users... Add</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/security/external_app_user.png" width="665" height="161" alt="" />
+        </p>
+        <p>&#160;</p>
+        <ol>
+            <li type="1" value="1">Provide a  unique identifier for the account. This example demonstrates the use of CMT.</li>
+            <li type="1" value="2">Choose the User Type of "External App User".</li>
+            <li type="1" value="3">Enter a Full Name.</li>
+            <li type="1" value="4">Enter and confirm a Password.</li>
+            <li type="1" value="5">Continue configuring your security options as needed.</li>
+            <li type="1" value="6">Choose your external application form the External App lookup.<br /><br /><img src="../../images/security/external_app_user_maint.png" width="680" height="93" alt="" /><br /></li>
+            <li type="1" value="7">Save.  Complete any other details as necessary for this account to access departmental  records or perform role-based activities.</li>
+        </ol><a name="Generate an Authentication Token" id="GenerateAnAuthToken"></a>
+        <p>&#160;</p>
+        <div align="left">
+        </div>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="ener">Generate an Authentication Token</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>If a token is used for authentication, or if a  connectionid is used that is derived for an External App user, then the  External Application SDI for that token / user is consulted to see what  commands are permitted for that application. If REST is allowed, The RESTPolicy  node determines the REST resources available. The Permitted Actions property allows  Full, Restricted (by a list), or Defined by Roles. Navigate to:</p>
+        <p>System Admin &gt; Security &gt; Auth Tokens</p>
+        <p>
+            <img src="../../images/security/auth_tokens_list.png" width="955" height="188" alt="" /> </p>
+        <p>&#160;</p>
+        <p>Click Add to open the <em>Add Token</em> page.</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/security/add_auth_token.png" width="658" height="399" alt="" />
+        </p>
+        <ol>
+            <li type="1" value="1">Auth Token identifiers will auto-generate upon  save.</li>
+            <li type="1" value="2">Description is optional. Use it for your  documentation purposes.</li>
+            <li type="1" value="3">Request Reason is optional. Use it for your  documentation purposes.</li>
+            <li type="1" value="4">External App allows you to choose from a list of  applications you have registered.</li>
+            <li type="1" value="5">External User will filter to show only those  users designated for this external application</li>
+            <li type="1" value="6">Token Status:</li>
+            <ol>
+                <li value="1">Pending Approval - The  token cannot yet be used but is waiting for someone to approve it. This mode is  used when the "Request Token" API is used</li>
+                <li value="2">Disabled - The token  cannot be used</li>
+                <li value="3">Active - The token can  be used</li>
+                <li value="4">Expired - The token  has previously expired and cannot be used unless the expiry date is changed and  the status changed to Active</li>
+            </ol>
+            <li type="1" value="7">Token Value will auto-generate upon save. Copy  from here to use this value when establishing connections. This value is  read-only.</li>
+            <li type="1" value="8">Allow to process as</li>
+            <ol>
+                <li value="1">Never – Process all actions as the user  specified in the "External User".</li>
+                <li value="2">Any User – Allows the external application to  pass through any LabVantage user account for a connection and perform all  actions as that user. This is generally not recommended for production systems.</li>
+                <li value="3">Specific User – Use of this token will always process  actions as the chosen User. </li>
+                <li value="4">User in Department / User with Role – narrow  down the list of allowable users</li>
+            </ol>
+            <li type="1" value="9">Process As: Depending on the value you chose for  "Allow Process As", different options are shown. The connectionid (and hence  security settings) will reflect the LIMS user instead of the external user.</li>
+        </ol>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

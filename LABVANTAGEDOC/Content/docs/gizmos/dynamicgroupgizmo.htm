@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+    <head><title>Gizmo Types: dynamicgroupgizmo</title>
+	<meta name="description" content="Properties and options available when creating or modifying Dynamic Group gizmos, which use a query to determine the display of a dashboard." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+</head>
+ <body bgcolor="#FFFFFF">
+<table class="pageheader">
+  <tr> 
+    <td class="pageheadercolor"> 
+      <h1> 
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          <a name="Top"></a>Gizmo Type: dynamicgroupgizmo</span></big> </p>
+      </h1>    </td>
+  </tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="content" width="650">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    
+      <p class="index1"><b><span style="color: #0000FF;">dynamicgroupgizmo</span></b> 
+      </p>
+                    
+      <p class="index2"><a href="#Description">Description</a> </p>
+                    <p class="index2"><a href="#Example">Example</a>
+                    </p>
+                    <p class="index2"><a href="#Properties">Properties</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="Description"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+<p>Uses a query to display one or more groups of information on a dashboard.</p>
+<table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="Example"></a>Example</h2>
+                </td>
+            </tr>
+            <tr><td>This picture shows how a dashboard has been configured with a dynamic group. In this case, the dynamic group is the &quot;Instrument&quot; group on the left (SDMSInstrumentsGroup). This shows the instruments related to the chosen collector. At this time, just one instrument is in this dynamic group. This dynamic gizmo group is contained within the gizmo group called SDMSInstrument. It is expected that all Dynamic Gizmo Groups will be displayed within a 'parent' Gizmo Group.</td></tr>
+        </table>
+        
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><span style="font-family: Arial; font-size: 12pt; color: #FFFFFF"><img src="../../images/gizmos/dynamicgroupgizmoexample.png" alt="Dynamic Group Gizmo example"/></span></td>
+  </tr>
+ </table>
+<table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+      <h2><a name="Properties"></a>Dynamic Group Gizmo Properties</h2>
+                </td>
+            </tr>
+        </table>
+<table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td bgcolor="#DCDCDC" width="112"><b>Property Name</b> </td>
+    <td bgcolor="#DCDCDC"><b>Description</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#F5F5F5" width="112">Gizmo Properties</td>
+    <td> Defines high-level characteristics of the gizmo: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#DCDCDC"><b>Property Name</b></td>
+          <td bgcolor="#DCDCDC"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td> Title</td>
+          <td> Text displayed in the Title Bar.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td>Help Text</td>
+          <td>Text displayed onMouseOver.</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5"> Show Headers on Dashboard</td>
+    <td> Yes or No. Set to 'No' to hide header title boxes.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5"> SDC Id</td>
+    <td>A selectable list of SDCs whose primary table will be used in a &quot;FROM clause&quot; to form a query using the remaining properties as criteria. The results of this query will populate the dynamic group.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Query Where</td>
+    <td>An expression using SQL syntax to complete the &quot;WHERE clause&quot; of this query.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Query Order By</td>
+    <td>A column found in the primary table of the chosen SDC. The results of this query will be sorted by this column's values. </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Column Id </td>
+    <td>A column found in the primary table of the chosen SDC. This is used in the SQL query to group the data. Each unique value for this column constitutes a group. Each dynamic group and the value of this column is pushed into the Gizmo Property provided below. The number of groups displayed in a dynamic group is limited by the &quot;Page Size&quot; advanced property.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Gizmo Property </td>
+    <td>A property on the 'parent' gizmo group that will be populated with the Column Id value. The 'parent' gizmo group is identified in the 'Gizmo Id' below.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Gizmo Id </td>
+    <td>This dynamic gizmo will display on the chosen gizmo group.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#F5F5F5" width="112">Parameter Id</td>
+    <td>The parameter that is passed from the gizmo group to this dynamic group for the purposes of using the value to set the variable used in the &quot;WHERE clause&quot;.  
+    </td>
+  </tr>
+ </table>
+<table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td bgcolor="#DCDCDC" width="112"><b>Advanced Property</b> </td>
+    <td bgcolor="#DCDCDC"><b>Description</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#F5F5F5" width="112">Dimension X</td>
+    <td> Maximum number of columns of information to show on a page. Higher numbers reserve a larger width for each group of information.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Dimension Y</td>
+    <td> Maximum number of rows of information to show on a page. Larger numbers reserve more vertical space for each group.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#F5F5F5">Page Size</td>
+    <td>Used to limit the number of groups (pages) shown in the containing gizmo group.</td>
+  </tr>
+ </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|ELN/LES|ELN/LES Controls">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Common Control Operations</title>
+        <meta name="description" content="Describes common Control options used in ELN/LES Worksheets." />
+        <link rel="stylesheet" href="../../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <div align="left">
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> Common Control Operations</span></big> </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>ELN Controls share many of the same Operations properties. These common properties are detailed below.</p>
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+            <tbody>
+                <tr bgcolor="#DCDCDC" align="left" valign="top">
+                    <td class="linesblk"><b>Property</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a name="Operations"></a>Operations</td>
+                    <td class="lines"> Defines operations available on the <a href="../ELNWorksheetManager.htm#SectionandControlToolbars">Control 
+        Toolbar</a>.
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tbody><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Property</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Unique label for this operation within this control.</td></tr><tr align="left" valign="top"><td class="lines">Show</td><td class="lines">Determines if the operation is visible on the toolbar.</td></tr><tr align="left" valign="top"><td class="lines">Text</td><td class="lines">Text shown on the operation.</td></tr><tr align="left" valign="top"><td class="lines">Tip</td><td class="lines">Tooltip shown for the operation.</td></tr><tr align="left" valign="top"><td class="lines">Image</td><td class="lines">Image displayed for the operation icon.</td></tr><tr align="left" valign="top"><td class="lines">Activate Operation</td><td class="lines">Determines if the Operation is executed from the 
+                          Control Toolbar (and F2 Edit shortcut key). In general, "Activate 
+                          Operation" is typically enabled only when the Control is view-only 
+                          and does not have an editor (such as the SDI Viewer Control).</td></tr><tr align="left" valign="top"><td class="lines">Type</td><td class="lines">Defines the functionality performed by the Operation 
+                          (with the exception of the "Menu" option as described 
+                          below).
+                          <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Menu</td><td class="lines">Allows an Operation button to display a sub-menu 
+                                                  of other Operations.</td></tr><tr align="left" valign="top"><td class="lines">ExternalAdd</td><td class="lines">Defines a Lookup page that returns one or 
+                                                  more SDIs. The SDIs are then associated with the Control in 
+                                                  the WorksheetItemSDI table.</td></tr><tr align="left" valign="top"><td class="lines">TaskExecution</td><td class="lines">Defines a Standalone Task to execute. The 
+                                                  Standalone Task automatically adds the SDIs associated with 
+                                                  the Control (in the WorksheetItemSDI table) to a matching 
+                                                  (by SDC) Input Queue, and adds any SDIs generated to the WorksheetItemSDI 
+                                                  table on completion. If you are unfamilar with Standalone 
+                                                  Tasks, see <a href="../../workflows/WorkflowTaskConceptualReference.htm#StandaloneTasks">Workflow 
+                                                    Task Conceptual Reference → Standalone Tasks</a>. Choosing 
+                                                  this exposes the "SDC Operation" property (below).</td></tr><tr align="left" valign="top"><td class="lines">ModalLink</td><td class="lines">Defines a Maintenance page to edit the set 
+                                                  of SDIs associated with the Control. Choosing this exposes 
+                                                  the "SDC Operation" property (below).</td></tr><tr align="left" valign="top"><td class="lines">ModelessLink</td><td class="lines">Defines a page to display when the Operation 
+                                                  button is clicked. Choosing this exposes the "SDC Operation" 
+                                                  property (below).</td></tr><tr align="left" valign="top"><td class="lines">ActionBlock</td><td class="lines"> Allows Actions to be executed. The Action 
+                                                  sequence and control logic is defined using the <a href="../../actionblock/actionblock.htm">Action 
+                                                    Block Editor</a> (open by clicking "Edit Action Block"). 
+                                                  Choosing this exposes the "SDC Operation" property 
+                                                  (below).
+                                                  <p>Standard substitutions of [worksheetid], [worksheetversionid], 
+                                                    [worksheetitemid], and [worksheetitemversionid] are available. 
+                                                    LIMS Controls have the additional substitutions of [sdcid], 
+                                                    [keyid1], [keyid2] and [keyid3]. KeyId substitutions are 
+                                                    derived from the SDIs associated with the Control (or Worksheet 
+                                                    if the "Operation Source" property is set to "Worksheet").</p></td></tr><tr align="left" valign="top"><td class="lines">Custom</td><td class="lines">Defines JavaScript to execute when the Operation 
+                                                  button is clicked.</td></tr></tbody></table><table border="0" cellspacing="5" cellpadding="2"><tbody><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b></td><td class="lines">For page operations (Modal, Modeless, ExternalAdd) and Task operations, the following substitution is  supported:
+                                                  <p>[metadata.xxx] where xxx is the "attributeid"</p><p>When substituting, the system will first check to see if the attribute (metadata) exists on the Control. If not, then it will check the Worksheet metadata.</p></td></tr></tbody></table><table border="0" cellspacing="5" cellpadding="2"><tbody><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b></td><td class="lines"> SDIs can be added to Controls using any of 
+                                                  the following methods:
+                                                  <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Drag SDIs from the LIMS Data panel into the Control. 
+                                                          No new SDIs are created or added to the Worksheet. Associations 
+                                                          are simply being added to the WorksheetItemSDI table.</td></tr><tr align="left" valign="top"><td>•</td><td>Use the "ExternalAdd" Operation Type. No 
+                                                          new SDIs are created, but the WorksheetSDI and WorksheetItemSDI 
+                                                          tables are updated with the selected SDIs.</td></tr><tr align="left" valign="top"><td>•</td><td>Use the "TaskExecution" Operation Type. 
+                                                          For example, this could define a "LoginSample" 
+                                                          Standalone Task that creates new SDIs and adds/associates 
+                                                          them to the Worksheet on Task completion.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Page</td><td class="lines">Lookup page to open when selecting SDIs.</td></tr><tr align="left" valign="top"><td class="lines">Operation Data Source</td><td class="lines"> Determines which SDIs in the Worksheet are used/updated. 
+                          This applies to the "ExternalAdd", "TaskExecution", 
+                          "ModalLink", "ModelessLink", and "ActionBlock" 
+                          Operation Types.
+                          <p>This determines the source of the input SDIs for "TaskExecution", 
+                            "ModalLink", "ModelessLink" and "ActionBlock" 
+                            Operation Types ("Control" or "Worksheet").</p><p> This means that Operations can use the Worksheet SDIs rather 
+                            than the WorksheetItem SDIs, irrespective of the source they are 
+                            using for display.</p><p>For example: The "Data Source" can be set to "Control" 
+                            to display SDIs associated with the Control, while "Operation 
+                            Data Source" can be set to "Worksheet" for the 
+                            "Add" Operation. Newly added SDIs are then associated 
+                            with the Worksheet as a whole.</p></td></tr><tr align="left" valign="top"><td class="lines">SDC Operation</td><td class="lines"> Associates an operation on the <a href="../ELNWorksheetManager.htm#SectionandControlToolbars">Control 
+                          Toolbar</a> with an <a href="../../../concepts/concepts_security.htm#DepartmentalSecurityandSDCAccess">SDC 
+                            Operation</a>. This applies to the "TaskExecution", "ModalLink", 
+                          "Modeless Link, and "ActionBlock" Operation Types.
+                          <p>When a Worksheet Contributor clicks the button to execute the 
+                            operation, ALL of the SDIs on the Worksheet (or Control, as applicable) 
+                            are checked to ensure that the User has security privileges to 
+                            perform the operation on the SDIs. If the User does not have privileges 
+                            for any of the SDIs, the button operation is aborted and a message 
+                            is displayed indicating that the operation is not permitted on 
+                            all of the Samples.</p></td></tr><tr align="left" valign="top"><td class="lines"><a name="FilterItems"></a>Filter Items</td><td class="lines"> Filters (based on an SDIs column value) the list of SDIs on which this button  operates.
+                          <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tbody><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Property</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Column id</td><td class="lines">The  column in the SDC shown by the control.</td></tr><tr align="left" valign="top"><td class="lines">Operator</td><td class="lines">Choose either "In" or "Not In".</td></tr><tr align="left" valign="top"><td class="lines">Value List</td><td class="lines">Value List is a semicolon separated list of possible values on which the "In" or "Not In" will match against.<br />
+                                    Only those SDIs that match this criteria will be passed to the operation.</td></tr></tbody></table><p>This applies to the "TaskExecution", "ModalLink", 
+                            "Modeless Link, and "ActionBlock" Operation Types. </p></td></tr><tr align="left" valign="top"><td class="lines">Is View-Only (No Refresh)</td><td class="lines">This provides a view only option for operations that do not modify the data in a Control, or the SDIs of a Control.
+                          <p>When "Yes":</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>After the Control, Section or Worksheet has been completed, only the "View" button (for view only operations) remains available. </td></tr><tr align="left" valign="top"><td>•</td><td>Once the operation behind the button completes (i.e., a Task completes, or the modal dialog closes), no controls (including the current one) are Refreshed.  Since the Control, Section or Worksheet has been marked as Complete, and modifications are no longer permitted,  a refresh is unnecessary.</td></tr></table><p>The View Only operation is not available for "External Add" button types.<br />
+                            The "Dock" button  remains available (if appropriate). </p></td></tr><tr align="left" valign="top"><td class="lines">Refresh</td><td class="lines"> Determines how to refresh the Worksheet upon completion. 
+                          This applies to the "ExternalAdd", "TaskExecution", 
+                          "ModalLink", and "ActionBlock" Operation Types.
+                          <p>This determines the type of refresh required at the completion 
+                            of the operation ("Control", "LIMS Controls", 
+                            "Section", or "Worksheet"). The default behavior 
+                            is to refresh only the Control.</p><p> Note that LIMS Controls are all Controls in the worksheet that 
+                            "support SDIs", i.e., drive their display using SDIs 
+                            associated with the Worksheet or Control.</p><p>For example: "Refresh" can be set to "Worksheet" 
+                            for the "Add" Operation to refresh the entire Worksheet 
+                            after adding new SDIs.</p></td></tr></tbody></table><p>Role protection can be enabled for defined Operations. Clicking the lock icon opens the "Roles" dialog. Select the Role(s) required to perform the Operation. Consider the following when enabling Roles for a Control:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>Roles defined against Controls on Templates will be copied (not inherited) when that Template is used on a Worksheet.&#160;</td></tr><tr align="left" valign="top"><td>•</td><td>If Roles are defined against an operation, the User must have at least one of the specified Roles to see that particular operation. They must ALSO have permissions to execute the operation based on the Worksheet privileges.</td></tr><tr align="left" valign="top"><td>•</td><td>If the roles are defined against the "Activate Operation", and  the user does not have the appropriate Role, then the "F2" (or double-click) method of activating the control will be disabled.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Includes</td>
+                    <td class="lines">Allows complex/extended JavaScript to be added to an Operation 
+        of Type "Custom".</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

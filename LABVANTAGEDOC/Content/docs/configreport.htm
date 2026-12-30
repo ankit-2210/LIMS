@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Reporting">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Configuration Report</title>
+        <meta name="description" content="Describes the Configuration Reports tool, which documents the current system configuration and differential between configurations." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	font-weight: bold;
+}
+
+</style>
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Configuration Report</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a> </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#GeneratingReports">Generating Reports</a>
+                                            </p>
+                                            <p class="index2"><a href="#GeneratingReportsOverview">Overview</a>
+                                            </p>
+                                            <p class="index2"><a href="#GeneratingfromtheConfigurationReportsPage">Generating 
+                    from the Configuration Reports Page</a>
+                                            </p>
+                                            <p class="index2"><a href="#GeneratingfromanAdministrativeSDCorSDIListPage">Generating 
+                    from an Adminstrative SDC or SDI List Page</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ConfigurationReportExampleContent">Configuration 
+                    Report Example Content</a>
+                                            </p>
+                                            <p class="index2"><a href="#SDCsDataModel">SDCs (Data Model)</a>
+                                            </p>
+                                            <p class="index2"><a href="#MenuSystemSummaryReport">Menu System 
+                    Summary Report</a>
+                                            </p>
+                                            <p class="index2"><a href="#SystemConfigurationSummary">System 
+                    Configuration Summary</a>
+                                            </p>
+                                            <p class="index2"><a href="#OOBConfigurationData">OOB Configuration 
+                    Data</a>
+                                            </p>
+                                            <p class="index2"><a href="#DataModelDocument">Data Model Document</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#GeneratingaComparativeorDifferentialReport">Generating 
+                    a Comparative or Differential Report</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">&#160; </td>
+                                        <td class="index1">
+                                            <p class="index1">&#160;</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p><b></b>
+        </p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><span style="color: #000000;">A "Configuration Report" consists of a set of 
+  HTML files that document a LabVantage Configuration (or a portion thereof). 
+  You can generate three types of Reports:</span>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="lines"><strong>Report Type</strong>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="lines"><b>Report Generated</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="lines"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Report Configuration Data</td>
+                    <td class="lines">Standard Configuration Report</td>
+                    <td class="lines">Documents the current LabVantage configuration. See <a href="#ConfigurationReportExampleContent">Configuration 
+                    Report Example Content</a> for OOB examples.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Compare Configuration Data</td>
+                    <td class="lines">Comparative Report</td>
+                    <td class="lines">Compares the current configuration against a "Comparison 
+      Report" that was generated <span style="color: #000000;">at an earlier 
+      point in time. Based on this comparison, identifies </span> items that have 
+      been added/deleted/modified are reported, as well as items that have not 
+      changed. See <a href="#GeneratingaComparativeorDifferentialReport">Generating 
+                    a Comparative or Differential Report</a> for an example.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Differentiate Configuration Data</td>
+                    <td class="lines">Differential Report</td>
+                    <td class="lines">This is the same as a "Comparative Report", except 
+      this lists only items that have changed.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>These Report Types are defined in the nodes configured in the <a href="policies/ConfigReportPolicy.htm">ConfigReport 
+  Policy</a>, which also provides options for generating Configuration Reports.</p>
+        <p>&#160;</p>
+        <p><a name="GeneratingReports" id="GeneratingReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Generating Reports</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingReportsOverview">Overview</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>You can generate a Configuration Report from:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> System Admin → Reporting → Configuration Reports
+      <p>This opens a Wizard that offers Report options before generating the 
+        Report (see <a href="#GeneratingfromtheConfigurationReportsPage">Generating 
+        from the Configuration Reports Page</a>).</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Administrative SDC and SDI List Pages in the System Admin Menu
+      <p>A "Configuration Report" button on administrative List Pages 
+        (such as SDC, Action, ReferenceType, Query, and Web Page Designer) produces 
+        a synchronously-generated Report for SDIs selected on the List page (see <a href="#GeneratingfromanAdministrativeSDCorSDIListPage">Generating 
+        from an Adminstrative SDC or SDI List Page</a>).</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingfromtheConfigurationReportsPage">Generating 
+        from the Configuration Reports Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If you are generating the Report from System Admin → Reporting → 
+  Configuration Reports, the Configuration Report Wizard opens. Define this basic 
+  information about the Report to be generated.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrt_0010_firstpage.png" width="1587" height="340" />
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Configuration Report Selection Options</b>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Option</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines style1">Select Configuration Report Type</td>
+                <td class="lines">Select the Report to be generated (as described in <a href="#Overview">Overview</a>). 
+    </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Select Configuration Report</span> </td>
+                <td class="lines"><span style="color: #000000;">These are predefined Reports 
+      assigned to nodes as configured in the <a href="policies/ConfigReportPolicy.htm">Config 
+      Report Policy</a>.</span> For examples, see <a href="#ConfigurationReportExampleContent">Configuration Report Example Content</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Comparison Report Location</td>
+                <td class="lines">This is enabled when generating Comparative or Differential 
+      Reports. Specify the location of the Report against which the current Configuration 
+      will be compared.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Report Generation Options</b>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Option</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Generated Report Location</span> </td>
+                <td class="lines">Specify the location in which the generated Report will 
+      be saved.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Generate Report Asynchronously</span> </td>
+                <td class="lines">When checked, the Report generation request is added to 
+      the ToDo List and processed by polling). When not checked, the Report is 
+      generated immediately (without polling the ToDo List). When running the 
+      Report Asynchronously, Security is applied for the User processing the Report. 
+      Reports that exceed the system transaction timeout period will fail. We 
+      therefore recommend running Asynchronously.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Comparison Report 
+              Location?</span> </td>
+                <td class="lines">If running a Comparative or Differential Report, specify 
+      the location of the Comparison Report.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Report with Frames</td>
+                <td class="lines">When checked, this generates the Report within frames as 
+      shown in <a href="#ConfigurationReportExampleContent">Configuration Report 
+      Example Content</a>.</td>
+            </tr>
+        </table>
+        <p>After you have defined the options above for generating the Report, click "Next" 
+  to process the Report. You will receive confirmation that Report generation 
+  has commenced. <span style="color: #000000;">In addition to the HTML Report, 
+  an XML Report is also generated to save a snapshot of the current Configuration. 
+  </span></p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingfromanAdministrativeSDCorSDIListPage">Generating 
+        from an Adminstrative SDC or SDI List Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If generating the Report from an SDC or SDI List page in the System Admin Menu, 
+  you have the options shown below in the first Wizard page. When generating a 
+  Report in this manner, the ActiveFlag and Security levels are considered, and 
+  Inactive SDIs are excluded. You will have the options of including the SDC at 
+  its Categories, plus Summary and Detail Views. The Report is created synchronously.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_000_sdilistwizard001.png" width="780" height="163" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="ConfigurationReportExampleContent"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Configuration Report Example Content</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>These sections provide examples of the OOB Configuration Reports using the 
+  OOB <a href="policies/ConfigReportPolicy.htm">Config Report Policy</a> settings. 
+  The frame structure and functionality is similar to the standard Javadoc Doclet.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDCsDataModel">SDCs 
+        (Data Model)</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This Report contains the <a href="maint/sdcs.htm">SDC Definition</a> for each 
+  SDC.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_sdcs.png" width="706" height="700" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MenuSystemSummaryReport">Menu 
+        System Summary Report</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This Report contains the link and configuration information for the Menu System.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_menusystem_001.png" width="705" height="708" />
+                </td>
+            </tr>
+        </table>
+        <p>The Page Button/Role matrix is also provided.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_menusystem_002.png" width="705" height="698" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SystemConfigurationSummary">System 
+        Configuration Summary</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This Report contains the <a href="sysconfig.htm">System Configuration</a>.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_systemconfig.png" width="707" height="526" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OOBConfigurationData">OOB 
+        Configuration Data</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This is the most comprehensive Report, as it contains the entire LabVantage 
+  configuration. &#160;</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_oobconfigurationdata_001.png" width="704" height="700" />
+                </td>
+            </tr>
+        </table>
+        <p>Note that where applicable (such as the LV_TaskDef and LV_WorkflowDef SDCs), 
+  graphical representations are shown. The example below shows LV_TaskDef (Workflow 
+  Task Definitions).</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_oobconfigurationdata_002.png" width="547" height="710" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataModelDocument">Data 
+        Model Document</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This contains the data model for each Module in tabular and graphical format.&#160;</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrpt_example_datamodeldocument.png" width="906" height="1011" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><a name="GeneratingaComparativeorDifferentialReport"></a>Generating a Comparative 
+        or Differential Report</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><span style="color: #000000;">Both the "Comparative Report" and "Differential 
+  Report" compare the Configuration in the database against a "Comparison 
+  Report" that was generated at an earlier point in time. Whereas a "Comparison 
+  Report" highlights both modifications and unchanged entities, a "Differential 
+  Report" highlights only changes. </span><span style="color: #000000;">To 
+  generate a these Reports: </span> </p>
+        <table style="margin-top: 0em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td><span style="color: #000000;">1.</span>
+                </td>
+                <td><span style="color: #000000;">Select "Compare Configuration Data" 
+      or "Differentiate Configuration Data" from the Report Type dropdown. 
+      The "Comparison Report Location" field becomes available.</span>
+                    <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top">
+                                <img src="../images/configreport/cfgt_diffreport.png" width="734" height="146" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><span style="color: #000000;">2.</span>
+                </td>
+                <td><span style="color: #000000;">Browse and select the folder that you want to use 
+ as Reference Report.</span>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><span style="color: #000000;">3.</span>
+                </td>
+                <td><span style="color: #000000;">Reports are generated based on options defined 
+      in Step 1 of the Wizard and the <a href="policies/ConfigReportPolicy.htm">ConfigReportPolicy</a></span><span style="color: #000000;">.</span> 
+      After clicking "Next", you will receive confirmation that Report 
+      generation has commenced. After you click "Finish", be advised that synchronously-generated 
+      Reports require time to process, and asynchronously-generated Reports require 
+      time for processing through the ToDo List. If you are generating a large 
+      Report, we recommend you generate asynchronously. </td>
+            </tr>
+        </table>
+        <p><span style="color: #000000;">In a Comparative Report (shown below), modified 
+  items are indicated by orange text, newly added items are by green text with 
+  yellow base, deleted items by red strikethrough. Use the Ctrl-Up Ctrl-Down arrow 
+  keys to navigate up and down the differences. In a Differential Report, only 
+  changes are shown.</span>
+        </p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <img src="../images/configreport/cfgrt_009_configreport.png" width="911" height="465" />
+                </td>
+            </tr>
+        </table>
+        <h1>&#160;</h1>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p />
+        <p>&#160;</p>
+        <p />
+        <p>&#160;</p>
+        <p />
+        <p />
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <div align="left">
+            <p>&#160;</p>
+        </div>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

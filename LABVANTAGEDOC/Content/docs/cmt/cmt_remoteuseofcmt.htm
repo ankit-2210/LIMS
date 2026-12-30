@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|CMT">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Remote Use of  CheckIn/CheckOut</title>
+        <meta name="description" content="Describes Configuration Management and Transfer Check In, Check Out functionality." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          CMT Remote Server (Master Repository)</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><span class="index1"><a href="#Introduction">Introduction</a></span>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#ConfiguringtheRemoteServer">Configuring the Remote (Master Repository) Server</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#ConfiguringtheLocalServer">Configuring the Local Server</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#UsingChangeControlwithaRemoteMasterRepositoryServer">Using Change Control with a Remote (Master Repository) Server</a>
+                                <p class="index2"><a href="#Update">Update</a>
+                                </p>
+                                <p class="index2"><a href="#RemoteCheckOut">Remote Check Out</a>
+                                </p>
+                                <p class="index2"><a href="#RemoteCheckIn">Remote Check In</a>
+                                </p>
+                                <p class="index2"><a href="#CompareBetweenLocalServerandMasterRepository">Compare Between Local Server and Master Repository</a>
+                                </p>
+                                <p class="index2"><a href="#ViewHistory">View History</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160; </td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">&#160;</td>
+                            <td>
+                                <p class="index1">&#160;</p>
+                                <p class="index2">&#160;</p>
+                                <p class="index2">&#160;</p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">&#160;</td>
+                            <td>
+                                <p class="index1">&#160;</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Introduction" id="Introduction"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Introduction</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>This document assumes you are familiar with CMT functionality. If not, please see <a href="cmt_overview.htm">CMT Overview</a> for more information.</p>
+        <p>When Change Control is deferred to  a Master Repository, the Check Out and Check In operations manage SDIs on both the local server and the Master Repository. This lets you Check Out SDIs from the Master Repository to the local server, make changes locally, then check the SDI back into the Master Repository. While checked out to the local server, the SDI is protected on the Master Repository. </p>
+        <p>Any new SDIs created on the local server can be exported directly to the Master Repository using the Check In operation. </p>
+        <p>CMT Remote server functionality promotes global development in the following ways:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Allows multiple developers to work on the same configuration simultaneously (regardless of time zone), then package those changes into a single build.&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Easily move changes between systems.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Update the local system to synchronize with the Master Repository.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>All changes are tracked by CMT.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>View comparison SDI Snapshots between the local system and the remote server as well as view the history of changes made on the Master Repository. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Following is a high level overview of global development using a remote server:</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/cmt/cmt_remoteserveroverviewdiagram.png" width="896" height="405" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfiguringtheRemoteServer" id="ConfiguringtheRemoteServer"></a></span></span>Configuring the Remote (Master Repository) Server</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Webservice access is required to perform  Check Out, Check In, and transfer actions on the Master Repository. </p>
+        <p>In the Master Repository, set  the CMT Policy property Global Enable Change Control   to  "Yes". Change Control is enabled on the Master Repository.</p>
+        <p>To establish a User's access to the Master Repository, each local server must have a corresponding User on the Master Repository. This is the External User authorized to access the Master Repository. To provide this User access, you must create an Authorization Token  that identifies and authenticates this User. </p>
+        <p>Navigate to System Admin → Security → Auth Tokens. The Authorization Tokens list page displays, click "Add" to add a new Authorization Token.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer1.PNG" width="671" height="398" />
+                </td>
+            </tr>
+        </table>
+        <p>This section describes options specific to establishing an Authorization Token for CMT remote server processing. See <a href="../security/auth_token_externalapps.htm">Token Authentication for External Applications</a> for more details about creating an Authorization Token.</p>
+        <p>When establishing an Authorization Token for remote CMT, define the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">External App</td>
+                    <td class="lines">Specify CMT as the registered external application.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Token Value</td>
+                    <td class="lines">This authorization Token Value is distributed and configured in the <a href="cmt_configuringcmt.htm">CMT Policy</a> of the local server  (along  with Master server URL to allow connection). See Configuring the local server below.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Allow Process As?</td>
+                    <td class="lines">Rather than always using the  "External User" User to generate a connectionid, the incoming request can nominate another LIMS User to execute the operation as if that user had made the request.
+         <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Field</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Never</td><td class="lines">Process all actions as the User  specified in the "External User" field.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Any User</td><td class="lines">Allows the external application to  pass through any LabVantage User account for a connection and perform all  actions as that User. 
+                <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> This is generally not recommended for production systems. </td></tr></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Specific User</td><td class="lines">Use of this token will always process  actions as the specified User. </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">User in Department
+              <p>User with Role</p></td><td class="lines">Narrows down the list of Users to those having either the specified Department or Role. </td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Process As: 
+      <p>Specific User</p><p>User In Department</p><p>User With Role</p></td>
+                    <td class="lines">Depending on the value chosen in the "Allow Process As" field, different options are shown. Specify a specific User, Department or Role.
+        <p>The connectionid (and hence security settings) will reflect the LIMS User, Department or Role instead of the External User. </p><p>When "Process As" is set to a Specific User the Authorization token can share a common External App User.</p></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfiguringtheLocalServer" id="ConfiguringtheRemoteServer2"></a></span></span>Configuring the Local Server</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>In the local server, set  the CMT Policy property Global Enable Change Control   to  "Deferred to Master Repository". This disables Change Control on the local server and requires the Master Repository to control changes to SDIs.</p>
+        <p>Configure the Master Repository using the Global Master Repository properties in the <a href="cmt_configuringcmt.htm">CMT Policy</a> Sapphire Custom Node (Advanced Properties):</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer2.PNG" width="739" height="59" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Master Repository Server URL</td>
+                    <td class="lines">The URL used to connect to the Master Repository.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Master Repository Server Authentication Token</td>
+                    <td class="lines">The Authorization Token for the External User defined  for remote connection from this local server. </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>When Enable Change Control is set to "Defer to Master Repository" in the local server, the following occurs:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>All change controlled SDC List pages will show the Repository Operations menu (in place of the Change Control menu). See <a href="#UsingChangeControlwithaRemoteMasterRepositoryServer">Using Change Control When Deferred to Master Repository</a> for more information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The local Server will behave as if it is not under change control (aside from the  differences noted above).</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><a name="UsingChangeControlwithaRemoteMasterRepositoryServer" id="Introduction2"></a>Using Change Control with a Remote (Master Repository) Server</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>When Change Control is deferred to the Master Repository, the Repository Options menu displays on controlled SDI list pages.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer3.PNG" width="1166" height="213" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The following sections describe the available operations.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Update" id="RemoteCheckOut5"></a>Update</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Updates the selected SDI from the Master Repository. </p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServerUpdatea.PNG" width="1376" height="211" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>With the SDIs you want to update selected, click "Update". This opens the Master Repository Operation dialog.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServerUpdateb.PNG" width="1028" height="265" />
+                </td>
+            </tr>
+        </table>
+        <p>The Master Repository is identified, and the SDI(s) to be updated are listed.  Clicking "OK" updates the SDI(s) with information stored on the Master Repository.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Search for SDIs on the Remote Server</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>If you need to update an SDI that exists only on the remote server do not select an SDI in the list page and click "Update". This  provides a Search option in the Master Repository Operation dialog. </p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServerUpdatec.PNG" width="926" height="259" />
+                </td>
+            </tr>
+        </table>
+        <p>You must know the identifier of the SDI you wish to retrieve. As you begin typing, any matching SDIs are listed. To search for and include multiple SDIs continue to search, as each found SDI is selected they are added to the list of SDIs to Update.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RemoteCheckOut" id="RemoteCheckOut"></a>Remote Check Out</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When Checking Out an SDI from the Master Repository, a simple Check Out operation is performed. This initiates a transfer between the remote Master Repository and the local server.</p>
+        <p>
+            <img src="../../images/cmt/cmt_remoteserverCkOutdiagram.png" width="686" height="416" />
+        </p>
+        <p>&#160;</p>
+        <p>With the SDI you want to Check Out selected, click Check Out from the Repository Operations menu. </p>
+        <p class="style2">
+        </p>
+        <p>The Master Repository Operation dialog displays.&#160;</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer4.PNG" width="857" height="296" />
+                </td>
+            </tr>
+        </table>
+        <p>Check Out is associated with the defined External User as configured in the Repository server Authorization Token. Check Out to a Department is not supported.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Remote Connection Status</td>
+                    <td class="lines">Details of the remote connection to the Master Repository are listed.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Master Change Request</td>
+                    <td class="lines">The  Change Request with which to associate these changes. Begin typing to display a list of Change Requests from the Master Repository.   When deferring Change Control to a Master Repository, Change Requests are always created and maintained on the Master Repository. Whether or not Change Requests are Mandatory is determined by the  Master <a href="cmt_configuringcmt.htm">CMT Policy</a> option (Global Change Request, Mandatory For Check out).&#160;
+                <table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_RemoteServer4b.PNG" width="483" height="147" /></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Change Request Id</td>
+                    <td class="lines">The automatically generated identifier of the Change Request.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Check Out SDIs</td>
+                    <td class="lines">The SDI to be checked out.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5"><a name="OverrideLocalChanges"></a>Override Local Changes</td>
+                    <td class="lines">When an SDI is checked out from the Master Repository its data is transferred to the local server.  This option lets you determine whether or not any changes made locally (without first performing a Remote Check Out) should be overridden.  
+                <p>By default (according to the <a href="cmt_configuringcmt.htm#OverrideLocalChanges">CMT Policy → Check Out Override Local Changes</a> option), this option is checked. </p></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Upon clicking "OK" the following occurs:</p>
+        <table border="0" cellpadding="2" cellspacing="0" style="margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td>1.&#160;</td>
+                <td> The local server makes a call to the Master Repository (CMTRemoteHandler) to Check Out the SDI. This generates a Change Log (with a status of "Checked Out") on the Master Repository.&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>The Check Out (pre image) SDI Snapshot is downloaded to the local server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>The local server imports the Check Out SDI Snapshot and Checks Out the SDI locally.  The SDI can now be modified on the local server and cannot be  checked out on the Master Repository.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table width="490" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 1.5em;">
+                                    <img src="../../images/base/warnicon.jpg" width="40" height="35" />
+                                </p>
+                            </td>
+                            <td width="423">
+                                <p style="margin-top: 0em;margin-bottom: 0.5em;">If you find an SDI to be checked out by another User on the Master Repository it is recommended that you not make changes locally. There will be no ability to merge changes when checking in. </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Undo Remote Check Out</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p><span style="margin-top: 0em;margin-bottom: 0.5em;">Undo Remote Check Out is a two step process. If you wish to undo a Remote Check Out you will first need to  perform the Undo Check Out on the Master Repository, then "Undo Local Check Out" (<a href="cmt_changelogs.htm">Change Log</a> List page) on the local server.</span>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RemoteCheckIn" id="RemoteCheckOut2"></a>Remote Check In</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When Checking In an SDI from the Master Repository, a simple Check In operation is performed. This initiates a transfer between the local server and the remote Master Repository.</p>
+        <p align="left">
+            <img src="../../images/cmt/cmt_remoteserverCkIndiagram.png" width="697" height="427" />
+        </p>
+        <p>&#160;</p>
+        <p>When checking in an SDI to the Master Repository  the following should be considered:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If the SDI already exists on the Master Repository and has been checked out, a simple remote Check In is performed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If the SDI is newly created on the local server, the SDI can be  modified as if it is not under Change Control (while on the local server).  When the SDI is ready to be checked into the Master Repository  it can be remotely checked in without being checked out. On Check In, the SDI is exported to the Master Repository.&#160;The Check In dialog will include  a Change Request field (as shown for remote Check Out above). </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Simple Remote Check In</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>With the SDI you want to Check In selected, click Check In from the Repository Operations menu. The Check In SDI to Repository dialog displays.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer5.PNG" width="992" height="357" />
+                </td>
+            </tr>
+        </table>
+        <p>Upon clicking "OK",  the checked in Change Log is generated and   exported to the Master Repository. The SDI is imported to the Master Repository and checked In.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Checking In a Newly Added SDI</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>The Check In SDI to Repository dialog performs a dual function. It can both Check In checked out SDIs, or directly Export new SDIs to the Master Repository. However, it cannot do both at the same time. When selecting multiple SDIs for Check In, if you choose both, previously checked out SDIs as well newly added SDIs, only those  that had been checked out will be checked in.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer7.png" width="738" height="428" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>If all the selected SDIs are newly added,  the Check In dialog will directly Export the selected SDIs to the Master Repository. In this case, there will be no local history of the Check In activity. Only the current status of the selected SDI will be transferred to the Master Repository. </p>
+        <p>&#160;</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer6.PNG" width="928" height="307" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">It is possible that  two local systems might attempt to create the same new SDI at the same time. In this case, the first attempt successfully checks in the SDI.   The second attempt will fail.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Remote Check In to delete an SDI is not supported.  Delete SDI should be done directly on the Master Repository.</p>
+        <p>
+            <br />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CompareBetweenLocalServerandMasterRepository" id="RemoteCheckOut3"></a>Compare Between Local Server and Master Repository</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Compare button (shown on the SDI list pages, within the Repository Operations menu) opens an SDI Snapshot Comparison View highlighting the differences between the local server and the Master Repository. </p>
+        <p>An SDI Snapshot is taken of the current configuration on the Master Repository and downloaded to the local server. This SDI Snapshot is compared to the local SDI Snapshot.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_RemoteServer8.jpg" width="1057" height="613" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160; </p>
+        <p>
+            <br />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewHistory" id="RemoteCheckOut4"></a>View History</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The View Change History button (shown on the SDI list pages, within the Repository Operations menu) shows Master Repository Check Out, Check In history. See <a href="cmt_snapshots.htm#ViewChangeHistory">Visualizing SDI Snapshots → View Change History</a> for more information.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,594 @@
+<!doctype html>
+<html>
+    <head><title>Navigator Policy</title>
+	<meta name="description" content="Describes the properties available in the Navigator Policy allowing configuration of the system behavior and display." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+ <body bgcolor="#FFFFFF">   
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Navigator Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+          <tr height="27">
+            <td class="contentcolor" width="100%"><h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span> </h2></td>
+          </tr>
+          <tr height="27">
+            <td width="100%"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                <tr align="left" valign="top">
+                  <td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                      <tr align="left" valign="top">
+                        <td width="15"><table class="squarebullet">
+                            <tr>
+                              <td />                          </tr>
+                        </table></td>
+                        <td><p class="index1"><a href="#EditSetExample">Tree View Example</a></p>
+                          <p class="index1"><a href="#EditSetExample">Edit Set Example</a></p>
+                          <p class="index1"><a href="#PolicyProperties">Policy Properties</a></p>
+                          <p class="index1"><a href="#ChildNodes">Child Nodes</a></p>
+                          <p class="index1"><a href="#EditSetPageButtonConfiguration">Edit 
+                            Set Page Button Configuration</a></p>
+                          <p class="index1"><a href="#SpecialEditSetProperties">Special 
+                        Edit Set Properties</a></p></td>
+                    </tr>
+                      
+                  </table></td>
+                  <td width="15">&#160; </td>
+                  <td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                      <tr align="left" valign="top">
+                        <td width="15"><table class="squarebullet">
+                            <tr>
+                              <td />                          </tr>
+                        </table></td>
+                        <td><p class="index1"><a href="#MasterDataSetup">Master Data Setup</a></p></td>
+                      </tr>
+                    </table>              </tr>
+            </table></td>
+          </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The NavigatorPolicy controls the display and behavior of any page that utilizes a tree view or an edit set navigator panel. This panel appears when you click the "Navigator" button or when multiple records are seleted for edit. Be aware that some pages employ a <a href="../wpd04/MaintenanceTreePageType.htm">MaintenanceTree</a> page type. This is distinct from the Navigators discussed in this article.</p>
+ <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TreeViewExample"></a>Tree View Example</span></h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+
+<p>This is an example of a &quot;Tree View&quot; in the navigator panel. This opens when the <strong>Navigator</strong> button is clicked in the toolbar for a list page.</p>
+ <img src="../../images/policies/navigator_policy01.png" alt=""/>
+ <p>Below is example code for how a Navigator button coud be configured in Web Page Designer (advanced toolbar) so that the User Button Properties identify the node of this Navigator policy (see below) used to render the Tree View. This is JavaScript code.</p>
+     <p></p>
+     <p class="code0">sapphire.page.navigate( 'rc?command=page&amp;page=LV_Navigator&amp;navigatornodeid=LV_ServiceList&amp;pageid=LV_ServiceList&amp;sdcid=' + sapphire.page.list.getSDCId()+ '&amp;keyid1=' + sapphire.page.list.getSelectedKeyId1() + '&amp;keyid2=' + sapphire.page.list.getSelectedKeyId2())</p>
+     <p>For additional examples showing the use of the Tree View, please see <a href="../navigators/masterdata_navigator.htm">Master Data Navigator</a>.</p>
+     <p>&#160;</p>
+ <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a id="EditSetExample"></a>Edit Set Example</span></h2>    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+ <p>An Edit Set is a preselected list of items chosen for edit. These can be edited individually or by subset from the Navigator frame without repetitively revisiting the List page after each save. This is an example of an &quot;Edit Set&quot; in the navigator panel.</p>
+     <img src="../../images/policies/navigator_policy02.png" width="247" height="137" alt=""/>
+ <p>Example of an Edit button configured in Web Page Designer so that the Link URL property is set to a value that calls the edit set navigator</p><p class="code0"> command=page&amp;page=LV_ServiceMaint&amp;multisdimode=EditSet&amp;navigatornodeid=EditSetVersioned</p>
+<p>For additional information about the Edit Set Navigator, Please see <a href="../navigators/edit_set_navigator.htm">Using the Edit Set Navigator</a>.</p> 
+<p>&#160;</p>
+ <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a id="PolicyProperties"></a>Policy Properties</span></h2>    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+ <p>Create nodes in this policy if you have unique requirements for what needs to be displayed in the navigator. Otherwise, modify the proper node of this policy to change the existing behavior.</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+    <td class="linesblk"><b>Property</b></td>
+    <td class="linesblk"><b>Description</b></td>
+    <td class="linesblk"><b>Default Setting</b></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Title</td>
+    <td class="lines"> Text that appears in the top banner area of the navigator panel. In the Tree View example above, this is the text "Service Navigator".</td>
+    <td class="lines">Navigator</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Navigator Width</td>
+    <td class="lines"> Width of the navigator panel in pixels. This is resizable by the user after the panel loads.</td>
+    <td class="lines">400</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Is Edit Set Mode</td>
+    <td class="lines">Choices are: Yes or No. Yes hides the &quot;Tree View&quot; properties that are not relevant to Edit Sets. This allows easier configuration of Edit Sets. 
+     </td>
+    <td class="lines">No</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Tree Dataset</td>
+    <td class="lines" colspan="2"> When &quot;Is Edit Set Mode&quot; (above) is &quot;No&quot; use these options to determine how the system behaves when the tree is rendered.
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Define How to Retrieve Top SDIs</td>
+          <td class="lines"><p>This collection defines</p>
+              <ul>
+              <li>The SDC defined by the page from which the tree is generated. This lets you use the same SQL to enter the Navigator from pages that support different SDCs, as one query determines how the top-level SDIs are retrieved for a given SDC.</li>
+              <li>A SQL query that builds the initial tree structure. This is not required if the initial tree structure follows a strict foreign key relationship.</li>
+              </ul>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+              <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+                <td class="linesblk"><b>Property</b></td>
+                <td class="linesblk"><b>Description</b></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines">Entry SDC ID</td>
+                <td class="lines">This is the SDC defined by the page from which the tree is generated. For example, if you want to generate a tree from a MaintenanceList page, this would be the SDC Id of the list Element on that page (such as "Sample" for the "SampleList" page). A general use configuration would not supply a value here and thereby allow the Javascript calling this policy node to supply this value as is shown in the example above.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines">Top SDI SQL</td>
+                <td class="lines"><p>This is a SQL statement that defines data that are retrieved to build the tree for a specific "Entry SDC", which defines SDIs that are loaded with the page. For example, the "Entry SDC" for a SampleList page is "Sample". You can define these data in either of two ways:</p>
+                  <ol>
+                    <li type="1">Using the parameterized tokens [keyid1],[keyid2], and [keyid3] to retrieve selected SDIs from the page. The token in the Top SDI SQL is generated by the JavaScript call sapphire.page.getSelectedKeyid1List(). So, [keyid1] would be SampleId for a SampleList page, or SDIWorkitemId for a WorkitemList page.</li>
+                    <li type="1">Using a SQL query to retrieve a result set called the "Top SDI". You then reference the Top SDI result set using the tokens [topkeyid1], [topkeyid2], and [topkeyid3] in another SQL query that you specify using the "Initial Tree SQL Based on Entry or Top SDIs" property, which is the query used to build the tree regardless of the page that is loaded.</li>
+                  </ol></td>
+              </tr>
+          </table>          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Initial Tree SQL Based on Entry or TOP SDIs</td>
+          <td class="lines"><p>Enter a query that retrieves the data used to build the tree. This query is not restricted to data on the page that is loaded. You can use the tokens [topkeyid1], [topkeyid2], and [topkeyid3] to reference the "Top SDIs" defined by the "Top SDI SQL" properties. </p>
+          <p>Simplified example: SELECT * FROM s_sample WHERE s_sampleid in ('[topkeyid1]'). You can find other examples by examining the preconfigured policy nodes in the application.</p></td>
+        </tr>
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Initial Tree Structure</td>
+    <td class="lines" colspan="2"><p>Defines the initial structure of the tree by displaying an expanded node for each Reference Node you define. The sequence of the nodes defined here determines the hierarchy of the tree structure. For example, you might have Samples grouped under a Batch. The Batch Reference Node would go first and then Samples.</p>
+    <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Reference Node ID</td>
+            <td class="lines"><p>Choose a node as identified in the Reference Nodes collection below. This will be the entry point upon opening the navigator. The default will be the first node.</p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Parent Column ID</td>
+          <td class="lines"><p>Leave blank if this is the top node. Otherwise, enter a column found in this node that has a foreign key relationship to the primary key of the node above this one. For example, if this is the Sample node, the Batch node is above it. The column in the Samples table that has a Batch identifier is batchid.</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Is Self Link</td>
+          <td class="lines"><p>Yes or No. If Yes, the Parent Column ID is pointing to the same table for the reference. For example, Samples can have Child Samples. The Child Sample will use the s_sample.basedonsampleid column to identify the parent sample ID.</p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Reference Nodes</td>
+    <td class="lines" colspan="2"><p>Each of these defines a node in the tree as specified by a Reference Node Id. You can create multiple Reference Nodes, then use any of them to define the nodes of the Initial Tree Structure or a Child Node. The idea here is to create a collection of predefined nodes (with optional child nodes) that can not only be used to build the initial tree, but can also be reused in a child node definition.</p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC">
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Is Edit Set Mode</td>
+          <td class="lines"><p>Yes or No. Yes hides the &quot;Tree View&quot; properties that are not relevant to Edit Sets. This allows easier configuration of Edit Sets. Default is No.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Node ID</td>
+          <td class="lines"><p>Identifier of the Reference Node. There must be a Node Id for each Reference Node ID in the Initial Tree Structure.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">SDCID</td>
+          <td class="lines"><p>SDC ID for the node. Leave this blank if you are not retrieving SDIs and have chosen to write a query.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Node Label</td>
+          <td class="lines"><p>Typically a column from the SDC for this node helping users to understand what is being displayed at this node.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Node Image</td>
+          <td class="lines"><p>In addition to the &quot;Node Label&quot;, this allows you to display an image to help identify the node.</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Header Node Label</td>
+          <td class="lines"><p>For some nodes, you might desire a header. For example, Batches can have Child Batches and Samples. The Header could display the word &quot;Samples&quot; then list the Sample IDs under that header. In the example below, you see the two Header Node Labels above the Child Batches and Samples lists respectively.</p>
+          <p><img src="../../images/policies/navigator_policy03.png" width="279" height="197" alt=""/></p>
+          <p>Note that the child nodes for samples are not initially expanded as these are not listed as Reference Node IDs in the Initial Tree Structure.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Header Node Image</td>
+          <td class="lines"><p>In addition to the &quot;Header Node Label&quot;, this allows you to display an image to help identify the Header row. This is not used in the example above.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Columns</td>
+          <td class="lines"><p>Columns used in the Node Label or Header Node Label. These columns must be retrieved by the Initial Tree SQL or by way of identifying the SDCID.</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+              <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Property</b></td>
+                <td class="lines"><b>Description</b></td>
+              </tr>
+              <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Column ID</td>
+                <td class="lines"><p>Database column from which values will be retrieved and used in the Label(s) above.</p></td>
+              </tr>
+              <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Display Reference Type</td>
+                <td class="lines"><p> Reference Type that defines the icon displayed. &quot;Display Reference Type&quot; overrides the &quot;Display Value&quot; configuration (below). Display Value takes effect only if the icon is not found in the Reference Type.</p></td>
+              </tr>
+              <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Display Value</td>
+                <td class="lines"><p>Allows you to substitute the retrieved value with another value or icon. For example:</p>
+                <p>Initial=Pending Receipt</p>
+                <p>Would substitute the string &quot;Pending Receipt&quot; when a value is &quot;Initial&quot;</p></td>
+              </tr>
+              <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Show</td>
+                <td class="lines"><p>Yes or No. Default is Yes. No will hide and not show this column. Use 'No' when the column is to be retrived but hidden.</p></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Operations</td>
+          <td class="lines"><p>These will appear in the navigator as options for this node when the blue down-arrow is clicked. This example shows four operations that have been added to the Batch node. As shown, these operations are Edit, View, Data Entry, and View Results.</p>
+          <p><img src="../../images/policies/navigator_policy04.png" width="314" height="142" alt=""/></p>
+          <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+              <td class="lines"><b>Property</b></td>
+              <td class="lines"><b>Description</b></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Name</td>
+              <td class="lines"><p>Text to display in the droplist.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Image</td>
+              <td class="lines"><p> Image to display in the droplist.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">URL</td>
+              <td class="lines"><p>Page to open, target (same or new window) and tip to display for this operation.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Security Operation</td>
+              <td class="lines"><p>If the SDC for this node has Departmental Security enabled, you can link an SDC operation to this option. For example, if the current user does not have edit permissions for the selected SDI, the Edit operation will not be allowed for the current user when this option is identified as an &quot;Edit&quot; security operation.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Show</td>
+              <td class="lines"><p>Default is Yes. Chooing No will hide this operation.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Apply to Set</td>
+              <td class="lines"><p>When set to "Yes", this indicates that multiple sibling nodes can be selected, and the Operation will be performed on all selected sibling nodes. Multiple selection of non-sibling nodes cannot be done. Only Operations with Apply to Set = Yes will be available in the Edit Set context menu. Departmental security checks are supported. When multiple nodes are selected, the Operation is checked for all selected items after the user clicks an Operation. If any node has Apply to Set = No, an alert box indicates the Operation is not available. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Is Header Node Operation
+</td>
+              <td class="lines"><p>Yes or No. Determines if the operation applies to only header nodes. The URL has access to either parent or child node values and allows navigation to the page operating on the detail element of the parent or a collection of children.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines" bgcolor="#EBEBEB">Is Add New Node Operation</td>
+              <td class="lines"><p>Yes or No. Yes is used primarily in Master Data Setup. This 
+                renders a root placeholder node with the Operation name as the node label 
+                (such as &quot;New Product&quot;). The URL should navigate to a QuickCreateSDI 
+                page. </p>
+                <p><img src="../../images/policies/navigator_policy05.png" width="200" height="172" alt=""/></p></td>
+            </tr>
+          </table>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Child Nodes</td>
+          <td class="lines"><p>See <a href="#ChildNodes">Child Nodes</a> below</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Refresh on Maint Page Save</td>
+          <td class="lines"><p>Yes or No. Determines if the node is refreshed when the Maintenance page is saved</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Max Initial SDI Rows Limit</td>
+    <td class="lines" colspan="2"><p>Limits both the Initial Tree SQL and child node data retrieval to this number of rows. Generates an error when reached to avoid overloading both server and client. Default is 2500 rows.</p></td>
+  </tr></table>
+ <p>&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a id="ChildNodes"></a>Child Nodes</span></h2>    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>This section describes the properties that are available when Child Nodes require additional configuration within the Reference Nodes.</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Reference Tree Node ID</td>
+    <td class="lines" colspan="2"> <p>These show the Reference Nodes you have defined giving you the opportunity to set options for them. </p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Header Node Label</td>
+    <td class="lines" colspan="2"><p>For some nodes, you might desire a header. For example, Samples have many Tests and Child Samples. The Header could display the word &quot;Tests&quot; then list the WorkItem IDs under that header. Likewise each Child Sample could be under the header Child Samples.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Header Node Image</td>
+    <td class="lines" colspan="2"><p>In addition to the &quot;Header Node Label&quot;, this allows you to display an image to help identify the Header row. This is not used in the example above.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Detail Type</td>
+    <td class="lines" colspan="2"> <p>Use this if the relationship is a predefined LabVantage SDC detail (approval, attachment, dataset, dataitem, dataapproval, document, sdispec, address, coc, category, role, sdiworkitem, or workflow).</p>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Define Child Data</td>
+    <td class="lines" colspan="2">This is not required when the Child Data comes from one LabVantage SDC and a known Detail Type.<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">SDCID</td>
+          <td class="lines"><p>The SDC for this Child Node</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Query From</td>
+          <td class="lines"><p>Enter a database table identifier.</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Query Where</td>
+          <td class="lines"><p>Enter an SQL 'where' clause (ommitting the WHERE keyword).</p>
+          <p>Example: batchstageid is null</p></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines" bgcolor="#EBEBEB">Query Order By</td>
+          <td class="lines"><p>Enter a database column identifier which exists in the SDC or From</p>
+          <p>Example: s_sample</p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Child SQL</td>
+          <td class="lines"><p>Use this if the child data can be retrieved only by using a generic SQL query of tables. Requires you to enter the full valid SQL statement.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Show</td>
+    <td class="lines" colspan="2"><p>Yes or No. Use No to hide a child node. Supports Groovy expressions and primary/user variables. Empty Child Nodes are not displayed.</p>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Auto Open on Parent Open</td>
+    <td class="lines" colspan="2"><p>Yes or No. Determines if the child node is automatically expanded when the parent node is opened. Be advised that opening too many child nodes when the parent node is opened will result in a delayed page load resulting in user frustration.</p></td>
+  </tr>
+ </table>
+<p>&#160;</p>
+        
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EditSetPageButtonConfiguration">Edit Set Page 
+        Button Configuration</a></span></h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>There are several options for configuring Standard Edit Buttons on the advancedtoolbar 
+  Element to achieve Edit Set functionality:</p>
+<p style="margin-left: 1em"><img src="../../images/navigator/navigator_editset_properties_001.png" alt="" /></p>
+<table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td> To configure a Standard Edit Button on the advancedtoolbar Element for 
+      Edit Set, add the Link URL property multisdimode=EditSet as follows: 
+      <p style="margin-left: 1em">rc?command=page&amp;page=[sdcid]Maint&amp;multisdimode=EditSet</p>
+      <p>When more than one item is selected on the List page, the Edit Set Navigator 
+        opens with first item open in Form mode in the right panel. When only 
+        one item is selected, the standard SDI Maintenance page opens.</p>
+      <p>To achieve better control of the Edit Set Navigator, a navigatornodeid 
+        can be specified in the Link URL property as follows:</p>
+      <p style="margin-left: 1em">rc?command=page&amp;page=[sdcid]Maint&amp;multisdimode=EditSet&amp;navigatornodeid=EditSet</p>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td> You can also use singlesdimode=EditSet as follows: 
+      <p style="margin-left: 1em">rc?command=page&amp;page=[sdcid]Maint&amp;multisdimode=EditSet&amp;singlesdimode=EditSet</p>
+      <p>This always opens the Edit Set Navigator regardless of whether one or 
+        more items are selected.</p>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td> This is the backward-compatibility mode: 
+      <p style="margin-left: 1em">rc?command=page&amp;page=[sdcid]Maint</p>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td> Note that the Navigator can also be entered by specifying the URL of 
+      the &quot;Add&quot; or &quot;Edit&quot; button on the <a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar 
+      Element</a> as in the example below for the Product SDC:
+<p style="margin-left: 1em">rc?command=page&amp;page=LV_Navigator&amp;navigatornodeid=ProductList&amp;pageid=ProductList</p>
+</td>
+  </tr>
+</table>
+<p>To configure User buttons, use Navigator Javascript API function sapphire.navigator.editset( 
+  editpageid , navigatornodeid).</p>
+<p>When opening the Navigator, the passed-in SDI node will be the default (selected) 
+  node. For example, you can use the QM Navigator in the Sample Maintenance page 
+  to select a set of Samples that belong to Batches. When you open the Navigator, 
+  the first Sample in the list is selected. During development, remember to pass 
+  back the SDI KeyId1 if the &quot;Return To&quot; page is not an SDI List page.</p>
+<p>This cannot be tested using the OOB navigators. &#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SpecialEditSetProperties">Special 
+        Edit Set Properties</a> </span></h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Two special properties configure the Navigator Policy for Edit Set mode:</p>
+<p><img src="../../images/navigator/navigator_editset_properties_002.png" alt="" /></p>
+<table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Is 
+      Edit Set Mode</b> </td>
+  </tr>
+</table>
+<p>Setting &quot;Is Edit Set Mode&quot; to Yes hides the &quot;Tree View&quot; 
+  properties that are not relevant to Edit Sets. This allows easier configuration 
+  of Edit Sets.</p>
+<table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Apply 
+      to Set</b> </td>
+  </tr>
+</table>
+<p>&quot;Apply to Set&quot; is available on a per-Operation basis. Set this to 
+  &quot;Yes&quot; to indicate that the Operation applies only to selection of 
+  multiple items. For example, if the &quot;Edit&quot;, &quot;Data Entry&quot; 
+  , and &quot;Edit Attributes&quot; Operations in the Edit 
+  Set context menu have &quot;Apply to Set&quot; = Yes, you would be able 
+  to perform these Operations on multiple items (edit multiple SDIs, Data Entry 
+  on multiple SDIs, and edit Attributes of multiple SDIs).&#160;</p>
+<p>&#160;</p>
+ <a id="MasterDataSetup"></a>
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td class="sectionrow1" /> 
+    <td class="sectionrow1" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow2" /> 
+    <td class="sectionrow2" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow3"> 
+      <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Master Data Setup</span> </h1>
+    </td>
+    <td class="sectionrow4"> 
+      <table class="top">
+        <tr> 
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+            <a href="#Top"><img src="../policies/../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td class="sectionrow2" /> 
+    <td class="sectionrow2" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow1" /> 
+    <td class="sectionrow1" /> 
+  </tr>
+</table>
+<p>Throughout LabVantage, Master Data is typically created and configured from 
+  the bottom upward. For example, creating a Product with associated Tests and 
+  Specifications requires creating these associated SDIs prior to creating the 
+  Product.</p>
+<p>Master Data Setup using a Navigator  offers an alternate &quot;top-down&quot; 
+  approach. For example, you can create the Test Methods and Specifications while 
+  you are creating the Product. When editing the Product, you can then manage 
+the Master Data hierarchy of SDIs related to the Product.</p>
+<table border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td> 
+      <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+        <tr> 
+          <td> <img src="../../images/masterdatasetup/MasterDataSetup_001.png" alt="" /></td>
+        </tr>
+      </table>
+    </td>
+    <td width="5">&#160;</td>
+    <td> 
+      <p>The preconfigured Navigator Policy has a &quot;Master Data&quot; node from which 
+      Master Data Navigators inherit as shown at the left.</p>
+      <p> Each node beneath &quot;Master Data&quot; is identified by the SDI List 
+        page that launches the Navigator using a &quot;Navigator&quot; button 
+        that is configured on the page's advancedtoolbar Element.</p>
+      <p> These nodes are subject to change. The examples shown here may not be the same as what is actually defined on your system.</p>
+    </td>
+  </tr>
+</table>
+<p>&#160;</p>
+<p>For additional information, please see <a href="../navigators/masterdata_navigator.htm">Using the Master Data Navigator</a></p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

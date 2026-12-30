@@ -1,0 +1,959 @@
+<html>
+    <head><title>LogFileViewer</title>
+	<meta name="description" content="Describes the Log File Viewer, which helps manage LabVantage log files." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+<body bgcolor="white" topmargin="0">    
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Log File Viewer</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    
+              <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#Overview">Overview</a></p>
+                    <p class="index2"><a href="#Description">Description</a></p>
+                    <p class="index2"><a href="#Snapshots">Snapshots</a></p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#LogFileViewerPage">Log File Viewer 
+                      Page</a></p>
+                    <p class="index2"><a href="#GeneratingSnapshots">Generating Snapshots</a></p>
+                    <p class="index2"><a href="#OtherOperations">Other Operations</a></p>
+                  </td>
+                </tr>
+              </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    
+              <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                <tr align="left" valign="top"> 
+                  <td width="15">
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                    
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#AnalyzingSnapshots">Analyzing 
+                      Snapshots</a></p>
+                    <p class="index2"><a href="#AnalyzingSnapshotsOverview">Overview</a></p>
+                    <p class="index2"><a href="#SearchingforRequests">Searching 
+                      for Requests</a></p>
+                    <p class="index2"><a href="#ResultsView">Results View</a></p>
+                    <p class="index2"><a href="#AdditionalAnalysisOptions">Additional 
+                      Analysis Options</a></p>
+                    <p class="index1">&#160;</p>
+                    </td>
+                </tr>
+              </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        
+  <p>&#160;</p>
+  <p><a name="Overview"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow3"> 
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span> </h1>
+      </td>
+      <td class="sectionrow4"> 
+        <table class="top">
+          <tr> 
+            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+              <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Description">Description</a></span> 
+        </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>The Log File Viewer provides a convenient method of downloading LabVantage 
+    log files, as well as a set of tools to parse and analyze the logs.</p>
+  <p>If you are unfamiliar with LabVantage logging, see <a href="../sysconfig.htm#LoggingandStatsOptions">System 
+    Configuration &#8594; Logging and Stats Options</a>.</p>
+  <p>Examples in this document assume LabVantage log files are generated in the 
+    default location APPLICATION_HOME\logs.</p>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Snapshots">Snapshots</a></span> 
+        </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>The Log File Viewer takes a snapshot of the log, as live log files are continually 
+    being appended. Snapshots are saved in a folder defined by the &quot;Snapshots 
+    Folder&quot; property in <a href="../sysconfig.htm#LoggingandStatsOptions">System 
+    Configuration &#8594; Logging and Stats Options</a>. Before using the Log 
+    File Viewer, you must create this folder and specify it using the &quot;Snapshots 
+    Folder&quot; property. LabVantage recommends creating this folder in APPLICATION_HOME\snapshots. 
+    This property is saved in the labvantageconfig.props file and is thus common 
+    to all LabVantage databases connected to the running application server instance.</p>
+  <table class="linesblk"  style="margin-left: 1em" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td><img src="../../images/logfileviewer/LogFileViewer_001.png" width="947" height="75" /></td>
+    </tr>
+  </table>
+  <p>In a non-clustered environment, the snapshot folder is typically on the machine 
+    hosting the application server. </p>
+  <p>In a clustered environment, all nodes should share the same physical snapshot 
+    folder to allow viewing and downloading snapshots from all nodes in the cluster 
+    on a single client. In a cluster, this property should therefore point to 
+    a single shared network folder.</p>
+  <p>&#160;</p>
+  <p><a name="LogFileViewerPage"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow3"> 
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Log File Viewer Page</span> </h1>
+      </td>
+      <td class="sectionrow4"> 
+        <table class="top">
+          <tr> 
+            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+              <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingSnapshots">Generating 
+          Snapshots</a></span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <table border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td bgcolor="#DCDCDC" class="linesblk"> <b>NOTE:</b></td>
+      <td>&#160;</td>
+      <td class="lines"> Generating Snapshots does not require the User to belong 
+        to any specific Role. However, all other Log File Viewer operations (such 
+        as Download and the operations described in <a href="#AnalyzingSnapshots">Analyzing 
+        Snapshots</a>) require either the &quot;Administrator&quot; Role or the 
+        &quot;IssueSubmitter&quot; Role.
+<p>This behavior applies to LabVantage 8.4.1 and higher LabVantage 8.4.x 
+          Maintenance Releases.</p>
+      </td>
+    </tr>
+  </table>
+  <p>The Log File Viewer page (SystemAdmin &#8594; Monitoring &#8594; Log File 
+    Viewer) shows snapshots that have already been generated. Clicking &quot;Generate 
+    Snapshot&quot; opens the corresponding dialog:</p>
+  <table class="linesblk"  style="margin-left: 1em" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td><img src="../../images/logfileviewer/LogFileViewer_002.png" width="873" height="472" /></td>
+    </tr>
+  </table>
+  <p>The &quot;Generate Snapshot&quot; dialog lets you enter a description and 
+    choose a time range for the snapshot. Several shortcuts are provided to capture 
+    recent activity. Alternatively, a specific day (and optional time range) can 
+    be chosen from the list of days covered by the current log files.</p>
+  <p>Note that the volume of log file data can grow to be extremely large. The 
+    maximum time range to get snapshotted is therefore restricted to 24 hours. 
+    If a wide date range is required, multiple snapshots should be generated. 
+  </p>
+  <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td> 
+        <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+          <tr> 
+            <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_003.png" width="248" height="101" /></td>
+          </tr>
+        </table>
+      </td>
+      <td width="5"></td>
+      <td> 
+        When running in a cluster, an additional &quot;Create snapshot for&quot; 
+          option is available to choose servers to snapshot:
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top"> 
+            <td>&#8226;</td>
+            <td> &quot;This server&quot; is the server to which the client browser 
+              is currently connected.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td>&#8226;</td>
+            <td>&quot;All servers&quot; in the cluster.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td>&#8226;</td>
+            <td>A specific server in the cluster (other than &quot;This server&quot;).</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <p>After taking the snapshot, each row in the table represents a snapshot zip 
+    file in the snapshot folder. Each snapshot file includes a &quot;manifest 
+    file&quot; to store information gathered when the snapshot was taken.</p>
+  <table class="linesblk"  style="margin-left: 1em" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td><img src="../../images/logfileviewer/LogFileViewer_004.png" width="874" height="134" /></td>
+    </tr>
+  </table>
+  <p>Some of this information is shown in the following columns:</p>
+  <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Column</b> </td>
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Description</b></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Id</td>
+      <td class="lines" align="left"> Identifier representing the snapshot event. 
+        This is an automatically-generated key. If multiple servers are snapshotted 
+        together, all will share the same Id, but the &quot;Server&quot; column 
+        will differ.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Description</td>
+      <td class="lines" align="left">User-entered description of the snapshot 
+        when it was taken.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left"> Date Taken 
+        <p>Taken By</p>
+      </td>
+      <td class="lines" align="left">Date the snapshot was taken and by whom.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left"> From 
+        <p>To</p>
+      </td>
+      <td class="lines" align="left">Time range that was requested when snapshotting. 
+        Note that because the snapshot records only entire log files, the total 
+        range actually snapshotted might be larger than requested.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Server</td>
+      <td class="lines" align="left">Hostname of the server that was snapshotted.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="lines" align="left">Size</td>
+      <td class="lines" align="left">Size of the snapshot zip file.</td>
+    </tr>
+  </table>
+  <table border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td> 
+        <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+          <tr> 
+            <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_005.png" width="382" height="29" /></td>
+          </tr>
+        </table>
+      </td>
+      <td width="5"></td>
+      <td> 
+        <p>Depending on the date range and available system resources, the snapshotting 
+          process may take several minutes or longer. A progress meter is provided, 
+          which updates once per second and includes a &quot;Cancel&quot; button 
+          to cancel the snapshotting process. This is useful if processing is 
+          taking too long and needs to be restarted with a narrowed time range.</p>
+        </td>
+    </tr>
+  </table>
+  <p>Once the snapshotting process has completed, the list is refreshed and the 
+    new snapshot file is displayed in the last row.</p>
+  <table border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td> 
+        <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+          <tr> 
+            <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_006.png" width="448" height="18" /></td>
+          </tr>
+        </table>
+      </td>
+      <td width="5"></td>
+      <td> 
+        <p>Note that when generating snapshots on other nodes in a cluster, the 
+          list will not automatically refresh. A &quot;Refresh&quot; link is therefore 
+          provided, which can be clicked to retrieve the latest list of snapshots.</p>
+        </td>
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OtherOperations">Other Operations</a></span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>After a snapshot has been created, it can be downloaded by selecting the 
+    snapshot and clicking the &quot;Download&quot; button.</p>
+  <p>A snapshot can also be deleted by clicking the &quot;Delete&quot; button, 
+    then clicking &quot;Yes&quot; on the confirmation dialog.</p>
+  <p>Note that when a snapshot is being analyzed (as described in <a href="#AnalyzingSnapshots">Analyzing 
+    Snapshots</a>), the zip file is exploded into a working folder. Deleting the 
+    snapshot deletes both the zip file and the corresponding working folder (if 
+    one exists).</p>
+  <p>Snapshot zip files can be added into the snapshot folder at any time and 
+    will be visible after the next page refresh. This is useful if you receive 
+    a snapshot file from someone and want to analyze it. Note that the zip file 
+    itself can be renamed if it clashes with an existing file.</p>
+  <p>&#160;</p>
+  <p><a name="AnalyzingSnapshots"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow3"> 
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Analyzing Snapshots</span> </h1>
+      </td>
+      <td class="sectionrow4"> 
+        <table class="top">
+          <tr> 
+            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+              <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AnalyzingSnapshotsOverview">Overview</a></span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>Clicking the &quot;Analyze Snapshot&quot; button launches a process that 
+    indexes the contents of the log files. Because this indexing process can require 
+    some time, another progress meter is presented with an option to cancel if 
+    required.</p>
+  <p>Note that the indexing process is important, as it is used to populate the 
+    dropdown columns on the Search page (as described in <a href="#SearchingforRequests">Searching for Requests</a>) 
+    and to make the searching process itself significantly faster.</p>
+  <p>After the index process is complete, the Snapshot Analysis page opens.</p>
+  <p>The page header shows a summary of the snapshot being analyzed. A &quot;Back 
+    to Snapshots&quot; button returns to the snapshot list.</p>
+  <p>The &quot;Request Search Criteria&quot; section can define search criteria 
+    to locate &quot;requests&quot; of interest (as described in <a href="#SearchingforRequests">Searching 
+    for Requests</a>).</p>
+  <p>&quot;Additional Analysis Options&quot; provides additional utilities that 
+    can be performed on the snapshot.</p>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SearchingforRequests">Searching for Requests</a></span> 
+        </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>The indexing process runs through the snapshot once and identifies the location 
+    each &quot;request&quot;. Note that a &quot;request&quot; can be:</p>
+  <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td>&#8226;</td>
+      <td> A browser request (such as Web page, file, or Ajax).</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td>&#8226;</td>
+      <td>An Action (called from either a browser request or directly from internal 
+        automation).</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td>&#8226;</td>
+      <td>A system startup.</td>
+    </tr>
+  </table>
+  <p>In addition to identifying the position of each request in the log files, 
+    the indexing process records additional information about each request (such 
+    as its thread number, the userid and connectionid for the request, and how 
+    long it required to process). Searching through the log files using these 
+    indexed values is therefore very fast.</p>
+  <p>The following table provides more information regarding the available search 
+    options.</p>
+  <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Criteria</b> </td>
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Indexed</b></td>
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Description</b></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">User</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left"> User (SysUserId) making the request. Searching 
+        on only this value shows all activity for a single User.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Connection</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left">Connection (ConnectionId) making the request. 
+        Searching on only this value shows all activity for a single User's session.
+        <table border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top">
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+            <td>&#160;</td>
+            <td class="lines">The&#160;ConnectionId&#160;differentiates various user connections by&#160;incorporating a&#160;delimiter following the&#160;Userid:
+              <p>Internal connections are identified using &quot;-&quot; (sapphire87|mh-6732054628060).</p>
+              <p>Virtual connections using &quot;@&quot; (sapphire87|@mh-6732054628060).</p>
+            <p>Portal connections using &quot;&#126&quot;(sapphire87|&#126P-000001-6732054628060).</p></td>
+          </tr>
+        </table>        </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Request Type<br />
+        and Value</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left"> The following request types may appear in 
+        a snapshot: 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+          <tr align="left" valign="top"> 
+            <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Request Type</b> 
+            </td>
+            <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Description</b></td>
+            <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Example Values</b></td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Action</td>
+            <td class="lines" align="left">Execute a custom or system Action. 
+              Action calls are often nested within other Action calls or within 
+              Web requests. 
+              <p>You can also search for a single ActionId or ActionClass.</p>
+            </td>
+            <td class="lines" align="left"> 
+              <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top"> 
+                  <td> AddActivityTraceLog<br />
+                    AddDataSet<br />
+                    AddSDI<br />
+                    AddSDIDataRelation<br />
+                    AddSDIWorkitem<br />
+                    AddSDIWorkitemRelation<br />
+                    AddWorksheetItemSDI</td>
+                  <td width="5"></td>
+                  <td> AddWorksheetSDI<br />
+                    CopyuSDI Attachment<br />
+                    CopySDIDetail<br />
+                    EditSDI<br />
+                    GenerateTestMethodWorksheet<br />
+                    LockWorksheet</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Ajax</td>
+            <td class="lines" align="left"> Calls from the browser to execute 
+              functions or get information from the server. 
+              <p>You can also search for a specific Ajax class.</p>
+            </td>
+            <td class="lines" align="left">com.labvantage.sapphire.admin.logfileviewer.LogViewerAjaxHandler<br />
+              com.labvantage.sapphire.ajax.operations.PingRset<br />
+              com.labvantage.sapphire.ajax.operations.SetStatetitle<br />
+              com.labvantage.sapphire.ajax.operations.ToggleDevMode<br />
+              com.labvantage.sapphire.layouts.modern.GizmoTargetAjaxManager<br />
+              com.labvantage.sapphire.modules.dashboard.GizmoDefValueTreeAjaxSaver<br />
+              com.labvantage.sapphire.pageelements.gwt.server.command.CommandRequestAjaxHandler<br />
+              com.labvantage.sapphire.servlet.UserPreferencesAjaxSetter</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Attachment</td>
+            <td class="lines" align="left">View or download an Attachment.</td>
+            <td class="lines" align="left">An example would be the Attachment 
+              operation itself, such as a view or download.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">File</td>
+            <td class="lines" align="left">Requests for specific Web files (typically 
+              JSPs). 
+              <p>You can also filter on requests for a specific JSP.</p>
+            </td>
+            <td class="lines" align="left">WEB-CORE%2Fmodules%2Flogfileviewer%2Fcreatesnapshot.jsp<br />
+              WEB-CORE/elements/advancedsearch/searchfolder.jsp<br />
+              WEB-CORE/modules/dashboard/gizmodeflist_valuetree.jsp<br />
+              WEB-CORE/pagetypes/maint.rsetping.jsp<br />
+              WEB-CORE/pagetypes/misc/closewindow,html</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Image</td>
+            <td class="lines" align="left">Image requests stream images or thumbnails 
+              back to the browser. Note that simple requests for a specific image 
+              file are ignored by the indexing process. However, more complex 
+              requests (such as those for Attachments) are indexed.</td>
+            <td class="lines" align="left">Details regarding the Attachment record.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Login</td>
+            <td class="lines" align="left">Login requests. Note that this request 
+              occurs before we have a ConnectionId, so searching for activity 
+              based on a SysUserId or ConnectionId will not show up here.</td>
+            <td class="lines" align="left">None.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Logoff</td>
+            <td class="lines" align="left">Logoff request.</td>
+            <td class="lines" align="left">None.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Operation</td>
+            <td class="lines" align="left">Similar to Ajax requests, Operation 
+              requests trigger activity on the server. 
+              <p>You can also filter on a specific operation class.</p>
+            </td>
+            <td class="lines" align="left">Operation class.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Page</td>
+            <td class="lines" align="left">Page requests are requests for Web 
+              pages ( similar to File requests). Each Page request is accompanied 
+              by a WebPageId. Note that you can rely on only the Page request 
+              to represent the initial request for the page. Some pages contain 
+              inner iFrames, which are often fetched using File requests. Some 
+              pages also fetch information using Ajax requests. Finally, when 
+              the user clicks &quot;Save&quot; on a Web page, the save operation 
+              is often execution by an sdiform request (and not a page request 
+              at all).</td>
+            <td class="lines" align="left">SampleList<br />
+              Tramline<br />
+              UserList<br />
+              WorkitemLookup<br />
+              page<br />
+              wzCreateSdi<br />
+              wzDfltSmplTmpltMaint<br />
+              wzEnterSampleDetails</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Sdiform</td>
+            <td class="lines" align="left">These requests are typically triggered 
+              when saving from a Maintenance page or a Data Entry page.</td>
+            <td class="lines" align="left">None.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Startup</td>
+            <td class="lines" align="left">Startup requests are special requests 
+              that represent a server start operation. The request will cover 
+              the entire startup operation to the point where the Automation engine 
+              has been started on all connected databases.</td>
+            <td class="lines" align="left">None.</td>
+          </tr>
+          <tr align="left" valign="top"> 
+            <td class="lines" align="left">Wizard</td>
+            <td class="lines" align="left">Wizard requests initiate the execution 
+              of a wizard, which is defined internally as an XML file. You can 
+              therefore optionally filter on a specific wizard type. Note however 
+              that each step in the wizard is represented as a separate Page or 
+              File request.</td>
+            <td class="lines" align="left">WEB-OPAL/wizards/genericaddsdi/samplelogin_quick_singletemplate.xml</td>
+          </tr>
+        </table>
+        <p>&#160;</p>
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Text in request body</td>
+      <td class="lines" align="left">No</td>
+      <td class="lines" align="left">The three &quot;text&quot; search fields 
+        allow you to search for requests that contain a specific string of text. 
+        Searching can be case-sensitive or case-insensitive. The three text fields 
+        are ANDed together, meaning that a request must contain all provided text 
+        values in order to match. 
+        <table border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top"> 
+            <td> 
+              <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+                <tr> 
+                  <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_007.png" width="328" height="115" /></td>
+                </tr>
+              </table>
+            </td>
+            <td width="5"></td>
+            <td> When viewing the request on the screen, the matching text is 
+              highlighted in the appropriate color and the first matching text 
+              is scrolled into view. </td>
+          </tr>
+        </table>
+        <p>Note that the index operation described earlier does NOT include indexing 
+          the text body of the request. Therefore, when searching by text, every 
+          candidate request must be processed line-by-line, which can take some 
+          time. To speed the search, provide an additional Request filter such 
+          as a request type or a SysUserId. This will reduce the number of requests 
+          that need to be examined.</p>
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Contains Exception</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left">As well as identifying requests in the log 
+        files, the indexing process also looks for exceptions. 
+        <table border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top"> 
+            <td> 
+              <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+                <tr> 
+                  <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_008.png" width="433" height="55" /></td>
+                </tr>
+              </table>
+            </td>
+            <td width="5"></td>
+            <td> 
+              <p>If an exception occurs within a request, the request is flagged 
+                as containing an exception, and thrown exceptions are shown.</p>
+              <p>Therefore, you can choose to search for requests that contain 
+                exceptions, and optionally choose a specific exception type for 
+                which to search.</p>
+            </td>
+          </tr>
+        </table>
+        <p>Note that because some requests (especially Action requests) can be 
+          nested within each other, if a nested request is flagged as containing 
+          an exception, its parent request(s) will be flagged as containing the 
+          exception as well.</p>
+        <p>Note that the indexing engine records ALL exceptions, including those 
+          that might occur outside of a request (for example, exceptions thrown 
+          by the automation engine). These exceptions (together with the request 
+          exceptions) can be viewed using the &quot;Show All Stack Traces&quot; 
+          button.</p>
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Request Duration</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left">The indexing engine measures and records 
+        the duration for each request. You can therefore choose to filter the 
+        list of requests by entering a minimum request duration (in milliseconds).</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">With Step Duration</td>
+      <td class="lines" align="left">No</td>
+      <td class="lines" align="left">The log file includes a fully-qualified date 
+        and time for every log record to millisecond resolution. The search engine 
+        can use this information to include only requests that contain two consecutive 
+        log records greater than a number of millseconds apart. This can be useful 
+        when trying to search for requests that contain slow running queries.</td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Date Range</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left">
+        <table border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top"> 
+            <td> 
+              <table class="linesblk" border="0" cellspacing="0" cellpadding="5">
+                <tr> 
+                  <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_009.png" width="654" height="86" /></td>
+                </tr>
+              </table>
+            </td>
+            <td width="5"></td>
+            <td> 
+              <p>A pair of &quot;Date Range&quot; slides are provided to narrow 
+                the scope of the search process by time. The left range of each 
+                slider represents the earliest date covered by the snapshot, and 
+                the right end represents that last date available. If you are 
+                interested in only a specific range between the two points, you 
+                can use the slides to limit the range of requests the search engine 
+                must examine.</p>
+            </td>
+          </tr>
+        </table>
+        <p>As previously noted, the snapshotting process records only entire files, 
+          so often the snapshots cover a wider time range that was originally 
+          requested. For that reason, when the search window is first opened, 
+          the Data Range sliders will default their positions to match the original 
+          criteria when the snapshot was first generated.</p>
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Thread Number</td>
+      <td class="lines" align="left">Yes</td>
+      <td class="lines" align="left">Each request is executed by server thread. 
+        If you know the thread number in which you are interested, you can search 
+        on that thread.<br />
+      </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="lines" align="left">Max Hits to Show</td>
+      <td class="lines" align="left">N/A</td>
+      <td class="lines" align="left">This field is not technically a search field. 
+        It limits the maximum number of hits that will be displayed once the search 
+        process is complete.</td>
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ResultsView">Results View</a></span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <p>Once the search process has completed, the list of matching requests is shown 
+    on the next page. The example below is a list of all &quot;page&quot; requests 
+    that took longer than 1s (1000ms).</p>
+  <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_010.png" width="888" height="219" /></td>
+    </tr>
+  </table>
+  <p>The &quot;Back to Search&quot; button returns you to the prior page where 
+    you can refine your search criteria.</p>
+  <p>The &quot;Download&quot; button downloads a zipped text file that contains 
+    the selected requests. You can use the checkbox on the header row to select 
+    ALL requests for download if needed.</p>
+  <p>The &quot;View Request&quot; icon and the end of each row can be clicked 
+    to view the requests from the search results in the preview page as shown 
+    below.</p>
+  <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_011.png" width="1202" height="201" /></td>
+    </tr>
+  </table>
+  <p>The &quot;Previous&quot; and &quot;Next&quot; buttons step through the search 
+    results individually without having to step back to the search results page. 
+    &quot;Download&quot; downloads the current request as a text file.</p>
+  <p>The &quot;Copy to Clipboard&quot; button places a formatted copy of the request 
+    into the clipboard. Because the clipboard contains a copy of the HTML table, 
+    it can be pasted into Excel (which preserves the column formatting). It can 
+    also be pasted directly into a text editor.</p>
+  <p>The preview page includes several formatting options:</p>
+  <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top"> 
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Function</b> </td>
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Description</b></td>
+      <td class="linesblk" align="left" bgcolor="#DCDCDC"><b>Example</b></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Show Raw</td>
+      <td class="lines" align="left">The rows from the log file are presented 
+        exactly as they appear in the original log files without any additional 
+        formatting applied.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_012.png" width="482" height="104" /></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">&#160;</td>
+      <td class="lines" align="left">If Show Raw is disabled, the date and time 
+        of the first line in the log file is shown first, followed by an offset 
+        (in milliseconds) from the start of the request. This is done to preserve 
+        space.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_013.png" width="482" height="124" /></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Show Level</td>
+      <td class="lines" align="left">Each log file row contains a &quot;Level&quot;, 
+        which includes DEBUG, INFO, and so on. These values can be shown or hidden 
+        to preserve space.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_014.png" width="482" height="118" /></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Hide Debug</td>
+      <td class="lines" align="left">DEBUG-level rows can often get verbose and 
+        make the log files harder to read. For this reason, an option is provided 
+        to specifically hide the DEBUG-level rows.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_015.png" width="482" height="118" /></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Show Context</td>
+      <td class="lines" align="left">When the application is writing to the log 
+        file, it will attempt to write out a &quot;Context&quot; value, which 
+        essentially maps onto the Java class that generated the log entry. This 
+        context value can be shown or hidden to preserve space.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_016.png" width="482" height="100" /></td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td class="lines" align="left">Pretty-Print</td>
+      <td class="lines" align="left">The Pretty-Print option will attempt to add 
+        formatting to the log rows to improve readability. It does this by indenting 
+        between START and END points and inserting vertical white space between 
+        indented blocks.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_017.png" width="484" height="162" /></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="lines" align="left">Highlight Steps</td>
+      <td class="lines" align="left">Incremental milliseconds between each step 
+        can be highlighted in red if they exceed a certain threshold.</td>
+      <td class="lines" align="left"><img src="../../images/logfileviewer/LogFileViewer_018.png" width="482" height="54" /></td>
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AdditionalAnalysisOptions">Additional Analysis Options</a></span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Strip Threads</span> </h2>
+  <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr> 
+      <td height="6" bgcolor="#B5CEDE"></td>
+    </tr>
+  </table>
+  <p>The &quot;Strip Theads&quot; feature breaks the entire snapshot into a set 
+    of text files, each containing the log entries for a specific thread. The 
+    text files are zipped into a single file and downloaded to the browser. A 
+    limited amount of formatting is applied to add some vertical white space between 
+    subsequent requests.<br />
+  </p>
+  <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Show All Stack Traces</span> </h2>
+  <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr> 
+      <td height="6" bgcolor="#B5CEDE"></td>
+    </tr>
+  </table>
+  <p>As previously described, the indexing process will identify and record exceptions 
+    whether or not they occur within a request. The &quot;Show All Stack Traces&quot; 
+    button provides access to these exceptions.</p>
+  <p>If the exception is contained within a request, a &quot;View Request&quot; 
+    icon is shown alongside the exception. Clicking this icon opens the request 
+    preview page.<br />
+  </p>
+  <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_019.png" width="1163" height="121" /></td>
+    </tr>
+  </table>
+  <p>As well as showing the exception type, the Stack Trace column shows the Java 
+    Class and line number where the exception was thrown. The &quot;(Expand)&quot; 
+    link can be clicked to show the entire stack trace (below). Note that to preserve 
+    space and enhance readability, only the first two consecutive non-LabVantage 
+    classes are shown.</p>
+  <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5">
+    <tr> 
+      <td align="left" valign="top"> <img src="../../images/logfileviewer/LogFileViewer_020.png" width="1263" height="238" /></td>
+    </tr>
+  </table>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+  <p>&#160;</p>
+</div>
+</body>
+</html>

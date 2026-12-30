@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Data Masking</title>
+        <meta name="description" content="Describes how to configure a Data Masking strategy." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+.style2
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body style="background-color: white"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: rgb(255, 255, 255);">Data Masking
+</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p class="style1">&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellpadding="0" cellspacing="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellpadding="0" cellspacing="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Introduction">Introduction</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EnableDataMaskingforanSDC">Enable Data Masking for an SDC</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#DefineMaskingPolicy">Define Masking Policy</a>
+                                                <p class="index2"><a href="#GlobalSettings">Global Settings</a>
+                                                </p>
+                                                <p class="index2"><a href="#MaskingLevels">MaskingLevels</a>
+                                                </p>
+                                                <p class="index2"><a href="#DefineMaskingRules">Define Masking Rules (Techniques)</a>
+                                                </p>
+                                                <p class="index2"><a href="#MaskingProperties">Masking Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#AliasMaskingProperties">Alias Masking Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#ContextSpecificMasking">Context Specific Masking</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#DefineaVisibilityRule">Define a Visibility Rule</a>
+                                                <p class="index2"><a href="#GlobalVisibilityRules">Global Visibility Rules</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDCSpecificVisibilityRules">SDC Specific Visibility Rules</a>
+                                                </p>
+                                                <p class="index2"><a href="#LimitedDataAccess">Limited Data Access</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellpadding="0" cellspacing="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExampleConfiguration">Example Configuration</a>
+                                                </p>
+                                                <p class="index2"><a href="#VisibilityDeterminedbyRole">Visibility Determined by Role</a>
+                                                </p>
+                                                <p class="index2"><a href="#VisibilityDeterminedbySDISecurity">Visibility Determined by SDI Security</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AdvancedConsiderations">Advanced Considerations</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+        </div>
+        <p><a name="Introduction" id="Introduction"></a>
+        </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> Introduction</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>To comply with PII, PHI, HIPAA, and Safe Harbor requirements, and to protect the privacy of individuals, you may need to hide or mask sensitive information from unauthorized Users within LabVantage. Data Masking is a highly configurable solution that automatically determines  who is authorized to view sensitive information and who should be shown masked information (based on existing Security measures and policy decisions). </p>
+        <p>When an unauthorized User is presented sensitive information, LabVantage determines how the information should be displayed to that User. </p>
+        <p>The example below illustrates a  typical Data Masking strategy. </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td width="534" align="left" valign="top">
+                    <img src="../../images/maint/datamasking_ExScenario.png" width="1138" height="536" />
+                    <br />
+                </td>
+            </tr>
+        </table>
+        <p>Before you configure Data Masking, consider the following for your organization:</p>
+        <h4>What information is sensitive </h4>
+        <p>Identify the SDCs (such as Subject) that contain sensitive information. Within  that SDC, which columns are sensitive (such as birthdt). </p>
+        <h4>How should sensitive information be masked</h4>
+        <p>When presented to unauthorized Users, how should sensitive information be masked. Define different masking techniques (such as ***-**-1234) for each column. Optionally, define different levels or degrees of masking. These Levels can be specified at the SDC or SDI level (such as during Study creation on a Study by Study basis) and therefore determine how Data Masking is applied for each SDI.</p>
+        <p>OOB, LabVantage provides masking templates you can   customize according to your preferences. </p>
+        <h4> Who has the authority to view sensitive information (Un-Mask) </h4>
+        <p>Identify the Users or JobTypes  authorized to view sensitive information, and under what circumstances.  Visibility Rules identify authorized Users using one of the following methods:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>By Role</strong> Only Users with the specified Role  are authorized to view sensitive information. Users without this Role will see masked information. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>By Department or SDI</strong> Whether or not a User is authorized to view sensitive information is determined by existing SDI or Department Security settings. For example, any User within Department 1 can view sensitive information within a Study created by any other User within Department 1. Users in Department 2 are not authorized to view sensitive information for that Study.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>Using Limited Data Access SQL</strong> to create  custom access for a specific User.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>To configure Data Masking within LabVantage you will need to:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#EnableDataMaskingforanSDC">Enable Data Masking</a> for each SDC that contains sensitive information. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#DefineMaskingPolicy">Define the Masking Policy.</a> Use the MaskingPolicy to specify, for each column deemed sensitive, the techniques to use when information is shown to unauthorized Users. Define and specify any Masking Levels (such as High, Medium or Low). </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Choose <a href="#DefineaVisibilityRule">Visibility Rules</a> that tell LabVantage how to determine which Users are authorized to view sensitive information. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p class="style1">&#160;</p>
+        <p><a name="EnableDataMaskingforanSDC" id="EnableDataMaskingforanSDC"></a> </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> Enable Data Masking for an SDC</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Before defining Data Masking policy you must first decide which SDCs contain sensitive information. Once decided, you will need to  enable Data Masking for those SDCs. Doing so makes the SDCs available in the Masking Policy where you will define Masking Levels, Masking Rules (techniques) and Visibility Rules.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">OOB, data masking is configured for the Biobanking module. You can optionally turn data masking on for any SDC by checking the "Contains Sensitive Data?" option as described below.</td>
+            </tr>
+        </table>
+        <p>Navigate to System Admin → Configuration → SDCs. The SDC List Page displays. Select an SDC and click "Edit" to open the Edit SDC page. </p>
+        <p>In the Definition Options detail you will find the "Contains Sensitive Data?" and "Can be Masked?" fields. These  are used to enable Data Masking. </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_datamaskingCSI.PNG" width="505" height="376" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Contains Sensitive Data?</td>
+                    <td class="lines">Determines whether or not this SDC contains sensitive information.
+                Checking this option makes this SDC available in the MaskingPolicy where you can define Masking Rules.
+                <p>If sensitive information is not stored on an SDC (such as a Sample), but sensitive information may at some point be associated with that SDC (an associated Subject), choose to leave this option unchecked (no need to define Masking Rules), then check "Can be Masked?" below. This  ensures that any associated sensitive information is automatically masked when viewing the Sample (according to the associated SDCs Masking Rules).</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Can be Masked?</td>
+                    <td class="lines">Determines whether or not sensitive information contained within this SDC will be masked. When checked, information deemed sensitive (in the Masking Policy) will be automatically masked according to defined Masking Rules. 
+                This means that if at any point sensitive information contained within the SDC is displayed to an unauthorized User, the Masking Policy will be applied.
+                This includes:
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>List pages</td></tr><tr align="left" valign="top"><td>•</td><td>Maintenance pages</td></tr><tr align="left" valign="top"><td>•</td><td>Sdclinkmaint (only when configured in Rev-FK mode) and SDIAlias sdidetailmaint Elements</td></tr><tr align="left" valign="top"><td>•</td><td>Data Entry pages (only for primary SDI columns which may be configured in the DataEntry page. Not the dataset/dataitem columns.</td></tr><tr align="left" valign="top"><td>•</td><td>MultiSDIAttributeMaint Elements</td></tr><tr align="left" valign="top"><td>•</td><td>Audit View pages</td></tr></table><p>When unchecked, sensitive information will not be masked for this SDC.</p></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p><a name="DefineMaskingPolicy" id="TurnDataMaskingOnforanSDC7"></a> </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;">Define Masking Policy</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Use the MaskingPolicy to configure your Data Masking strategy. Determine the fields within an SDC that contain sensitive information, the techniques for masking that information, and how LabVantage will determine authorized Users (those Users for whom sensitive information will be un-masked).</p>
+        <p>To define the Masking Policy, navigate to System Admin → Configuration → Policies and choose "MaskingPolicy". </p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/maint/datamasking_maskingpolicy.png" width="1093" height="421" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#66FFFF" class="lines style2">1</td>
+                    <td class="lines style2"><a href="#GlobalSettings">Global Settings</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#FF9999" class="lines style2">2</td>
+                    <td class="lines style1 style2"><a href="#MaskingLevels">Masking Levels</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#FFFF00" class="lines style2">3</td>
+                    <td class="lines style2"><a href="#DefineMaskingRules">Masking Rules (Techniques)</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GlobalSettings" id="ColumnMaskingProperties7"></a>Global Settings</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Global Settings Properties of the Masking Policy determine how Data Masking is implemented throughout LabVantage. These settings determine whether or not sensitive information will be masked, and to whom. </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines"> It is important to make these changes in the Sapphire Custom node. Any changes made to these values at the individual node level will have no effect, as these are Global settings.</td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><strong>Property</strong>
+                    </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Masking Enabled?</td>
+                    <td class="lines">When "Yes", Data Masking is enabled throughout labVantage. Global Masking Rules are applied to sensitive information within those SDCs defined with the "Contains Sensitive Information" option checked.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Visibility Rule</td>
+                    <td class="lines style1 style2">Specifies how LabVantage should determine which Users <strong>can</strong> view sensitive information. 
+            The Visibility Rule uses the existing Security structure (such as Role, Department Security or SDI Security) to enable visibility by individuals or groups of Users.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Option</strong></span></td><td class="linesblk"><span class="style2"><b>Sensitive Information can be viewed by...</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role Only </td><td class="lines style2">Any User having the Role defined in the "Role" field of the MaskingPolicy (below).
+                    <p>OOB, the Role "ViewMaskedData" is provided. All Users with the Role "ViewMaskedData" can view sensitive information. Optionally, choose to create your own role for this purpose.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role and SDC Visibility Rule</td><td class="lines style1 style2">Any User having the Role defined in the "Role" field, <strong>and</strong> who meet  Visibility Rules defined at the SDC level.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role or SDC Visibility</td><td class="lines style2">Any User having the Role defined in the "Role" field of the Masking Policy, <strong>or</strong> if an SDC Visibility Rule is defined, meets the SDC Visibility Rule. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">SDC Visibility Rule Only</td><td class="lines style1 style2">Users who meet the Visibility Rules as defined at the SDC level.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Role</td>
+                    <td class="lines style2">The Role Users must have in order to view sensitive information.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Apply Role to Adhoc Queries</td>
+                    <td class="lines style2">When "Yes" the specified Role (above) will be used to enforce the Masking Policy in Adhoc Queries. The default is "Yes".</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>To define a more complex, SDC specific, Data Masking plan choose one of the SDC Visibility Rules and define  a Visibility Rule at the SDC level. See <a href="#SDCSpecificVisibilityRules">SDC Level Data Masking</a> for more information.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MaskingLevels" id="TurnDataMaskingOnforanSDC8"></a>Masking Levels</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Optionally, pre-define different levels of Data Masking (such as highly restricted 
+  or minimally restricted) using the Masking Level field. The value selected in 
+  this field identifies the level for which the displayed Masking Rules are defined. 
+  If no Masking Level is defined (blank), the defined rules are the default, or 
+  global Masking Rules. See <a href="#DefineMaskingRules">Define Masking Rules</a> 
+  for more detailed information.</p>
+        <p>These Levels are available when creating SDCs and SDIs, providing the ability to define a different level of Data Masking for an SDC, or on an SDI by SDI basis. For example:    </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>Studies A and B might consider a Subject's Name, Date of Birth and Medical Record Number (MRN) to be sensitive. Study creators can  choose a pre-defined Data Masking Level of High during Study Creation. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>Study C might only require that a Subject's Medical Records Number (MRN) be considered sensitive and will choose a Low Masking Level.</td>
+            </tr>
+        </table>
+        <p>To accomplish this, you will need to define  different sets of Data Masking Rules and techniques for each defined level. These levels can then be specified for an SDC (and will default to the SDI), or specifically for an SDI (override the default). LabVantage determines which Masking Level to apply in the following order:</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/maint/datamasking_level6.png" width="576" height="123" />
+        </p>
+        <p>When not defined at the SDC or SDI level, settings defined in the Masking Policy (Sapphire Custom node) are applied.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">When defining Masking Levels be sure to set the "Copy Masking Level" property in the <a href="../policies/CopyDownPolicy.htm">Copy Down Policy</a> to "Yes". This ensures the Masking Level is copied to SDIs.</td>
+            </tr>
+        </table>
+        <p>If you do not intend to define Masking Levels skip to <a href="#DefineMaskingRules">Masking Rules</a> for details about defining Masking  Rules and techniques.</p>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DefineDifferentMaskingLevels" id="DefineDifferentMaskingLevels"></a></span></span>Define Different Masking Levels</b> </td>
+            </tr>
+        </table>
+        <p>Masking Level values (such as High, Medium or Low) are defined as values in the Masking Level Reference Type.  High, Medium and Low are provided OOB however you can establish your own Masking Level values.</p>
+        <p>Each Reference Type links to one Node in the Masking Policy. For each Masking Level (Node) define a different set of Data Masking Rules.  See <a href="../wpd02.htm#NodeHierarchy">Node Hierarchy</a> for information about defining Nodes.</p>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SpecifyEachLevel" id="SpecifyEachLevel"></a>Specify Each Level</span></span></b> </td>
+            </tr>
+        </table>
+        <p>In the Masking Policy, choose a Masking Level Node (such as High, Medium or Low), and then the SDC and Column. Define the Masking Rules associated with that Masking Level, SDC, and column combination.  Leaving the Masking Level blank defines  Global Masking  Rules.</p>
+        <p>Select the Node (as defined by the Reference Type Values). Note that the Masking Level field fills with the corresponding Level. </p>
+        <p>This example defines a High Masking Level for the Subject SDC, "birthdt" column. See <a href="#DefineMaskingRules">Define Masking Rules</a> below for more information  about defining Masking Rules.</p>
+        <p>
+            <img src="../../images/maint/datamasking_level1.png" width="1050" height="381" />
+        </p>
+        <p>In the following examples, the Medium and Low Masking Levels are defined for the Subject SDC, "birthdt" column.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td><strong>Medium Masking Level</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <img src="../../images/maint/datamasking_level2.png" width="1006" height="451" />
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><strong>Low Masking Level</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <img src="../../images/maint/datamasking_level3.png" width="1003" height="429" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Specify a Masking Level at the SDC and SDI Levels</span></span></b>
+                </td>
+            </tr>
+        </table>
+        <p>The Default Masking Level  defined for an SDC, determines which Masking Rules to apply when displaying masked data for this SDC. Masking Levels specified at the SDC level default to SDIs.</p>
+        <p>
+            <img src="../../images/maint/datamasking_level5.png" width="642" height="238" />
+        </p>
+        <p>&#160;</p>
+        <p>Optionally, specify a Masking Level on an SDI by SDI basis.</p>
+        <p>
+            <img src="../../images/maint/datamasking_level7.PNG" width="625" height="386" />
+        </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">You may need to expose the Masking Level field within the SDI. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>In the example below, each Subject was assigned a different Masking Level. Data is Masked accordingly to unauthorized Users. Note that "Subject 4" was not assigned a specific Masking Level and uses the global settings.</p>
+        <p>
+            <img src="../../images/maint/datamasking_level4.png" width="1219" height="233" />
+        </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DefineMaskingRules" id="TurnDataMaskingOnforanSDC2"></a>Define Masking Rules (Techniques)</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Masking Rules  define  how data will be masked when presented to unauthorized Users. You might choose to replace all but the last 4 digits of a Social Security Number  with an asterisk, or display an age range rather than an individuals actual age. </p>
+        <p>Masking Rules can be defined in the Masking Policy for each SDC (having the "Contains Sensitive Information?" option checked). </p>
+        <p>Select the SDC for which you want to define Masking Rules, then  "Add" the columns  you have identified as containing sensitive information.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">OOB, SDCs and columns have been configured for the Biobanking module.  
+              You can enable and configure any SDC for Data Masking.</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/maint/datamasking_Rules.png" width="1132" height="216" />
+        </p>
+        <p>Define the following for each column.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><strong>Property</strong>
+                    </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Column Id</td>
+                    <td class="lines">Id of the column that contains sensitive information (such as birthdt).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Nested SQL Alias</td>
+                    <td class="lines style1 style2">Alias Id of the nested SQL column defined in the target element.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Enable Masking?</td>
+                    <td class="lines style2">Whether or not Masking Rules will be applied for this column.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Masking Properties</td>
+                    <td class="lines style2">Define how information will be masked for each type of data. See <a href="#MaskingProperties">Masking Properties</a> for detailed information.              </td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="style2">All supported Elements will honor the columns configured in the MaskingPolicy.<br />
+        The following  column formats are supported for List and Maintenance Elements:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><span class="style2">Primary SDC column Id with or without an Alias.</span>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><span class="style2">FK SDC column id using dot notation, such as s_subject.subjectdesc in ParticipantList page.</span>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><span class="style2">Nested SQL statement, such as Subject name in Sample List page.</span>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">Keep in mind that you are defining a technique for the specified SDC and column. This technique is applied when viewing sensitive information on that SDC. 
+              <p>These columns however may be  displayed on various other pages and list pages (not just this SDC). Unless masking rules are specifically defined  within the context of another SDC,   the masking techniques defined for this SDC, are applied when these columns are displayed elsewhere. </p><p>For example, on the Subject SDC you might decide the birthdt field should be masked with an age range, but when viewing  birthdt on the Participant record, birthdt should be masked using [RESTRICTED]. If you do not define context specific masking for the Participant SDC, the Subject Masking Rules will be applied when viewing birthdt on the Participant record. </p><p> See <a href="#ContextSpecificMasking">Context Specific Masking</a> for more information about defining context specific masking.</p></td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MaskingProperties" id="MaskingProperties"></a>Masking Properties</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>          Field values can be treated as either Text, a Number, or a Date. For each Data Type several Masking Logic templates have been provided OOB. Use the properties below to further define each template. If no Masking Logic properties are defined, sensitive data is masked entirely, with asterisks.</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><a name="DataType" id="DataType"></a>Data Type</b> </td>
+            </tr>
+        </table>
+        <p> Choose the type of data you are Masking. Masking Properties can be defined for each of the following Data Types:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><strong>Data Type</strong>
+                    </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Text</td>
+                    <td class="lines">Logic to use when masking Text data. Mask Text data by specifying a percentage of  the text to  be masked, or choose to show only initial characters (Joe Smith would be shown as JS).
+               These are the Text Data Masking templates provided OOB:
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Masking Logic</td><td class="lines style2">Choose the Masking Logic to apply to Text fields when Data Masking is enabled.  </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_PERCENT_CHAR
+                      <p>LAST_N_PERCENT_CHAR</p></td><td class="lines style2">Define the length of text and the percentage to mask. 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length Percent</td><td class="lines style2">The percentage of the total length of the value. 
+                                For example, you might choose to mask the first 50% of 
+                                text with an asterisk.
+                                <p>Non zero, non negative integers only.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Character</td><td class="lines style2">Specify the replacement character. The characters or strings within the Length Percent are replaced with this character. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if "Replace each Character" is blank. 
+                                <p>Define the text to replace the characters or strings within the Length Percent. You might choose to replace the sensitive information with  the word [Restricted].</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_CHAR
+                      <p>LAST_N_CHAR</p></td><td class="lines style1 style2">Define a specific number of characters at the beginning (FIRST_N_CHAR) or end (LAST_N_CHAR) of the text field. 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length</td><td class="lines style2">The number of characters to replace.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. 
+                                <p>For example, if you use the template "FIRST_N_CHAR" where "N" is 5, and specify an * as the replacement, a Social Security number would display as ***-**-1234. The first 5 digits are replaced with the specified character.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank. 
+                                  <p>Define text to replace the specified number of characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">ONLY INITIALS</td><td class="lines style1 style2">The Split Delimiter field  specifies the delimiter used to determine  initials. The default is "Space". For example, if the data were "John Smith", the space between John and Smith is the delimiter, "JS" would display in the column. </td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Number</td>
+                    <td class="lines style1"><span class="style2">Number data 
+              can either be masked with a specified character or by a range of numbers. </span>
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                            <tbody>
+                                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                                    <td class="linesblk"><span class="style2"><strong>Property</strong></span>
+                                    </td>
+                                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                                    </td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td bgcolor="#f5f5f5" class="lines style2">RANGE SIZE</td>
+                                    <td class="lines style2">Size to determine the range. A Range Size of 10 would create ranges such as 0-10, 10-20, 20-30. The range replaces the number with the specified range of numbers. 
+                        <p>For example, if you are masking a person's age, you could choose to display their age within a range such as 20 - 30. If the person was 25, 20-30 would display.</p></td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td bgcolor="#f5f5f5" class="lines style2">REPLACE_WITH</td>
+                                    <td class="lines style1 style2">Replaces each digit with the specified character. 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you specify an *, a Social Security number would display as ***-**-****. Each digit will be replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Digit is blank. 
+                              <p>Define text to replace the characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Date</td>
+                    <td class="lines style2">Date fields can be masked in the following ways:
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">AGE_RANGE</td><td class="lines style2">Based on "today's date", age is calculated.  The birth date is then replaced with a specified range of numbers. For example,  you could choose to display ranges such as under 5, 18-25 or Over 70.
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Range Size</td><td class="lines style2">After the age is calculated, the size to determine the range. A Range Size of 10 would create ranges such as 0-10, 10-20, 20-30.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style1 style2">After the age is calculated, this is the number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">MONTH_N_YEAR_ONLY</td><td class="lines style1 style2"><span class="style1 style2">Displays the month and year (July 1988)</span>.
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">PATTERN</td><td class="lines style1 style2">Simple Date Format pattern tokens (such as mm/dd/yyyy).
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Pattern</td><td class="lines style2">Specify the pattern to use (such as mm/dd/yy).</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">REPLACE_WITH</td><td class="lines style1 style2">Replace the date with the specified character.
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you specify an *, a Social Security number would display as ***-**-****. Each digit will be replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Digit is blank.
+                            <p>Define text to replace the characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">YEAR_ONLY</td><td class="lines style1 style2">Displays the year only.
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Expression</td>
+                    <td class="lines style2">Define a custom Groovy Expression. Available Variables are: value, user, primary, columnid. 
+                <p>For example,</p><p>$G{primary.genderflag=="M"?value.replaceAll(".","*"):"Female Subject"}</p><p>The above expression can be used for the subjectdesc column. It means, 
+        if the subject is female, then show the text "Female Subject"� 
+        or else replace every character with *.<br />
+                Note that when using an Expression type Masking Rule, all masking logic performed is done by the groovy expression itself.</p></td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AliasMaskingProperties" id="ColumnMaskingProperties2"></a>Alias Masking Properties</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Determine how Alias data will display when Data Masking is enabled. 
+        Field values are treated as Text.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Property</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Masking Properties</td>
+                    <td class="lines style2">Logic to use when masking data. Options include specifying a percentage of  the text to  be masked, or choose to show only initial characters (Joe Smith would be shown as JS).
+               These are the Text Data Masking templates provided OOB.
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Masking Logic</td><td class="lines style2">Choose the Masking Logic template to apply when Data Masking is enabled.  Optionally, customize these templates using the properties described below. If no properties are defined, sensitive data is masked entirely, with asterisks.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_PERCENT_CHAR
+                        <p>LAST_N_PERCENT_CHAR</p></td><td class="lines style2">Define the length of text, and the percentage to mask.
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length Percent</td><td class="lines style2">The percentage of the total length of the value. 
+                                  For example, you might choose to mask the first 50% of 
+                                  text with an asterisk.
+                                  <p>Non zero, non negative integers only.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Character</td><td class="lines style2">Specify the replacement character. The characters or strings within the Length Percent are replaced with this character. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank.
+                                  <p>Define text to replace the characters or strings within the Length Percent. You might choose to replace sensitive information with  the word [Restricted].</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_CHAR
+                        <p>LAST_N_CHAR</p></td><td class="lines style1 style2">Define a specific number of characters at the beginning (FIRST_N_CHAR) or end (LAST_N_CHAR) of the text field.
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you use the template "FIRST_N_CHAR" and specify an *, a Social Security number would display as ***-**-1234. The first 5 digits are replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank.
+                                  <p>Define text to replace the specified number of characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">ONLY INITIALS</td><td class="lines style1 style2">The Split Delimiter field  specifies the delimiter used to determine the initials, the default is " " (space). For example, if the data were "John Smith", the space between John and Smith is the delimiter and "JS" would display in the column. </td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td height="19" bgcolor="#f5f5f5" class="lines style2">Condition</td>
+                    <td class="lines style2">Determines whether "All" Alias Types or only "Selected Types"  are masked. Defaults to "All". Define the specific Alias Types to be masked below.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Alias Type</td>
+                    <td class="lines style1 style2">Applicable when "Condition" (above) is "Selected Types". Specify which Alias Types will be Masked.              </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ContextSpecificMasking" id="ColumnMaskingProperties9"></a>Context Specific Masking</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Context specific masking lets you define a column as sensitive when viewed from a specific context. For example,
+          a User with  access to the Subject List page should be authorized to see all sensitive information.
+          However,  when that User accesses Subject  information from a Participant list page (and context specific masking is defined), sensitive information is masked according to the Masking Rules defined for the Participant SDC.</p>
+        <p>In the Masking Policy select the SDC for which you want to create context specific visibility. </p>
+        <p>
+            <br />
+            <img src="../../images/maint/datamasking_context1.PNG" width="1147" height="397" />
+        </p>
+        <p>"Add" the Column you want to mask from the associated SDC. In this example, the Subject's Description field (subjectid.subjectdesc) will be masked when Subject information is displayed on the Participant List or Maintenance pages. The Subject's Name is masked using the "ONLY_INITIALS" Masking Logic, defined for the subjectid.subjectdesc column on the Participant SDC. The Subject's name (Subject 3) is displayed as S3.</p>
+        <p>
+            <img src="../../images/maint/datamasking_context2.PNG" width="1145" height="269" />
+        </p>
+        <p> Note that the Birth Date is masked according to the global masking level, for the Subject SDC.</p>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> <a name="DefineaVisibilityRule" id="TurnDataMaskingOnforanSDC4"></a>Define a Visibility Rule</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>With sensitive information identified, and Masking techniques in place, you can now establish the Visibility Rules to "un-mask" sensitive information for authorized Users. </p>
+        <p>This section describes how to configure LabVantage to automatically determine which Users are authorized to view sensitive information.</p>
+        <p>Visibility Rules can be defined at a Global level and applied to all Users, Job Types or Departments, or specifically for an SDC. The Visibility Rule uses the existing Security structure (such as Role, Department Security or SDI Security) to authorize visibility by individuals or groups of Users. </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GlobalVisibilityRules" id="ColumnMaskingProperties12"></a>Global Visibility Rules</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Visibility Rules defined Globally (in the <a href="#GlobalSettings">Global Settings</a> properties of the Masking Policy) apply to all Users and SDCs within LabVantage. These rules determine visibility when SDC specific Visibility Rules are not defined. </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDCSpecificVisibilityRules" id="ColumnMaskingProperties3"></a>SDC Specific Visibility Rules</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>SDC specific Visibility Rules determine whether or not the current User is authorized to view sensitive information for a specific SDC. </p>
+        <p>The Access Control field (and associated Security definitions such as SDC Access and Security Sets), combined with the Visibility Rule field, determine which Users can view sensitive information for this SDC. </p>
+        <p>To configure SDC specific Visibility Rules navigate to System Admin → Configuration → SDCs.</p>
+        <p>SDC Visibility Rules are defined in the Security/Update Options detail of the SDC maintenance page. When an SDC is marked as Maskable (by checking "Can be Masked?" in the Definition Options detail of the SDC) additional fields become available.</p>
+        <p>
+            <img src="../../images/maint/datamasking_SDCMaskRules.PNG" width="638" height="167" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Field</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Visibility Rule</td>
+                    <td class="lines style2">Choose one of the following Visibility Rules:
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Option</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role</td><td class="lines style2">Sensitive data contained within this SDC can be viewed by any User having the Role specified in the MaskingPolicy. OOB, the Role "ViewMaskedData" is provided. All Users with the Role "ViewMaskedData" can view sensitive information. Optionally, choose to create your own role for this purpose.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Dept/SDI Security</td><td class="lines style1 style2">This option uses Department or SDI Security (SDCs Access Control Setting) to determine who can see sensitive information. <br />
+                    Using the SDC operation "ViewMaskedData" identify those Users, Job Types or Departments authorized to view sensitive information for this SDC. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Linked </td><td class="lines style2">Visibility is determined by a Foreign Key Linked SDC.  This is useful in environments where the Primary SDC and the Linked SDC follow different Security structures (such as SDI secured versus Departmentally secured).
+                    <p> For example, an individual Subject determines who can see their sensitive information (SDI secured).  When the Visibility Rule is "Linked", each Participant record (Departmentally secured) created for this Subject must follow the Visibility Rule of the Subject. </p></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Visibility Link</td>
+                    <td class="lines style1 style2">Used when the Visibility Rule is "Linked". The Visibility Link field defines which Foreign Key link will decide the Visibility Rule for this SDC. When defining Visibility Rules for the Participant SDC for example, you might choose the Subject SDC so that Subject Visibility Rules are followed.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Default Masking Level</td>
+                    <td class="lines style2">Assign a Default Masking Level for this SDC.   Sensitive information is presented to unauthorized Users using the defined Masking Level.            </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td style="border-style: none none ridge;border-color: -moz-use-text-color;border-width: medium medium thin;"><b><a name="ViewMaskedDataOperation" id="DataType4"></a>View Masked Data Operation</b> </td>
+            </tr>
+        </table>
+        <p>Upon checking the "Can be Masked?" field in the SDC Definition Options detail,  the "ViewMaskedData" Operation is automatically added. </p>
+        <p>
+            <img src="../../images/maint/datamasking_VMDoperation.PNG" width="328" height="152" />
+        </p>
+        <p>When defining Security Sets or SDC Access for this SDC (or a specific SDI) use this Operation to give Users or Job Types the authority to view sensitive information.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Access Control Option</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Configure</b><strong> the View Masked Data Operation</strong></span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Departmental</td>
+                    <td class="lines style2">Utilizes Departmental Security. Define SDC Access For each authorized User and provide "Member" (M) access to the ViewMaskedData Operation.
+            <p><img src="../../images/maint/datamasking_VRdept.png" width="554" height="239" /></p><p>This example states that User 1, User 2, User 3, and User 4 can all view the Participant List page when permitted by Security, but only User 1 and User 3 can view sensitive information when Departmental Security permits. Users 2 and 3 can not view sensitive information when viewing Participants.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">SDI Security</td>
+                    <td class="lines style1 style2">Utilizes SDI Security. Define a Security Set for the SDC or SDI and check the ViewMaskedData Operation for each User authorized to view sensitive information.
+            <p><img src="../../images/maint/datamasking_VRSDISec.png" width="662" height="316" /></p><p>This example states that User 3, User 1, User 2 and User 4 can all view the Study, Participant, and Sample List pages, however, only User 3 and User 4 can view Masked Data when displayed.</p></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LimitedDataAccess" id="ColumnMaskingProperties4"></a>Limited Data Access</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Generally, organizations have 2 types of Users. Users who can see sensitive information and users who can not.  Access to sensitive information for external Users can differ from Study to Study. As a physician, the same individual could have access to sensitive information in Study A, but as a Research Coordinator, would not have access in Study B. This would require granting that individual a different kind of access for each  Study.</p>
+        <p>Do the following to configure this option:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>Define a detail table for the Study SDC. This table will be used to determine if an unauthorized user has only Limited Access.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>
+                    <p>Configure this table as a detail in the Study Maint page.</p>
+                    <p>
+                        <img src="../../images/maint/datamasking_limitedex.png" width="793" height="103" />
+                    </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>In the MaskingPolicy, write a SQL query to retrieve this value. The "Limited Data Access SQL" (Advanced Property) can be used to determine the access restrictions for the current User.
+          <p><img src="../../images/maint/datamasking_limitedex2.png" width="794" height="198" /> </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4.</td>
+                <td>This SQL will return a dataset named "sqldataset" which can then be used in the Enable Masking Groovy Expression. For example:
+          <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>&#160;</td><td>return sqldataset.findRow("sysuserid="+user.sysuserid+",s_studyid="+primary.sstudyid+",accessmode=Limited")&gt;-1?"N":"Y";</td></tr></table></td>
+            </tr>
+        </table>
+        <p class="style2">&#160;</p>
+        <p>&#160;</p>
+        <p><a name="ExampleConfiguration" id="TurnDataMaskingOnforanSDC5"></a> </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> Example Configuration</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The following sections provide example Data Masking strategies and their configuration.</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="VisibilityDeterminedbyRole" id="ColumnMaskingProperties10"></a>Visibility Determined by Role<br /></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Two Users within the same department work with Subjects. One User is authorized to view and manage sensitive Subject information, the other can see limited Subject information. The following  example describes the necessary steps to achieve this scenario.</p>
+        <p>User 1 is authorized to view sensitive Subject information. He is given this authority by checking the Role "ViewMaskedData" for his User. As an authorized User he can see all sensitive information.</p>
+        <p>
+            <img src="../../images/maint/datamasking_simpleexample1.png" width="954" height="263" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>User 2 is not authorized to view sensitive information and is presented limited Subject information.</p>
+        <p>
+            <img src="../../images/maint/datamasking_simpleexample2.png" width="957" height="264" />
+        </p>
+        <p>&#160;</p>
+        <p>Configure the following to achieve this simple Masking strategy.</p>
+        <p>&#160;</p>
+        <h3>Define the Subject SDC</h3>
+        <p>Since we are viewing the Subject List page in this example, the Subject SDC is configured  as follows:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>
+                    <img src="../../images/maint/datamasking_simpleexample3b.PNG" width="506" height="339" />
+                </td>
+                <td>&#160;</td>
+                <td>
+                    <img src="../../images/maint/datamasking_simpleexample3.png" width="575" height="213" />
+                </td>
+            </tr>
+        </table>
+        <p>In the Definitions detail define the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Option</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Contains Sensitive Data</td>
+                    <td class="lines style2">Yes (checked)</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Can be Masked?</td>
+                    <td class="lines style1 style2"><span class="lines style2">Yes (checked)</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>In the Security/Update Options detail specify the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Option</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Visibility Rule</td>
+                    <td class="lines style1 style2">Since the Masking Policy indicates a "Role Only" Visibility Rule the SDC Visibility Rule is not needed.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Default Masking Level</td>
+                    <td class="lines style2">Defining a "Medium" Masking Level  shows unauthorized Users an age range instead of the Subject's actual birth date.</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Define the Masking Policy</h3>
+        <p>The Masking Policy is defined with a Global "Role Only" Visibility Rule, "ViewMaskedData" is the defined Role.</p>
+        <p>
+            <img src="../../images/maint/datamasking_simpleexample4.png" width="1141" height="427" />
+        </p>
+        <p>Note that the Medium Masking Level for the Subject SDC specifies that the "birthdt" column should display a 10 year age range in place of the Subject's birth date. The "Date" Data Type is used to define the Masking Logic.</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="VisibilityDeterminedbySDISecurity" id="ColumnMaskingProperties8"></a>Visibility Determined by SDI Security<br /></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In Biobanking, Users within different Departments or organizations might share Participants  for use in a Study. Users are authorized to view Participant records for each other's Studies, but are only authorized to view  sensitive information within their own Studies. </p>
+        <p>In the following example, Users 1 and 2 are members of Department 1, and Users 3 and 4 are members of  Department 2. </p>
+        <p>User 1 created Study D1 and enrolled a Participant.</p>
+        <p>User 3  created Study D2 and enrolled a Participant. </p>
+        <p>When User 1 is the current User, and views the Participant List page, he is authorized to view sensitive  information on the Participant record for Study D1 (Department 1), but shown masked Subject information for the Participant of Study D2 (Department 2).</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/maint/datamasking_SDCDexample3.png" width="1217" height="242" />
+        </p>
+        <p>&#160;</p>
+        <p>Configure the following to achieve this Masking strategy.</p>
+        <p>&#160;</p>
+        <h3>Define the Participant SDC</h3>
+        <p>Since we are trying to control the visibility of sensitive information when viewing Participants, we will define a Visibility Rule for the Participant SDC.</p>
+        <p>&#160;</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>
+                    <img src="../../images/maint/datamasking_SDCDexampleb.png" width="383" height="319" />
+                </td>
+                <td>&#160;</td>
+                <td>
+                    <img src="../../images/maint/datamasking_SDCDexample.PNG" width="774" height="234" />
+                </td>
+            </tr>
+        </table>
+        <p>In the Definitions detail define the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Option</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Contains Sensitive Data</td>
+                    <td class="lines style2">Yes (checked)</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Can be Masked?</td>
+                    <td class="lines style1 style2"><span class="lines style2">Yes (checked)</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>In the Security/Update Options detail specify the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><span class="style2"><strong>Option</strong></span>
+                    </td>
+                    <td class="linesblk"><span class="style2"><b>Description</b> </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Access Control</td>
+                    <td class="lines style2">Choosing "SDI Security" uses existing SDI Security to determine who  is authorized to view sensitive information. Users with Access to the SDI will be authorized to view sensitive information. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Visibility Rule</td>
+                    <td class="lines style1 style2">Dept/SDI Security will determine  the current User's visibility. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" class="lines style2">Default Masking Level</td>
+                    <td class="lines style2">This determines the Masking technique based on the Masking Policy. Since no Masking Level is defined, the global Masking technique is used. </td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Define Study Access</h3>
+        <p>During Study creation, each Study Coordinator will determine who can view Masked Data for their Study.</p>
+        <p>Using the Manage Security Set option (Study List page, Manage Security Set button), for each associated SDC, give each User the authority to view Study, Participant and Sample List pages for this Study. <span class="style1"></span>For each User authorized to view sensitive information, also check the ViewMaskedData operation.</p>
+        <p>&#160;</p>
+        <p>User 3 defined the Security Set for Study D2 as follows:</p>
+        <p>
+            <img src="../../images/maint/datamasking_VRSDISec.png" width="662" height="316" />
+        </p>
+        <p>Users 3 and 4 (Users within Department D2) are authorized to "ViewMaskedData". Users 1 and 2 are not (ViewMaskedData operation is not checked).</p>
+        <h3>Define the Masking Policy</h3>
+        <p>The Global Visibility Rule is defined as "SDC Visibility Rule Only".<span class="style1"></span> This defers the visibility decision to the SDC. </p>
+        <p>Since a Masking Level was not defined at the SDC or SDI level the Global Masking Rules are applied.</p>
+        <p>
+            <img src="../../images/maint/datamasking_SDCDexample5.png" width="1153" height="338" />&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p><a name="AdvancedConsiderations" id="TurnDataMaskingOnforanSDC6"></a> </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> Advanced Considerations</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Before enabling Data Masking review and consider the following:</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="APIConsiderations" id="ColumnMaskingProperties5"></a>API</span> Considerations</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Data Masking adds the following API processing:</p>
+        <p>DataSet.getValue:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If a cell value is masked, then the getValue will return the masked value always.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>An overloaded method of getValue is provided to return the actual value.</td>
+            </tr>
+        </table>
+        <p>  DataSet.sort:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If a DataSet has some cells which are Masked, then sorting on those columns will treat all Masked values the same and will display at the end of the sorted list for an Ascending sort.</td>
+            </tr>
+        </table>
+        <p>  DataAccessService.createRSetQ</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If Access Control has been enabled in Query SDC, this method will check if the Query Id being invoked is accessible to the current User or not.</td>
+            </tr>
+        </table>
+        <p>  GetSDI[String/Data/Number] actions:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>An  additional property enforces Data Masking on the return value for primary column values.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <h3>PHI via REST</h3>
+        <p>The LabVantage REST API  supports PHI data masking for GET method calls: </p>
+        <p>
+            <img src="../../images/maint/datamasking_PHIREST.png" width="795" height="298" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The RESTPolicy provides an option for GET method.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The property is by default set to "Yes" OOB.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The property makes sure that the data returned by the REST GET request passes through the Global Data Masking logic as defined in the MaskingPolicy.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Queries" id="ColumnMaskingProperties6"></a>Queries</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Creating Queries that search on  columns defined as sensitive in the MaskingPolicy is not recommended. However, if necessary, pre-existing Role based Security can be used to enforce Query access. </p>
+        <p>Any OOB Queries that allow searching on OOB sensitive columns will be marked with the ViewMaskedData Role. If Data Masking is implemented, simply enable Role based Security on Queries to hide those Queries that search on sensitive columns.</p>
+        <h3>Adhoc Queries</h3>
+        <p> The "Apply Role to Adhoc Queries" property in the Masking Policy 
+  will determine visibility in Adhoc Queries. If the current User does not have 
+  the appropriate Role (as defined in the "Role" field), the Ad-hoc 
+  query tree will disable all those columns marked as sensitive in the MaskingPolicy 
+  (Sapphire Custom node). The system will be restrictive in the sense that if 
+  a column's maskability is Groovy-based, then Adhoc Query will not allow unauthorized 
+  Users to search/display that field. </p>
+        <h3>Global Search</h3>
+        <p>Similar to Adhoc query, Global Search will not index those columns defined 
+  as sensitive in the MaskingPolicy (Sapphire Custom node). This is Global and 
+  not User-specific. The "Index Sensitive Data" property in the SearchPolicy 
+  will be set to "No" OOB, but can be overridden. </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MiscellaneousConsiderations" id="ColumnMaskingProperties11"></a>Miscellaneous</span> Considerations</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Before Enabling Data Masking be sure none of the following applies to fields defined as sensitive:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>List page column is not set to "Return Value=Yes".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>User buttons should not access this field from the page. If so, change the code to get the value using an Ajax call.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Ensure this value is not passed into an Action button property.</td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <p>
+            <br />
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

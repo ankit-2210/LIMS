@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Batch Management">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Batch Genealogy</title>
+        <meta name="description" content="Specific to Batch Management Module. Describes defining a Genealogy for Batches, including splitting or pooling existing batches to create new batches or link batches using a simple link or by creating Formulated Batches." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	font-weight: bold;
+}
+
+.style2
+{
+	color: #FFFFFF;
+}
+
+.style3
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <div>
+            <h1><a name="Top"></a>
+            </h1>
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-weight: bold;color: #FFFFFF;"> 
+            Batch Genealogy</span></big> </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                        </td>
+                    </tr>
+                    <tr height="27">
+                        <td width="100%">
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                <tr align="left" valign="top">
+                                    <td>
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td width="353">
+                                                    <p class="index1"><a href="#Overview">Overview</a> </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#CreatingNewBatcheswithGenealogy">Creating New Batches with Genealogy</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#LinkBatches">Link Batches</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#CreateACompositeBatch">Create 
+                        a Composite Batch</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#SplitBatch">Split Batch</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#FormulatedBatchGenealogy">Formulated Batch Genealogy</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#GenealogyViewer">Genealogy Viewer</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ViewingGenealogyFromtheBatchMaintenancePage">Viewing Genealogy From the Batch Maintenance Page</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="15">&#160; </td>
+                                    <td>
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td width="15">&#160; </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">&#160; </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <p>&#160;</p>
+            </div>
+        </div>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <a name="Overview"></a>Overview</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Batch Genealogy allows you to create new Batches by </p>
+        <table style="margin-top: 0.5em;margin-left: 3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="6">•</td>
+                <td width="721">Splitting, combining or linking existing Batches from any Batch list page</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Creating Formulated Batches for Products defined with a Formulation. </td>
+            </tr>
+        </table>
+        <p>You can then view the entire Genealogy of a Batch with the Genealogy Viewer. Once in the Genealogy Viewer you have several options for viewing and editing related Batches.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.5em;"><a name="CreatingNewBatcheswithGenealogy" id="BatchListGenealogyLocation2"></a><span class="style2">Creating New Batches with Genealogy</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Create new Genealogy from existing Batches from any of these locations:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="37">LIMS</td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="48">Batches</td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="233">Active Batch List<br />
+              Batches Pending Release<br />
+              Historical Batches</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogybuttons.png" width="253" height="106" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left">
+                <td width="169" valign="top" class="linesblk"><b>Button</b> </td>
+                <td width="1004" valign="top" class="linesblk"><b> Description</b> </td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Genealogy</td>
+                <td valign="top" class="lines">View the entire Genealogy of the selected Batch using the <a href="#GenealogyViewer">Genealogy Viewer</a>.</td>
+            </tr>
+            <tr align="left">
+                <td height="29" valign="top" class="lines">Link Batches</td>
+                <td valign="top" class="lines">Creates a new linked Batch between two  or more heterogeneous Batches. The new Batch is simply a link between the existing Batches, no Tests are added to the new Batch.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Create Composite Batch</td>
+                <td valign="top" class="lines">Creates a new Composite Batch from existing homogeneous batches. You can optionally select a level, if not, no Sampling Plan will be used.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Split Batch</td>
+                <td valign="top" class="lines">Splits an existing Batch into one or more new Batches. You can optionally select a Level, if not, no Sampling Plan will be used. Define the maximum number of Batches  to be created by a split in BatchSamplePolicy.</td>
+            </tr>
+        </table>
+        <table width="355" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><b><a name="LinkBatches" id="CreaConfiguringtheGenealogyViewer2"></a>Link Batches</b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>This allows you to create a link between two or more existing heterogeneous batches. Select two or more Batches in any Batch List page and click the "Link Batch" button. The Link Batch window opens where you can define the following options for the new batch: </p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_linkbatchw.png" width="323" height="154" />
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="top" class="linesblk" width="186"><b> Link Batch Options</b> </td>
+                <td width="1003" valign="top" class="linesblk"><b> Choose...</b> </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Batch Type</td>
+                <td valign="top" class="lines">Batch Type (as determined by the Batch Template, e.g., Raw Material or   Finished).</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Template</td>
+                <td valign="top" class="lines">The <a href="gqm_batchoperations.htm">Batch 
+      Template</a> to use.</td>
+            </tr>
+        </table>
+        <p>Clicking the "Ok" button displays the <a href="gqm_batchoperations.htm">Batch 
+  Maintenance Page</a> where you can further define the new Batch. <a href="../samples/samplelifecycle.htm">Samples</a> 
+  are created based on the Product from the Parent Batches, however, no Tests are added to the new Batch. It is simply a link between Batches.</p>
+        <p>Note: When all of the selected Batches have the same Product, the Product information 
+  will default to the new batch. Otherwise the Product will be blank.</p>
+        <table width="355" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><b><a name="CreateACompositeBatch" id="CreaConfiguringtheGenealogyViewer3"></a>Create a Composite Batch</b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Create a new Composite Batch from one or more existing homogeneous batches. Selecting one or more batch(es) in any Batch List and clicking the "Create Composite Batch" button opens  the Composite Batch window where you can define the following for the new batch:</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_compositebatchw.png" width="315" height="243" />
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="top" class="linesblk" width="186"><b> Composite Batch Options</b> </td>
+                <td width="1003" valign="top" class="linesblk"><b> Choose...</b> </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Select Template</td>
+                <td valign="top" class="lines">The <a href="gqm_batchoperations.htm">Batch 
+      Templat</a>e to use.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Select Sampling Plan</td>
+                <td valign="top" class="lines">The <a href="gqm_samplingplans.htm">Sampling Plan</a> to use if a Level is selected. A sampling plan will not be used if no Level is selected.</td>
+            </tr>
+            <tr>
+                <td width="186" height="23" valign="top" bgcolor="#EBEBEB" class="lines">Select Level</td>
+                <td valign="top" class="lines">Optionally select  a <a href="../../docs/maint/products.htm">Level</a>. If you select a Level the specified Sampling Plan will be used, no Sampling Plan will be used if a Level is not selected.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Batch Type</td>
+                <td valign="top" class="lines">Batch Type (as determined by the Batch Template, e.g., Raw Material or   Finished).</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB">Batch Size</td>
+                <td valign="top" class="lines">The size of the new batch.</td>
+            </tr>
+        </table>
+        <p>Clicking the "Ok" button opens the Batch Maintenance Page where you 
+  can further define the newly created batch.</p>
+        <table width="355" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><b><a name="SplitBatch" id="CreaConfiguringtheGenealogyViewer4"></a>Split Batch</b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Using the Split Batch option you can create one or more new batches from an 
+  existing batch. Selecting a batch in any Batch List and clicking the "Split 
+  Batch" button opens the Split Batch window where you can define the following:</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_splitbatchwfilled.png" width="302" height="227" />
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="top" class="linesblk" width="186"><b> Split Batch Options</b> </td>
+                <td width="1003" valign="top" class="linesblk"><b> Choose...</b> </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Split Count</td>
+                <td valign="top" class="lines">The number of new Batches to create. The maximum number of Batches that can be created from a Split Batch is defined in BatchSamplePolicy</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Batch Size</td>
+                <td valign="top" class="lines">The size of the new Batch(es).</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Sampling Plan</td>
+                <td valign="top" class="lines">The Sampling Plan to use if a Level is selected. If no level is selected no Sampling Plan will be used. The Sampling Plan is defined by the original Batch.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB" width="186">Sampling Plan Version</td>
+                <td valign="top" class="lines">The version of the Sampling Plan.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB">Level</td>
+                <td valign="top" class="lines">Optionally select  a level. If you select a level the specified Sampling Plan will be used, no Sampling Plan will be used if a level is not selected.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines" bgcolor="#EBEBEB">Template</td>
+                <td valign="top" class="lines">The Batch Template to use.</td>
+            </tr>
+        </table>
+        <p>Clicking the "Ok" button creates three new Batches and displays them in the Batches tab of the Edit Batch window.</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_splitbatchnewbatches.png" width="1015" height="207" />
+        </p>
+        <p>Scrolling right lets you edit Batch information for each Batch. See adding 
+  Batches on the <a href="gqm_batchoperations.htm#BatchMaintenancePages">Batch 
+  Maintenance Page</a> for more information about each field. You then have the 
+  option to:</p>
+        <table style="margin-top: 0.5em;margin-left: 3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="6">•</td>
+                <td>Add Samples to each batch by selecting a Batch and clicking the "Add 
+      Samples" button. The Add Samples to Batch window displays. See <a href="gqm_batchoperations.htm#AddingSamplestoExistingBatches">Adding 
+      Samples to Existing Batches</a></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Approve each Batch by selecting the Batch and clicking the "Approval" button. You can then <a href="../tests/approvetests.htm">Approve Tests and Specs</a> for the Batch.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="FormulatedBatchGenealogy"></a><span class="style2">Formulated Batch</span></span><span class="style2"> Genealogy</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>A Formulated Batch is created for <a href="../../docs/maint/products.htm">Products</a> with a formulation. The Formulation Module creates Formulation  trial Batches  for a <a href="../formulations/formulation_batches.htm#CreateBatch">Formulation Project</a>. You can view and manage Formulation Batches here, however they are added from the Formulation Module.</p>
+        <p>Within Batch Management you can define a simple formulation consisting of multiple Products, combined to create one Product. A cake for example is made up of eggs, flour and sugar. A Cake Batch would then be made up of those three Products. The batch of cake would  be the Formulated Batch with Batches of Eggs, Flour and Sugar as Parent Batches. </p>
+        <p>In order to create a Formulated Batch you must first create a Product with a formulation (a list of ingredients). </p>
+        <p>When you create and Save a Batch for that  Product, a list of the related (Parent) Products displays in the Ingredients tab. Here you can Lookup and choose the Batch(es) you want to include (or associate) as Parent Batches for this Formulated Batch. These are the components of the Formulated Batch. Choose the Batch for each component Product you want to associate with this Formulated Batch.</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogyformulatebatchmode.png" width="568" height="56" />
+        </p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogyformulatedbatchadd.png" width="1129" height="113" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left">
+                <td width="169" valign="top" class="linesblk"><b>Field</b> </td>
+                <td width="1004" valign="top" class="linesblk"><b> Description</b> </td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Product</td>
+                <td valign="top" class="lines">The Product(s) to be included in the Formulation.</td>
+            </tr>
+            <tr align="left">
+                <td height="18" valign="top" class="lines">Batch</td>
+                <td valign="top" class="lines">Lookup and select the related Parent Batch you want to include in this Formulated Batch.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Target Amount (Formulation Module)</td>
+                <td valign="top" class="lines">Based on the Batch Size defined in a Formulation, this amount is calculated as a Target amount of this ingredient to use for the Batch.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Actual Amount (Formulation Module)</td>
+                <td valign="top" class="lines">The Actual Amount to be used in the Batch. When Upper and Lower Limits are defined the Actual Amount must be within these limits.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Lower Limit (Formulation Module)</td>
+                <td valign="top" class="lines">Defined within the Formulation Project, the Lower limit for Actual Amount used.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Upper Limit (Formulation Module)</td>
+                <td valign="top" class="lines">Defined within the Formulation Project, the Upper limit for Actual Amount used.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Description</td>
+                <td valign="top" class="lines">Batch Description.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Batch Type</td>
+                <td valign="top" class="lines">Batch Type (as determined by the Batch Template, e.g., Raw Material or   Finished).</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Status</td>
+                <td valign="top" class="lines">The Batch status.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">Mandatory</td>
+                <td valign="top" class="lines">Whether or not this is a Mandatory Parent Batch. Mandatory Parent Batches can not be Removed. This is determined when you add the Formulation to the Product.</td>
+            </tr>
+        </table>
+        <p>In the Batch Maintenance Page the Parent and Child Batches tabs display related 
+  Batches. Here you can Identify the related Parent Batches that will need to 
+  be released before the Formulated Batch can be released</p>
+        <table width="388" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><span style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="FormulatedBatchRelease" id="CreaConfiguringtheGenealogyViewer"></a></b></span>Formulated Batch Release</h2>
+                </td>
+            </tr>
+        </table>
+        <p>When releasing a Formulated Batch all   Parent Batches that have been associated with the Formulated Batch as well as any associated Samples, as defined in the Product, are considered.  Each of these Samples and Batches must be Released before the Formulated Batch can be Released.</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogyformulatedbatchgraphic.png" width="542" height="295" />
+        </p>
+        <p>In order to Release Batch AB00001 all Samples associated with both Parent Batches 
+  must be completed and the Parent Batches must be Released as well as any Samples 
+  associated with AB00001 itself.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <a name="GenealogyViewer" id="GenealogyViewer"></a>Genealogy Viewer</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>The Genealogy Viewer allows you to graphically view the entire Genealogy of a Batch. The viewer helps find a particular Batch in a manufacturing process. Access the viewer from any Batch List by selecting the Batch and clicking the "Genealogy" button or from the Batch Maintenance Page in the Genealogy tab. </p>
+        <p>Once in the viewer you have the following options:</p>
+        <table style="margin-top: 0.5em;margin-left: 3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="6">•</td>
+                <td>Click on any batch to display batch details</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Choose an action from a user defined drop down menu to perform different activities or move to the Navigator</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Print a printer friendly view of the Genealogy</td>
+            </tr>
+        </table>
+        <p style="margin-bottom: 0.5em">
+            <img src="../../images/elims/gqm/gqm_genealogyviewer.png" width="862" height="391" />
+        </p>
+        <h3 style="margin-bottom: 0.5em">Navigator</h3>
+        <p style="margin-bottom: 0.5em">The <a href="../../docs/policies/NavigatorPolicy.htm">Navigator</a> 
+  is a Policy-driven feature that lets you view an entire Batch hierarchy as a 
+  tree of associated objects, then perform operations on them from within the 
+  tree view. This is an efficient alternative to using menus and tabs to access 
+  each object in a hierarchy. See <a href="../../docs/policies/NavigatorPolicy.htm">Navigator 
+  Policy</a> for more information about using the Navigator.</p>
+        <table width="609" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="609" height="17">
+                    <h2 style="margin-top: 0.5em;"><span style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ViewingGenealogyFromtheBatchMaintenancePage" id="ViewingGenealogyFromtheBatchMaintenancePage"></a></b><span class="style1"><strong>Viewing Genealogy From the Batch Maintenance Page</strong></span></span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>On the Batch Maintenance Page you can view, add and remove related Parent Batches 
+  and view Child Batches. </p>
+        <p>From the Ingredients tab you can identify Parent Batches of Ingredients, Remove non mandatory Batches or add Batches that are not already in the hierarchy of the Batch and not rejected. </p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogyformulatedbatchadd.png" width="1129" height="113" />
+        </p>
+        <p>In the Child Batches tab you can view related Child Batches. </p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_parentchildtabs_728x126.png" style="width: 728;height: 126;" />
+        </p>
+        <p>The Genealogy tab displays a graphical view of the Genealogy for this Batch.</p>
+        <p>
+            <img src="../../images/elims/gqm/gqm_genealogyviewerbm.png" width="354" height="281" />
+        </p>
+        <table width="355" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><a name="GenealogyinListPages" id="BatchListGenealogyLocation3"></a>Genealogy in List Pages</h2>
+                </td>
+            </tr>
+        </table>
+        <p>When viewing Batches  in list pages you can identify Batches with related Genealogy by these icons:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left">
+                <td width="29" valign="top" class="linesblk"><b>Icon</b>
+                </td>
+                <td width="616" valign="top" class="linesblk"><b> Description</b>
+                </td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">
+                    <img src="../../images/elims/gqm/gqm_genealogyiconprimary.png" width="16" height="16" />
+                </td>
+                <td valign="top" class="lines">Primary Batch, the original Batch that was used to create Linked, Split or Composite Batches.</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">
+                    <img src="../../images/elims/gqm/gqm_genealogyiconbatchlink.png" width="16" height="16" />
+                </td>
+                <td valign="top" class="lines">Linked Batch</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">
+                    <img src="../../images/elims/gqm/gqm_genealogyiconbatchcomposite.png" width="16" height="16" />
+                </td>
+                <td valign="top" class="lines">Composite Batch</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">
+                    <img src="../../images/elims/gqm/gqm_genealogyiconbatchsplit.png" width="16" height="16" />
+                </td>
+                <td valign="top" class="lines">Split Batch</td>
+            </tr>
+            <tr align="left">
+                <td valign="top" class="lines">
+                    <img src="../../images/elims/gqm/gqm_genealogyiconbatchformulation.png" width="16" height="16" />
+                </td>
+                <td valign="top" class="lines"><a href="#FormulatedBatchGenealogy">Formulated Batch</a>
+                </td>
+            </tr>
+        </table>
+        <table width="388" border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td width="355" height="17">
+                    <h2 style="margin-top: 0.5em;"><span style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ConfiguringtheGenealogyViewer" id="CreaConfiguringtheGenealogyViewer5"></a>Configuring the Genealogy Viewer</b></span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>The Genealogy Viewer can be configured using The <a href="../../docs/wpd01.htm">Web 
+  Page Designer</a> in System Admin.</p>
+        <p class="style1">&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <a name="UsingGenealogywithVersionsOlderthan5.1" id="GenealogyViewer2"></a>Using Genealogy with Versions Older than 5.1</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>The Batch Genealogy functions; Split, Composite, and Link Batches, require the Batch SDC to be keygenerated.  Prior to R5.1, the OOB configuration was not configured with keygeneration on the Batch SDC, although it could be added. See <a href="../../docs/maint/sdcs.htm#KeyGeneration">SDC's, Key Generation</a> for information about adding KeyGeneration.</p>
+        <p class="style1">&#160;</p>
+        <p class="style1">&#160;</p>
+        <p class="style1">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p style="margin-left: 1em;">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Array Management">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Array Transfers</title>
+        <meta name="description" content="Describes Array Transfers including creating Replicas, Splitting, Condensing and creating Aliquots and Derivatives." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style3
+{
+	color: #FFFFFF;
+}
+
+.style4
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <div>
+            <h1><a name="Top"></a>
+            </h1>
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Array Transfers</span></big>
+                            </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td>
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExecutingTransfers">Executing Transfers</a>
+                                                </p>
+                                                <p class="index2"><a href="#CustomTransfers" class="index2">Custom Transfers</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#GenerateLHR">Generate LHR</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CherryPicking" class="index1">Cherry Picking</a>
+                                                <p class="index2"><a href="#TransferorCherryPicking">Deciding 
+                      Whether to use Transfer or Cherry Picking</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ViewingTransferGeneology">Viewing 
+                  Transfer Genealogy</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160;</td>
+                                <td>&#160;</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <div align="left">
+                <div>
+                    <div align="left">
+                        <p>&#160;</p>
+                    </div>
+                </div>
+                <div align="left">
+                    <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td class="sectionrow1" />
+                            <td class="sectionrow1" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow2" />
+                            <td class="sectionrow2" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow3">
+                                <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><a name="Overview"></a>Overview</span> </h1>
+                            </td>
+                            <td class="sectionrow4">
+                                <table class="top">
+                                    <tr>
+                                        <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="sectionrow2" />
+                            <td class="sectionrow2" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow1" />
+                            <td class="sectionrow1" />
+                        </tr>
+                    </table>
+                </div>
+                <p>Array Transfer is the process of moving Array Item content from source Arrays to target Arrays or using ASL Grid Transfer, move Array Item content to or from an ASL Grid. Array Transfers may be homogeneous, in that you can transfer from one plate to another, or heterogeneous in that you can transfer from a plate to a gel.  This is all defined by the ArrayType.</p>
+                <table border="0" cellspacing="0" cellpadding="2">
+                    <tr align="left" valign="top">
+                        <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                        <td>&#160;</td>
+                        <td class="lines"> This document discusses Transfers between Arrays. For information about transfers between Arrays and ASL Grids see <a href="../storage/aslgridtransfer.htm">ASL Grid Transfer</a>.</td>
+                    </tr>
+                </table>
+                <p>Array Transfers may be between like sized arrays, as when creating replica plates, or from different sized arrays as when you are condensing or splitting the arrays. Array Transfers are all dependent on both the source and target ArrayTypes.</p>
+                <p>There are two types of Transfers:</p>
+                <table width="839" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+                    <tr align="left" valign="top">
+                        <td width="7">•</td>
+                        <td width="724"><strong>Standard Transfers</strong> are based on common Array operations; e.g. Replicating, Condensing, or Splitting.  These common operations algorithmically define the Array Item to Array Item mappings.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td>•</td>
+                        <td><strong>Custom Transfers</strong> let you create a custom Array Item to Array Item map between 
+          the source and the target Array(s).</td>
+                    </tr>
+                </table>
+                <p>Whether you are executing standard transfers, custom transfers, homogeneous or heterogeneous transfers, the transfer method provides the option to generate Aliquot or Derivative child Arrays. An Aliquot Array is a transfer that produces a new array, whereby the new array contains aliquot Samples of all Samples loaded on the source array. A Derivative Array is a transfer that produces a new array, whereby the new array contains derivative Samples of all Samples loaded on the source array.<br /></p>
+                <p>See <a href="transfersmethods.htm">Transfer Methods</a> for details on establishing 
+      a Transfer Method.</p>
+                <p>&#160;</p>
+                <div align="left">
+                    <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td class="sectionrow1" />
+                            <td class="sectionrow1" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow2" />
+                            <td class="sectionrow2" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow3">
+                                <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ExecutingTransfers" id="ExecutingTransfers"></a><span class="style3">Executing 
+              Transfers</span></span>
+                                </h1>
+                            </td>
+                            <td class="sectionrow4">
+                                <table class="top">
+                                    <tr>
+                                        <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="sectionrow2" />
+                            <td class="sectionrow2" />
+                        </tr>
+                        <tr>
+                            <td class="sectionrow1" />
+                            <td class="sectionrow1" />
+                        </tr>
+                    </table>
+                </div>
+                <p>Standard Transfers are performed automatically based on common practices 
+        (algorithms) and require little interaction from the user. Transfer Methods 
+        are referenced during the Transfer to determine how the Source Array(s) 
+    are to be "placed" or mapped onto the Target(s). </p>
+                <p>Navigate to  the Plates and Gels list page from either Lab Admin → Arrays → 
+  Arrays <strong>or</strong> LIMS → Tests → Plates and Gels tramstop. </p>
+                <p>
+                    <img src="../../images/elims/arrays/a_arrayslistpageTransfers.png" width="706" height="463" />
+                </p>
+                <p>From the Plates and Gels list page, using the Transfer options, you can perform the following types of Transfers.</p>
+                <table border="0" cellpadding="2" cellspacing="5">
+                    <tr align="left" valign="top" bgcolor="#DCDCDC">
+                        <td class="linesblk"><strong>Button</strong>
+                        </td>
+                        <td class="linesblk"><strong>Description</strong>
+                        </td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Cherry Picking</td>
+                        <td class="lines">Cherry Picking allows you to selectively decide which specific Array Items 
+  to transfer from the Source to the Target (such as Transfer only Array Items 
+  that fall within certain limits). See <a href="#CherryPicking">Cherry Picking</a> for detailed information.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Generate LHR</td>
+                        <td class="lines">Provides instructions for Liquid Handling Robots. See <a href="#GenerateLHR">Generate LHR</a> for more information.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Create Replica</td>
+                        <td class="lines">Choose Create Replica when you need an exact copy of the Source Array. 
+      Zone definition and Content are copied based on the <a href="transfersmethods.htm#TransferRule">Transfer 
+      Rule</a> in the Array Transfer Method.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Transfer</td>
+                        <td class="lines">Create a custom Transfer. See <a href="#CustomTransfers">Custom Transfers</a> for more information.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Create Aliquot</td>
+                        <td class="lines">Choose Create Aliquot when you need to create a new Array using a portion 
+          of the content from an existing Array.
+          <p>In addition to creating a new Array (an exact replica of the Source) Child 
+            Samples can optionally be created. A Child Sample will be created for each 
+            Sample used to load the Source Array. In other words, if 10 Samples were 
+            used to fill a 96 well plate, 10 Child Samples will be created for the new 
+            Array. The Child Sample Type will be the same as the Parent Sample. In the <a href="transfersmethods.htm#MethodDetails">Method Details</a> tab of the Transfer Method, 
+            the Create Child Samples field must be checked.</p></td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td width="151" bgcolor="#EBEBEB" class="lines">
+                            <p>Condense</p>
+                        </td>
+                        <td width="812" class="lines">Choose Condense to condense multiple smaller Arrays into one larger Array. 
+      The Transfer Map in the <a href="transfersmethods.htm">Transfer Method</a> determines 
+      how the Source Arrays are "placed" on the Target Array.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Split</td>
+                        <td class="lines">Choose Splitting when you need to split one larger Array into multiple 
+      smaller Arrays (such as splitting a 384 well plate into four 96 well plates). 
+      The <a href="transfersmethods.htm#TransferMap">Transfer Map</a> on the Transfer Method determines 
+      how the Source Array is split and "placed" into the Target Arrays 
+      (direction and start position).</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Create Derivative</td>
+                        <td class="lines">Creating a Derivative is the same as Creating an Aliquot, except during 
+      the Transfer you have the option to define a different Child Sample Type 
+      for the newly created Samples.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Transfer To Box</td>
+                        <td class="lines">Transfer an Array to a Box (ASL Grid). See <a href="../storage/aslgridtransfer.htm">ASL Grid Transfer</a> for more information.</td>
+                    </tr>
+                </table>
+                <p>
+                </p>
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr height="27">
+                        <td class="subsectionrow1">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;">Execute Transfers</h2>
+                        </td>
+                        <td class="subsectionrow2">&#160;</td>
+                    </tr>
+                </table>
+                <p>From the Plates and Gels list page select the Source Array(s),  then click the type of Transfer you want to perform. The Transfer dialog opens. Depending on the type of transfer being performed some or all of the following fields display.</p>
+                <p>
+                    <img src="../../images/elims/arrays/a_transfercondense.png" width="303" height="172" />
+                </p>
+                <p>Enter details concerning the Transfer:</p>
+                <table border="0" cellpadding="2" cellspacing="5">
+                    <tr align="left" valign="top" bgcolor="#DCDCDC">
+                        <td class="linesblk"><strong>Field</strong>
+                        </td>
+                        <td class="linesblk"><strong>Description</strong>
+                        </td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Array Transfer Method</td>
+                        <td class="lines">Choose the <a href="transfersmethods.htm">Transfer Method</a> to use for this Transfer. Methods with a Transfer Operation matching the type of transfer being performed 
+          are displayed.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td width="148" bgcolor="#EBEBEB" class="lines">Target Volume
+          <p>Target Volume Units</p></td>
+                        <td width="804" class="lines">Volume to transfer to the Target.
+          An error occurs when the Target Volume entered is less than the Source Volume.
+        <p>Target Volume unit.</p></td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Target Concentration</td>
+                        <td class="lines">Concentration of the content being transferred.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Target Concentration Units</td>
+                        <td class="lines">Units of the Concentration.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Target Array</td>
+                        <td class="lines">Used when Condensing. Choose 
+          the Target Array onto which you want to Transfer the Source Array. 
+          Use the lookup to find the Target. If blank, a new Array is created. </td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Source Index</td>
+                        <td class="lines">Used when Condensing. Define how the 
+          next Source will be loaded. The Source Index indicates that the selected arrays are the specific ordinal number expected by the Array Method.
+          <p>For example, when condensing 8 1x12 single line arrays, into one 8x12 96 well plate, you may partially create this target plate by selecting less than 8 source lines.  Then later,  in subsequent condensing, you would choose more source lines, here we specify that the selected source lines are the nth line.</p><p>If blank, the Source will overlay and continue according to the Transfer Map.</p><p></p></td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td bgcolor="#EBEBEB" class="lines">Sample Type ID</td>
+                        <td class="lines">Used during Create Aliquot or Create Derivative. Choose a Sample Type for the Child Samples. You can 
+          choose a type different from the Parent Sample Type. If left blank the 
+          Parent Sample Type is used.</td>
+                    </tr>
+                </table>
+                <p>Click <strong>OK</strong>. Either a new Array is created or the Source 
+      is added to an existing Array. Source Array content is loaded according 
+      to the <a href="transfersmethods.htm#TransferRule">Transfer Rule</a> defined in the Array Transfer 
+      Method. If the Transfer Rule did not include Content (Zone definition only), 
+      you will need to Apply an Array Method before loading the new Array.</p>
+                <p>When Condensing or Splitting, the number of Target Arrays to create is calculated using information defined 
+      on the <a href="transfersmethods.htm#MethodDetails">Method Details</a> tab of the Transfer Method. 
+      The Array Types defined for the Source and Target Arrays combined with the 
+      Transfer Operation (Splitting, Condensing) determine the number of Target 
+      Arrays to create. For example, if the Source Array Type is a 384 well plate 
+      and the Target is a 96 well plate, LABVANTAGE assumes there will be 1 Source 
+      Array and 4 Target Arrays. Define different Methods for each possible scenario.</p>
+                <p>If Aliquots or Derivatives are created, a new Array is created and if enabled on the <a href="masterdatasetup.htm">Array Method</a>, Child 
+      Samples are added. Note on the Plates and Gels list page (in the Sample 
+      column), the number of Samples associated with the Array is listed. Click 
+      the number to view the Samples.</p>
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr height="27">
+                        <td class="subsectionrow1">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CustomTransfers" id="CustomTransfers"></a>Custom Transfers</h2>
+                        </td>
+                        <td class="subsectionrow2">&#160;</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <p>&#160;The Transfer option allows you to perform any type of Transfer using the Transfer Task. Select the 
+      Source Array(s) on the Plates and Gels List page, then click "Transfer".</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfertask1.PNG" width="1155" height="315" />
+        </p>
+        <p>&#160;</p>
+        <p>The Select Arrays pane lets you choose the Array(s) you intend to Transfer. In this example, we plan to condense four 96 well plates onto one 384 well plate.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfertask2.PNG" width="1156" height="191" />
+        </p>
+        <p>Select the 
+      Source Array(s) and click "Next". </p>
+        <p>&#160;</p>
+        <p>The Select Array Transfer Method pane lets you choose the Transfer Method. Be sure to choose an Array Transfer Method that is compatible with the type 
+          of Transfer you wish to perform. For example, if you select four 96 well plates 
+          to Transfer, you must choose an Array Transfer Method that defines a 384 well 
+        Target Array. </p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfertask3.PNG" width="1157" height="252" />
+        </p>
+        <p>Select the Transfer Method and click "Next".</p>
+        <p>&#160;</p>
+        <p>The Transfer Details pane lets you define the Volume and Concentration.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfertask4.PNG" width="1158" height="240" />
+        </p>
+        <p>Click "Next".</p>
+        <p>&#160;</p>
+        <p>The View Array pane displays the newly created Array. Selecting an Array Item displays the details of the Transfer. See <a href="#ViewingTransferGeneology">Viewing Transfer Genealogy</a> for more about the information displayed.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfertask5.PNG" width="685" height="473" />
+        </p>
+        <p>&#160;</p>
+        <p>Clicking "Next" generates and opens the LHR Report. See Generate LHR below for more information.</p>
+        <p>&#160;</p>
+        <h2>Completing the Task</h2>
+        <p>After generating the LHR Report, click "Next" to return to the Plates and Gels list page where the newly created Plate is listed.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="GenerateLHR" id="StandardTransfers"></a><span class="style3">Generate LHR</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>To provide instructions for Liquid Handling Robots (LHR), you must generate 
+          an LHR Report. This includes instructions for moving liquid from one Array Item 
+          to another. These instructions may be in the form of a spreadsheet. An 
+          example report is provided OOB to generate a spreadsheet. However, robots will 
+          have specific format requirements. These spreadsheets are sent directly 
+          to the robot.</p>
+        <p>LHR Reports can only be generated based on Transferred or Cherry Picked Arrays.</p>
+        <p>From the Plates and Gels List page, select the Array for which you want to 
+          generate the LHR report, then click <strong>Generate LHR</strong>. The OOB report 
+          is generated in the following format:</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfergenerateLHR.png" width="724" height="196" />
+        </p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CherryPicking" id="StandardTransfers2"></a><span class="style3">Cherry Picking</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Cherry Picking allows you to selectively decide which specific Array Items 
+  to transfer from the Source to the Target (such as Transfer only Array Items 
+  that fall within certain limits). Cherry Picking uses the Load Array functionality, 
+but in place of a list of Samples, you will see the selected Source Array. </p>
+        <p>From the Plates and Gels list page select the Target Array (choose either a newly created Array or an existing Array) and click <strong>Cherry Picking</strong>. In the left panel, choose the Source Array from a list of Arrays in the Content dropdown. </p>
+        <p>In the following example we are loading from a 96 well Plate (140406-00001) 
+  to another 96 well Plate (140731-00009). The Target Plate has no Repeats or 
+  Dilutions. If the Target had Repeats or Dilutions, you would need to consider 
+  the Arrangement and ensure there are enough available Array Items in the Target.</p>
+        <p>In this example we searched for all Ct results that met the defined Limits. 
+  Note that the Array Items within the Limits are highlighted in green. Clicking <strong>Load</strong> 
+  loads the highlighted Array Items into the Target Array. </p>
+        <p>All but the 5 Array Items outside the Limits are loaded.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfercherrypicking.png" width="1210" height="532" />
+        </p>
+        <p>Optionally, drag and drop individual or groups of Array Items to the Target. 
+  In the following example, notice that Array Items A4 and C6 were selected and show in the tooltip while 
+  dragging. When loading, the system will distinguish which Array Item is first and next, using the order in which the cells were selected.  In this example, A4 was selected first and will precede C6 once loaded.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfercherrypicking4.png" width="1215" height="549" />
+        </p>
+        <p>Drop the selected Array Items into the Array Item you want to be the start 
+  position in the Target. The Array Items are loaded according to the arrangement 
+  defined on the associated Layout.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfercherrypicking5.png" width="485" height="319" />
+        </p>
+        <p>Zooming into the Target you can see that now, in addition to the Sample information, 
+  the Source Plate is also listed.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfercherrypicking2.png" width="480" height="190" />
+        </p>
+        <p>&#160;</p>
+        <h2>Cherry Picking Load Order</h2>
+        <p>If a range or a group of Array Items are selected together, Array Items are loaded 
+  according to the Transfer Rule defined in the Target Array Method <a href="masterdatasetup.htm#TransferCherryPicking">Content 
+  Editor</a>. If multiple Array Items are selected individually, the selection 
+  order is remembered and those Array Items are loaded in the order in which they 
+  were selected. In the following example D5 will be loaded first, then E7, A2 and last, H11.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transfercherrypickinloadorder.png" width="137" height="72" />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="TransferorCherryPicking" id="StandardTransfers4"></a>Deciding 
+        Whether to use Standard Transfers or Cherry Picking</h2>
+                </td>
+                <td class="subsectionrow2">&#160;</td>
+            </tr>
+        </table>
+        <p>Whether to use a Standard Transfer or Cherry Picking depends on how involved 
+  the user needs to be when performing the Transfer. The following table will 
+  help determine which is best for your organization.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Transfer Option</strong>
+                </td>
+                <td class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Standard Transfer</td>
+                <td class="lines">Choose a Standard Transfer when the Transfer is repeatable, 
+      i.e., the same source Array Items go to the same target Array Items unchanged 
+      and repeatedly. Rather than manually loading large groups of Array Items 
+      from one Plate to another, these Transfers are performed automatically based 
+      on the Transfer Method. 
+      <p>Standard Transfers require no interaction from the user at the Array 
+        Item level.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="148" bgcolor="#EBEBEB" class="lines">Cherry Picking 
+      <p>&#160;</p></td>
+                <td width="804" class="lines">Choose Cherry Picking when the user needs to 
+      determine which specific Array Items to transfer (such as if the concentration 
+      must change from Source to Target or a Serial Dilution is changed or added). 
+      Decisions and changes can be made at the Array Item level. 
+      <p>Cherry Picking also allows you to visualize the placement of Array Items.</p></td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><span class="style3"><a name="ViewingTransferGeneology" id="StandardTransfers3"></a>Viewing Transfer Genealogy</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Once a Transfer is complete, viewing the newly created Array shows the Zones, as copied from the Source Array, any Content that was transferred, and 
+          details of the Transfer. Select an Array Item to display details about the 
+          contents. Note in the example that in Array Item B3, the content is a Transfer 
+          from plate 161122-00001 Array Item B9. You can then click the link to open a 
+          view of the Source plate. When viewing the Source plate, the source Array item will be selected by default.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_transferhistory.png" width="712" height="356" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

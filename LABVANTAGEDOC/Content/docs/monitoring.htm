@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Monitoring Tools</title>
+        <meta name="description" content="Describes System Monitoring tools to monitor the ToDo List, Performance Statistics, System Monitor, User Connections, and Trending." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Monitoring</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ToDoListMaintenance">ToDoList Maintenance</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#PerformanceStatistics">Performance 
+ Statistics</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td><a href="#SystemMonitor">System Monitor</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td><a href="#Threads">Threads</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#UserConnections">User Connections</a>
+                                            </p>
+                                            <p class="index2"><a href="#ConnectionLog">Connection 
+ Log</a>
+                                            </p>
+                                            <p class="index2"><a href="#TimeoutHandling">Timeout Handling</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="10">&#160;</td>
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Trending">Trending</a> </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#IndexingandSearching">Indexing and 
+                    Searching</a>
+                                            </p>
+                                            <p class="index2"><a href="#IndexingandSearchingOverview">Overview</a>
+                                            </p>
+                                            <p class="index2"><a href="#IndexingandSearchingSetup">Setup</a>
+                                            </p>
+                                            <p class="index2"><a href="#IndexingandSearchingUsage">Usage</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="ToDoListMaintenance"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        ToDo List Maintenance</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Shows the following information concerning each row of the ToDo List:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="linesblk"><b>Item</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Id</td>
+                <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage-assigned identifier 
+      (number) of the row.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Action</td>
+                <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Action awaiting execution. 
+      <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><img src="../images/base/tdlprops.jpg" width="24" height="21" /></td><td>Click the icon to see the Action properties and values.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Queued Date</td>
+                <td class="lines">Date and time the Action was posted onto the ToDo List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Due Date</td>
+                <td class="lines">Date and time the Action is due to be executed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Status</td>
+                <td class="lines"> Condition of the Action: 
+      <table border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB" align="left" valign="top"><td class="linesblk"><b>Condition</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">E</td><td class="lines">An error has occurred during processing.</td></tr><tr align="left" valign="top"><td class="lines">S</td><td class="lines">The Action is being processed.</td></tr><tr align="left" valign="top"><td class="lines">W</td><td class="lines">The Action is waiting to be processed.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Errors</td>
+                <td class="lines">If the Status is Error, description of the error.</td>
+            </tr>
+        </table>
+        <p>The buttons provide the following ToDo List functionality:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="linesblk"><b>Item</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Delete</td>
+                <td class="lines">Removes the selected row from the ToDo List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Resend</td>
+                <td class="lines">If an error occurs during Action processing, Resend clears 
+      the error and sets the status of the Action to W (waiting to be processed). 
+      The ToDo List then makes another attempt at processing the Action.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Display</td>
+                <td class="lines">Choose the maximum number of ToDo List rows to display.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="PerformanceStatistics"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Performance Statistics</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Performance Statistics can be enabled/disabled using the <a href="sysconfig.htm#LoggingandStatsOptions">Logging 
+  and Stats Options</a>. This is a property in labvantageconfig.props 
+  (com.labvantage.sapphire.server.stats).</p>
+        <p>Statistics are provided for the following items that <a name="PRODUCT_NAME"></a>LabVantage has attempted 
+ to execute:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="lines"><b>Item</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Actions</td>
+                <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Actions.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Business Rules</td>
+                <td class="lines"><a href="sdcrules.htm">SDC Rules</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Request Commands</td>
+                <td class="lines">Client requests made to the Request Controller servlet.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Queries</td>
+                <td class="lines">Queries made by Query SDIs. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SQL</td>
+                <td class="lines">Queries made by SQL statements.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">RSets</td>
+                <td class="lines">Result sets.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Action Blocks</td>
+                <td class="lines">Series of Actions that are executed sequentially, optionally 
+      driven by conditional logic.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Code Blocks</td>
+                <td class="lines">Provided as a debug aid to return statistics for code blocks.</td>
+            </tr>
+        </table>
+        <p>The following statistics are provided for each item that <a name="PRODUCT_NAME"></a>LabVantage processes 
+ in an attempt to execute (all times are in milliseconds):</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="linesblk"><b>Item</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Identifier</td>
+                <td class="lines">Label used to denote each item: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB" align="left" valign="top"><td class="linesblk"><b>Identifier</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Action identifier. 
+            Actions that define SDCId as an input property (such as AddSDI) are 
+            identified by the SDC to which they apply, e.g., 
+            <p style="margin-left: 1em;"> AddSDI (sdc=Sample)<br />
+              AddSDI (sdc=User)</p></td></tr><tr align="left" valign="top"><td class="lines">Event Type</td><td class="lines"> SDC Rules are grouped by the SDC to which they apply 
+            and prefaced by "Custom" 9user-generated) or "System" 
+            (system-generated), e.g., 
+            <p style="margin-left: 1em;">Custom Sample.PostAdd<br />
+              Custom Sample.PreAdd</p></td></tr><tr align="left" valign="top"><td class="lines">Command=Parameter</td><td class="lines">Request Controller parameter-value pair.</td></tr><tr align="left" valign="top"><td class="lines">Queries</td><td class="lines">Identifier of the Query SDI.</td></tr><tr align="left" valign="top"><td class="lines">SQL</td><td class="lines">Identifier of the SQL query.</td></tr><tr align="left" valign="top"><td class="lines">RSets</td><td class="lines"> RSets are identified by the type of RSet and number 
+            of rows involved, e.g., 
+            <p style="margin-left: 1em;">Clear RSet (2 - 10 rows)<br />
+              Item RSet (1 row)</p></td></tr><tr align="left" valign="top"><td class="lines">Action Blocks</td><td class="lines">Identifier of the Action Block.</td></tr><tr align="left" valign="top"><td class="lines">Code Block</td><td class="lines">System-generated name of the code block.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Count</td>
+                <td class="lines">Number of times the item was processed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Average</td>
+                <td class="lines">Total (below) divided by Count (above).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Total</td>
+                <td class="lines">Total time expended to process all items.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Min</td>
+                <td class="lines">Minimum time expended to process an item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Max</td>
+                <td class="lines">Maximum time expended to process an item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Last</td>
+                <td class="lines">Time expended to process the last item.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SystemMonitor"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        System Monitor</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><a name="PRODUCT_NAME"></a>LabVantage takes standardized measurements to provide 
+  diagnostic information regarding various areas of internal functionality. The 
+  System Monitor shows the results of these metrics.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0em;"><a name="CacheSizes"></a>Cache Sizes</h2>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;margin-top: 1em;">
+            <img src="../images/base/cache_300x204.jpg" style="width: 300;height: 204;" />
+        </p>
+        <p>Certain <a name="PRODUCT_NAME"></a>LabVantage Components in the Application Server cache results they retrieve 
+ from the database (above). For example, the SDC Component uses a cache to hold 
+ retrieved SDC identifiers. Each object in this cache would correspond to an 
+ SDC. This monitor displays information about the size of these caches.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" width="92" class="linesblk"><b>Item</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" width="92" class="lines">Cache Name</td>
+                <td valign="TOP" class="lines">Identifier of the cache within the <a name="PRODUCT_NAME"></a>LabVantage 
+      Component.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" width="92" class="lines">Entries</td>
+                <td valign="TOP" class="lines">Number of objects that have been retrieved 
+      from the database and are currently stored in the cache.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" width="92" class="lines">Peak</td>
+                <td valign="TOP" class="lines">Peak number of objects retrieved from the database 
+      and stored in the cache.</td>
+            </tr>
+        </table>
+        <p>The "Reset Caches" button resets all values to zero and begins a 
+  new cache monitoring session.</p>
+        <p>Checking "Show Cache Contents" shows the contents.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="TableSizes"></a>Table Sizes</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Displays the number of rows within selected System tables.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" width="90" class="linesblk"><b>Item</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" width="90" class="lines">Table Name</td>
+                <td valign="TOP" class="lines">Identifier of the table.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" width="90" class="lines">Rows</td>
+                <td valign="TOP" class="lines"> Number of rows currently in the table. The 
+      implications of this depend on the table being monitored: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#ebebeb"><td width="123" class="linesblk"><b>Table</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td width="123" class="lines">ToDoList</td><td class="lines"> Since the requestor (Web Browser or <a name="PRODUCT_NAME"></a>LabVantage 
+            Component) creates ToDo lists records to execute Actions, this metric 
+            indicates the number of Actions in the ToDoList waiting to be polled, 
+            as well as the number of Actions that have failed to execute.</td></tr><tr align="left" valign="top"><td width="123" class="lines">Connection</td><td class="lines">This indicates the number of connections (from an 
+            Application Server Connection Cache to the database) that active, 
+            as well as those awaiting timeout.</td></tr><tr align="left" valign="top"><td width="123" class="lines">RSet</td><td class="lines">This is the number of Result Sets that have been retrieved 
+            and are currently being processed, as well as those awaiting timeout.</td></tr><tr align="left" valign="top"><td width="123" class="lines">TraceLog</td><td class="lines"> Each record in the TraceLog table indicates an audit 
+            reason.</td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="EventObjects"></a>Event Objects</h2>
+                </td>
+            </tr>
+        </table>
+        <p><font color="#FF0000"><b> </b></font>Event objects are generated when events 
+  occur, the type being dependent on where the event is generated. These are passed 
+  into the Event Manager and matched against the set of plans defined in the system. 
+  The Event Objects tab shows details concerning the event objects that have been 
+  processed by the Event Manager, along with their status (Ignored, No Match, 
+  Fired).</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="EventPlans"></a>Event Plans</h2>
+                </td>
+            </tr>
+        </table>
+        <p><font color="#FF0000"><b> </b></font>The Event Plans tab shows details concerning 
+  the active Event Plans in the system and the activity in the plans.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AutomationStats"></a>Automation Stats</h2>
+                </td>
+            </tr>
+        </table>
+        <p>This information shows activity of the pollers that are created on the LAM 
+  to poll the ToDo List. For an overview of the automation system, see <a href="../concepts/concepts_actions.htm#ActionProcessing">Concepts 
+  of Actions → Action Processing</a>.</p>
+        <p style="margin-left: 1em;"><b>Automation Server:</b>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Item</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">ToDo List Entries Processed</td>
+                <td valign="TOP" class="lines">Number of ToDo List entries processed by this 
+      server.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Entries in Memory-Based Queue</td>
+                <td valign="TOP" class="lines">Backlog of ToDo List entries that have been 
+      read but not yet processed.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Active Thread Count</td>
+                <td valign="TOP" class="lines">Number of automation threads currently processing 
+      ToDo List entries.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Current Pool Size</td>
+                <td valign="TOP" class="lines">Number of automation threads available to process 
+      ToDo List entries.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;"><b>Pollers:</b>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Item</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Poller</td>
+                <td valign="TOP" class="lines">Poller for Server Ping, PollToDoList, UpdateStats 
+      (Hourly), UpdateStats (Daily), Task Scheduler, Scheduler, Timeout, and Housekeeping.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Interval</td>
+                <td valign="TOP" class="lines">Frequency at which the poller executes.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Status</td>
+                <td valign="TOP" class="lines">Current status of each poller.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Last Execution Date</td>
+                <td valign="TOP" class="lines">Date and time when the poller last executed.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Run Count</td>
+                <td valign="TOP" class="lines">Running count of the Poller since the last 
+      server restart.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Last Error</td>
+                <td valign="TOP" class="lines">Last error generated by the poller. Refer to 
+      the LabVantage log file for a description of the error.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="MemoryStatistics"></a>Memory Statistics</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Displays available memory in the Java Virtual Machine (JVM) by executing the 
+ method specified below.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Item</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">
+                    <p style="margin-top: 0.1em;">Memory Types<br />
+        and Size</p>
+                </td>
+                <td valign="TOP" class="lines">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="border-bottom: thin;border-bottom-style: ridge;" align="left" valign="top" colspan="2"><b>Value 
+            and Definition</b> </td>
+                            <td align="left" valign="top">&#160;&#160;</td>
+                            <td width="220" style="border-bottom: thin;border-bottom-style: ridge;"><b>Method</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top" width="80">Total =</td>
+                            <td>Total number of bytes in the JVM memory.</td>
+                            <td>&#160;&#160;</td>
+                            <td width="220">java.lang.Runtime.totalMemory()</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top" width="80">Free =</td>
+                            <td>Approximation of the number of free bytes in the JVM memory.</td>
+                            <td>&#160;&#160;</td>
+                            <td width="220">java.lang.Runtime.freeMemory()</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top" width="80">Maximum =</td>
+                            <td>Maximum amount of memory the JVM will attempt to use.</td>
+                            <td>&#160;&#160;</td>
+                            <td width="220">java.lang.Runtime.maxMemory()</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="LastLabVantageReportingInfoSent"></a>Last LabVantage Reporting Info Sent</h2>
+                </td>
+            </tr>
+        </table>
+        <p>By default, LabVantage streams the license and environmental information listed 
+  here to VantageCare on every server restart. If running LabVantage 8.4.2 or 
+  higher, the client does not require a VantageCare public certificate when running 
+  under HTTPS, as the LabVantage application should connect to VantageCare without 
+  validating a locally installed certificate.</p>
+        <p>If you want this feature to be disabled, you must request an updated license key.</p><a name="Threads"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Threads</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>To see a high-level glimpse into the application server behavior, navigate to System Admin &gt; Monitoring &gt; Threads. The Thread monitor page allows you to view the threads inside the application server and drill in to view their current stacktrace. This can be useful when trying to diagnose blocked or slow running thread.</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../images/monitoring/thread_monitor.png" width="888" height="217" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Column</b>
+                </td>
+                <td valign="TOP" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Thread Name</td>
+                <td valign="TOP" class="lines">For LV Automation threads the formal of the name is: lv-[databaseid]-[sdmscollectorid]-[usage]-[#] (sdmscollectorid only used for SDMS threads)</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">ID</td>
+                <td valign="TOP" class="lines">The internal ID assigned by the app server. This number is recorded in the labvantage.log file (e.g. #222])</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">State</td>
+                <td valign="TOP" class="lines">
+                    <p>The current state of the thread. Typical values are:</p>
+                    <ul>
+                        <li value="1">RUNNABLE: the thread is currently executing code</li>
+                        <li value="2">WAITING - The thread is currently idle</li>
+                        <li value="3">TIMED_WAITING - the thread is currently waiting on another thread or is asleep</li>
+                        <li value="4">BLOCKED - the thread is waiting for another thread's monitor to release it</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Group</td>
+                <td valign="TOP" class="lines">Thread groups allow items in the group to be processed in serially rather than in parallel.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Priority</td>
+                <td valign="TOP" class="lines">
+                    <p>The higher the number, the higher the priority. Typical values are</p>
+                    <ul>
+                        <li value="1">1=Low priority</li>
+                        <li value="2">5=Medium priority</li>
+                        <li value="3">10=High priority</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Type</td>
+                <td valign="TOP" class="lines">Will be either Normal or Daemon</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>If a thread is in a Runnable state, the "..." button can be clicked to vie the thread's current stack trace. The toolbar buttons perform the following functions:</p>
+        <p>&#160;</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Button</b>
+                </td>
+                <td valign="TOP" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Refresh</td>
+                <td valign="TOP" class="lines">Refresh the current view.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">All Threads</td>
+                <td valign="TOP" class="lines">This shows a list of ALL threads in the application server</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Normal Threads</td>
+                <td valign="TOP" class="lines">
+                    <p>This eliminates any Daemon threads that are typically used for internal app server processes.</p>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">LV Automation Threads</td>
+                <td valign="TOP" class="lines">
+                    <p>This shows only those threads created by and for LabVantage automation purposes, including:</p>
+                    <ul>
+                        <li value="1">ToDoList Processing</li>
+                        <li value="2">SDMS Processing</li>
+                        <li value="3">Timeout and Housekeeping</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">LV Stack Traces</td>
+                <td valign="TOP" class="lines">
+                    <p>This examines the stack trace of every running thread and checks to see if they are currently executing LabVantage code. If they are, their stack traces are shown.</p>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>
+            <img src="../images/monitoring/thread_monitor_stack_trace.png" width="1493" height="637" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p><a name="UserConnections"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        User Connections</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0em;"><a name="ConnectionLog"></a>Connection 
+        Log</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The Connection Log shows the history of user connections. You can use the "Connection 
+  Log Retention Time" option in <a href="sysconfig.htm#HousekeepingSettings">Housekeeping 
+  Settings</a> (System Admin → System Configuration) to specify when the 
+  Connection Log is deleted.</p>
+        <p>"Current Connections" shows connections that are currently open (connected), 
+  with the currently logged-in user shown in green text. Active connections are 
+  shown in bold text.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk">
+                    <img src="../images/monitoring/ConnectionLog_001.png" alt="Connection log list page example" />
+                </td>
+            </tr>
+        </table>
+        <p>This information is persisted in the ConnectionLog table:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="linesblk"><b>Column</b> </td>
+                <td valign="TOP" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Connection Id</td>
+                <td valign="TOP" class="lines">
+                    <p>System-assigned identifier persisted in the 
+      Connection table.</p>
+                    <ul>
+                        <li value="1">Standard LIMS users will show a dash ( - ) between their user ID and their connection number.</li>
+                        <li value="2">Client Portal users will show a tilde ( ~ ) before the user ID.</li>
+                        <li value="3">Virtual users will show the asperand ( @ ) before the user ID.</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">User</td>
+                <td valign="TOP" class="lines">SysUserId associated with the connection.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Job Type</td>
+                <td valign="TOP" class="lines">Job Type (if any is associated with the connection).</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Login</td>
+                <td valign="TOP" class="lines">Date/time of the login associated with the 
+      connection.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Last Accessed Date</td>
+                <td valign="TOP" class="lines">Most recent date/time the device accessed the 
+      Application. This is displayed only for active connections.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Logout</td>
+                <td valign="TOP" class="lines">Shown in Recent Activity and Search. Date/time of the logout associated with the 
+      connection. Connections that are pending deletion are shown as (Pending).</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Server</td>
+                <td valign="TOP" class="lines">Hostname or IP address of the machine hosting 
+      the Application Server tier.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Client</td>
+                <td valign="TOP" class="lines">Hostname or IP address of the machine hosting 
+      the Client tier.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Device Id</td>
+                <td valign="TOP" class="lines">Specifies the logical device that made the 
+      connection (Application Server's Web Server, Java Public API, or LabVantage 
+      Web Services).</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Browser</td>
+                <td valign="TOP" class="lines">If the Device Id is the Application Server's 
+      Web Server, this is the type and version of the Web browser client.</td>
+            </tr>
+        </table>
+        <p>"Close Connections" closes any selected connections.</p>
+        <p>"Recent Activity" shows connections created during the last seven 
+  days. Connections created prior to the last seven days are not shown even if 
+  the are active.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/monitoring/ConnectionLog_002.png" alt="Connection Log recent activity list" /></td>
+            </tr>
+        </table>
+        <p>"Search" lets you query the list of connections by the query parameters 
+  in the left pane:</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/monitoring/ConnectionLog_003.png" alt="Search the connection log" /></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0em;"><a name="AlertUsers"></a>Alert Users</h2>
+                </td>
+            </tr>
+        </table>
+        <p>"Alert Users" lets you send a broadcast message to all (or some) 
+  connected Users. The broadcast can be sent to all connected Users or a selected 
+  subset by specifying "Selected Recipients". Clicking "OK" 
+  sends the message, which is immediately displayed as an alert on the target 
+  Users' browser.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/monitoring/ConnectionLog_004.png" width="343" height="250" /></td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p> </p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0em;"><a name="TimeoutHandling"></a>Timeout Handling</h2>
+                </td>
+            </tr>
+        </table>
+        <p>"Timeout" is an event that clears a connection. Timeout is determined by the 
+  "Remove connections that have not been used for more than" property 
+  in <a href="sysconfig.htm">System Configuration → Automation Options</a> 
+  (the default is 3600 sec). Also in <a href="sysconfig.htm">System Configuration 
+  → Automation Options</a> is the "Timeout Poll Interval" property 
+  (default = 60 sec). A server-side "Session Expiry Notification" is 
+  sent to the Web browser one Timeout Poll Interval before the actual logoff occurs. 
+  It displays the "Session Expiry" dialog below, which lets you continue 
+  the session or logoff.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/monitoring/ConnectionLog_005.png" width="335" height="195" /></td>
+            </tr>
+        </table>
+        <p>Clicking "Continue" resets the Timeout and closes the Session Expiry 
+  dialog in the current window and all other open windows of this session. Clicking 
+  "Logoff" redirects the current window and all other open windows of 
+  this session to the Logon page. If neither button is clicked, the browser will 
+  eventually receive a "Logoff Notification". This is sent to the browser 
+  when the session is marked as "ended" on the server. On receipt of 
+  this Notification, the browser redirects the current window and all other open 
+  windows of this session to the Logon page.</p>
+        <p>&#160;</p>
+        <p><a name="Trending"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Trending</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>"Trending" provides a graphical representation of trends regarding <a href="#ToDoListMaintenance">ToDo 
+  List Maintenance</a>, <a href="#PerformanceStatistics">Performance Statistics</a>, 
+  <a href="#SystemMonitor">System Monitor</a>, <a href="#UserConnections">User 
+  Connections</a>, and JVM. Although Trending can aid with problem diagnosis or 
+  monitoring system stability, it is not intended to provide a view of how these 
+  system metrics change over time. Trending can display (in the time domain) up 
+  to two system parameters simultaneously. Select the parameters in the left 
+  frame. The second parameter you select is assigned to a separate Y-axis. </p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk">
+                    <img src="../images/monitoring/trending_historical.png" width="573" height="316" />
+                </td>
+            </tr>
+        </table>
+        <p>"Show Historical Trend" lets you view historical data:</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk">
+                    <img src="../images/monitoring/trending_twoparams.png" width="657" height="353" />
+                </td>
+            </tr>
+        </table>
+        <p>"Show Historical Trend" provides options for:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Frequency</td>
+                <td class="lines"> Determines polling interval for data collection and retention 
+ time for trending data: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> "Hourly" polls every hour with a default retention time 
+ of 24 hours.</td></tr><tr align="left" valign="top"><td>•</td><td>"Daily" polls every 24 hours with a default retention 
+ time of 30 days.</td></tr></table><p>Polling is automatic and is done once for each combination of application 
+ server and database.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Server</td>
+                <td class="lines">Determines the resolved name of the machine hosting the 
+ application server / database being monitored. This lets you switch between 
+ data captured for each application server and each database. Alternatively, 
+ you can show data collected for all application servers or all databases, 
+ in which case each is displayed as separate lines on the chart.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Show Server Restarts</td>
+                <td class="lines">Places overlay markers on the graph to show when the application 
+ server was restarted.</td>
+            </tr>
+        </table>
+        <p>"Show Live Trend" lets you view live data:</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk">
+                    <img src="../images/monitoring/trending_livetrend.png" width="700" height="387" />
+                </td>
+            </tr>
+        </table>
+        <p>"Show Live Trend" provides these options for the application server 
+ / database combination defined by the current connection:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Trend</td>
+                <td class="lines">Determines how data are displayed: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> "Absolute Values" show absolute data for two selected 
+ parameters. </td></tr><tr align="left" valign="top"><td>•</td><td>"Delta" show differences between two selected parameters.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Frequency</td>
+                <td class="lines"> Determines polling interval for data collection. Choose 
+ from the dropdown list. 
+      <p>Live trending retains only the last 100 data points collected, so the 
+ time coverage varies depending on the Frequency.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Total Duration</td>
+                <td class="lines">Determines the resolved name of the machine hosting the 
+ application server / database being monitored. This lets you switch between 
+ data captured for each application server and each database. Alternatively, 
+ you can show data collected for all application servers or all databases, 
+ in which case each is displayed as separate lines on the chart.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PingStatistics">Ping Statistics</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The System Trending page provides a means to determine whether there are any incremental slowdowns in performance. The database, To Do List, and Actions will execute a number of pings throughout the day. By examining these ping statistics, you can track some baseline system performance metrics. </p>
+        <ol>
+            <li type="1" value="1">Database </li>
+            <ol>
+                <li value="1">This executes a simple piece of SQL and measures its performance over time. </li>
+                <li value="2">Slowdowns may indicate the database is overloaded or that the datasource pool has been "maxed out" </li>
+            </ol>
+            <li type="1" value="2">Action </li>
+            <ol>
+                <li value="1">This executes a beep action that simply writes an entry into the log file</li>
+                <li value="2">Slowdowns here may indicate that the number of EJB threads is "maxed out"</li>
+            </ol>
+            <li type="1" value="3">ToDoList</li>
+            <ol>
+                <li value="1">This puts a "beep" action on the todolist and measures how long it take before the action gets executed</li>
+                <li value="2">Slowdowns here may indicate that the todolist is becoming saturated</li>
+                <li value="3">Performance times for this measurement are not 100% accurate but give an estimation as to how long the wait is.</li>
+            </ol>
+        </ol><a name="IndexingandSearching"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Indexing and Searching</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IndexingandSearchingOverview">Overview</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>"Indexing and Searching" is the configuration and maintenance page 
+  for <a href="maint/systemsearch.htm">System Search</a>, a search engine for 
+  finding and accessing data in a LabVantage database. When data for SDIs are 
+  saved, the indexing engine compacts the text from each field and removes (English) 
+  stop words, then indexes the remaining text (using Lucene indexing technology), 
+  and links search terms back to the original SDI. The Search page then displays 
+  results and includes links to access the data. System Search finds text within 
+  SDIs (primary records and Attributes), Notes, and Attachments.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IndexingandSearchingSetup">Setup</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In order to use Indexing and Searching:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td><b>1.</b>
+                </td>
+                <td>&#160;</td>
+                <td> At a minimum, enable the "Indexing Configuration" and "Searching 
+      Configuration " options in the <a href="policies/SearchPolicy.htm">Search 
+      Policy</a>. If desired, change other properties from their default values.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><b>2.</b>
+                </td>
+                <td>&#160;</td>
+                <td>Restart the Application Server (you must do this in order for Indexing 
+      to begin).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><b>3.</b>
+                </td>
+                <td>&#160;</td>
+                <td> In the "Indexing and Searching" page toolbar, click "Start 
+      Indexing" on the toolbar: 
+      <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2"><tr><td class="linesblk"> <img src="../images/maint/textsearch_indexingandsearching_toolbar.png" width="948" height="53" /></td></tr></table><p>If you cannot see the Indexing data, click "Reset Index", wait 
+        a few seconds, then click "Index Pending" on the "Indexing" 
+        tab (below).</p><p>These operations are available on this toolbar:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td width="79" bgcolor="#DCDCDC" class="linesblk"><b>Button</b> </td><td width="280" bgcolor="#DCDCDC" class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Start/Stop Indexing</td><td class="lines">Toggles indexing on and off.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Reset Index</td><td class="lines">Removes all items from the file-based index and all 
+            records from the IndexMap table, effectively deleting the Index.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEb" class="lines">Refresh Stats</td><td class="lines">Refreshes the Indexing and Searching statistics shown 
+            in those tabs.</td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IndexingandSearchingUsage">Usage</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <h2>Indexing Tab</h2>
+        <p>The "Indexing" tab shows details concerning the index status, items 
+  being indexed, and time statistics. After starting the Indexing process as shown 
+  in <a href="#IndexingandSearchingSetup">Setup</a>, newly added SDIs defined 
+  (by SDC) in the <a href="policies/SearchPolicy.htm">Search Policy</a> will be 
+  indexed.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/maint/textsearch_indexingandsearching_indexingtab.png" width="978" height="693" /></td>
+            </tr>
+        </table>
+        <p>Statistics are shown in two tables:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Table</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Pending Backlog</td>
+                <td class="lines">Indicates the number of backlogged items and shows the top 
+      5 items from the backlog queue (items on the INDEXMAP table with an indexflag 
+      set to 'B').</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Indexing Backlog</td>
+                <td class="lines"> Provides a summary of the indexing backlog. For each SDC 
+      that can be indexed, this shows: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Percentage indexed (percentage includes the number of indexed SDIs, 
+            Notes, and Attachments).</td></tr><tr align="left" valign="top"><td>•</td><td>Indexed and total number of SDIs.</td></tr><tr align="left" valign="top"><td>•</td><td>Indexed and total number of Notes.</td></tr><tr align="left" valign="top"><td>•</td><td>Indexed and total number of Attachments.</td></tr><tr align="left" valign="top"><td>•</td><td>Estimate of the time to index these outstanding items.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>These operations are available to provide a degree of control over the indexing 
+  and backlog data:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Operation</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Index Pending</td>
+                <td class="lines">Pending items are those waiting to be indexed in the IndexMap 
+      table (such as those waiting for the next indexing cycle to start). This 
+      button performs the indexing immediately.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Clear Indexing</td>
+                <td class="lines">Clears the "Pending Indexing" items from the Index 
+      queue. These are added by standard editing events in the system (such as 
+      AddSDI, EditSDI, etc.) and by the crawling routines search for modified 
+      items.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Clear Deletes</td>
+                <td class="lines">Clears the "Pending Deletes" items from the Index 
+      queue. These are added by the standard deleting events in the system (such 
+      as DeleteSDI).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Resume Backlog Indexing</td>
+                <td class="lines">Resumes backlog indexing (switches the indexer status to 
+      backlog processing) by consuming the pending backlog items in manageable 
+      chunks. Administrators could typically use this button when there is a large 
+      backlog and they wish to switch between normal indexing and backlog indexing 
+      during high and low periods of system activity.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Clear Backlog</td>
+                <td class="lines">Clears the "Pending Backlog" items from the index 
+      queue. These are added by the new backlog indexing routines as defined by 
+      the indexing backlog options.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">reset</td>
+                <td class="lines">Resets the last index date (stored in SysConfig) to the 
+      current date and time. This may be useful to minimize the volume of items 
+      found during the regular crawl of the database. Note that this is hyperlink 
+      in the "Last index date" field.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Index Backlog</td>
+                <td class="lines"> Switches the indexer status to "Indexing Backlog" 
+      and starts the backlog indexing process. A warning and confirmation dialog 
+      is issued - and for good reason. While the backlog is being processed and the primary 
+      Indexer is stopped. This means new and edited indexable items are not indexed. 
+      So, depending on the size of the selected backlog, this process could require 
+      several hours to complete. However, you can stop, then restart the backlog 
+      indexing to resume normal indexing.
+      <p>If no SDCs are selected in the "Indexing Backlog" table, then 
+        it is assumed that all backlog items should be indexed. After the warning 
+        is issued, all non-indexed items are added to the index queue as "Pending 
+        Backlog" items and processed/indexed in chunks.</p><p>If an SDC is selected, only the backlog items for that SDC are added 
+        as "Pending Backlog" items. Additionally, the set of backlog 
+        items can be further reduced with these backlog indexing options, which 
+        are rendered when clicking the "Show Backlog Indexing Options" 
+        hyperlink:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Max rows<br />
+            Limits the number of backlog SDIs added to the index queue to a fixed 
+            number of rows.</td></tr><tr align="left" valign="top"><td>•</td><td>Only SDIs created after<br />
+            Limits the number of backlog SDIs added to the index queue to those 
+            created after a specified date.</td></tr><tr align="left" valign="top"><td>•</td><td>Sequence<br />
+            Determines the sequence of processing of the subset.</td></tr><tr align="left" valign="top"><td>•</td><td>Where (advanced)<br />
+            Limits the number of backlog SDIs added to the index queue with a 
+            where clause added to the select from the SDC table. Using the Sample 
+            SDC as an example, the number could be restricted to those from a 
+            given Project with "projectid='ProjA'".</td></tr></table><p>During backlog indexing, no crawling indexing is performed.</p></td>
+            </tr>
+        </table>
+        <h2>Searching Tab</h2>
+        <p>The "Searching" tab shows details concerning search status, current 
+  searches, and time statistics.</p>
+        <table style="margin-top: 1em;margin-left: 0.7em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk"> <img src="../images/maint/textsearch_indexingandsearching_searchingtab.png" width="970" height="354" /></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

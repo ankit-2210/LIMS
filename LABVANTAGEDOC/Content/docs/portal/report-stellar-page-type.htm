@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Page Type">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal Report Stellar Page Type</title>
+        <meta name="description" content="Describes the properties of a Stellar Report Page Type for creating Portal pages." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal ReportStellarPageType</h1>
+        <p>This page type allows you to create a 'page' which is really a set of properties for viewing a report.</p>
+        <p>Reports can be designed in many different ways. Several are provided as examples when you install LabVantage. It is expected that you will want to make changes to the designs of these reports. By creating a page using the ReportStellarPageType, you are identifying a target page that will display the output of a report.</p>
+        <p>Before you begin, you should have a firm understanding of these other topics:</p>
+        <ol>
+            <li value="1"><a href="../../concepts/concepts_reporting.htm">Reporting Concepts</a>
+            </li>
+            <li value="2"><a href="../maint/reports_studio.htm">Building a Report</a>
+            </li>
+            <li value="3"><a href="../maint/oob_report_examples.htm">Example Reports</a>
+            </li>
+            <li value="4"><a href="../maint/reports.htm">Registering a Report</a>
+            </li>
+        </ol><a name="ReportStellarPageType"></a>
+        <h1>Stellar Report Page Type</h1>
+        <p>Creating a page using the ReportStellarPageType will primarily consist of identifying which report to run.</p>
+        <p>This is an example of a report that has been executed by a client through the click of an <a href="list-stellar-page-operations.htm">operation</a> button in their portal.</p>
+        <p>
+            <img src="../../images/portal/report-stellar-page.png" alt="Example of a page showing report output" />
+        </p>
+        <p>Columns or buttons on portal pages can be configured to allow users to click an operation button which will open a report.</p>
+        <br />
+        <h1>Properties of a Stellar Report Page Type</h1>
+        <p>These properties control the behavior of the report page. In this example, you can see that six pages are currently using this page type.</p>
+        <br />
+        <img src="../../images/portal/report-stellar-page-type.png" alt="Screen capture of the page type." />
+        <br />
+        <br />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <tr>
+                <th scope="col">
+                    <p>Properties</p>
+                </th>
+                <th scope="col">
+                    <p>Description</p>
+                </th>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Title</p>
+                </td>
+                <td>
+                    <p>Text that will display in the title bar of the report output. If the page is launched in dialogue mode, the operation button settings will override this value.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Icon</p>
+                </td>
+                <td>
+                    <p>Icon that will display to the left of the title in the title bar. If the page is launched in dialogue mode, the operation button settings will override this value.</p>
+                    <p>Here is an example of an operation button configuration for a page to launch a report in dialogue mode</p>
+                    <p>
+                        <img src="../../images/portal/report-operation-properties.png" width="373" height="128" alt="Operation properties to launch a page." />
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Report Id</p>
+                </td>
+                <td>
+                    <p>Identifier of the report as it was registered in LabVantage. This does not need to be the same value as the Page Id.</p>
+                </td>
+            </tr>
+            <tr id="root_0_newwindow_ROW" title="Default No. If yes will open in a new window.">
+                <td nowrap="">
+                    <p>Version</p>
+                </td>
+                <td>
+                    <p>Report version identifier. Use the letter 'C' for current. This will use the version of the report that has the status of 'Current' or the highest provisional.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Parameters</p>
+                </td>
+                <td>
+                    <p>If the report being executed expects to receive any parameters as criteria for the report's query, add those parameters and their values here.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Download Link</p>
+                </td>
+                <td>
+                    <p>If yes, the page will offer the option to download a copy of the report's output as a file.</p>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+    </body>
+</html>

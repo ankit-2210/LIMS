@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>DeleteCohort Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:30 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">DeleteCohort</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Deletes Cohorts of a Clinical Protocol with their child records.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_CLINICALPROTOCOLID"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Protocol to which the Cohort belongs (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALPROTOCOLVERSIONID"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolversionid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Protocol Version to which the Cohort belongs (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALPROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Protocol Revision to which the Cohort belongs (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COHORTID"><DIV CLASS="p6"><SPAN CLASS="f6">cohortid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifiers of the Cohorts to delete. If more than one Cohort is to be deleted, this is a semicolon-delimited list.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">In addition to deleting the provided Cohort from the specified Protocol, this also deletes all the LV_EventDef SDIs for the provided Cohort.<br>
+ If the Cohort to delete currently has Participants assigned to it, it cannot be deleted and an error is generated.
+ <p>This Action affects records in the LV_ClinicalProtocol SDC detail tables and the LV_EventDef SDC table and it detail tables.</p></SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

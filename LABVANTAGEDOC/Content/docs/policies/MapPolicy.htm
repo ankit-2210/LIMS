@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Map Policy</title>
+        <meta name="description" content="Describes the Map Policy, which lets you define rules for configuring the Map Interface." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style3
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Map Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Map Policy determines options for configuring the <a href="../maint/mapinterface.htm">Map Interface</a>.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Projections</td>
+                    <td class="linesblk">Coordinate Reference Systems to use (such as EPSG-3857) when displaying a map (see https://en.wikipedia.org/wiki/Map_projection). 
+      <p>Available Projections must be defined as a Reference Value in the "Projection" 
+        Reference Type.  
+        You can define two types of Projections: Alias (define a Projection using another name) or Conversion (define a conversion string to convert one reference system to another). </p><p>Different Projections provide different accuracy in different regions.  Projections defined with conversion strings  lets LabVantage know how to convert between the different Projections. </p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td height="18" class="lines">Projection</td><td class="lines">Projection to be configured ("Projection" Reference Type).</td></tr><tr align="left" valign="top"><td height="18" class="lines">Number of Decimals</td><td class="lines">Number of Decimals used to define the Coordinates. This defines the accuracy of the coordinates (such as when selecting a point on the map).</td></tr><tr align="left" valign="top"><td height="18" class="lines">Type</td><td class="lines">Whether the Projection is an Alias or a Conversion.
+            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">The Projection is configured as an Alias of another Projection. 
+                    <p>For example, EPSG:3067 is also known as ETRS-TM35FIN (Alias). Add "ETRS-TM35FIN" as a Reference Type, then also add it as a Projection (ETRS-TM35FIN), then define it as an "Alias Of" EPSG:3067. </p><p>Define the Alias in the "Alias Of" field below.</p></td></tr><tr align="left" valign="top"><td class="lines">Conversion</td><td class="lines">The Projection converts point coordinates from one coordinate system to another.  
+                    <p>For example, to support the coordinate system EPSG:3067  first add "EPSG:3067" as a Reference type, then also add it as a Projection (EPSG:3067), then define the Conversion string. </p><p>The EPSG:3067 conversion string is:</p><p>+proj=utm +zone=35 +ellps=GRS80 +units=m +no_defs</p><p>Define the conversion string in the "Conversion" field below. </p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Alias Of</td><td class="lines">The Projection (Reference Type) for which you want to define the Alias.            </td></tr><tr align="left" valign="top"><td class="lines">Conversion</td><td class="lines">The Conversion string.            </td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Sources</td>
+                    <td class="linesblk">The source of the Map.  
+      <p>"Open Street Maps" is provided OOB.  
+        "Bing Maps" are 
+        configured, but disabled  (Visit https://www.microsoft.com/maps/Licensing/options.aspx or https://msdn.microsoft.com/en-us/library/ff701702.aspx to learn about obtaining a Bing Maps REST Service API for the Imagery API). Optionally define  maps using a Web Map Tile Service (WMTS).</p><p>These properties configure the maps based on the source.</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Source</td><td class="lines">Define map properties by source.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">Identifies a map configuration based on the source.</td></tr><tr align="left" valign="top"><td class="lines">Type</td><td class="lines">The source (such as Open Street Maps or Bing Maps).</td></tr><tr align="left" valign="top"><td class="lines">WMTS Properties</td><td class="lines">Properties for defining a Web Map Tile Service.
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td height="18" class="lines">URL to Capabilities.xml</td><td class="lines">The URL to the WMTS definition capabilities.xml which defines the layers.</td></tr><tr align="left" valign="top"><td height="18" class="lines">Replace string properties</td><td class="lines">It is possible to replace strings in the URL to the capabilities.xml, such as  pointing out to a proxied server.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">From</td><td class="lines">Original String.</td></tr><tr align="left" valign="top"><td class="lines">To</td><td class="lines">String to replace.</td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Bing Options</td><td class="lines">When using Bing Maps as the source enter the  API key.</td></tr><tr align="left" valign="top"><td class="lines">Open Street Maps</td><td class="lines">Properties for Open Street Maps.
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Opaque</td><td class="lines">Whether or not the layer is Opaque. The default is true.</td></tr><tr align="left" valign="top"><td class="lines">Max Zoom</td><td class="lines">The maximum zoom. The default is 19.</td></tr><tr align="left" valign="top"><td class="lines">Custom URL template</td><td class="lines">The URL template. Must include {x}, {y} or {-y}, and {z} placeholders. The default is https://{a-c}.tile.openstreetmap.org/{z}/{x}/{y}.png</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Layers</td><td class="lines">Each map provider can provide multiple layers.  For example, Bing Maps
+                      supports
+                      different Imagery Sets which can be 
+                      configured as different layers (such as Streets, Satellite).
+                    <p>Define layer properties based on provider (source).</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">title</td><td class="lines">Source for which properties are defined.</td></tr><tr align="left" valign="top"><td class="lines">Active</td><td class="lines">Whether or not  Layers are active.</td></tr><tr align="left" valign="top"><td class="lines">Opacity</td><td class="lines">The opacity of the layer, defined by a number between 0 (not visible) and 1.</td></tr><tr align="left" valign="top"><td class="lines">Imagery Set for BING maps</td><td class="lines">Choose the Imagery Set to use when displaying Bing Maps.
+                              Choose:
+                              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Aerial</td></tr><tr align="left" valign="top"><td class="lines">Aerial with Labels</td></tr><tr align="left" valign="top"><td class="lines">Road</td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">WMS Source</td><td class="lines">Define the source for a WMS (Web Mapping Service).
+                      For more information, see http://openlayers.org/en/latest/apidoc/ol.source.TileWMS.html
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Url</td><td class="lines">Specify the WMS URL.</td></tr><tr align="left" valign="top"><td class="lines">Attributions</td><td class="lines">Attributions test shown in the map.</td></tr><tr align="left" valign="top"><td class="lines">Cache Size</td><td class="lines">Cache size. The default is 2048.</td></tr><tr align="left" valign="top"><td class="lines">Cross Origin</td><td class="lines">The Cross Origin attribute for loaded images.</td></tr><tr align="left" valign="top"><td class="lines">Projection</td><td class="lines">Projection used.</td></tr><tr align="left" valign="top"><td class="lines">Serve Type</td><td class="lines">The type of remote WMS server. Currently only used when hidpi is true. The default is undefined.</td></tr><tr align="left" valign="top"><td class="lines">Wrap X</td><td class="lines">Whether or not to wrap the world horizontally. When set to "False", only one world will be rendered.</td></tr><tr align="left" valign="top"><td class="lines">Parameters</td><td class="lines"><p>WMS request parameters.</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td colspan="2" bgcolor="#dcdcdc" class="linesblk"><b>Root Properties</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Key</td><td class="lines">Key for parameter.</td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines">Value for parameter.</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">View</td><td class="lines">Properties that determine how the Map displays when loaded.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Auto Zoom on load</td><td class="lines">Whether or not to zoom the view to all points when the map loads.</td></tr><tr align="left" valign="top"><td class="lines">Base Projection</td><td class="lines">The Projection on the map on which conversions are based.</td></tr><tr align="left" valign="top"><td class="lines">Minimum Zoom</td><td class="lines">The minimum zoom level used to determine the resolution constraint. The default is 0.</td></tr><tr align="left" valign="top"><td class="lines">Maximum Zoom</td><td class="lines">The maximum zoom level used to determine the resolution constraint. The default is 28.</td></tr><tr align="left" valign="top"><td class="lines">Rotation</td><td class="lines">The initial rotation for the view in radians (positive rotation clockwise) The default is 0.</td></tr><tr align="left" valign="top"><td class="lines">Zoom Factor</td><td class="lines">The zoom factor used to determine the resolution constraint. The default is 2.</td></tr><tr align="left" valign="top"><td class="lines">Default Zoom level</td><td class="lines">Zoom level used to calculate the initial resolution for the view.</td></tr><tr align="left" valign="top"><td class="lines">Center</td><td class="lines">The initial center for the view. The coordinate system for the center is specified with the projection option.</td></tr><tr align="left" valign="top"><td class="lines">Resolutions</td><td class="lines">Resolutions to determine the resolution constraint.</td></tr><tr align="left" valign="top"><td class="lines">Geolocate Mode</td><td class="lines">Whether or not  Geolocation is available:
+                    <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Geolocation is always available.</td></tr><tr align="left" valign="top"><td class="lines">Disabled</td><td class="lines">Geolocation is never available.</td></tr><tr align="left" valign="top"><td class="lines">Automatic</td><td class="lines">Is available and turned on or off using an icon displayed in the Map. 
+                            <p>In this mode the geolocation is disabled when using Google Chrome and when the connection is not secure. This is due to Chrome not supporting geolocation on nonsecure connections.</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Default icon size</td><td class="lines">Icon size for Icons coming from LabVantage Image Library.</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Pins</td>
+                    <td class="linesblk">Pin style properties.
+      To define a new Pin style you must first add the Pin style as a Reference Value in the "Pinstyle" 
+      Reference Type.
+      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Pin styles</td><td class="lines">Configure different pin styles as Map Markers. Different pin styles can represent the status of a particular column (such as Specification, Failure). Define properties for each Pin style Reference Type.
+            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">The "Pinstyle" Reference Type you want to configure. </td></tr><tr align="left" valign="top"><td class="lines">title</td><td class="lines">title to display in the map legend (Specification).</td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Whether or not this pin style is enabled.</td></tr><tr align="left" valign="top"><td class="lines">Column Id</td><td class="lines">The specific Column id represented by the pin. The column is one either already configured on the List Element or added using the Extra Column configuration (below).                      </td></tr><tr align="left" valign="top"><td class="lines">Default Icon</td><td class="lines">Defines a default pin style.
+                      <p>If no value is defined in the Column Id  the Default Icon displays.</p><p>The Default Icon also displays if there is no Column Value match in the Icons collection (below). </p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">title in Legend</td><td class="lines">title to display in the map legend.</td></tr><tr align="left" valign="top"><td class="lines">Default Icon</td><td class="lines">Icon to display as the default marker.</td></tr><tr align="left" valign="top"><td class="lines">Default Selected Icon</td><td class="lines">Icon to display when the pin is selected.</td></tr><tr align="left" valign="top"><td class="lines">Opacity</td><td class="lines">Opacity of the icon. Default is 1. Values between 0 and 1.</td></tr><tr align="left" valign="top"><td class="lines">Anchor X position</td><td class="lines">The X-position for the anchor point. This value is in the units defined in the setting "Anchor X units". Defaults to the center of the icon.</td></tr><tr align="left" valign="top"><td class="lines">Anchor X units</td><td class="lines">Units in which the anchor x value is specified. A value of "Fraction" indicates the x value is a fraction of the icon. A value of "Pixels" indicates the x value in pixels. The default is "Fraction".</td></tr><tr align="left" valign="top"><td class="lines">Anchor Y position</td><td class="lines">The Y-position for the anchor point. This value is In the units defined in the setting "Anchor Y units". Defaults to center of icon.</td></tr><tr align="left" valign="top"><td class="lines">Anchor Y units</td><td class="lines">Units in which the anchor y value is specified. A value of "Fraction" indicates the y value is a fraction of the icon. A value of "Pixel"' indicates the y value in pixels. The default is "Fraction".</td></tr><tr align="left" valign="top"><td class="lines">Anchor Origin</td><td class="lines"> Origin of the anchor: bottom-left, bottom-right, top-left or top-right. The default is top-left.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Icons</td><td class="lines">Define properties for configured pins.
+                      <p>Configuring pins based on a Column Value  allows LabVantage to match a Column Value (failed spec) with a specific pin Icon (red). </p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Column Value</td><td class="lines">Column value associated with this Icon (failed, pass).</td></tr><tr align="left" valign="top"><td class="lines">title in Legend</td><td class="lines">title to display in the map legend.</td></tr><tr align="left" valign="top"><td class="lines">Icon</td><td class="lines">Icon to display as the pin.</td></tr><tr align="left" valign="top"><td class="lines">Selected Icon</td><td class="lines">Icon to display when the pin is selected.</td></tr><tr align="left" valign="top"><td class="lines">Opacity</td><td class="lines">Opacity of the icon. Default is 1. Values between 0 and 1.</td></tr><tr align="left" valign="top"><td class="lines">Anchor X position</td><td class="lines">The X-position for the anchor point. In the units defined in the setting "Anchor X units". Defaults to the center of the icon.</td></tr><tr align="left" valign="top"><td class="lines">Anchor X units</td><td class="lines">Units in which the anchor x value is specified. A value of "Fraction" indicates the x value is a fraction of the icon. A value of "Pixels" indicates the x value in pixels. The default is "Fraction".</td></tr><tr align="left" valign="top"><td class="lines">Anchor Y position</td><td class="lines">The Y-position for the anchor point. In the units defined in the setting "Anchor Y units". Defaults to center of icon.</td></tr><tr align="left" valign="top"><td class="lines">Anchor Y units</td><td class="lines">Units in which the anchor y value is specified. A value of "Fraction" indicates the y value is a fraction of the icon. A value of "Pixel"' indicates the y value in pixels. The default is "Fraction".</td></tr><tr align="left" valign="top"><td class="lines">Anchor Origin</td><td class="lines"> Origin of the anchor: bottom-left, bottom-right, top-left or top-right. The default is top-left.</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Extra Columns</td>
+                    <td class="linesblk">Additional columns to be represented by a pin style.
+      Extra Columns
+      must first be defined as a Reference Value in the "MapExtraColumns" Reference Type. Configure the Extra Columns
+      you would like to represent with a Pin style.
+  <p>To determine which pin style to display, the system will fetch one SDI (via a reverse foreign key relationship) by doing a query to the database for every main SDI. The default configuration includes fetching the latest collected Sample for every Sample Point. This enables LabVantage to show the pin style for each Sample Point based on the latest Sample taken from that Sample Point.</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">Unique identifier for the "Extra Column" you want to represent with a Pin style.</td></tr><tr align="left" valign="top"><td class="lines">Primary SDC</td><td class="lines">The Primary SDC with which the Extra
+            Column is associated. For example, if you want a Pin style to represent Sample Points, containing Samples with Failed Specifications, "Sample Point" is defined as the Primary SDC and "Sample" is defined as the Extra Column SDC (below).</td></tr><tr align="left" valign="top"><td class="lines">Extra Column SDC</td><td class="lines">The SDC with which the Extra Column is associated. </td></tr><tr align="left" valign="top"><td class="lines">Link Id</td><td class="lines">The foreign key link id in SDC Link.</td></tr><tr align="left" valign="top"><td class="lines">Restrictive Where</td><td class="lines">The restrictive where can be used to limit SDIs to be fetched. For example, limit to samples that have been collected.</td></tr><tr align="left" valign="top"><td class="lines">Order By</td><td class="lines">The order by columns that define  which SDI is selected.</td></tr><tr align="left" valign="top"><td class="lines">Columns</td><td class="lines">Columns to display when the Pin is clicked (or on hover).
+            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Unique identifier for this item.</td></tr><tr align="left" valign="top"><td class="lines">Column</td><td class="lines">The Column to display.</td></tr><tr align="left" valign="top"><td class="lines">title</td><td class="lines">Text displayed on the column header.</td></tr><tr align="left" valign="top"><td class="lines">Mode</td><td class="lines">Whether or not the column is displayed. </td></tr><tr align="left" valign="top"><td class="lines">Tip</td><td class="lines">Tooltip for the column value. This supports value substitution.</td></tr><tr align="left" valign="top"><td class="lines">Width</td><td class="lines">Width of the column in pixels.</td></tr><tr align="left" valign="top"><td class="lines">Alignment</td><td class="lines">Horizontal position within the SDI list column (left, middle, or 
+            right).</td></tr><tr align="left" valign="top"><td class="lines">Return Value</td><td class="lines">Use this only if you are using this page as a Lookup Page. A value 
+            of Yes returns the key value of the selected column. For example, 
+            when you choose a Sample on a Lookup Page, this would return the keyid1 
+            (sampleid).</td></tr><tr align="left" valign="top"><td class="lines">Link</td><td class="lines">If you are using this page as an SDI List Page and want items in 
+                    the column to be hyperlinks, specify these values:
+                  <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Toolbar Button Id</td><td> This enables the hyperlink to provide the option to edit 
+                          by linking the hyperlink to the specified toolbar button. When 
+                          set, this enables editing using the toolbar button rather than 
+                          the link. This allows the hyperlink to inherit all aspects of 
+                          the referenced toolbar button. If the button is hidden for security 
+                          reasons, the hyperlink is not functional. This allows the OOB 
+                          setting for all view KeyId hyperlinks to reference the Edit 
+                          button rather than the popup View button. Use of the Edit button 
+                          is more functional then simply viewing a readonly page. If the 
+                          button uses Departmental Security and the security check fails, 
+                          editing defaults to the hyperlink.</td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>Destination of the link, specified as a call to the Request 
+                          Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+                            Controller</a> and <a href="../wpd02.htm#Variables">Variables.</a></td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Name of the window in which the linked page opens. You can 
+                          enter any name here, and the new window (browser instance) will 
+                          automatically assume that name. If you do not specify a target, 
+                          the linked page opens in the current window.</td></tr><tr align="left" valign="top"><td width="120"><s>Tip</s></td><td>Popup text displayed on mouseover.</td></tr><tr align="left" valign="top"><td>New Window Width</td><td>Overrides the default window width of 800px. If the target 
+                  is _blank or view, this opens a new window. </td></tr><tr align="left" valign="top"><td>New Window Height</td><td>Overrides the default window height of 600px. If the target 
+                  is _blank or view, this opens a new window. </td></tr><tr align="left" valign="top"><td>Open In Sapphire Dialog</td><td>Opens a <a name="PRODUCT_NAME"></a>LabVantage dialog rather 
+                  than a browser window. If the target is _blank or view, this 
+                  opens a new window. </td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Display Value</td><td class="lines">Values displayed in place of the corresponding retrieved values. 
+            Separate each with a semicolon. For example, if you retrieve values 
+            from the createby column, you could specify JDrake=JD. All values 
+            retrieved as JDrake would then be displayed as JD. This works only 
+            if you replace the entire retrieved string (it does not work on partial 
+            strings).</td></tr><tr align="left" valign="top"><td class="lines">Pseudo Column</td><td class="lines">A "pseudocolumn" is a column that is rendered on the page, but 
+            does not exist in the SDC. Do not choose a database columnid when 
+            specifying a pseudocolumn. If you want to access this pseudocolumn 
+            using a JavaScript function or another pseudocolumn, specify an identifier 
+            of your own choice.
+                    <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+                      For example:</p><table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+                          the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+                          columns defined by the Column 
+                            Id  property. In this case, you can hide the actual column 
+                          so that only the pseudocolumn is displayed. For example, you 
+                          could specify <b>Date: [moddt]</b> to display the date and time 
+                          a Sample was last modified (such as <b>Date: 8/1/2003 15:36:24</b>), 
+                          but only if you have previously chosen <b>moddt</b> as one of 
+                          the columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Date Format</td><td class="lines">The format in which to display the date.</td></tr><tr align="left" valign="top"><td class="lines">Translate Value</td><td class="lines">Whether or not to translate the value to the User's language.</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

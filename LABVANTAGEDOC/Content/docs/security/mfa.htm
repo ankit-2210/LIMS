@@ -1,0 +1,235 @@
+<html>
+    <head><title>Multi Factor Authentication</title>
+	<meta name="description" content="Steps for implementing multi-factor or two-factor authentication in LabVantage." />
+        <style type="text/css">
+			<!--.style2 {color: #FF0000}-->
+        </style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css">
+    </head>
+ <body>
+<a name="Introduction" id="Introduction"></a>
+<h1>Multi-Factor Authentication</h1>	
+	 <p>This subject has various labels. It can be called MFA or 2FA. These are described as Multi-Factor Authentication and Two-Factor Authentication. This is the idea that a user should provide more than a username and their durable password to gain access to the system. Two-Factor authentication adds the requirement to enter a one-time password that is systematically generated after a user authenticates using a reusable password. This one-time password will expire after a brief amount of time. For systems that contain sensitive data, this level of added security can become critical.</p>
+	 <p>MFA will not be invoked for electronic signature events or other password events. This is only for the initial sign-on to the system.</p>
+	 <a name="Options"></a>
+<h1>Options</h1>
+	 <p>There are three ways to implement this security measure for LabVantage. The recommended approach is to utilize a commercial SSO identity provider. Many are available that will provide support for MFA. This will be transparent to the LabVantage application. Other than configuring for SSO as described in the <em>LabVantage Installation Guide</em>, no further MFA configuration steps are required in LabVantage. In LabVantage 8.7, you can only enable MFA for users who authenticate through LIMS. Those who authenticate through SSO will not be challenged for MFA.</p>
+	 <p>If implementing an SSO provider is not practical for your system, LabVantage can be configured for two other options. One utilizes email and/or Google Authenticator to send a one-time password. The other option is Duo Security. This table summarizes your choices.</p>
+	 <br />
+	 <table border="1" cellspacing="2" cellpadding="5">
+	     <tr>
+	       <th scope="col">Option</th>
+	       <th scope="col">Positives</th>
+	       <th scope="col" width="30%">Negatives</th>
+         </tr>
+	     <tr>
+	       <td><p>Web SSO</p></td>
+	       <td><ol>
+	         <li>Transparent to LabVantage System</li>
+	         <li>Single username and password across all applications</li>
+	         <li>Leverages the same MFA process for all applications</li>
+           </ol><br /></td>
+	       <td><p>Requires initial setup and configuration of chosen SSO system and integration with LabVantage.</p></td>
+         </tr>
+	     <tr>
+	       <td><p>LabVantage</p></td>
+	       <td><ol>
+	         <li>Utilizes <a href="https://www.google.com/landing/2step/#tab=how-it-works" title="How Google 2-Step Verification works" target="_blank">Google Authenticator</a></li>
+	         <li>Easier than installing an SSO system if one is not currently used</li>
+	         <li>No monetary cost</li>
+	         <li>Can receive codes via email if phone is not available</li>
+           </ol><br /></td>
+	       <td><p>Assumes users have a mobile phone. Users will need to enroll with Google Authenticator and install an app. This can be avoided if email will always be used.</p></td>
+         </tr>
+	     <tr>
+	       <td><p>DUO Security</p></td>
+	       <td><ol>
+	         <li>Widely adopted product from <a href="https://duo.com/" target="_blank">Cisco</a></li>
+	         <li>Supports more devices</li>
+	         <li>Push option available. No need to receive and type a code.</li>
+	         <li>Rich configurability</li>
+	         <li>Free for up to 10 users</li>
+	         <li>Can be used for all enterprise applications </li>
+           </ol><br /></td>
+	       <td><p>Subscription cost is USD $3 per user per month (as of April 2021)</p></td>
+         </tr>
+       
+ </table>
+<br />
+<h1>Authentications</h1>
+ <p>If you have chosen to use the LabVantage or Duo Security option, your configuration will begin as a System Administrator by navigating to </p>
+ <p>System Admin &gt; Security &gt; Authentications</p>
+ <p><img src="../../images/security/authentication-list.png" width="567" height="167" alt=""/></p>
+ <p>To configure Google Authenticator for LabVantage security, click the <a href="#DefaultLV2ndFactorAuthentication">DefaultLV2ndFactorAuthentication</a> hyperlink.</p>
+ <p>To configure Duo Security, click <a href="#DuoSecurity2ndFactorAuthentication">DuoSecurity2ndFactorAuthentication</a>.</p>
+<a name="DefaultLV2ndFactorAuthentication"></a>
+	 <br />
+ <h1>Configuration of LabVantage 2FA</h1>
+	 <p>If you have chosen DefaultLV2ndFactorAuthentication, the below properties are available for configuration. These mainly control the textual prompts that are presented to the user after they have supplied their LabVantage username and password on the initial logon page and clicked <strong>Sign In</strong>.</p>
+	 <p>This screen capture shows the default values that you will be able to change using the properties below.</p>
+	 <br />
+	 <img src="../../images/security/2fa-prompt-page.png" width="613" height="373" alt="Callouts showing features of the MFA prompt page."/>
+<table border="1" cellspacing="2" cellpadding="5">
+    <tr>
+	       <th scope="col">Property</th>
+	       <th scope="col">Description</th>
+  </tr>
+	     <tr>
+			 <td nowrap=""><p>Enable</p></td>
+			 <td><p>Set to No if you want to disable the MFA provider and allow users assigned this provider to log on without triggering 2FA. Defaults to Yes.</p></td>
+		 </tr>
+         <tr>
+			 <td nowrap=""><p>Remember Device Days</p></td>
+			 <td><p>Remember a device for this many days without triggering 2nd factor authentication.  Enter 0 to always trigger.  Default is 30.</p></td>
+         </tr>
+         <tr id="root_0_rememberdevicelabel_ROW" title="Label for the remember device check box">
+			 <td nowrap=""><p>Remember Device Label</p></td>
+	         <td><p>Label for the remember device check box. Default is 'Remember my username on this device'.</p></td>
+		 </tr>
+		 <tr id="root_0_promptpagetitle_ROW" title="The page title for the 2FA prompt page">
+			 <td nowrap=""><p>Prompt Page Title</p></td>
+			 <td><p>The page title for the 2FA prompt page.</p></td>
+		 </tr>
+		 <tr id="root_0_enterpasscodemsgbeforeenroll_ROW" title="Text to prompt user to enter the enrollment passcode from Google Authenticator. This will register their enrollment with LabVantage.">
+			 <td nowrap=""><p>Enter passcode message before enroll</p></td>
+	         <td><p>Text to prompt user to enter the enrollment passcode from Google Authenticator. This will register their enrollment with LabVantage.</p></td>
+		 </tr>         
+		 <tr>
+			 <td nowrap=""><p>Enter passcode message after enroll</p></td>
+			 <td><p>Text to prompt user to enter their authentication code to access LabVantage.</p></td>
+		 </tr>
+         <tr id="root_0_passcodeinputplaceholder_ROW" title="Place holder message for passcode input field">
+			 <td nowrap=""><p>Passcode Input Place Holder</p></td>
+			 <td><p>Place holder message for passcode input field.</p></td>
+		 </tr>
+         <tr id="root_0_sendemailbuttonlabel_ROW" title="Label for the send passcode to my email button">
+			 <td nowrap=""><p>Send Email Button Label</p></td>
+			 <td><p>Label for the send passcode to my email button.</p></td>
+		 </tr>
+         <tr id="root_0_signinbuttonlabel_ROW" title="Label for the sign in button after entering passcode">
+			 <td nowrap=""><p>Sign In Button Label</p></td>
+			 <td><p>Label for the sign in button after entering passcode</p></td>
+		 </tr>		 
+	     <tr id="root_0_incorrectcodemsg_ROW" title="Incorrect code error message shown to user">
+			 <td nowrap=""><p>Incorrect code message</p></td>
+			 <td><p>Error message returned to the user when they have entered an invalid code.</p></td>
+		 </tr>
+         <tr id="root_0_emailoptions_ROW" title="">
+			 <td nowrap=""><p>Email Options</p></td>
+			 <td><p>When a user chooses to receive their passcode via email, enter what will appear in the subject line. Also configure any message text and the text that will appear after the button is clicked.
+				 This user's email address must be present on their <a href="../maint/usersroles.htm">user account</a> and the system must have a valid <a href="../sysconfig.htm#ApplicationSettings">configuration for your SMTP host</a>.</p>
+				 <table cellpadding="0" border="1" cellspacing="0">
+					 <tr id="root_0_emailoptions_0_emailsubject_ROW" title="Email subject with [databaseid] and [username] tokens available">
+						 <td nowrap=""><p>Email Subject</p></td>
+						 <td><p>Text for Email subject line with [databaseid] and [username] tokens available</p></td>
+					 </tr>
+					 <tr id="root_0_emailoptions_0_emailmessage_ROW" title="Email message with [passcode], [databaseid] and [username] tokens available">
+	                   <td nowrap=""><p>Email Message</p></td>
+	                   <td><p>Email message text with [passcode], [databaseid] and [username] tokens available</p></td>
+                     </tr>
+					 <tr id="root_0_emailoptions_0_emailsentmessage_ROW" title="Email sent successful message [emailaddress], [databaseid] and [username] tokens available">
+	                   <td nowrap=""><p>Email Sent Message</p></td>
+	                   <td><p>Email sent successfully message [emailaddress], [databaseid] and [username] tokens available</p></td>
+                     </tr>
+	               </table></td>
+	             
+         </tr>
+  	     <tr id="root_0_googleauthenticatoroptions_ROW" title="">
+			 <td nowrap=""><p>Google Authenticator Options</p></td>
+			 <td><p>Provide information about how to set up Google Authenticator</p>
+				 <table cellpadding="0" border="1" cellspacing="0">
+				   <tr id="root_0_googleauthenticatoroptions_0_accountname_ROW" title="This will be the Google Authenticator account name in the QR code when scan to add the account">
+					   <td nowrap=""><p>Account Name</p></td>
+	                   <td><p>This will be the Google Authenticator account name in the QR code when scan to add the account. This should use the account name entered on the initial logon page.</p></td>
+                 </tr>
+				   <tr id="root_0_googleauthenticatoroptions_0_setuplinklabel_ROW" title="The label for the link users will click to setup Google Authenticator app">
+					   <td nowrap=""><p>Setup App Link Label</p></td>
+	                   <td><p>The label for the link users will click to setup Google Authenticator</p></td>
+				   </tr>
+				   <tr id="root_0_googleauthenticatoroptions_0_enrollmentinstructions_ROW" title="Instructions for users to enroll without existing Google Authenticator account">
+	                   <td nowrap=""><p>Enrollment Instructions</p></td>
+	                   <td><p>Instructions for users who need to create and register a Google Authenticator account</p></td>
+				   </tr></table>
+           </td>
+       </tr>
+	 </table>
+<br /> 
+ <p>If the user has not setup their account with Google Authenticator, they will need to click the Setup App link and follow the Enrollment Instructions. These are configurable using the properties described above.</p>
+ <p><br />
+ <img src="../../images/security/2fa-setup-app-link.png" width="391" height="302" alt="User logon page highlighting Setup App link and Enrollment Instructions"/></p><br />
+ <p>Any sign on attempted by this user after the enrollment has been registered will present a different &quot;Enter passcode&quot; message and will not offer a setup app link.</p>
+ <br />
+ <p><img src="../../images/security/2fa-after-enroll.png" width="464" height="280" alt="MFA prompt for a user who is enrolled."/></p>
+	 <p>Now that the options are understood and configured, you can enable this through <a href="#SystemConfiguration">System Configuration</a> settings.</p>
+<a name="DuoSecurity2ndFactorAuthentication"></a>
+	 <br />
+ <h1>Configuration of Duo Security 2FA</h1>
+ <p>If you have chosen DuoSecurity2ndFactorAuthentication, you will need to start by creating an account with <a href="https://signup.duo.com/">DUO</a>.</p>
+ <p>Using the DUO administrative console, you will add an Application choosing the <a href="https://duo.com/docs/authapi">Auth API</a> application.</p>
+ <p><br />
+ <img src="../../images/security/2fa-duo-keys.png" width="600" height="396" alt="Duo administrative panel"/></p>
+ <br />
+ <p>Transfer the information you have from DUO into your LabVantage settings in the custom node. This includes the Integration key, Secret key, and API hostname. Example below.</p>
+ <p>The Duo Application Key value must be manually generated by you. This is used for communicating with the Duo service. The only requirement for this string is that it must be at least 40 characters long. Although this can be any value, one suggestion is to use the format: LabVantageLIMS-[servername]-[domain]-[databaseid]. Substitute your actual values in for these tokens making sure this generates a string that is at least 40 characters long.</p>
+ <br />
+ <p><img src="../../images/security/2FA-duo.png" alt="Example showing properties populated with values in the Duo Security 2nd Factor Authentication"/></p>
+<a name="SystemConfiguration"></a>
+<br />
+ <h1>System Configuration</h1>
+	 <p>To enable multi-factor authentication, navigate to System Admin &gt; Configuration &gt; System Configuration</p>
+	 <p>Here you will find four settings that are relevant to MFA. These are MFA Option, MFA Provider, Portal MFA Option, and Portal MFA Provider.</p><br />
+	 <p><img src="../../images/security/2fa-system-configuration.png" width="502" height="297" alt=""/></p><br />
+	 <table border="1" cellspacing="2" cellpadding="5">
+	   <tr>
+	     <th scope="col">Property</th>
+	     <th scope="col">Description</th>
+       </tr>
+	   <tr>
+	     <td nowrap=""><p>MFA Option</p></td>
+	     <td><p>Choose one of three options as the default for LIMS users. This can be overridden per user account. This setting does not apply to <a href="../portal/portal-concepts.htm">Portal</a> users. See below for portal options.
+	       <ul>
+	       <li>Disable - Turns off the MFA option for all users even if the user account has a selected MFA provider.</li>
+	       <li>Enable  - Sets the system default for enabling multi-factor authentication. This can be disabled on a per-user basis. Users who authenticate through SSO will not be challenged for two-factor authentication.  If the selected MFA Provider has been disabled (see <a href="#DefaultLV2ndFactorAuthentication">above</a>) that supersedes this setting.</li>
+	     </ul></p></td>
+       </tr>
+	   <tr>
+	     <td nowrap=""><p>MFA Provider</p></td>
+	     <td><p>Choose LabVantage or Duo Security to invoke the settings described above.</p></td>
+       </tr>
+	   <tr id="root_0_rememberdevicelabel_ROW2" title="Label for the remember device check box">
+	     <td nowrap=""><p>Portal MFA Option</p></td>
+	     <td><p>This is the same as the MFA Option above except it applies to Portal users only.</p></td>
+       </tr>
+	   <tr id="root_0_promptpagetitle_ROW2" title="The page title for the 2FA prompt page">
+	     <td nowrap=""><p>Portal MFA Provider</p></td>
+	     <td><p>LabVantage 8.7 only supports the LabVantage 2FA option for Portal users.</p></td>
+       </tr>
+ </table>
+<br />
+<p>With an MFA option enabled, users will be prompted to enroll in either Google Authenticator or Duo Security after their initial login. This screen capture demonstrates the Duo setup prompt. The Google Authenticator prompt is shown above. Simply click <strong>Start Setup</strong> and complete the steps for enrollment.</p><br />
+<p><img src="../../images/security/2fa-duo-prompt.png" width="388" height="183" alt="Duo Security prompt to setup an account."/></p>
+<a name="UserConfiguration"></a>	 
+<br />
+<h1>User Configuration</h1>
+<table border="0" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr>
+      <td> <p>You can configure a per-user override of the system default that you configured <a href="#SystemConfiguration">above</a>. To accomplish this, navigate to System Admin &gt; Security &gt; Users.</p>
+	 <p>The User Maintenance page has a field for MFA Provider with four options:</p>
+		<ol>
+		  <li>System Default (the default) - The MFA Provider will be the one enabled in the System Configuration.</li>
+		  <li>Disable MFA - Even if the MFA Option is enabled in the System Configuration, this user will not be challenged for multi-factor authentication.</li>
+		  <li>LabVantage - This user will be challenged for 2 factor authentication by entering a time-based-one-time-password received by either email or by Google Authenticator. Keep in mind that the LabVantage authentication method and the MFA Option can be disabled which supersedes this setting.</li>
+		  <li>Duo Security - Overrides the system default for this user and forces Duo Security if enabled.</li>
+		</ol>
+		</td>
+      <td><img src="../../images/security/2fa-user-override.png" width="262" height="416" alt="User ovveride of MFA provider."/></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

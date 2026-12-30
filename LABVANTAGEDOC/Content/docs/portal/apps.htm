@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Portal">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal App Maintenance</title>
+        <meta name="description" content="Explains the configuration options you have when managing portal apps (applications) as a system administrator." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal Apps</h1>
+        <p>A portal App (application) is a collection of pages that clients and their users will be able to access through their portal. Any Stellar page can be linked to an app. The app is then linked to your portal through System Admin &gt; Portal &gt; <a href="manage-portal.htm">Manage Portal</a>.</p>
+        <h1>The App List Page</h1>
+        <p>Navigate to: System Admin &gt; Portal &gt; Apps</p>
+        <p>The list displays each App, a description, your title, the app's assigned icon, and the license status of this app.</p>
+        <p>
+            <img src="../../images/portal/apps-list-page.png" width="888" height="220" alt="Example of a populated app list page" />
+        </p>
+        <p>In the toolbar, click Add to add a new application. An example of an app that is not licensed is shown in the above screen capture. Notice the security badge icon column is empty for the first row. For the second two rows, the icon is present indicating that the app is licensed. Hover your mouse pointer over the icon to see the license details.</p>
+        <p>To edit an existing app, click the hyperlinked text in the App column. This will open a maintenance page.</p>
+        <h1>The App Maintenance Page</h1>
+        <p>The App maintenance page has two tabs at the top and four detail elements along the bottom. General information about the app is displayed on the App tab. The pages that are included in this app are displayed on the Properties tab. Permission to use this app is granted directly to users. Categories do not offer extended functionality beyond assigning a value.</p>
+        <p>
+            <img src="../../images/portal/apps-maint-page.png" width="567" height="388" alt="Example of a populated app maintenance page" />
+        </p>
+        <p />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+     Description of Fields
+   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Column</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>App</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this application</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Description</p>
+                    </td>
+                    <td>
+                        <p>Optional description. Used for the list and maintenance pages in system administration only</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Title</p>
+                    </td>
+                    <td>
+                        <p>This text will display in all page headers when this application is chosen</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Icon</p>
+                    </td>
+                    <td>
+                        <p>Icon to display in the App Selector. Example below.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Core App, Is Licensed, Max Users, Assigned Users</p>
+                    </td>
+                    <td>
+                        <p>These are read-only fields that show your license entitlements</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Notes</p>
+                    </td>
+                    <td>
+                        <p>Optional text displayed here only.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Example User Experience with the above configurations:</p>
+        <p>
+            <img src="../../images/portal/app-example.png" width="453" height="145" alt="User experience for app values" />
+        </p>
+        <h1>App Properties</h1>
+        <p>Each App will utilize one or more pages. Pages are designed using Web Page Designer and <a href="stellar-concepts.htm">Stellar elements</a>. On the Properties tab, you will add and configure some options for your pages.</p>
+        <p>
+            <img src="../../images/portal/app-properties.png" alt="Properties for pages in an app" />
+        </p>
+        <p>Add a page to make it available in the app. Only Stellar pages can be added. It is important to add&#160;all pages that will be accessible through hyperlinks, buttons, and sidebar navigation in the app.&#160; If a page is not added to the app and yet a user of that app has a link for it, an error will be returned indicating that the page cannot be found.</p>
+        <p />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+     Description of Properties
+ for Pages added to an App
+   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Page Id</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this page</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Page Parameters</p>
+                    </td>
+                    <td>
+                        <p>Optional parameters to include when the page loads</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Show In Menu</p>
+                    </td>
+                    <td>
+                        <p>If Yes, a link to this page will appear in the left hand side navigation. If no, the page will be accessible through some other navigation option.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Indent Page</p>
+                    </td>
+                    <td>
+                        <p>If Yes, the left hand side navigation will include a &gt; symbol thus making the title appear indented</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Override Title</p>
+                    </td>
+                    <td>
+                        <p>Each page is created with a title. This title will be used in all apps unless a value is given to override the title of this page for this app</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Override Icon</p>
+                    </td>
+                    <td>
+                        <p>Each page can be configured with an icon. This icon will be used in all apps unless the icon is changed for this page in this app.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Example User Experience with the above configurations:</p>
+        <p>
+            <img src="../../images/portal/app-page-properties.png" width="466" height="354" alt="Pages displayed in an app side navigation" />
+        </p>
+        <h1>App Details: Users</h1>
+        <p>Users who are members of a client and who are listed in this detail will be able to access this app. Unlike other pages in LabVantage, page roles cannot be assigned to Stellar Portal pages. Any users listed here will have access to all the pages in this app. If different sets of pages should be available to different user groups, you should create different apps for that and assign the appropriate users to each app.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/app-users.png" alt="App users detail example" />
+        </p>
+        <h1>App Details: Clients</h1>
+        <p>The second detail element on the App maintenance page is the Clients detail. Clients are also known as departments within LabVantage. Users who are members of a client listed here will be able to access your portal app. </p>
+        <p>
+            <img src="../../images/portal/app-clients.png" alt="Clients detail on the manage app page" />
+        </p>
+        <h1>App Details: Help Documents</h1>
+        <p>You can author your own documentation to be accessed from the portal help links. These documents must be in the PDF format. LabVantage has supplied some example templates to help you get started. These are Microsoft Word files. These files can be found within the LabVantage installation media under documentation/portal. LabVantage expects that you will want to modify these with your own corporate branding and specific user instructions for your clients to use. After finalizing your documentation edits, save as a PDF. The file name you use is immaterial.</p>
+        <p>Any PDF files that you upload here will be selectable when a user clicks the question mark icon in the portal (top right). The attachment description becomes the displayed text in the help menu.&#160;Help documentation can also be added at the Portal level. These app-specific help documents will add to any general portal documentation you offer.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/app-help.png" alt="Example of the help detail element with a document attached." />
+        </p>
+        <br />
+        <p>Use the standard LabVantage attachment upload features to store your help documents.</p>
+        <h1>App Details: Categories</h1>
+        <p>This detail does not currently offer any extended functionality beyond allowing an association to a category value.</p>
+        <h1>Related Topics</h1>
+        <p><a href="manage-portal.htm">Portal Management</a>
+        </p>
+        <p><a href="../wpd01.htm">Web Page Designer</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

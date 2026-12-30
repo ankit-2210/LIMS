@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Sampling Plan Policy</title>
+        <meta name="description" content="Describes the Sampling Plan Policy, which determines how a Sampling Plan is applied to a SDI." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Sampling Plan Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The Sampling Plan Policy determines how a Sampling Plan is applied to a SDI.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Sampling Plan Type</td>
+                <td class="lines"> Specifies details concering the Sampling Plan: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">SDC</td><td class="lines">SDC to which the Sampling Plan is applied. For example, 
+ the OOB behavior is that the Sampling Plan is used by the Batch SDC 
+ to create Samples. The SDIs created are configured by the "SDI 
+ Created by this Sampling Plan" property below.</td></tr><tr align="left" valign="top"><td class="lines">Apply Event</td><td class="lines"> Determines when the Sampling Plan is applied to the 
+ above SDC. For example, "On Creation" applies the Sampling 
+ Plan during creation of the Batch. </td></tr><tr align="left" valign="top"><td class="lines">Size Column</td><td class="lines">Column containing the value used for evaluation of 
+ the Count Rule, which is specified for a combination of each Level 
+ and Source Label defined in Sampling Plan. The value in this column 
+ is considered during application of the Sampling Plan to determine 
+ the number of Samples created.<br /></td></tr><tr align="left" valign="top"><td class="lines">SDI Created by this Sampling Plan</td><td class="lines">Determines the SDI created when the Sampling Plan 
+ is applied to the above SDC. For example, the OOB behavior is that 
+ Sample SDIs are created whenever a Sampling Plan is applied to a Batch.</td></tr><tr align="left" valign="top"><td class="lines">Based on SDC</td><td class="lines">SDC on which the selected "SDC" is based. 
+ The selected SDC is the one to which the Sampling Plan is applied. 
+ For example, given a Batch and a Product, the Batch is the SDC to 
+ which the Sampling Plan is applied, and the Product is based on the 
+ SDC.</td></tr><tr align="left" valign="top"><td class="lines">SDI Columns to be Populated<br />
+            with Sampling Plan Info</td><td class="lines"> Determines which columns of the Target SDC are populated 
+ with the Sampling Plan information. For example, the OOB behavior 
+ is that "samplingplanid" is copied to the "sourcespid" 
+ column of Sample.<br /></td></tr><tr align="left" valign="top"><td class="lines">Evaluation Sort By</td><td class="lines">The column specified in this property is used during 
+ evaluation of the rules that are based on a date range. For example, 
+ given a rule of "Set Level to Full when less than 2 items passed 
+ in the last 6 months", if the value of this property is "createdt", 
+ it is used to count the Batches created in the last 6 months.<br /></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Product Variant Type</td>
+                <td class="lines"> Determines the column mapping between the SDC on which 
+ the Sampling Plan is applied and the Product Variant SDC. 
+      <p>For example, the OOB behavior is this: For a "Raw Material" 
+ Batch, the ProductId of the Batch is matched with the ProductId of the 
+ Product Variant and supplieraddressid of Batch with supplieraddressid 
+ of ProdVariant. Preference is given if both columns match, in which case 
+ the Sampling Plan of that matching Product Variant is applied to the Batch. 
+ If both do not match, the only Product Variant considered is the one whose 
+ ProductId matches with Batch productid, and whose supplieraddressid is 
+ null or empty (or vice-versa).</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">SDC</td><td class="lines">SDC on which the Sampling Plan is applied.</td></tr><tr align="left" valign="top"><td class="lines">Type</td><td class="lines">Product Variant Type to apply ("Raw Material" 
+ or "Finished").</td></tr><tr align="left" valign="top"><td class="lines">Column Mapping</td><td class="lines"> Maps column values from an SDC (typically "Batch") 
+ to column values of the Product Variant (ProdVariant) SDC. 
+            <p>When a Sampling Plan Policy is applied to a Batch SDI, the Product 
+ Variant SDIs associated with the Product of the Batch SDI are retrieved 
+ based on the column values that match those of the Batch SDI. For 
+ example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If Batch SDIs are created with a "Sugar" Product 
+ Id, and the Supplier Id is "Fidel", the Product Variant 
+ SDI of Product Variant Type "Raw Material" and Product 
+ Id of "Sugar or (null) and Supplier Id of "Fidel" 
+ or (null) is retrieved. </td></tr><tr align="left" valign="top"><td>•</td><td>The Batch SDI is applied with the associated Sampling Plan 
+ of that Product Variant SDI.</td></tr></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">SDC Column</td><td class="lines">SDC column mapped to the Product Variant column 
+ below.<br /></td></tr><tr align="left" valign="top"><td class="lines">ProdVariant Column</td><td class="lines">Product Variant column mapped to the SDC column 
+ above.</td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Custom Rules</td>
+                <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage provides a predefined set of Level and Transition 
+ Rules. This is for when you want to define your own custom Rule Types:<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Rule Type</td><td class="lines">Specifies the Rule Type (Level or Transition).<br /></td></tr><tr align="left" valign="top"><td class="lines">Rule</td><td class="lines"> List of all Rules. Select the new custom Rule here.</td></tr><tr align="left" valign="top"><td class="lines">Java Object Name (including package)</td><td class="lines"> Specifies the Java class name and package 
+            <p>All custom rule classes must implement the com.labvantage.sapphire.pages.prodvariantruleeditor.RuleTypeProcessor 
+ interface in order to define the editor and rule evaluator specific 
+ to the rule requirement. <br /></p></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Fiscal Year Starts In</td>
+                <td class="lines">Defines the start month of the fiscal year. This property 
+ is necessary for the evaluation of Level rules. For example, "Set Level 
+ to Full on first item of the Year": If the start month of the fiscal 
+ year is set to March, per this rule, the Level of the first Batch received 
+ in the month of March is set to "Full".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB" height="571">Action Collection</td>
+                <td class="lines" height="571"> Specifies details concerning items eligible 
+      to be applied to SDIs created by the Sampling Plan. The items configured 
+      here are available as items that can be applied to the Samples created by 
+      the Sampling Plan in the Sampling Plan Detail Item element in the Sampling 
+      Plan Maint page. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Item SDC Id</td><td class="lines">Items applied to SDIs created by the Sampling Plan. 
+          </td></tr><tr align="left" valign="top"><td class="lines">Display Name</td><td class="lines">Name displayed for the item in the Sampling Plan page.</td></tr><tr align="left" valign="top"><td class="lines">Show</td><td class="lines"> Shows/hides the item in the Sampling Plan page.</td></tr><tr align="left" valign="top"><td class="lines">Lookup URL</td><td class="lines">URL to the Lookup page for the item in the Sampling 
+ Plan page.</td></tr><tr align="left" valign="top"><td class="lines">Action Id</td><td class="lines">Action that executes when the Sampling Plan is applied 
+ to the SDI.</td></tr><tr align="left" valign="top"><td class="lines">Action Version Id</td><td class="lines">Version of the Action above.</td></tr><tr align="left" valign="top"><td class="lines">Action Input Properties</td><td class="lines">
+            Action property definitions:
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Property Id</td><td class="lines">Identifier of the Action property.</td></tr><tr align="left" valign="top"><td class="lines">Property Value</td><td class="lines">Value of the Action property.</td></tr></tbody></table></td></tr></tbody></table><p>These variables can be used for the Action Input properties:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Variable</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Refers to... </span></td></tr><tr align="left" valign="top"><td class="lines"> [primarysdcid]
+<p>[primarykeyid1/2/3]</p></td><td class="lines">SDI created by this Sampling Plan (such as Sample).</td></tr><tr align="left" valign="top"><td class="lines"> [sdcid]
+<p>[keyid1/2/3]</p></td><td class="lines">SDI on which the Sampling Plan is applied (such as 
+ Batch).</td></tr><tr align="left" valign="top"><td class="lines"> [itemsdcid]
+<p>[itemkeyid1/2/3]</p></td><td class="lines">Item SDIs to be applied to the SDI created by the 
+ plan (such as WorkItem).</td></tr><tr align="left" valign="top"><td class="lines"> [samplingplanid]
+<p>[samplingplanversionid]</p><p>[prodvariantid]</p><p>[levelid]</p></td><td class="lines">Sampling Plan information applied to the SDC.</td></tr><tr align="left" valign="top"><td class="lines"> [productid]
+<p>[supplieraddressid]</p></td><td class="lines">Product Variant Type columns.</td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

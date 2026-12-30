@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Data File Definition</title>
+<meta name="description" content="Describes creating a Data File Definition, loading an example file, using the Data File Parser, and creating a processing script to import data from an Excel or text file into LabVantage." />
+<!link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+<link rel="stylesheet" href="../../css/lvs.css" type="text/css" />
+</head>
+<body>
+<a name="Top"></a>
+<h1>Data File Definition</h1>
+<p>Describes creating a Data File Definition, loading an example file, using the Data File Parser, and creating a processing script to import data from an Excel or text file into LabVantage.</p>
+<div class="toc">
+  <h2>Content</h2>
+  <table>
+    <tr>
+      <td><ul class="squarebullet">
+          <li><a href="#Overview">Overview</a></li>
+          <li><a href="#CreatingaDataFileDefinition">Creating a Data File Definition</a></li>
+          <li><a href="#LoadinganExampleFile">Loading an Example File</a></li>
+          <li><a href="#DefiningFieldsusingtheDataFileParser">Defining Fields using the Data File Parser</a></li>
+        </ul></td>
+      <td><ul class="squarebullet">
+          <li><a href="#CreatingaProcessingScript">Creating a Processing Script</a></li>
+          <li><a href="#ImportingtheData">Importing the Data</a></li>
+          <li><a href="#AboutMessageTypesandMessageLogs">About Message Types and Message Logs</a></li>
+          <li><a href="#GroovyUtilities">Groovy Utilities</a></li>
+        </ul></td>
+    </tr>
+  </table>
+</div>
+<a name="Overview"></a>
+<h2>Overview</h2>
+<p>Data File Definitions let you import data from an Excel sheet or text file into <a name="PRODUCT_NAME"></a>LabVantage. These formats are supported:</p>
+<table>
+  <tr class="graycolumnheading">
+    <td class="linesblk">File Extension</td>
+    <td class="linesblk">Description</td>
+  </tr>
+  <tr>
+    <td class="lines">xls / xlsx</td>
+    <td class="lines">Microsoft Excel.</td>
+  </tr>
+  <tr>
+    <td class="lines">csv</td>
+    <td class="lines">Text file with comma delimiters.</td>
+  </tr>
+  <tr>
+    <td class="lines">txt </td>
+    <td class="lines">Text file with configurable delimiters (comma, semicolon, 
+      and tab are preconfigured by default).</td>
+  </tr>
+</table>
+<p>Importing data involves these four actions:</p>
+<ol type="1">
+  <li>Creating a Data File Definition<br />
+    A "Data File Definition" is essentially a reusuable template
+    that defines how data are mapped from a file to <a name="PRODUCT_NAME"></a>LabVantage and how the data
+    are processed during the import.</li>
+  <li>Loading an Example File<br />
+    The "Example File" is the Excel or text file containing the
+    data you want to import. Loading an example File puts it into the Data
+    File Parser.</li>
+  <li>Define Fields using the Data File Parser<br />
+    In the "Data File Parser", you use Fields to map cells in the
+    Example file to <a name="PRODUCT_NAME"></a>LabVantage. This allows the data to be imported into <a name="PRODUCT_NAME"></a>LabVantage.</li>
+  <li>Create a Processing Script<br />
+    Use Action Blocks or Groovy script to define the "Processing Script", 
+    which determines how <a name="PRODUCT_NAME"></a>LabVantage imports the data. For example, you can import
+    Sample data, then have the Processing script Add the Samples as Sample SDIs.</li>
+  <li>Import the Data into <a name="PRODUCT_NAME"></a>LabVantage<br />
+    Data can be imported using the <a href="../ctt/ctt.htm">Configuration
+    Transfer Tools</a>, the <a href="../../actions/sapphire/action/ImportDataFile.html">ImportDataFile</a> Action, or from <a name="PRODUCT_NAME"></a>LabVantage pages that are configured to use this functionality.</li>
+</ol>
+<a name="CreatingaDataFileDefinition"></a>
+<p>&#160;</p>
+<h2>Creating a Data File Definition</h2>
+<p>Create a Data File Definition through System Admin &#8594; System Tools &#8594; 
+  Data File Definitions. </p>
+    <img src="../../images/datafile/DF_AddDataFiledef.png" width="662" height="171" alt="Adding a data file definition" />
+    <p>This table describes the fields that are available on the maintenance page:</p>
+    <table>
+        <tr class="graycolumnheading">
+            <td class="linesblk">Setting</td>
+            <td class="linesblk">Description</td>
+        </tr>
+        <tr>
+            <td class="lines">Data File Definition</td>
+            <td class="lines"> Identifier of the Data File Definition.</td>
+        </tr>
+        <tr>
+            <td class="lines">Version</td>
+            <td class="lines">Version number of the Data File Definition.</td>
+        </tr>
+        <tr>
+            <td class="lines">Description</td>
+            <td class="lines">Text description of the Data File Definition.</td>
+        </tr>
+        <tr>
+            <td class="lines">Style</td>
+            <td class="lines"> Determines how data are presented during the Import.
+                For descriptions, see <a href="datafileparser.htm#styles">styles</a> in <a href="datafileparser.htm">Data File Parser</a>.</td>
+        </tr>
+        <tr>
+            <td class="lines">Process Block Size</td>
+            <td class="lines">Applies only to Simple Grid and Crosstab Grid styles:
+                <table>
+                    <tr>
+                        <td class="rowheading">Simple Grid</td>
+                        <td class="lines">Number of rows processed.</td>
+                    </tr>
+                    <tr>
+                        <td class="rowheading">Crosstab Grid</td>
+                        <td class="lines">Number of cells processed.</td>
+                    </tr>
+                </table></td>
+        </tr>
+        <tr>
+            <td class="lines">Commit</td>
+            <td class="lines"> Frequency at which the Blocks of data (defined by "Process 
+                Block Size" above) are committed. For example, if Process Block 
+                Size = 5 Items, a commit occurs Every 5 blocks.
+                <p>Choose When action is committed to ensure that the Import operation is not committed by the ImportDataFile Action.  It is only committed when the action call 
+                    itself is committed.</p></td>
+        </tr>
+        <tr>
+            <td class="lines">On Failure</td>
+            <td class="lines"> The entire transaction fails if any block fails. This
+                determines behavior in the event of a transaction failure:
+                <table>
+                    <tr>
+                        <td class="rowheading">Abort</td>
+                        <td class="lines">Stops processing all transactions and records the
+                            error in the "Process Log".</td>
+                    </tr>
+                    <tr>
+                        <td class="rowheading">Continue</td>
+                        <td class="lines">Aborts the failed transaction, moves to the next
+                            transaction, then continues processing.</td>
+                    </tr>
+                </table></td>
+        </tr>
+    </table>
+<a name="LoadinganExampleFile"></a>
+    <p>&#160;</p>
+<h2>Loading an Example File</h2>
+    <p>From the "Parser" tab, enter a Worksheet ID. Next, choose the file containing 
+        data you want to import and load it.</p>
+    <img src="../../images/datafile/DF_ParserTab.png" alt="Parser tab of the data file definition" />
+    <p>This table describes the fields available on the parser tab of the maintenance page:</p>
+    <table>
+    <tr class="graycolumnheading">
+        <td class="linesblk">Fields</td>
+        <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+        <td class="lines">File Type</td>
+        <td class="lines">Determines the type of input file
+            (Excel or Text).</td>
+  </tr>
+  <tr>
+    <td class="lines">Delimiter</td>
+    <td class="lines">If the File Type (above) is "Text",
+      specifies the delimiter (comma, semicolon, or tab).</td>
+  </tr>
+  <tr>
+    <td class="lines">Worksheet</td>
+    <td class="lines">If the File Type (above) is "Excel",
+      specifies the name of the Worksheet. You can import only one worksheet
+      at a time.</td>
+  </tr>
+</table>
+<p>Following are the steps to load an Example File: </p>
+<ol type="1">
+    <li>Click the Parser tab.</li>
+    <li>Select the File Type as Excel or Text.</li>
+    <li>If you have chosen Excel, enter your Worksheet ID.</li>
+    <li>If the File Type is Text, select a Delimiter.</li>
+    <li>Browse and select the Example File.</li>
+    <li>If the File Type is Excel, enter
+        the Worksheet name, then click OK. The Worksheet name is automatically 
+        populated in the Worksheet field.
+        <p><img src="../../images/datafile/DF_WorksheetPopUp.png" width="283" height="140" alt="" /> </p></li>
+    <li>Click the Example File. The selected file will be uploaded to the location specified in your <a href="../policies/FileLocationPolicy.htm" title="File 
+            ocation Policy Help Topic">File Location Policy</a> under Sapphire Custom. The <a href="datafileparser.htm">Data 
+            File Parser</a> opens.</li>
+    </ol>
+<a name="DefiningFieldsusingtheDataFileParser"></a>
+    <p>&#160;</p>
+<h2>Defining Fields using the Data File Parser</h2>
+<p>The Data File Parser lets you use Fields to map cells in the Example file 
+  to LabVantage. This is described in <a href="datafileparser.htm">Data File 
+  Parser</a>.</p>
+<a name="CreatingaProcessingScript"></a>
+    <p>&#160;</p>
+<h2>Creating a Processing Script</h2>
+<p>The "Processing" tab lets you access the Action Block Script Editor. This 
+  is where you create the Processing Script (Groovy or <a href="../actionblock/actionblock.htm">Action 
+  Block</a> ), which determines how LabVantage imports the data. Shown below 
+  is the OOB example ExArrayZoneData Form Fields mapped to the Actions.</p>
+<p>As shown in <a href="../actionblock/actionblock.htm#SpecifyingPropertyValuesasGroovyExpressions">Action 
+  Block Editor &#8594; Specifying Property Values as Groovy Expressions</a>, 
+  you can also define and evaluate property values using Groovy expressions 
+  by pressing Alt-G. When using the Action Block Editor in a Data File Definition, 
+  special syntax is required if the Data File Definition's Process Block 
+  Size is set to more than 1 item. See <a href="#GroovyUtilities">Groovy 
+  Utilities</a> for an example.</p>
+    <img src="../../images/datafile/datafile_processingscript.png" width="935" height="418" alt="" />
+<a name="ImportingtheData"></a>
+    <p>&#160;</p>
+<h2>Importing the Data </h2>
+<p>You have several import options:</p>
+<ol type="1">
+    <li><a href="../ctt/ctt.htm">Configuration Transfer Tools</a> <br />
+        You can use the CTT Import wizard to import the data file. Choose "Data
+        File" as the File Type. The data file must be on the machine hosting
+        the Application Server.</li>
+    <li><a href="../../actions/sapphire/action/ImportDataFile.html">ImportDataFile</a> Action<br />
+        Input fields can be passed into the <a href="../../actions/sapphire/action/ImportDataFile.html">ImportDataFile</a> Action (see <a href="datafileparser.htm#FieldTypes">Field Types</a>).</li>
+    <li><a href="../gui/GUI.htm#ListandMaintenancePages">List Pages</a><br />
+        An Import Data File button is preconfigured on List pages that allow an upload of data files. This button opens the Import Data File dialog, which 
+            lets you choose the Data File to be uploaded from the client machine.
+            <p>The Import Data File button must be enabled. To 
+              enable this button for the Sample List page, edit the properties 
+              for the <a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar 
+              Element</a> used for the SampleList page. In the Buttons collection, 
+              find the Import Data File button. Set the Show property for 
+            this button to Yes. This button executes the <a href="../../actions/sapphire/action/ProcessFile.html">ProcessFile</a> Action. </p>
+        <img class="icon" src="../../images/datafile/datafile_ImportDataFileDialog.png" width="543" height="403" alt="LabVantage Import Data File dialog" /></li>
+    <li><a href="../ctt/ctt.htm#ImportingItems">Data File Import</a></li>
+    <li><a href="datafile_importMD.htm">Master Data Collection Tool</a></li>
+  </ol>
+<p>This is a high-level view of what the Data File Definition provides during
+  import:</p>
+    <ol type="1">
+        <li>Data in the file are converted to <a name="PRODUCT_NAME"></a>LabVantage datasets (meaning result 
+            sets, not <a name="PRODUCT_NAME"></a>LabVantage "Data Sets") using the Data File Definition's Read Options.</li>
+        <li>Data in the file are mapped to Fields defined by the Data File Definition.</li>
+        <li>Field data is processed by the Data File Definition's "Processing 
+            Script" in accordance with the selected "Processing Options".</li>
+    </ol>
+<a name="AboutMessageTypesandMessageLogs"></a>
+<p>&#160;</p>
+<h2>About Message Types and Message Logs </h2>
+    <p>Each time you create a Data File Definition, a <a href="../maint/messagetypes.htm">Message 
+        Type</a> is created (the import request is actually a message).</p>
+    <p>A Message Log entry is thereby generated in the <a href="../maint/messagelog.htm">Message 
+        Log</a> for every import operation. This feature can be disabled by the Message 
+        Type settings.</p>
+<a name="GroovyUtilities"></a>
+    <p>&#160;</p>
+<h2>Groovy Utilities </h2>
+    <p>A set of Groovy utilities is provided to manipulate delimited strings, e.g., 
+        expand a single cell into a repeating semicolon-delimited string passed to 
+        an Action, or manage delimited strings needed in crosstab structures when 
+        calling <a name="PRODUCT_NAME"></a>LabVantage actions.</p>
+    <p>The propertyutil object (instance of the PropertyUtil class) can be accessed 
+        from Groovy in the processing rules. This object provides these methods:</p>
+    <table>  
+        <tr class="graycolumnheading">
+            <td class="linesblk">Method</td>
+            <td class="linesblk">Description</td>
+        </tr>
+        <tr>
+            <td class="lines"> repeat</td>
+            <td class="lines">Repeats a basestring a specified number of times, delimited 
+                by the separator.</td>
+        </tr>
+        <tr>
+            <td class="lines">replaceListItems</td>
+            <td class="lines"> The inputs can be an input string, a list of patterns, 
+                and list of substitutes where there is a one-to-one correspondence between 
+                the the items in patterns list and substitutes list. The return value 
+                is a string, which is a transformation of input where every pattern is 
+                substituted by its corresponding "substitute". Example:
+                <p style="margin-left: 1em;">input = id1, id1, id2, id2, id3, id3<br />
+                    patterns = id1, id2, id3<br />
+                    substitutes = s1, s2, s3<br />
+                    separator = ,<br />
+                    return value = s1, s1, s2, s2, s3, s3</p>
+                <table border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="linesblk">NOTE:</td>
+                        <td>&#160;</td>
+                        <td class="lines"> As noted in <a href="#CreatingaProcessingScript">Creating 
+                            a Processing Script</a>, property values specified as Groovy Expressions 
+                            (using Alt-G in the Action Block Editor) require special syntax 
+                            is required if the Data File Definition's Process Block Size 
+                            is set to more than 1 item. The example below works regardless of 
+                            the Process Block Size, setting versionid 
+                            to 1 if null or the version number if not:
+                            <p style="margin-left: 1em">[$G{propertyutil.replaceListItems(fields.versionid.toString(), 
+                                , 1)}]</p>
+                            <p>Note that in Groovy, when a Data File Definition finds an empty 
+                                cell, it evaluates as  rather than null.</p></td>
+                    </tr>
+                </table></td>
+        </tr>
+        <tr>
+            <td class="lines">addListItem</td>
+            <td class="lines">Adds a listitem to a basestring, separated by a specified 
+                delimiter.</td>
+        </tr>
+        <tr>
+            <td class="lines">isListItem</td>
+            <td class="lines">Checks if a basestring contains a specified listitem.</td>
+        </tr>
+        <tr>
+            <td class="lines">getListItemCount</td>
+            <td class="lines">Determines the number of items in a specified list.</td>
+        </tr>
+        <tr>
+            <td class="lines">getListItem</td>
+            <td class="lines">Retuns an item at a speicifed position in a list.</td>
+        </tr>
+        <tr>
+            <td class="lines">getUniqueItems</td>
+            <td class="lines">Takes a list of items with a separator (defaults to ; in first method) and eliminates duplicates.
+                <p>String getUniqueItems( String list )</p>
+                <p>String getUniqueItems( String list, String separator )</p>
+                <p> </p>
+                <p>For example:</p>
+                <p> S1;S1;S2;S3;S4;S4;S4 would be converted to S1;S2;S3;S4</p></td>
+        </tr>
+    </table>
+<p>&#160;</p>
+<button class="top">
+  <a href="#Top" class="top">Top <img class="icon" src="../../images/base/arwup.gif" width="11" height="11" alt="Return to top of page" border="0"></a>
+  </button>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

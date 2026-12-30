@@ -1,0 +1,2560 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Scheduling and Events">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Event Plans</title>
+        <meta name="description" content="Describes how to define and maintain Event Plans, which define business rules that can modify the behavior of LabVantage functionality." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Event Plans</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#HighLevelDefinitions">High-Level 
+                      Definitions</a> </p>
+                                                <p class="index2"><a href="#EventsandEventPlans">Events and 
+                      Event Plans</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventTypes">Event Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventConditions">Event Conditions</a>
+                                                </p>
+                                                <p class="index3"><a href="#SetupConditions">Setup Conditions</a>
+                                                </p>
+                                                <p class="index3"><a href="#FilterConditions">Filter Conditions</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventFunctions">Event Functions</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventProperties">Event Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#GlobalandLocalEventPlans">Global 
+                      and Local Event Plans</a>
+                                                </p>
+                                                <p class="index3"><a href="#GlobalEventPlans">Global Event 
+                      Plans</a>
+                                                </p>
+                                                <p class="index3"><a href="#LocalEventPlans">Local Event Plans</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#BasicExamplesCreatingEventPlans">Basic 
+                      Examples: Creating Event Plans</a>
+                                                </p>
+                                                <p class="index2"><a href="#CreatingaGlobalEventPlan">Creating 
+                      a Global Event Plan</a>
+                                                </p>
+                                                <p class="index2"><a href="#CreatingaLocalEventPlan">Creating 
+                      a Local Event Plan</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EventPlanListPage">Event Plan 
+                      List Page</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EventPlanMaintenancePage">Event 
+                      Plan Maintenance Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventPlanTree">Event Plan Tree</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventPlanTab">Event Plan Tab</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventPlanPropertiesTab">Event 
+                      Plan Properties Tab</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EventMaintenancePage">Event Maintenance 
+                      Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventTab">Event Tab</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventPropertiesTab">Event Properties 
+                      Tab</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventOptionsTab">Event Options 
+                      Tab</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EventFunctionMaintenancePage">Event 
+                      Function Maintenance Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventFunctionTab">Event Function 
+                      Tab</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventFunctionPropertiesTab">Event 
+                      Function Properties Tab</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventFunctionOptionsTab">Event 
+                      Function Options Tab</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#SDIMaintenanceEventPlanDetail">SDIMaintenance 
+                    Event Plan Detail</a> </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EventTypes2">Event Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventTypeListPage">Event Type 
+                      List Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventTypeMaintenancePage">Event 
+                      Type Maintenance Page</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="HighLevelDefinitions"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          High-Level Definitions</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventsandEventPlans">Events and Event Plans</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Event Plans let you define business rules that can modify the behavior of LabVantage 
+  functionality. In general, Event Plans perform functions when "Events" 
+  occur according to this logical model:</p>
+        <table style="margin-left: 0.5em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>When an <b>[ Event ]</b> occurs under these <b>[ Event Conditions ]</b> 
+      , do these <b>[ Event Functions ]</b>.</td>
+            </tr>
+        </table>
+        <p> Examples:</p>
+        <table style="margin-top: 0.5em; margin-left: 1em" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> "When a Sample is Received and the Sample Type is "External", 
+      add a Test and Specification to the Sample, then notify the Lab Manager". 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk" width="135"><b>Event Plan</b></td><td class="linesblk"><b>Event</b></td><td class="linesblk"><b>Event Conditions</b></td><td class="linesblk"><b>Event Functions</b></td></tr><tr align="left" valign="top"><td class="lines" width="135">Sample Received</td><td class="lines">Sample is Received</td><td class="lines">Sample Type is External.</td><td class="lines"> Add a Test to the Sample 
+            <p>Add a Specification to the Sample</p><p>Notify the Lab Manager</p></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.5em; margin-left: 1em" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> "When a Specification fails for a Sample that is associated with 
+      Product-A, add another Test to the Sample, then notify the Lab Manager". 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk" width="135"><b>Event Plan</b></td><td class="linesblk"><b>Event</b></td><td class="linesblk"><b>Event Conditions</b></td><td class="linesblk"><b>Event Functions</b></td></tr><tr align="left" valign="top"><td class="lines" width="135">Specification Failed</td><td class="lines">Specification fails</td><td class="lines">Sample is associated with Product-A</td><td class="lines"> Add another Test to the Sample 
+            <p>Notify the Lab Manager </p></td></tr></table></td>
+            </tr>
+        </table>
+        <p>You can define multiple Events in an Event Plan. For example, a single Event 
+  Plan can have 3 Events: creation of a Sample, creation of a Batch, and creation 
+  of a Project </p>
+        <p>You can also define multiple Event Plans to handle varying scenarios throughout 
+  a system operation. For example, during the Sample life cycle, you can create 
+  separate Event Plans to perform functions during Sample creation, receipt, completion, 
+  and approval. Multiple Event Plans can also perform different functions in response 
+  to the same Event. For example, when a Sample is received, one Event Plan can 
+  notify the customer, while another Event Plan can add more Tests.</p>
+        <p>Event Plans are created using intuitive graphical interfaces, thus eliminating 
+  the need for programmatic solutions and customized code. Creating Event Plans 
+  is a system administrator function that is done as part of overall system configuration. 
+  Once created, non-administrative users can see what the Event Plan did to the 
+  relevant SDI.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventTypes">Event Types</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Events are based on "Event Types". Event Types monitor LabVantage 
+  activity and tell the Event Manager what it needs to know for a given Event. 
+  For example, when you modify a Sample, a PostEdit Event object is generated. 
+  If the Event Plan defines a "SampleValueChanged" Event Type, the Event 
+  Plan is able to respond to the change in Sample value. Other examples:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A "SampleStatusChanged" Event Type lets a "Sample Received" 
+      Event Plan detect a change in Sample Status.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A "BatchStatusChanged" Event Type lets a "Batch Released" 
+      Event Plan detect the release of a Batch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A "TestCreated" Event Type lets a "Tests Added" Event 
+      Plan detect the addition of Tests to a Sample.</td>
+            </tr>
+        </table>
+        <p>Event Types are defined independently, i.e., they are standalone entities that 
+  can be reused for any Event Plan. </p>
+        <p>All Event Types are based on a core set of "primitive" Event Types. 
+  Primitives are the lowest-level Event Types, i.e., they are not based on other 
+  Event Types. Event Types can be created based on the primitives to provide more 
+  specialized functionality. For example:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The "SampleStatusChanged" Event Type is a specialized form of 
+      the primitive "PrimaryValueChanged".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The "BatchCreated" Event Type is a specialized form of the primitive 
+      "SDICreated".</td>
+            </tr>
+        </table>
+        <p>The above examples are provided with LabVantage. You can create your own specialized 
+  Event Types from the primitives, such as:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A "ProtocolCreated" Event Type based on the primitive "SDICreated" 
+      (Protocol is an SDC).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A "StabilityStatusChanged" Event Type based on the primitive 
+      "PrimaryValueChanged" (Stability Status is a primary value).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventConditions">Event 
+        Conditions</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Event Conditions can be imposed on Events. For example, a "Sample Received" 
+  Event will add a Test only if the Sample Type is "External". In general, 
+  the Event "fires" when all Event Conditions have been met for an Event. There are two kinds of Event Conditions:</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SetupConditions">Setup Conditions</a></b> </td>
+            </tr>
+        </table>
+        <p>"Setup Conditions" are mandatory. For example, the "SDICreated" 
+  Event Type requires the "SDC" Setup Condition because it must know 
+  the SDC for the SDI you will be creating. Setup Conditions are often defined 
+  in a cascading style. For example, the "PrimaryValueChanged" Event 
+  Type requires Event Conditions that define an SDC, then a column, and finally 
+  a column value.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="FilterConditions">Filter Conditions</a></b> </td>
+            </tr>
+        </table>
+        <p>"Filter Conditions" are optional. For example, the "SampleStatusChanged" 
+  Event Type can have an Event Condition that reports the status change only for 
+  a specific Sample Type. You cannot define Filter Conditions until all Setup 
+  Conditions are defined.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventFunctions">Event 
+        Functions</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p> When an Event fires, all Event Functions associated with the Event are executed. 
+  Event Functions essentially define what happens when an Event fires.</p>
+        <p>Event Functions are Action Blocks or Groovy script that you create using the 
+  <a href="../actionblock/actionblock.htm">Action Block Editor</a>. To simplify 
+  processing logic or readability of Action Blocks, you can associate multiple 
+  Event Functions with an Event.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventProperties">Event 
+        Properties</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Adding Event Properties to the Event Function can make Event Plans more generic. 
+  For example, if you want a single Event Plan with a "Batch Released" 
+  Event to print a different COA report depending on the Batch Type, you could 
+  add an Event Property for the report. When the Event Plan is linked to the different 
+  Batches, the value of the Event Property (ReportId) can be populated and processed 
+  with the Event Function. Event Properties can be defined for the entire Event 
+  Plan, specific Events, and specific Functions.</p>
+        <p>Event Properties can be defined with default values and can be declared as 
+  "mandatory". When an Event Plan is explicitly added to a specific 
+  SDI (as described in <a href="#LocalEventPlans">Local Event Plans</a> below), 
+  Event Properties that are not "readonly" or "hidden" can 
+  be modified in the Event Plan.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GlobalandLocalEventPlans">Global and Local Event Plans</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="GlobalEventPlans">Global Event Plans</a></b>
+                </td>
+            </tr>
+        </table>
+        <p>Most Global Event Plans provided OOB are "SDC-based", meaning that 
+  you associate them with a specific SDC. SDC-based Global Event Plans are processed 
+  only for Events occurring on the specific SDC. For example, an SDC-based Global 
+  Event Plan for the Sample SDC will process only Events that occur on Samples 
+  (such as creation or modification of Samples). Only Events specific to a single 
+  SDC can be added to an SDC-based Global Event Plan. In a Global Event Plan that 
+  is SDC-based:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If there is only one Event in the Global Event Plan, the Event must act 
+      on a specific SDC. An example is an Event Plan that contains a SampleCreated 
+      Event. The Event adds a Batch each time a Sample is created. There is only 
+      one Event, and it acts on Samples.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If there are multiple Events in the Global Event Plan, all Events must 
+      act on the same SDC. An example is an Event Plan that contains two SampleCreated 
+      Events. One Event creates a Batch each time a Sample is added, the other 
+      Event creates a Workorder each time a Sample is created. Both Events act 
+      on Samples.</td>
+            </tr>
+        </table>
+        <p>Global Event Plans can also be "non-SDC-based", meaning:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>One or more Events do not act on any SDC. An example is an Event Plan 
+      that contains an Event authenticating a User's logon. This does not act 
+      on any SDC. It acts only on the system logon Event.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+                    <p style="margin-top: 0em; margin-bottom: 0em; margin-left: 1em">and / or</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>All Events do not act on the same SDC. An example is an Event Plan that 
+      creates two Events: a SampleCreated Event and a BatchCreated Event. The 
+      SampleCreated Event creates a Batch each time a Sample is created, so this 
+      Event acts on Samples. The BatchCreated Event creates a Workorder each time 
+      a Batch is created, so this Event acts on Batches. Each Event acts on a 
+      different SDC.</td>
+            </tr>
+        </table>
+        <p>In Global Event Plans, Events are checked every time they occur in the system. 
+  For example, if a Global Event Plan contains an Event that creates a Sample 
+  SDI, the Event fires each time a Sample is created (assuming all Event Conditions 
+  are met).</p>
+        <p>Global Event Plans are not recorded in the SDIEventPlan table (unless modifications 
+  are made to the properties of the plan). However, the SDIEventPlanLog will record 
+  them for auditing purposes.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocalEventPlans">Local 
+      Event Plans</a></b> </td>
+            </tr>
+        </table>
+        <p>Local Event Plans are always specific to an SDC because they define business 
+  rules for specific SDIs. Accordingly, all Events that you add to a Local Event 
+  Plan must act on the same SDC.</p>
+        <p>Local Event Plans are explicitly added to a specific SDI. In fact, Local Event 
+  Plans must be added to an SDI before they can take effect and act on the SDI.</p>
+        <p> You have three options for using Local Event Plans:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>You can add a Local Event Plan to an SDI in the Event Plan detail tab 
+      of an SDI Maintenance page. When you add an Event Plan here, you choose 
+      from a list that shows only the Local Event Plans available for that SDI. 
+      For example, on the Sample Maintenance page, the list of available Event 
+      Plans would show only Local Event Plans that act on Samples.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>If one of the Events in the Local Event Plan has to do with creating the 
+      Sample itself, adding the Event Plan to a Sample Maintenance page makes 
+      no sense (since the Sample has already been created). In this case, you 
+      can add the Local Event Plan in the Event Plan detail tab of a Sample Template 
+      Maintenance page. The Local Event Plan then acts on the Sample Template. 
+      For example, if the Local Event Plan contains an Event to create a Sample, 
+      the Event will fire when you create a Sample based on that Sample Template.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Use the <a href="../policies/CopyDownPolicy.htm">Copy-Down Policy</a><b></b> to copy an Event Plan between SDCs that are linked by foreign key. 
+      For example, you can create a Product SDI called "Product-A". 
+      In the Product Maintenance page for "Product-A", add a Local Event 
+      Plan that fires an Event whenever you create a Sample that is associated 
+      with Product-A. You can setup the Copy-Down Policy to Copy the Product's 
+      Local Event Plan to a Sample. The Event is then fired whenever you create 
+      a Sample that is associated with Product-A. The Local Event Plan will be 
+      in effect from Sample creation onward.</td>
+            </tr>
+        </table>
+        <p> The <a href="../wpd05/sdieventplanmaintElement.htm">sdieventplanmaint Element</a> 
+  configures the Event Plan detail tab of an SDI Maintenance page. This Element 
+  defines two modes of operation for Local Event Plans:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>"Host" mode refers to adding a Local Event Plan directly to 
+      an SDI or SDI Template as described in options 1 and 2 above.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>"Linked" mode refers to copying-down the Local Event Plan as 
+      described in option 3 above.</td>
+            </tr>
+        </table>
+        <p> Local Event Plans are recorded in the SDIEventPlan and SDIEventPlanLog table.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="BasicExamplesCreatingEventPlans"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Basic Examples: Creating Event Plans</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Before delving into details, here are some examples that demonstrate the basics 
+  of creating Event Plans.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaGlobalEventPlan"></a>Creating a Global 
+        Event Plan</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In this example, we create a <a href="#GlobalEventPlans">Global Event Plan</a> 
+  to send the "admin" user a Bulletin whenever a Sample is logged in. 
+  Accordingly, this example assumes you are logged into LabVantage as the "admin" 
+  user. </p>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Open the Event Plan List page from System Admin → Scheduling &amp; 
+        Events → Event Plans: </p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/001_EventPlanList_001.png" width="1444" height="153" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Add an Event Plan by clicking "Add".</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Event Plan Maintenance page opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/002_EventPlanMaint_001.png" width="790" height="244" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Enter or select these values, then click "Save":</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Field</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Event Plan</td>
+                            <td class="lines">CreateSampleBulletin</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">Send Bulletin On Sample Creation</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Scope</td>
+                            <td class="lines">Global</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">SDC</td>
+                            <td class="lines">Sample</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Status</td>
+                            <td class="lines">Active</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Allow Modifications</td>
+                            <td class="lines">Check this.</td>
+                        </tr>
+                    </table>
+                    <p>Add an Event by clicking "Add Event".</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Event form opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/003_EventForm_001.png" width="790" height="293" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Enter these values, then click "Save":</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Field</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">Create Sample</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Event Type</td>
+                            <td class="lines">Select "SampleCreated".</td>
+                        </tr>
+                    </table>
+                    <p>Add an Event Function by clicking "Add Function"</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Event Function form opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/004_FunctionForm_001.png" width="799" height="316" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Enter "Notify Admin" for the "Description" of the 
+        Event Function.</p>
+                    <p>Define Event Function processing (specify what the Function will do) 
+        by clicking "Edit" in the "Processing" section. </p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The <a href="../actionblock/actionblock.htm">Action Block Editor</a> 
+        opens.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/005_GAP_001.png" width="812" height="373" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>In the editor, add the SendBulletin Action to the Action Block. Define 
+        these SendBulletin properties:</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Input Property Id</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">To (User)</td>
+                            <td class="lines">admin</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">[s_sample_s_sampleid] Created</td>
+                        </tr>
+                    </table>
+                    <p>Save by clicking OK.</p>
+                    <table class="linesblk" width="490" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+                        <tr>
+                            <td>
+                                <table width="490" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="67" align="center">
+                                            <p style="margin-top: 0em;"> <img src="../../images/base/warnicon.jpg" width="40" height="35" /></p>
+                                        </td>
+                                        <td width="470">
+                                            <p style="margin-top: 0.3em;margin-bottom: 0.5em;">When specifying 
+                    conditional expressions for <a href="#" class="selected">Event 
+                    Plans</a>, you must preface the expression with "inputs". 
+                    See <a href="../actionblock/actionblock.htm#GraphicalConditionalBlocks">Conditional 
+                    Blocks</a>.</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The "Processing" section shows a read-only summary of the Action 
+        Block:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/006_FunctionForm_002.png" width="799" height="365" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Save the Event Plan by clicking "Save"</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Test the Event Plan by creating a Sample. Check the Bulletins. The Bulletin 
+        should have been sent when the Sample was created.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/007_Bulletin_001.png" width="1447" height="250" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>8.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Once again, open the Event Plan List page from System Admin → Scheduling 
+        &amp; Events → Event Plans. Select the Event Plan you just created, 
+        then click "Edit". The Event Plan Maintenance page opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/008_FilterCondition_001.png" width="790" height="324" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Select the "Create Sample" Event, then add a Filter Condition 
+        to the Event by clicking "Add Filter Condition". Select or enter 
+        these values:</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Filter Condition</b>
+                            </td>
+                            <td class="linesblk"><b>Operator</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Sample Type</td>
+                            <td class="lines">equals</td>
+                            <td class="lines">Raw Material</td>
+                        </tr>
+                    </table>
+                    <p>This Event will fire only when the created Sample has a Sample Type equal 
+        to "Raw Material". Save the Event Plan.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>9.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Once again, create a Sample that has a Sample Type of "Raw Material". 
+        Note that another Bulletin is created for the new Sample.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/009_Bulletin_002.png" width="1442" height="275" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Now, create a Sample that has a Sample Type of "Finished". 
+        Note that a Bulletin is not issued.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="45" class="lines" bgcolor="#DCDCDC"><b>NOTE: </b>
+                </td>
+                <td class="lines"> Note that rather than hardcoding the User who receives 
+      the Bulletin in the SendBulletin Action (as in step 5), you can <s><b><font color="#FF0000">use</font></b></s> 
+      add a Function Property to the Event Function to define the user, then specify 
+      a variable in the SendBulletin Action. 
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/eventplans/010_FunctionProperty_001.png" width="983" height="178" /></td></tr></table><p>In the Properties tab for the Event Function, specify these values, then 
+        Save the Event Plan:</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk" width="135"><b>Property</b></td><td class="linesblk"><b>Editor Style</b></td><td class="linesblk"><b>Prompt</b></td><td class="linesblk"><b>Default Value</b></td><td class="linesblk"><b>Mandatory</b></td></tr><tr align="left" valign="top"><td class="lines" width="135">sendto</td><td class="lines">Users</td><td class="lines">Enter Bulletin Recipient</td><td class="lines">admin</td><td class="lines">Check this.</td></tr></table><p>Click "Edit" in the "Processing" section of 
+        the "Function" tab.</p><p>Drag the sendto property from "Available Properties" to the 
+        user Input Property. This creates the [sendto] variable. Click OK.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/eventplans/011_GAP_002.png" width="803" height="370" /></td></tr></table><p>Return to the Event Plan and Save it.</p><p>When you create another Sample of Sample Type "Raw Material", 
+        another bulletin will be created. The default value "admin" 
+        will be substituted for the [sendto] variable in the SendBulletin Action.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="30">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>10.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Edit one of the Samples you created in the previous example. In the Sample 
+        Maintenance page, click the Event Plans tab in the SDI Maintenance detail. 
+        This tab shows a summary of the Global Event Plan you created.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/012_EventTab_001.png" width="718" height="245" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Note that when you added the Event Function Property, you specified an 
+        Input Box with a prompt. The Event Plan detail shows this ("Enter 
+        Bulletin Recipient"). Since you chose the "Allow Modifications" 
+        option when you created the Event Plan, you can change the Bulletin recipient 
+        by clicking "Modify".</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaLocalEventPlan"></a>Creating 
+        a Local Event Plan</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In this example, we create a <a href="#LocalEventPlans">Local Event Plan</a> that will send a Bulletin to the "admin" User when a Data Set is added to a Sample. 
+  As stated in <a href="#GlobalandLocalEventPlans">Global and Local Event Plans</a>, 
+  Local Event Plans are explicitly added to a specific SDI, SDI Template, or by 
+  copying-down the Local Event Plan from a parent SDC linked by foreign key. All 
+  Local Event Plans added to an SDI must act on the same SDC.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="HostMode"></a>Host Mode</b> </td>
+            </tr>
+        </table>
+        <p>As stated in <a href="#GlobalandLocalEventPlans">Global and Local Event Plans</a>, 
+  the sdieventplanmaint Element defines "Host" mode as adding a Local 
+  Event Plan directly to an SDI or SDI Template. Here is an example:</p>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>You create a Local Event Plan in the same manner as you create a Global 
+        Event Plan, except that you set the "Scope" to "Local":</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/013_LocalPlan_001.png" width="790" height="244" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>For this Event Plan, enter or select these values, then click "Save":</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Field</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Event Plan</td>
+                            <td class="lines">LocalDataSetBulletin</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">Send Bulletin On Data Set Creation</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Scope</td>
+                            <td class="lines">Local</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">SDC</td>
+                            <td class="lines">Sample</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Status</td>
+                            <td class="lines">Active</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Allow Modifications</td>
+                            <td class="lines">Check this.</td>
+                        </tr>
+                    </table>
+                    <p>Once again, add an Event by clicking "Add Event".</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Event form opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/013a_LocalPlan_002.png" width="790" height="316" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Enter these values, then click "Save":</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Field</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">CreateDataSet</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Event Type</td>
+                            <td class="lines">Select "DataSetCreated".</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">SDC Equals</td>
+                            <td class="lines">Select "Sample".</td>
+                        </tr>
+                    </table>
+                    <p>Once again, sdd an Event Function by clicking "Add Function"</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Event Function form opens:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/013b_LocalPlan_003.png" width="799" height="316" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Enter "Notify Admin" for the "Description" of the 
+        Event Function. Click "Edit" in the "Processing" section.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The <a href="../actionblock/actionblock.htm">Action Block Editor</a> 
+        opens.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/013c_LocalPlan_004.png" width="805" height="372" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>As in the Global Event Plan example, drag the "sendto" property 
+        into the "To (User)" field and define these SendBulletin properties:</p>
+                    <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk" width="135"><b>Input Property Id</b>
+                            </td>
+                            <td class="linesblk"><b>Value</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">To (User)</td>
+                            <td class="lines">[sendto]</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines" width="135">Description</td>
+                            <td class="lines">Data Set Created for [s_sample_s_sampleid]</td>
+                        </tr>
+                    </table>
+                    <p>Save by clicking OK.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Set the Properties as you did in the Global Event Plan:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/013d_LocalPlan_005.png" width="983" height="178" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Adding a Local Event Plan to an SDI involves performing the same steps 
+        as adding a Local Event Plan to an SDI Template. To avoid repetition, 
+        this example adds the Local Event Plan to an SDI.</p>
+                    <p>Edit a Sample. In the Event Plan detail tab of the Sample Maintenance 
+        page, click "Add Event Plan". The Lookup shows only Active Local 
+        Event Plans that are associated with the same SDC (Sample):</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/014_MaintTabLocalLookup_001.png" width="786" height="343" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Select the Local Event Plan. The new Local Event Plan is shown in the 
+        tab.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/015_MaintTabLocalPlans_001.png" width="718" height="397" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Click Save to save the changes.</p>
+                    <p>This would be a good time to note that any Events that have already occurred 
+        will no longer fire.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Add a Data Set to the Sample. The new Bulletin should be sent.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/015a_SampleMaintLocalPlan_001.png" width="652" height="204" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LinkedMode"></a>Linked 
+      Mode</b> </td>
+            </tr>
+        </table>
+        <p>As stated in <a href="#GlobalandLocalEventPlans">Global and Local Event Plans</a>, 
+  the <a href="../wpd05/sdieventplanmaintElement.htm">sdieventplanmaint Element</a> 
+  defines "Linked" mode as using the <a href="../policies/CopyDownPolicy.htm">Copy-Down 
+  Policy</a> to copy an Event Plan between SDCs that are linked by foreign key. 
+  As provided OOB, the Sample SDC (the "linked SDC") has a foreign key 
+  column that links to the primary key in the Product SDC (the "primary SDC"). 
+  The Local Event Plan will then fire an Event whenever you create a Sample that 
+  is associated with the Product SDI. The Product-Sample relationship is preconfigured 
+  for you OOB. For an example configuration, see the <a href="../wpd05/sdieventplanmaintElement.htm">sdieventplanmaint 
+  Element</a>. Here is the result after configuration:</p>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #000000;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>After the Copy-Down Policy and Product Maintenance page have been configured, 
+        editing the Product (primary SDI) shows the "Linked Event Plans" 
+        tab in the detail. In this tab are the Event Plans that will be copied-down 
+        to any Sample SDI (linked SDI) upon creation, provided that the Sample 
+        is associated with a Product SDI.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/eventplans/016_MaintTabLinkedLocal_001.png" width="807" height="441" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="EventPlanListPage"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Event Plan List Page</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>The Event Plan List page (accessed from the tramstop System Admin → Scheduling 
+  &amp; Events → Event Plans) lets you add, edit, copy, view, and delete 
+  Event Plans.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/017_EventPlanList_002.png" width="1073" height="219" />
+                </td>
+            </tr>
+        </table>
+        <p>These buttons operate on the selected Event Plans:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Button</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Add</td>
+                <td class="lines"> Opens the Event Plan Maintenance page to allow creation 
+      of a new Event Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Edit</td>
+                <td class="lines">Opens the Event Plan Maintenance page to allow editing of 
+      the selected Event Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Copy</td>
+                <td class="lines"> Creates a copy of the selected Event Plan and prompts for 
+      a new Event Plan identifier. The copy is created with the new identifier.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">View</td>
+                <td class="lines">Opens the Event Plan Maintenance page to allow viewing the 
+      selected Event Plan in read-only mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Delete</td>
+                <td class="lines">Deletes the selected Event Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Manage Categories</td>
+                <td class="lines">Lets you associate <a href="../maint/categories.htm">Categories</a> 
+      with Event Plans.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Export</td>
+                <td class="lines">Exports the Event Plans using the <a href="../ctt/ctt.htm">Configuration 
+      Transfer Tools</a>. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">
+      Show Records
+      <p>Hide Records</p></td>
+                <td class="lines">Lets you specify if both "Active" and "Inactive" 
+      Event Plan SDIs are shown (see <a href="../maint/activeinactivesdis.htm">Active 
+      and Inactive SDIs</a>).</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="EventPlanMaintenancePage"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Event Plan Maintenance Page</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventPlanTree"></a>Event 
+        Plan Tree </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Plan Maintenance page is rendered in two frames. The left frame maintains 
+  the Event Plan tree, which shows the structure of the Event Plan:</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/018_EventPlanMaint_002.png" width="790" height="244" />
+                </td>
+            </tr>
+        </table>
+        <p>The Event Plan tree is synchronized with the forms in the right frame. The 
+  tree structure is updated as you build the Event Plan. Selecting a tree item 
+  shows the corresponding details in the right frame. The tree in the left frame 
+  lets you determine the sequence in which Events and Event Functions will occur.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/019_EventPlanTree_001.png" width="174" height="143" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines"> 1.</td>
+                <td class="lines"> Adds a new Event to the bottom of the tree. This duplicates 
+      the "Add Event" button on the Event Plan Maintenance page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">2.</td>
+                <td class="lines">Adds a new Event Function to the bottom of the tree. This 
+      duplicates the "Add Function" button on the Event Plan Maintenance 
+      page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> 3.</td>
+                <td class="lines">Changes the sequence of Events and Event Functions by moving 
+      the selecting item up or down the tree. You cannot move an Event Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">4.</td>
+                <td class="lines">Displayed if another connection has this Event Plan locked.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventPlanTab"></a>Event 
+        Plan Tab </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Plan tab configures details at the highest level of the Event Plan.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/020_EventPlanForm_001.png" width="553" height="230" />
+                </td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Event Plan</td>
+                <td class="lines">Unique identifier of the Event Plan. This will be used to 
+      identify the Event Plan in the tree. If you edit an Event Plan, you cannot 
+      change its identifier.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Description</td>
+                <td class="lines">Description of the Event Plan. This will be displayed on 
+      the Event Plan List page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Scope</td>
+                <td class="lines">Determines whether this is a <a href="#GlobalEventPlans">Global 
+      Event Plan</a> or <a href="#LocalEventPlans">Local Event Plan</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SDC</td>
+                <td class="lines"> Determines the SDC on which the Event Plan will act. For 
+      example, if you choose "Sample", the Events in the Event Plan 
+      will act on Sample SDCs. 
+      <p>You must specify an SDC for Local Event Plans and SDC-based Global Event 
+        Plans. You need not specify an SDC for non-SDC-based Global Event Plans. 
+        See <a href="#GlobalandLocalEventPlans">Global and Local Event Plans</a> 
+        for more information.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Status</td>
+                <td class="lines">Determines whether the Event Plan is Active or Inactive. 
+      This is a status mechanism that is specific to Event Plans.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Modifications</td>
+                <td class="lines">Determines if the Event Plan can be modified in the Event 
+      Plan detail tab of an SDI Maintenance page.</td>
+            </tr>
+        </table>
+        <p>If you attempt to leave the page without saving changes, you will receive a 
+  verification prompt. Saving an Event Plan:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Validates the Event Plan identifier, which must be specified and not equal 
+      to the default value. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Switches the Event Plan form to edit mode.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventPlanPropertiesTab"></a>Event 
+        Plan Properties</span> Tab</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Plan Properties tab configures properties at the highest level of 
+  the Event Plan. This same "Properties" tab is available for Event 
+  Plans, Events, and Event Functions.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/021_EventPlanProp_001.png" width="747" height="163" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Field/Option</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Property</td>
+                <td class="lines">Unique identifier of the property. This must be a valid 
+      identifier. For example, if you declare a property called sendto and you 
+      intend to pass the property into an Action, the Action must have a [sendto] 
+      variable declared as an input property.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Editor Style</td>
+                <td class="lines">Determines the Editor Style <b></b> that will be used when 
+      the property is displayed in the Event Plan detail tab of an SDI Maintenance 
+      page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Prompt</td>
+                <td class="lines">Determines the prompt that will be shown when the property 
+      is displayed in the Event Plan detail tab of an SDI Maintenance page. For 
+      example, if the property defines an email address, this could be "Enter 
+      email address".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Default Value</td>
+                <td class="lines">Value that will be displayed for the Prompt (above) by default.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Mandatory</td>
+                <td class="lines">When checked, the property must have a value. This can be 
+      the Default Value, or a value as mandatory, i.e., it must have a value Default 
+      Value or the value must be entered by a user in the Event Plan detail tab 
+      of an SDI Maintenance page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">ReadOnly</td>
+                <td class="lines">When checked, the property will not be editable in the Event 
+      Plan detail tab of an SDI Maintenance page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Hidden</td>
+                <td class="lines">When checked, the property will be hidden in the Event Plan 
+      detail tab of an SDI Maintenance page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">X</td>
+                <td class="lines">Removes the property.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Button</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Add Property</td>
+                <td class="lines">Creates an empty property definition row.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="EventMaintenancePage"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Event Maintenance Page</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventTab"></a>Event 
+        Tab</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event tab configures details at the Event level of the Event Plan. </p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/022_EventForm_002.png" width="553" height="309" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Description</td>
+                <td class="lines">Description of the Event. This will be used to identify 
+      the Event in the tree.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Event Type</td>
+                <td class="lines"><a href="#EventTypes">Event Type</a> on which the Event 
+      is based. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Conditions</td>
+                <td class="lines"> If the Event Type requires <a href="#SetupConditions">Setup 
+      Conditions</a>, they are displayed. You must specify Setup Conditions, as 
+      the Event Type requires them as inputs. 
+      <p>After specifying Setup Conditions (if any), you can further narrow the 
+        Event Condition by clicking "Add Filter Condition".</p><p>For cascading Conditions, you must enter values incrementally (such as 
+        first Condition, second Condition, third Condition).</p><p> For both Global and Local Event Plans, Events with a Setup Condition 
+        that includes an SDC automatically default to the Event Plan SDC.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Button</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Add Filter Condition</td>
+                <td class="lines"> Offers additional filtering of the Event. For example, 
+      if you are creating a Sample, the Filter Condition could specify that the 
+      BatchId begins with LVBAT. The Event would then apply only to Samples belonging 
+      to Batches that begin with the string LVBAT. 
+      <p>Filter Condition operators and the value editor change according to the 
+        Filter Condition selected.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Add Function</td>
+                <td class="lines">Adds an Event Function to the Event, appends it to the <a href="#EventPlanTree">Event 
+      Plan Tree</a>, and opens the <a href="#EventFunctionMaintenancePage">Event Function 
+      Maintenance page</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Delete Event</td>
+                <td class="lines">Deletes the Event from the Event Plan.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventPropertiesTab"></a>Event 
+        Properties</span> Tab</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This works in the same manner as the <a href="#EventPlanPropertiesTab">Properties 
+  tab for Event Plans</a>. This lets you use the same mechanism to specify properties 
+  for the Event.</p>
+        <div align="left">
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventOptionsTab"></a>Event 
+        Options Tab</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Options tab configures details concerning Event firing and logging.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/023_EventOptions_001.png" width="553" height="128" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Option</b>
+                </td>
+                <td class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Event Firing</td>
+                <td class="lines"> Determines if and when the Event fires when the Event Plan 
+      is executed:
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Always</td><td class="lines"> Fires the Event every time the Event Conditions are 
+            met (default). </td></tr><tr align="left" valign="top"><td class="lines">Once</td><td class="lines">Fires the Event only the first time Event Conditions 
+            are met. The Event must not have previously fired. This promotes the 
+            Event Logging to "Summary" if it is not already set.</td></tr><tr align="left" valign="top"><td class="lines">After First</td><td class="lines">Fires the Event only after the first time Event Conditions 
+            are met. The Event must have previously fired at least once. This 
+            promotes the Event Logging to "Summary" if it is not already 
+            set.</td></tr><tr align="left" valign="top"><td class="lines">Never</td><td class="lines">Never fires the Event, even if Event Conditions are 
+            met.</td></tr></table><p>In addition to these settings, also note that (in general) an Event will 
+        fire if: </p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>There are no Event Conditions to evaluate.</td></tr><tr align="left" valign="top"><td>•</td><td>At least one Event item in the Event object matches the Event Conditions 
+            of the Event in the Event Plan.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Event Logging</td>
+                <td class="lines"> Determines the logging threshold when the Event fires: 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Threshold</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">None</td><td class="lines"> No logging is performed when the Event fires. The 
+            Event Plan History will not be available if this option is selected.</td></tr><tr align="left" valign="top"><td class="lines">Summary</td><td class="lines">Performs a summary detail of the Events as they fire. 
+            This is logged in the EventPlanHistory table and can be viewed in 
+            the Event Plan History.</td></tr><tr align="left" valign="top"><td class="lines">Debug</td><td class="lines">In addition to Summary details, this generates a full 
+            debug log to the level of Function processing and Action Blocks. This 
+            is logged in the EventPlanHistory table and can be viewed in the Event 
+            Plan History. This is verbose, so it should not be used in a production 
+            environment.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="EventFunctionMaintenancePage"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Event Function Maintenance Page</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventFunctionTab"></a>Event 
+        Function Tab</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Function tab configures details at the Event Function level of the 
+  Event Plan. </p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/024_FunctionForm_003.png" width="562" height="351" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Field</b>
+                </td>
+                <td class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Description</td>
+                <td class="lines">Description of the Function. This will be used to identify 
+      the Function in the tree.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Processing</td>
+                <td class="lines"> "Edit" opens the Action Block Editor, which lets 
+      you use Action Blocks and Groovy to define Function processing. 
+      <p>In the GAP, the "Available Properties" list shows properties 
+        from the current Function, the parent Event, and the Event Plan.</p><p>The Processing area of the form shows a non-editable rendering of the 
+        GAP.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Button</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Add Function</td>
+                <td class="lines"> Adds a new Function to the Event Plan.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventFunctionPropertiesTab"></a>Event 
+        Function Properties Tab</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This works in the same manner as the <a href="#EventPlanPropertiesTab">Properties 
+  tab for Event Plans</a>. This lets you use the same mechanism to specify properties 
+  for the Event.</p>
+        <div align="left">
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventFunctionOptionsTab"></a>Event 
+        Function Options Tab</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Function Options tab configures details concerning Event processing.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/025_FunctionOptions_001.png" width="553" height="316" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Option</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Group<br />
+      Processing</td>
+                <td class="lines"> Determines how the Function is processed when the Event 
+      generates multiple Event items. For example, adding 3 Samples during Sample 
+      Login generates 3 Event items. 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Grouped<br />
+            (default)</td><td class="lines"> Pushes Event items into Actions as a group defined 
+            by a semicolon-separated list. Example: 
+            <p style="margin-left: 1em"> SendBulletin properties for 1 Sample:</p><table style="margin-top: 0em; margin-bottom: 0em; margin-left: 2em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><b>Property</b></td><td width="10"><b></b></td><td><b> Value</b></td></tr><tr align="left" valign="top"><td>sendto</td><td>&#160;</td><td>admin</td></tr><tr align="left" valign="top"><td>description</td><td>&#160;</td><td>S1 created</td></tr></table><p style="margin-left: 1em">SendBulletin properties for 3 Samples:</p><table style="margin-top: 0em; margin-bottom: 0em; margin-left: 2em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><b>Property</b></td><td width="10"><b></b></td><td><b> Value</b></td></tr><tr align="left" valign="top"><td>sendto</td><td>&#160;</td><td>admin</td></tr><tr align="left" valign="top"><td>description</td><td>&#160;</td><td>S1;S2;S3 created</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Grouped with<br />
+            matching properties</td><td class="lines"> Pushes Event items into Actions as a group defined 
+            by a semicolon-separated list, along with matching properties. Example: 
+            <p style="margin-left: 1em"> SendBulletin properties for 1 Sample:</p><table style="margin-top: 0em; margin-bottom: 0em; margin-left: 2em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><b>Property</b></td><td width="10"><b></b></td><td><b> Value</b></td></tr><tr align="left" valign="top"><td>sendto</td><td>&#160;</td><td>admin</td></tr><tr align="left" valign="top"><td>description</td><td>&#160;</td><td>S1 created</td></tr></table><p style="margin-left: 1em">SendBulletin properties for 3 Samples:</p><table style="margin-top: 0em; margin-bottom: 0em; margin-left: 2em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><b>Property</b></td><td width="10"><b></b></td><td><b> Value</b></td></tr><tr align="left" valign="top"><td>sendto</td><td>&#160;</td><td>admin;admin;admin</td></tr><tr align="left" valign="top"><td>description</td><td>&#160;</td><td>S1;S2;S3 created</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Individually</td><td class="lines"> Processes each Event item in its own Action call.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Missing<br />
+      Mandatory<br />
+      Properties</td>
+                <td class="lines"> Determines what happens when a mandatory Property required 
+      for Function processing is not set or otherwise unresolved: 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Generate Error<br />
+            (default)</td><td class="lines"> Event Plan processing halts and an exception is sent 
+            back to the originator of the Event (such as an Action). In turn, 
+            this may fail the Action.</td></tr><tr align="left" valign="top"><td class="lines">Ignore Function Processing</td><td class="lines"> Current Function processing for the Event is ignored 
+            and no error is generated. Note that there may be multiple Function 
+            processing blocks for an Event.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Transaction<br />
+      Scope</td>
+                <td class="lines">
+                    <p>Determines how Functions are processed with regard to transactions:</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk"><b>Option</b>
+                            </td>
+                            <td class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">Use Existing (default)</td>
+                            <td class="lines"> Function processing is performed in the same transaction 
+            as the originator of the Event. Any processing errors are thrown back 
+            to the originator of the Event and may halt processing.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">Create New</td>
+                            <td class="lines"> Function processing is performed in a new transaction. 
+            Errors in the new transaction will not affect the Event originator's 
+            transaction. Data will be committed in the new transaction regardless 
+            of whether the Event originator's transaction succeeds or fails.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">Suppress Error<br />
+            (Yes or No)</td>
+                            <td class="lines"> Yes suppresses/ignores errors generated in a "Create 
+            New" transaction. 
+            <p> When this is set to No (default), errors generated in a "Create 
+              New" transaction will generate an error in the Event originator's 
+              transaction.</p></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Asynchronous<br />
+      Processing</td>
+                <td class="lines">
+                    <p>Determines how Action Blocks defined for the Event Functions are processed. 
+        This option is available only for processing Action Blocks. Asynchronous 
+        processing of Groovy script is not supported.</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk"><b>Option</b>
+                            </td>
+                            <td class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">Yes</td>
+                            <td class="lines"> Asynchronous processing: The Event Function is put 
+            into the ToDo List for processing through the ToDoList Queue.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">No (default)</td>
+                            <td class="lines"> Synchronous processing: The Event Function is processed 
+            "on demand" when the Event occurs.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SDIMaintenanceEventPlanDetail"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SDI Maintenance Event Plan Detail</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The Event Plan detail tab on SDI Maintenance pages shows SDC-based Global Event 
+  Plans that act on the current SDC (meaning the SDC supported by the SDI Maintenance 
+  page) and Local Event Plans that act on the current SDC.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/026_EventTab_002.png" width="718" height="413" />
+                </td>
+            </tr>
+        </table>
+        <p>For each Event Plan, the Event Plans detail tab shows:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines"> 1.</td>
+                <td class="lines"> Event Plan tree. Events that have fired are identified 
+      with a check 
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/eventplans/027_EventFired_001.png" width="323" height="41" /></td></tr></table><p>If Event Logging is enabled in the <a href="#EventOptionsTab">Event 
+        Options tab</a>, Events that have an Event History 
+        recorded and have fired are highlighted with an alternate event icon. 
+        For Events that have not fired, hovering over the Event Plan icon shows 
+        a tooltip to that effect.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">2.</td>
+                <td class="lines">Properties defined for each level of the Event Plan (Event 
+      Plan Properties, Event Properties, and Event Function Properties).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> 3.</td>
+                <td class="lines"> If the "Allow Modifications" option is checked 
+      on the Event Plan Maintenance page, the "Modify" button lets you 
+      change the Property values. 
+      <p>In SDI Templates, property attributes are shown next to each property, 
+        and "Modify" lets you edit them. However, after you create the 
+        SDI from the Template, the property attributes are not visible.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">4.</td>
+                <td class="lines">Indicates whether this is a Global or Local Event Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">5.</td>
+                <td class="lines">For Local Event Plans, "Remove" lets you remove 
+      the Local Event Plan from the SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">6.</td>
+                <td class="lines">"Add Event Plan" opens a lookup that lists Active 
+      Local Event Plans for the current SDC. Choosing one of these Local Event 
+      Plans adds it to the SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">7.</td>
+                <td class="lines"> "View Event Plan History" shows a history depending 
+      on settings in the <a href="#EventOptionsTab">Event Options tab</a>. 
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/eventplans/029_EventPlanHistory_001.png" width="697" height="111" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">8.</td>
+                <td class="lines">"Show full event plan" toggles between showing 
+      the full Event Plan and showing only Event Functions.</td>
+            </tr>
+        </table>
+        <p>If you use the Copy-Down Policy to copy an Event Plan between SDCs that are 
+  linked by foreign key (See <a href="#LinkedMode">Linked Mode</a>), the Linked 
+  Event Plans detail adds a dropdown list of SDCs. If the Event Plan is copied 
+  to the two SDCs and each has a foreign-key link to the primary SDC, the SDC 
+  list lets you choose which of the linked SDCs you want to view.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/028_LinkedEventPlans_001.png" width="807" height="277" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="EventTypes2"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Event Types</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventTypeListPage"></a>Event 
+        Type List Page</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Open the Event Type List page from the tramstop System Admin → Scheduling 
+  &amp; Events → Event Types:</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/030_EventTypeList_001.png" width="1073" height="241" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Button</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Add 
+      <p>Edit</p></td>
+                <td class="lines"> Opens the Event Type Maintenance page to allow creation 
+      of new Event Types or editing of existing ones. Primitive Event Types cannot 
+      be edited and are always shown in read-only mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Copy</td>
+                <td class="lines"> Creates a copy of the selected Event Type and prompts for 
+      a new Event Type identifier. Primitive Event Types cannot be copied.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">View</td>
+                <td class="lines">Opens the Event Type Maintenance page in read-only mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Delete</td>
+                <td class="lines">Deletes the selected Event Type. Primitive Event Types cannot 
+      be deleted.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Manage Categories</td>
+                <td class="lines">Lets you associate <a href="../maint/categories.htm">Categories</a> 
+      with Event Types.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Export</td>
+                <td class="lines">Exports the Event Types using the <a href="../ctt/ctt.htm">Configuration 
+      Transfer Tools</a>.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EventTypeMaintenancePage"></a>Event 
+        Type Maintenance Page</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Event Type Maintenance Page lets you add and edit Event Types that are 
+  based on primitives.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/eventplans/031_EventTypeMaint_001.png" width="554" height="264" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Event Type</td>
+                <td class="lines"> Identifier of the Event Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Description</td>
+                <td class="lines">Textual description of the Event Type that will appear on 
+      the Event Type List page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Based on Event Type</td>
+                <td class="lines">Primitive Event Type on which the new Event Type is based.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Conditions</td>
+                <td class="lines"> If you select a primitive Event Type that has Event Conditions, 
+      the Conditions are shown here. Note that: 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If the Event Type has Setup Conditions, you must enter values for 
+            those first.</td></tr><tr align="left" valign="top"><td>•</td><td>Filter Conditions are shown only after you have entered values for 
+            all Setup Conditions.</td></tr><tr align="left" valign="top"><td>•</td><td>Filter Condition operators and the value editor change according 
+            to the Filter Condition selected.</td></tr><tr align="left" valign="top"><td>•</td><td>If any Conditions are cascading, you must enter values incrementally, 
+            i.e., first Condition, second Condition, and so on.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>Additional functionality:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Save validates the Event Type identifier, which must be specified and 
+      not equal to the default value. Saving a new Event Type switches the form 
+      to edit mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> If you edit a primitive Event Type, you can change only the Description. 
+      <p>If you edit a non-primitive Event Type, you can change the Description, 
+        Based on Event Type, and Conditions.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If you attempt to leave the page without saving changes, you will receive 
+      a verification prompt.</td>
+            </tr>
+        </table>
+        <p>These are the primitive Event Types:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Event Type</b>
+                </td>
+                <td class="linesblk"><b>Occurs:</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">DataSetCreated</td>
+                <td class="lines">When a new Data Set is added to an SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">DataSetValueChanged</td>
+                <td class="lines">When a column value in the SDIData record is changed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">NoteCreated</td>
+                <td class="lines">When a new Note is added to an SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SDICreated</td>
+                <td class="lines">When a new SDI is created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SDIDeleted</td>
+                <td class="lines">When an existing SDI is deleted.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When a column value in the SDI primary record is changed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SendBulletin</td>
+                <td class="lines">When a User is sent a Bulletin.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SetBulletinStatus</td>
+                <td class="lines">When the status of a Bulletin changes.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SpecItemCheck</td>
+                <td class="lines">After the check source Event (defined by a method in the 
+      BaseSDCRules class in the Java Public API) has occurred</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SpecRuleCheck</td>
+                <td class="lines">After the check source Event (defined by a method in the 
+      BaseSDCRules class in the Java Public API) has occurred.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Task Completed</td>
+                <td class="lines">When a Task completes.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">TestCreated</td>
+                <td class="lines">When a new Workitem (Test Method) is added to an SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">TestValueChanged</td>
+                <td class="lines">When a column value in the SDIWorkitem (Test) record is 
+      changed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">UserAuthentication</td>
+                <td class="lines">When a user logs in.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Workflow Completed</td>
+                <td class="lines">When an End Task in a Workflow completes.</td>
+            </tr>
+        </table>
+        <p>These Event Types are based on the primitives:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Event Type</b>
+                </td>
+                <td class="linesblk"><b>Primitive</b>
+                </td>
+                <td class="linesblk"><b>Occurs:</b>
+                </td>
+                <td class="linesblk"><b>Setup Conditions</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">BatchCreated</td>
+                <td class="lines">SDICreated</td>
+                <td class="lines">When a new Batch is created.</td>
+                <td class="lines">SDC equals Batch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">BatchStatusChanged</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">After a Batch status transitions from one value to another.</td>
+                <td class="lines"> SDC equals Batch. 
+      <p>Column equals s_batch_batchstatus.</p><p>Value goes to [ new value ] from [ old value ]. See Note 1 below.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">BatchValueChanged</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When a column value in the Batch primary record is changed.</td>
+                <td class="lines"> SDC equals Batch. 
+      <p>Column equals [ SDC Column ].</p><p>Value goes to [ new value ] from [ old value ]. See Note 1 below.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SampleCreated</td>
+                <td class="lines">SDICreated</td>
+                <td class="lines">When a new Sample is created.</td>
+                <td class="lines">SDC equals Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SampleSpecFailDataRelease</td>
+                <td class="lines">SpecItemCheck</td>
+                <td class="lines"> When a Sample Specification fails under the conditions 
+      described in Note 2 below. </td>
+                <td class="lines"> SDC equals Sample. 
+      <p>Check Source equals PostDataRelease.</p><p>Spec Condition equals Fail.</p><p>Spec Type equals A.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SampleSpecRuleFailDataRelease</td>
+                <td class="lines">SpecRuleCheck</td>
+                <td class="lines">When a Sample Specification Rule fails after data Release.</td>
+                <td class="lines"> SDC equals Sample. 
+      <p>Check Source equals PostDataRelease.</p><p>Source Options equals A.</p><p>Spec Condition equals Fail.</p><p>Spec Type equals A.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SampleStatusChanged</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">After a Sample status transitions from one value to another.</td>
+                <td class="lines"> SDC equals Sample.
+<p>Column equals s_sample_samplestatus.</p><p>Value goes to [ new value ] from [ old value ]. See Note 1 below.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SampleValueChanged</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When a column value in the Sample primary record is changed.</td>
+                <td class="lines"> SDC equals Sample. 
+      <p>Column equals [ SDC column ].</p><p>Value goes to [ new value ] from [ old value ]. See Note 1 below.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">User Disabled</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When the status of a User transitions to Disabled.</td>
+                <td class="lines">
+      SDC equals User.
+      <p>Column equals sysuser_disabledflag.</p><p>Value goes to Y from [ old value ].</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">User Enabled</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When the status of a User transitions from Disabled to Enabled.</td>
+                <td class="lines">SDC equals User. 
+      <p>Column equals sysuser_disabledflag.</p><p>Value goes to N from Y.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">WorksheetStatusChanged</td>
+                <td class="lines">SDIPrimaryValueChanged</td>
+                <td class="lines">When the status of an ELN/LES Worksheet changes.</td>
+                <td class="lines">SDC equals LV_Worksheet. 
+      <p>Column equals worksheet_worksheetstatus.</p><p>Value goes to [ new value ] from [ old value ]. See Note 1 below.</p></td>
+            </tr>
+        </table>
+        <table style="margin-left: 0.5em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk" width="55"><b>Note 1:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines"> In addition to entering specific values for [ new value 
+      ] and [ old value ], you can specify (any) or * to refer to any value rather 
+      than a specific value, and (blank) to refer to the nonexistence of a value. 
+      The asterisk can also be used as a general wildcard, e.g., abc* will match 
+      any value beginning with abc. In any case, you cannot leave these fields 
+      blank. </td>
+            </tr>
+        </table>
+        <table style="margin-left: 0.5em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk" width="55"><b>Note 2:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines"> 
+      The "SampleSpecFailDataRelease" Event Type does not fire if 
+        you "Save" a Parameter value that violates a Specification, 
+        then "Release" the data after the fact as a separate operation. 
+        For example:
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td> Create a Global Event Plan for a Sample that uses the SampleSpecFailDataRelease 
+            Event Type to send a Bulletin to a User when he enters a data value 
+            that violates a Specification.</td></tr><tr align="left" valign="top"><td>2.</td><td>Perform Data Entry on the Sample, but enter a value that violates 
+            the Specification. Save the data.</td></tr><tr align="left" valign="top"><td>3.</td><td>Re-open Data Entry, then Release the data you just entered. Save 
+            again.</td></tr><tr align="left" valign="top"><td>4.</td><td>No Bulletin will be created.</td></tr><tr align="left" valign="top"><td>5.</td><td>Re-open Data Entry and enter another value (for the same Data Item) 
+            that violates the Specification. This time, click "Save and Release".</td></tr><tr align="left" valign="top"><td>6.</td><td>This time, a Bulletin will be generated.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p>
+        </p>
+    </body>
+</html>

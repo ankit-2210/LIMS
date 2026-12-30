@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>AddUpdateParticipant Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:30 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">AddUpdateParticipant</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Creates a new LV_Participant SDI or finds an existing LV_Participant SDI and updates its column values.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_STUDYID"><DIV CLASS="p6"><SPAN CLASS="f6">studyid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study in which to enroll the Participant.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and studyalias and externalparticipantid are not provided. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid, studyalias and externalparticipantid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_STUDYCODE"><DIV CLASS="p6"><SPAN CLASS="f6">studycode</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Unique alias identifier for the Study.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and studyid and externalparticipantid are not provided. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid, studyid and externalparticipantid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SITEID"><DIV CLASS="p6"><SPAN CLASS="f6">siteid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study Site in which to enroll the Participant.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and sitename, departmentid and subjectid are not provided. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid, sitename, departmentid and subjectid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_DEPARTMENTID"><DIV CLASS="p6"><SPAN CLASS="f6">departmentid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Department associated with the Study Site in which to enroll the Participant. Used to determine the Site Id.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and siteid, sitename and subjectid are not provided. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid, siteid, sitename and subjectid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SITENAME"><DIV CLASS="p6"><SPAN CLASS="f6">sitename</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Name of the Study Site in which to enroll the Participant. Used to determine the Site Id.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">protocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of Protocol Revision to associate with the enrolling Participant. Defaults to the Protocol Revision of the Site.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COHORTID"><DIV CLASS="p6"><SPAN CLASS="f6">cohortid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Protocol Cohort to associate with the enrolling Participant.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and autopartenrollment is Yes.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">participantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Participant to update. Not to be used if a Participant is to be added.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EXTERNALPARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">externalparticipantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Assigned externally by the Site to identify the Participant to enroll.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and subjectid is not provided. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid and subjectid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SUBJECTID"><DIV CLASS="p6"><SPAN CLASS="f6">subjectid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Subject to associate with the enrolling Participant.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if a Participant is to be added (mode is add or unknown) and the Auto Create Subject policy is No. If a Participant is to be edited (mode is edit or unknown) this property is required if participantid, siteid, sitename, departmentid and externalparticipantid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUTOPARTENROLLMENT"><DIV CLASS="p6"><SPAN CLASS="f6">autopartenrollment</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">A value of Yes (default) specifies that when a new Participant is created, its status will be set to Enrolled, otherwise the status will be Pending.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PARTICIPANTENROLLMENTDT"><DIV CLASS="p6"><SPAN CLASS="f6">participantenrollmentdt</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Date on which the Participant enrolled in the Study. Defaults to now if unknown.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_MODE"><DIV CLASS="p6"><SPAN CLASS="f6">mode</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Operational mode of the Action (add, edit or unknown). Defaults to unknown.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITREASON"><DIV CLASS="p6"><SPAN CLASS="f6">auditreason</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITACTIVITY"><DIV CLASS="p6"><SPAN CLASS="f6">auditactivity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITSIGNEDFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">auditsignedflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_NEWPARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">newparticipantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the newly added LV_Participant SDI or the modified LV_Participant SDI.  If more than one SDI has been added or modified, this is a semicolon-delimited list.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">When found or created, the Participant Id is returned.
+ <p/>
+  When creating a new LV_Participant SDI, if the autopartenrollment property is Yes then the new Participant is automatically enrolled into the provided Study. Always returns the new or updated Participant Id(s).
+ This action has 3 different modes:
+ 1. add - Creates a new Participant SDI if the Participant is not found in the Study, otherwise an error is thrown.
+ 2. edit - Updates an existing Participant SDI. If the Participant is not found then an error is thrown.
+ 3. unknown - If the Participant is not found a new Participant SDI is created, otherwise the Participant SDI is updated. (Default)
+ If a Subject Id is not provided for a new Participant, then one is created only if the BioBanking Auto Create Subject policy is set to Yes. Otherwise an error is thrown.
+ This action is normally called from the RegisterProtocolSamp action or from Form processing when a completed Document is submitted. The RegisterProtocolSamp action is called during the processing of saving the TISM page when the newly received Samples are created. At this time the necessary Participants, Events and Sample Families are also created. This is when this action is called to create or update the Participant.
+ Similarly, when a completed Document of the appropriate type is submitted, the Form processing rules could be configured to call this action to create or update a Participant SDI.
+ <p/>
+ All arguments are expressed to the same width, or a single value. Example:
+ externalparticipantid = p01;p02;p03<br>
+ siteid = site01;site02;site03<br>
+ studyid = Diabetes<br>
+ autoparticipantenrollment = Yes<br>
+ cohortid = c01;c02;c03<br>
+ In the above example, studyid is expanded as if it was passed as Diabetes;Diabetes;Diabetes, and 3 participants are created for the study Diabetes.
+ <p/>
+ This Action affects records in the LV_Participant, and LV_Subject SDC tables.</SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

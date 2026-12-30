@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Security|Authentications">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>External Authentication</title>
+        <meta name="description" content="Describes the LABVANTAGE External Authentication process of using LDAP (Lightweight Directory Access Protocol) to verify contact information from an LDAP server (Directory System Agent)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          External Authentication</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#References">References</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td height="8" />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#AuthenticationPropertyManager">Authentication 
+ Property Manager</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Overview</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>LabVantage External Authentication uses LDAP (Lightweight Directory Access 
+  Protocol) to verify contact information from an LDAP server (Directory System 
+  Agent).</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="../../images/base/LDAP.png" width="800" height="264" />
+                </td>
+            </tr>
+        </table>
+        <p>Here is an example of basic External Authentication functionality:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#FFC0CB"><b>1.</b> </td>
+                <td>&#160;</td>
+                <td>When someone logs onto LabVantage, External Validation sends the entered 
+      Username and Password to the Application Server.</td>
+            </tr>
+            <tr height="4" align="left" valign="top">
+                <td />
+                <td />
+                <td />
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#CCFFCC"><b>2.</b> </td>
+                <td>&#160;</td>
+                <td>The LabVantage Application Server calls the LDAP Server (LDAP URL) and 
+      sends it the DN (Distinguished Name associated with the Username) and account 
+      defined by the External Validation rules set in the <a href="#AuthenticationPropertyManager">Authentication 
+      Property Manager</a>.</td>
+            </tr>
+            <tr height="4" align="left" valign="top">
+                <td />
+                <td />
+                <td />
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#87CECB"><b>3.</b> </td>
+                <td>&#160;</td>
+                <td> If the DN is defined in the account and the Password is correct, the 
+      LDAP server sends a verification to the Application Server.</td>
+            </tr>
+            <tr height="4" align="left" valign="top">
+                <td />
+                <td />
+                <td />
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFC180"><b>4.</b> </td>
+                <td>&#160;</td>
+                <td>The Application Server checks to see if the verified user is a LabVantage 
+      User registered in the LabVantage Database. If so, it logs the User onto 
+      LabVantage. If not, the attempted logon fails, unless the External Validation 
+      rules tell the Application Server to create a new LabVantage User.... in 
+      which case, a new LabVantage User is created for the user verified through 
+      LDAP authentication.</td>
+            </tr>
+        </table>
+        <p>These additional configuration 
+  features are also available:</p>
+        <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td> 
+      •
+    </td>
+                <td>When automatically creating a LabVantage User from an LDAP User, LabVantage 
+      allows using a specific User Template to create the LabVantage User based 
+      on the User's LDAP attributes.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td> 
+      •
+    </td>
+                <td>When an existing LabVantage User logs on through External Authentication, 
+      LabVantage can synchronize the LabVantage User's Job Types based on the 
+      User's LDAP attributes.</td>
+            </tr>
+        </table>
+        <p style="margin-top: 1em;margin-bottom: 0.5em;">LabVantage External Authentication 
+  has been evaluated with Microsoft<sup></sup> Active Directory (does not have 
+  anonymous binding) and Oracle<sup></sup> Internet Directory (anonymous binding 
+  was also evaluated).</p>
+        <p>&#160;</p>
+        <p><a name="References"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        References</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>RFC 1777, set forth by the Internet Engineering Task Force, describes the current 
+ LDAP specification. The IETF provides access to many other documents concerning 
+ LDAP operation and command syntax (such as RFC 2255 for URL format). Visit <a href="http://www.ietf.org">www.ietf.org</a> 
+  for information that is not specific to LabVantage.</p>
+        <p>&#160;</p>
+        <p><a name="AuthenticationPropertyManager"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Authentication Property Manager</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The following properties specify External Validation rules. All properties 
+ except "Default User To Create" are mandatory.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td valign="top" class="linesblk"><strong>Property Name</strong> </td>
+                <td valign="top" class="linesblk"><strong>Description</strong> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Enable LDAP Authentication</td>
+                <td valign="TOP" class="linesblk"> "Yes" enables the External Authentication 
+      feature through the LDAP server. A user with an "Authentication Type" 
+      of "Internal" (defined on the <a href="usersroles.htm#UserMaintenancePage">User 
+      Maintenance Page</a>) uses LabVantage authentication. 
+      <p>"No" disables the External Authentication feature through the 
+        LDAP server and uses LabVantage authentication. The user's "Authentication 
+        Type" is ignored.</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines"> You must restart the application server after enabling 
+            External Authentication. 
+            <p>Disabling External Authentication does not require a restart.</p></td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Call LDAP for ESignature</td>
+                <td valign="TOP" class="lines"> "Yes" calls the LDAP Server every time a user 
+      verification is requested during a LabVantage session (such as logon, verification 
+      through Electronic Signature, and so on). 
+      <p>"No" calls the LDAP Server only during logon. Subsequent user verifications 
+        (such as Electronic Signature) are based on the single logon password 
+        validation, which is used throughout the entire LabVantage session.</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Sync LDAP User Password to LabVantage</td>
+                <td valign="TOP" class="lines"> By default, LabVantage synchronizes a User's 
+      LDAP password with his LabVantage password. This option breaks this association 
+      to prevent LabVantage from storing the LDAP password.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">LDAP URL with Base DN</td>
+                <td valign="TOP" class="lines"> URL of the LDAP Server with the Distinguished 
+      Name of the Directory Information Tree root. This is not a full LDAP URL 
+      that specifies various attributes, a scope, and filter settings. LabVantage 
+      uses this only to find the LDAP Server. Accordingly, use the following syntax 
+      to specify this value: 
+      <p style="margin-left: 1em;"><b>ldap://host:port/dc</b></p><p style="margin-left: 1em;">where</p><table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td><b>host</b> is the name of the LDAP Server, e.g., <b>dc2.hal.com</b></td></tr><tr align="left" valign="top"><td align="left">•</td><td><b>port</b> is the LDAP Server port (defaults to 389)</td></tr><tr align="left" valign="top"><td align="left">•</td><td><b>dc</b> is the DNS domain name, e.g., <b>dc=hal, dc=com</b> specifies 
+            the domain <b>hal.com</b></td></tr></table><p>Example: <b>dc2.hal.com:389/dc=hal,dc=com</b> finds the DNS with <b>hal</b> 
+        in the <b>.com</b> top level domain.</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Root User DN</td>
+                <td valign="TOP" class="lines"> Distinguished Name of a user in the account. 
+      Root User DN and Root User Password (below) are not required if the LDAP 
+      Server allows anonymous binding. 
+      <p>Example: The binding string <b>cn=mobutu,cn=users,dc=hal,dc=com</b> specifies 
+        a DN, where:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">cn=mobutu&#160;&#160;</td><td>Common name of the user.</td></tr><tr align="left" valign="top"><td align="right">cn=users&#160;&#160;</td><td>Common name of the container <b>users</b>.</td></tr><tr align="left" valign="top"><td align="right">dc=hal,dc=com&#160;&#160;</td><td>Domain <b>hal.com</b>.</td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Root User Password</td>
+                <td valign="TOP" class="lines">Password used by the LDAP Server to verify 
+      the person identified by the <b>Root User DN</b>.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines"><a name="TheRDNfortheUserSearch"></a>The RDN 
+      for the User Search</td>
+                <td valign="TOP" class="lines"> Relative Distinguished Name used to search 
+      for users in the Directory Information Tree. 
+      <p>You can search for a user in multiple LDAP tree nodes, provided each 
+        userid on the LDAP server is unique. To do this, use a double-pipe (||) 
+        as separators. For example...</p><p style="margin-left: 1em;">cn=users||cn=specialusers,cn=users||cn=people</p><p>...searches both the <b>specialusers</b> and <b>people</b> nodes of the 
+        <b>users</b> tree.</p><p>In addition to searching for users LDAP tree nodes defined by this property, 
+        LabVantage also searches all subtree nodes for the user if a user is not 
+        in the defined node. </p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Attribute Name of User ID</td>
+                <td valign="TOP" class="lines"> Attribute used by the LDAP Server as the logon 
+      name of the user. If using Microsoft Active Directory, this would generally 
+      be SAMAccountName. The user�s logon name would then be taken from the SAMAccountName 
+      attribute. </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Secondary LDAP Servers</td>
+                <td valign="TOP" class="lines"> Allows additional LDAP servers to be defined 
+      with the property "LDAP URL with Base DN". All other properties 
+      for additional servers are assumed to be the same. 
+      <p> The primary server is defined by "LDAP URL with Base DN", 
+        which will be the server that authenticates users. If the primary server 
+        is not available, a warning message is written to the log, and the next 
+        available LDAP server will be used to authenticate users. If all servers 
+        are unavailable, an error is generated. The "Test Connection" 
+        button indicates a successful connection only if all servers test successfully. 
+        "Test Connection" opens a dialog that shows the "Current 
+        LDAP Server", which is the server being used for user authentication.</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines"><a name="LDAPToLVUserMapping">LDAP To LV User Mapping</a>
+                </td>
+                <td valign="TOP" class="lines"> Allows a new LabVantage User to be automatically 
+      created for someone who is verified through LDAP authentication but not 
+      currently in the LabVantage Database, or synchronize LDAP attributes to 
+      an existing LabVantage User on User Logon. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">User Mapping Option</td><td class="lines"> Determines how the LabVantage User is created, or 
+            synchronized if the User exists: 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Basic</td><td class="lines"> The "Basic" option makes these properties 
+                  available: "Create User", "User Template", 
+                  and "User Column Value Mappings".
+                  <p>This is the fundamental configuration mode. You can create 
+                    the LabVantage User from a User (SDI) Template, and set the 
+                    value of additional columns in the SysUser table (which override 
+                    the User Template).</p><p>To maintain backward-compatibility with older LabVantage 
+                    versions, this is option set in the OOB configuration.</p></td></tr><tr align="left" valign="top"><td class="lines">Advanced</td><td class="lines"> The "Advanced" option makes these 
+                  properties available: "Create User", "User Column 
+                  Value Mappings", and "Advanced User Mapping".
+<p>This configuration mode provides these advanced features:</p><table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><p style="margin-top: 0.3em;">•</p></td><td>When automatically creating a LabVantage User from an 
+                        LDAP User, a specific User Template can be used to create 
+                        the LabVantage User based on the User's LDAP attributes.</td></tr><tr align="left" valign="top"><td><p style="margin-top: 0.3em;">•</p></td><td>When an existing LabVantage User logs on through External 
+                        Authentication, the LabVantage User's Job Types will be 
+                        synchonized based on the User's LDAP attributes.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Create User</td><td class="lines">Determines if a new LabVantage User is created after 
+            LDAP authentication if the user does not exist in the LabVantage database.</td></tr><tr align="left" valign="top"><td class="lines">User Column Value Mappings</td><td class="lines"> Column values in the SysUser table to use when creating 
+            a new LabVantage User. These override values in the User Template.
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Unique identifier for this item, rendered as 
+                  an ID attribute in the HTML tag.</td></tr><tr align="left" valign="top"><td class="lines">ColumnId</td><td class="lines">Column Id in the SysUser table.</td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines">Value of the column.</td></tr></table><p>You can use variables to synchronize a user's attributes defined 
+              on the LDAP Server with those defined in LabVantage. In order to 
+              do this, each user name on the LDAP Server must be unique.</p><p>For example, suppose <b>name</b> is an attribute that defines a 
+              user's name on the LDAP Server. To use the value of the LDAP Server's 
+              name attribute as the LabVantage sysuserid, you would specify:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Column Id</td><td class="lines">sysuserid</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Value</td><td class="lines">[name]</td></tr></table><p>Use one of these formats when specifying variables for the Value 
+              property:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td> [LDAPname] 
+                  <p>where</p><p style="margin-left: 1em;">LDAPname is the user's attribute 
+                    on the LDAP Server</p></td></tr><tr align="left" valign="top"><td align="left">•</td><td> [LDAPname(n,x)case] 
+                  <p>where </p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td>n = minimum character length</td></tr><tr align="left" valign="top"><td align="left">•</td><td> x = maximum character length </td></tr><tr align="left" valign="top"><td align="left">•</td><td>case = upper or lower case (U or L) - this is optional</td></tr></table><p>Examples:</p><p style="margin-left: 1em;"> [name(0,10)] means the value of 
+                    the name attribute, from 0 to 10 characters in length.</p><p style="margin-left: 1em;">[name(0,10)U] means the name attribute, 
+                    from 0 to 10 characters in length, upper case.</p></td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Advanced User Mapping</td><td class="lines"> Provides options when creating the LabVantage User 
+            based on the User's LDAP attributes.
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Create User Template Mappings</td><td class="lines"> When automatically creating a LabVantage User 
+                  from an LDAP User, this allows a specific User Template to be 
+                  used to create the LabVantage User based on the User's LDAP 
+                  attributes.
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">Unique identifier for this item, rendered 
+                        as an ID attribute in the HTML tag.</td></tr><tr align="left" valign="top"><td class="lines">Mapping Expression</td><td class="lines"> Groovy expression to determine which 
+                        User Template to use to create the LabVantage User. The 
+                        first User Template where the Groovy expression evaluates 
+                        to "true" will be used to create the User. If 
+                        none evaluate to "true", no Template is used 
+                        to create the User.</td></tr><tr align="left" valign="top"><td class="lines">User Template</td><td class="lines">User Template used to create the LabVantage 
+                        user. Note in "Mapping Expression" (Above) that 
+                        this will the first User Template where the Groovy expression 
+                        evaluates to "true".</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">User Job Type Mappings</td><td class="lines"> When an existing LabVantage User logs on through 
+                  External Authentication, this synchronizes the LabVantage User's 
+                  Job Types based on the User's LDAP attributes.
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">Unique identifier for this item, rendered 
+                        as an ID attribute in the HTML tag.</td></tr><tr align="left" valign="top"><td class="lines">Mapping Expression</td><td class="lines">Groovy expression to synchronize the LabVantage 
+                        User's Job Types based on the User's LDAP attributes. 
+                        Any Job Type in the collection where the corresponding 
+                        Groovy expression evaluates to "true" will be 
+                        added to the User if it does not already exist. Any existing 
+                        Job Type that is not in the evaluated set of Job Types 
+                        is removed from the User. If the collection has no item 
+                        defined, no synchronization of Job Types occurs.</td></tr><tr align="left" valign="top"><td class="lines">Job Type</td><td class="lines">Job Type to synchronize to user if Mapping 
+                        Expression evaluates to true. Note in "Mapping Expression" 
+                        (above) that this will be any Job Type in the collection 
+                        where the corresponding Groovy expression evaluates to 
+                        "true".</td></tr></table></td></tr></table><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines"> Available variables for the Groovy expression 
+                  are:
+<table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td>ldapuser.[attribute] (a semicolon-separated string of 
+                        attribute values).</td></tr><tr align="left" valign="top"><td align="left">•</td><td>ldapuser.[attribute]List (a List object of attribute 
+                        values).</td></tr></table><p> Below are two examples of Groovy expressions for a typical 
+                    Active Directory configuration. Note that attribute names 
+                    are different for different LDAP servers, and any LDAP attribute 
+                    can be used. The following examples uses the "memberof" 
+                    attribute.</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td> Is the User a member of the "Development" 
+                        group?
+<p style="margin-left: 2em">Using exact match:</p><p style="margin-left: 4em">ldapuser.memberofList.contains( 
+                          'CN=Development,OU=Department Universal Security Groups,OU=SecurityGroups,DC=lims,DC=com');</p><p style="margin-left: 2em">Using simple string contents:</p><p style="margin-left: 4em">ldapuser.memberof.indexOf( 'CN=Development')&gt;=0;</p></td></tr><tr align="left" valign="top"><td align="left">•</td><td> Is the User a member of both the "Development" 
+                        and "Support" groups?
+<p style="margin-left: 2em">ldapuser.memberof.indexOf( 'CN=Development')&gt;=0 
+                          &amp;&amp; ldapuser.memberof.indexOf( 'CN=Support')&gt;=0;</p></td></tr></table></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines"><a name="LDAPtoUserMessageMappings"></a>LDAP 
+      to User Message Mappings</td>
+                <td valign="TOP" class="lines"> Allows LDAP error messages to be displayed 
+      in a more user-friendly manner: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120" class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120" class="lines">LDAP Error Contains</td><td class="lines">Accepts a literal string. LabVantage will match this 
+            string to the error message issued by the LDAP server. When a match 
+            is found, the "User Message" is displayed (below).</td></tr><tr align="left" valign="top"><td width="120" class="lines">User Message</td><td class="lines"> Message displayed when a match is found. Accepts 
+            a literal text string. Also accepts two tokens: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="left">•</td><td>[currentuser] returns the SysUserId.</td></tr><tr align="left" valign="top"><td align="left">•</td><td>[ldaperrormessage] returns the original error message from 
+                  the LDAP server.</td></tr></table><p> For example, this can be a string such as "Password expired" or 
+              "User not found for [currentuser]".</p></td></tr></table><p>If these values are not specified, a generic message is issued to maintain 
+        backward-compatibility.</p></td>
+            </tr>
+        </table>
+        <p>These buttons are available:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td align="right">
+                    <table style="border-style: solid;border-width: 1px;border-color: #000000;margin-top: 0em;" width="75" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="center" valign="middle">Save</td>
+                        </tr>
+                    </table>
+                </td>
+                <td align="right">&#160;</td>
+                <td>
+                    <p style="margin-top: 0.3em;">Saves all changes.</p>
+                </td>
+            </tr>
+            <tr height="5px">
+                <td />
+                <td />
+                <td />
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table style="border-style: solid;border-width: 1px;border-color: #000000;margin-top: 0em;" width="150" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="center" valign="middle">Test Connection</td>
+                        </tr>
+                    </table>
+                </td>
+                <td>&#160;</td>
+                <td>
+                    <p style="margin-top: 0.3em;">Pings the LDAP server and reports a success or failure message.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="ExternalAuthenticationJavaAPI"></a>Java API</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The BaseAuthentication API provides hooks for customized external authentication 
+ code. The DefaultAuthentication API provides default implementations of the 
+ authenticateUser and createUser methods (but not the synchronizeUser method) 
+ for LDAP V2- and V3-compatible servers. <br /></p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>EditSDIAttribute Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:29 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">EditSDIAttribute</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Modifies attributes associated with an SDI.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_SDCID"><DIV CLASS="p6"><SPAN CLASS="f6">sdcid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the SDC for the SDI to which you are adding the Attachment.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KEYID1"><DIV CLASS="p6"><SPAN CLASS="f6">keyid1</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifiers of the SDIs.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KEYID2"><DIV CLASS="p6"><SPAN CLASS="f6">keyid2</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifiers of the SDIs.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for multi-key SDCs.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KEYID3"><DIV CLASS="p6"><SPAN CLASS="f6">keyid3</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifiers of the SDIs.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for multi-key SDCs.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ATTRIBUTEID"><DIV CLASS="p6"><SPAN CLASS="f6">attributeid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Attribute id being added.<br>
+ If type SDC or Link with  then this is not required as the attribute list is looked up from the master list.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes/No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ATTRIBUTESDCID"><DIV CLASS="p6"><SPAN CLASS="f6">attributesdcid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">SDC attribute is being added for.<br>
+ If type link then expect this to be provided. If the different to sdcid then this is a copy down attribute, but if same then is an instance of a linked attribute.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes/No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ATTRIBUTEINSTANCE"><DIV CLASS="p6"><SPAN CLASS="f6">attributeinstance</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Instance of attribute.<br>
+ If type adhoc then this is expected then expect this to be provided. The instance id for the attribute to be updated.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes/No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VALUE"><DIV CLASS="p6"><SPAN CLASS="f6">value</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Value for attribute.<br>
+ If type adhoc then this is expected then expect this to be provided.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes/No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_DEFAULTVALUE"><DIV CLASS="p6"><SPAN CLASS="f6">defaultvalue</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Value for attribute.<br>
+ If type linkdef then this is expected then expect this to be provided.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes/No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_MANDATORY"><DIV CLASS="p6"><SPAN CLASS="f6">mandatory</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">MandatoryFlag for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N. <br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_UPDATABLE"><DIV CLASS="p6"><SPAN CLASS="f6">updatable</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">UpdatableFlag for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_HIDDEN"><DIV CLASS="p6"><SPAN CLASS="f6">hidden</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">HiddenFlag for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EDITORSTYLE"><DIV CLASS="p6"><SPAN CLASS="f6">editorstyle</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">EditorStyleId for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EDITSDCID"><DIV CLASS="p6"><SPAN CLASS="f6">editsdcid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Edit SDC Id for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EDITREFTYPEID"><DIV CLASS="p6"><SPAN CLASS="f6">editreftypeid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Edit Ref Type Id for attribute.<br>
+ If type link then this is allowed to be passed. It will either Y or N.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_INSTRUCTIONFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">instructionflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description</SPAN></DIV><DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COPYDOWNCONTEXT"><DIV CLASS="p6"><SPAN CLASS="f6">copydowncontext</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description</SPAN></DIV><DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_WORKSHEETCONTEXT"><DIV CLASS="p6"><SPAN CLASS="f6">worksheetcontext</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description</SPAN></DIV><DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_INSTRUCTIONTEXT"><DIV CLASS="p6"><SPAN CLASS="f6">instructiontext</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description</SPAN></DIV><DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_REQUIREDCOMPLETE"><DIV CLASS="p6"><SPAN CLASS="f6">requiredcomplete</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Deprecated</SPAN></DIV><DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_REQUIREDCOMPLETE"><DIV CLASS="p6"><SPAN CLASS="f6">requiredcomplete</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Y if all required attributes are complete at end of action.<br>
+ Returns string Y or N depending on if all required attributes for SDI are complete.<br></SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">This Action modifies records in the SDIAttribute table.
+
+ It handles update of sdc type, link type and adhoc type attributes for the primary sdc.
+ It does not handle creation of template attributes (copied from template) or copy down attributes (copied from sdiattribute to link)
+ as these are handled by the add and edit sdi actions.
+
+ For SDC type attributes an attributeid or value is not expected as they are looked up from the master list.
+
+ For link type if a value is provided then it will be used as the default value rather than the default value from the master list.
+
+ For adhoc type a value is required.</SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

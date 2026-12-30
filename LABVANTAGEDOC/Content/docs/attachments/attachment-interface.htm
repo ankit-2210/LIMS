@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Attachment Interface</title>
+        <meta name="description" content="Shows how to attach files to an item in LabVantage." />
+        <link rel="stylesheet" href="../../css/lvs.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Top"></a>
+        <h1>Attachment Interface</h1>
+        <p>Shows how to attach files to an item in LabVantage.</p>
+        <div class="toc">
+            <h2>Content</h2>
+            <ul class="squarebullet">
+                <li value="1"><a href="#AttachmentInterface">Adding or Editing Attachments</a>
+                </li>
+                <li value="2"><a href="#AttachmentInterfaceMechanics">Mechanics</a>
+                </li>
+                <li value="3"><a href="#AttachmentInterfaceViews">Views</a>
+                </li>
+                <li value="4"><a href="#AttachmentInterfacePhotos">Photos</a>
+                </li>
+                <li value="5"><a href="#AttachmentInterfaceImageEditingandDrawingTools">Image Editing and Drawing Tools</a>
+                </li>
+                <li value="6"><a href="#AttachmentRevisions">Attachment Revisions</a>
+                </li>
+            </ul>
+        </div><a name="AttachmentInterface"></a>
+        <h2>Mechanics for Adding or Editing Attachments</h2>
+        <p>An attachment is an object that becomes part of a LabVantage SDI (System Data Item). These attachments are usually files but could also be a URL, photograph, drawing, plain or rich text. Most maintenance pages will include a detail element allowing you to add, edit, or view these attachments. Additional administration and configuration details for attachments is available <a href="../maint/attachments.htm" title="Attachments Help Topic">here</a>.</p>
+        <p>Begin by editing the SDI to which you plan to add an attachment. The example here shows a Sample maintenance page with no existing attachments. This detail element will appear near the bottom of the maintenance page.</p>
+        <p>
+            <img src="../../images/attachments/attachment_detail.png" width="474" height="132" alt="Attachment Detail" />
+        </p><a name="AttachmentInterfaceMechanics"></a>
+        <table>
+            <tr>
+                <td width="400em">
+                    <p>The <a href="../wpd05/attachmentElement.htm">attachment Element</a> is configured by default to allow you to add Attachments using the "Upload File" 
+         button. "Upload File" initiates a "File" Attachment 
+         based on the current configuration in the <a href="../policies/AttachmentPolicy.htm">Attachment 
+         Policy</a>.</p>
+                    <p>Dropdown options provide options for uploading different Attachment Types, which can 
+          also be configured by the <a href="../wpd05/attachmentElement.htm">attachment 
+          Element</a> and restricted by the <a href="../policies/AttachmentPolicy.htm">Attachment 
+          Policy</a>. </p>
+                </td>
+                <td>
+                    <img src="../../images/attachments/Attachments_008.png" width="297" height="205" alt="Upload Attachment" />
+                </td>
+            </tr>
+        </table>
+        <p>Select files by drag-and-drop or by clicking in the rectangle (below left). 
+    File upload progress is then displayed using a thumbnail (below right). If the upload malfunctions, an "X" is displayed on the 
+    progress thumbnail, and you can hover over it to see the error message. If 
+    an error occurs, you can "Cancel" the upload operation.</p>
+        <img src="../../images/attachments/Attachments_009.png" width="710" height="172" alt="Click to upload" />
+        <p>When upload is complete, the new Attachments are shown in the View. However, 
+    these Attachments are not yet saved in the database's SDIAttachment table, and are therefore 
+    identified by an (auto) Attachment Number as shown below. They are stored 
+    in a temporary area until the Maintenance page is saved, at which time an 
+    Attachment Number is assigned.</p>
+        <img src="../../images/attachments/Attachments_010.png" width="678" height="240" alt="" />
+        <p>The "Remove" and "Download" buttons provide the following 
+    functionality: </p>
+        <table>
+            <tr>
+                <td>
+                    <p>
+                        <img src="../../images/attachments/Attachments_012.png" width="180" height="27" alt="Remove and Download buttons" />
+                    </p>
+                </td>
+                <td>
+                    <p>Clicking "Remove" flags selected Attachments for deletion. 
+		  The deletion does not occur until the Maintenance page is saved.</p>
+                    <p>The "Download" button exhibits the following:</p>
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">If a single Attachment is selected, the "Download" 
+        button performs the same operation as the Download icon in the Grid 
+        View (see <a href="#AttachmentInterfaceViews">Views</a>).</li>
+            <li value="2">If multiple Attachments are selected, the "Download" 
+        button compresses and zips all selected Attachments, then downloads 
+        the single zip file.</li>
+        </ul><a name="AttachmentInterfaceViews"></a>
+        <h2>Views</h2>
+        <p>Views are presented in order of the Attachment Number in the SDIAttachment table:</p>
+        <ul>
+            <li value="1">"List View" shows a simple textual list of the Attachments.</li>
+            <li value="2">"Grid View" shows an editable grid of the Attachment columns. 
+        The columns are configured by the "Columns" collection in the <a href="../wpd05/attachmentElement.htm">attachment Element</a>.</li>
+            <li value="3">"Thumbnails" shows thumbnail views of the Attachments that 
+        are approximately 140x155 pixels. The View icon in the upper right corner 
+        downloads the Attachment for viewing.</li>
+            <li value="4">"Large Icons" and "Medium Icons" show icons that 
+        are approximately 52x62 and 26x32 pixels, respectively.</li>
+        </ul>
+        <img src="../../images/attachments/Attachments_013.png" width="1016" height="286" alt="Four different views for the attachment detail" />
+        <p>In "Grid View", you can edit columns that are defined in the attachment 
+    Element (providing the Mode for the column is editable). When editing, changes 
+    are not saved until the Maintenance page is saved. Grid View also provides 
+    access to four action icons:</p>
+        <table>
+            <tr class="graycolumnheading">
+                <td class="linesblk">Icon</td>
+                <td class="linesblk">Description</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_014.png" width="16" height="16" alt="View icon" />
+                    <br />
+        View Attachment </td>
+                <td class="lines">This applies only to "File" Types (whether Stored 
+        By Reference or not). This downloads the selected file for viewing (useful 
+        for viewing before the Attachment is saved).</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_015.png" width="16" height="16" alt="Download icon" />
+                    <br />
+        Download Attachment</td>
+                <td class="lines">This applies only to "File" Types (whether Stored 
+        By Reference or not). This actually downloads the selected file (there 
+        is no immediate view). This also lets you download the temporarily uploaded 
+        file before the Attachment is saved.</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_016.png" width="16" height="16" alt="Edit icon" />
+                    <br />
+        Re-Upload or Edit Attachment</td>
+                <td class="lines"> This functionality depends on the Attachment Type:
+        <table><tr class="graycolumnheading"><td class="linesblk">Attachment Type</td><td class="linesblk">Functionality</td></tr><tr><td class="lines">File</td><td class="lines">Uploads a new version of the file.</td></tr><tr><td class="lines">Plain Text and Rich Text</td><td class="lines">Allows text to be edited in a dialog or the Formatted 
+              Text Editor for Attachments, respectively.</td></tr><tr><td class="lines">URL</td><td class="lines">Allows the URL to be changed in a dialog.</td></tr></table><p>If this icon is disabled, the stored Attachment is not editable. This 
+          can be configured by:</p><ul><li value="1"> The <a href="../wpd05/attachmentElement.htm">attachment Element</a> has an "Attachment Types → Content Editable" property 
+              to enable/disable editing for specific Attachment Types.</li><li value="2">The <a href="../policies/AttachmentPolicy.htm">Attachment Policy</a> also has an "Attachment Types → Content Editable" 
+              and an "Attachment Classes → Content Editable" property 
+              to enable/disable editing for both specific Attachment Types and 
+              Attachment Classes, respectively. The Attachment Policy overrides 
+              the attachment Element.</li></ul><p>Attachments are always editable until the Maintenance page is saved. 
+          They can be edited further depending on the value of the "Content 
+          Editable" property as described above. </p><p>Note that using "Download Attachment" and Edit Attachment" 
+          is an easy and quick way to download your file, modify it, then re-upload 
+			a new version.</p></td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_017.png" width="16" height="16" alt="" />
+                    <br />
+        View Audit History</td>
+                <td class="lines">Shows the audit history and previous versions of the Attachment. 
+        This is applicable only to saved Attachments.</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_018.png" width="18" height="18" alt="" />
+                    <p>Edit Image</p>
+                </td>
+                <td class="lines">See <a href="#AttachmentInterfaceImageEditingandDrawingTools">Image 
+        Editing and Drawing Tools</a>.</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_019.png" width="18" height="16" alt="" />
+                    <p>Draw On Image</p>
+                </td>
+                <td class="lines">See <a href="#AttachmentInterfaceImageEditingandDrawingTools">Image 
+        Editing and Drawing Tools</a>.</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/Attachments_020.png" width="17" height="17" alt="" />
+                    <p>Revert</p>
+                </td>
+                <td class="lines">See <a href="#AttachmentInterfaceImageEditingandDrawingTools">Image 
+        Editing and Drawing Tools</a>.</td>
+            </tr>
+            <tr>
+                <td class="lines">
+                    <img src="../../images/attachments/hash_fingerprint_30x34.png" alt="" style="width: 30;height: 34;" />
+                    <p>Hash check failure</p>
+                </td>
+                <td class="lines">If a red fingerprint icon has appeared for the attachment, this indicates that the hash value stored with the attachment is no longer valid. This could be an indication that the file has been changed without creating a new version through LIMS. For example, if someone was able to change the attachment after LabVantage stored it to the repository, this will cause the hash check to fail. Any file with an invalid hash check cannot be viewed through LabVantage. Any user who has been granted the proper role can click this icon. You are then presented with the option to reset the hash. The dialouge asks, "Are you sure you want to reset the hash check on the corrupt attachment?" Possible responses are Yes, No, or Cancel. If Yes is clicked, LabVantage will regenerate the hash value for this file thus allowing all users to view and download the attachment.</td>
+            </tr>
+        </table>
+        <p>Note that "Grid View" also lets you change the "Attachment 
+    Class" (referred to as "Class" in the view). "Attachment 
+    Class" is a Reference Type. You can create Reference Values for the Attachment 
+    Class, then associate a group of Attachments to each Reference Value. This 
+    simplifies Attachment identification through the URL. For example, you can 
+    view the SOP class of Sample Attachments through a URL such as:</p>
+        <p>rc?command=ViewAttachment&amp;sdcid=Sample&amp;keyid1=S-110131-00001&amp;attachmentclass=SOP</p>
+        <p>Using the <a href="../policies/AttachmentPolicy.htm">Attachment Policy</a> you can optionally manage Attachments by Attachment Class. For example, you 
+    can specify whether or not an Attachment is editable (as noted above), restrict 
+    the type of files that can be uploaded, and determine how to handle copied 
+    Attachments based on Attachment class. When you attempt to add an Attachment 
+    that does not meet the criteria defined in the Attachment Policy, an error 
+    is generated.</p><a name="AttachmentInterfacePhotos"></a>
+        <h2>Photos</h2>
+        <p>"Take Photo" provides the capability to take photos and save them 
+    as Attachments. This menu selection appears only if "File" Attachment 
+    Types and the image format (JPG or PNG) are allowed. These are controlled 
+    by the Attachment Policy → Attachment Types (for files) and File Location 
+    Policy → Attachment Excludes (for images). Image editing tools are also 
+    provided.</p>
+        <p>If the native camera is available and is not blocked (such as Chrome blocking 
+    an invalid HTTPS connection), 
+    the camera renders the phtographic image. If the browser cannot launch the 
+    camera, you are limited to browsing for images (similar to a file upload).</p>
+        <p>This defaults to the user-facing camera or the first camera found. If using 
+    a phone or tablet with a rear camera, you can use the arrow icon in top right 
+    of the photo to reverse the viewing direction.</p>
+        <p>Click "Capture" to take a photo (below left). "Retake" 
+    returns to the live camera stream (below center) and lets you retake the photo 
+    (below right). "Browse" lets you browse for image files. "OK" 
+    uploads the photo.</p>
+        <img src="../../images/attachments/Attachments_021.png" width="914" height="262" alt="Progression when using the Capture option" /><a name="AttachmentInterfaceImageEditingandDrawingTools"></a>
+        <h2>Image Editing and Drawing Tools</h2>
+        <table>
+            <tr>
+                <td>
+                    <img src="../../images/attachments/Attachments_022.png" width="348" height="182" alt="Example image attachment" />
+                </td>
+                <td>
+                    <img src="../../images/attachments/Attachments_018.png" width="18" height="18" alt="Edit image icon" />
+                </td>
+                <td>Clicking the "Edit Image" icon provides self-explanatory 
+                photo editing tools.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table>
+            <tr>
+                <td>
+                    <img src="../../images/attachments/Attachments_019.png" width="18" height="16" alt="Draw on image icon" />
+                </td>
+                <td>Clicking the "Draw On Image" icon lets you draw on an image 
+          using a self-explanatory drawing tool (below left). The "Add Drawing" 
+          menu item lets you add drawings as Attachments using the same tool (below 
+          right).</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>
+                    <img src="../../images/attachments/Attachments_023.png" width="542" height="389" alt="Example of drawing tool" />
+                </td>
+                <td>
+                    <img src="../../images/attachments/Attachments_024.png" width="542" height="389" alt="Example of edited image" />
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td>
+                    <img src="../../images/attachments/Attachments_020.png" width="17" height="17" alt="Revert icon" />
+                </td>
+                <td>Clicking the "Revert" icon lets you roll back any changes you have made to the image and revert to the original image as it was 
+        before editing, even after the Attachment has been saved. This is accomplished 
+        by holding information about the orginal file and its changes in a temporary 
+        file. When converted into an SDIAttachment record, this information is 
+        stored with the Attachment (blob or file) in SDIAttachment.AttachmentClob. 
+        The orignal information can therefore be obtained from the clob and pushed 
+        back into the blob or filesystem along with changes.</td>
+            </tr>
+        </table>
+        <p>For example, if you rotate the image and click "OK", the modified 
+    image is saved in the temporary record with the orginal image. The "Revert" 
+    icon is then shown. Clicking "Revert" issues a prompt to confirm 
+    that you want to revert and to lose editing changes. Clicking "Yes" 
+    reverses the changes and reverts to the original uploaded image. </p>
+        <p>Clicking or mousing over the ellipsis shows the same View, Edit, Draw, 
+        and (if applicable) Revert icons as in <a href="#AttachmentInterfaceViews">Grid View</a>. </p><a name="Attachment Revisions" id="AttachmentRevisions"></a>
+        <h1> Attachment Revisions</h1>
+        <p>Attachments feature a lightweight content management process of their own.</p>
+        <table width="1070">
+            <tr class="graycolumnheading">
+                <td class="linesblk" width="700em">Description</td>
+                <td class="linesblk">Example</td>
+            </tr>
+            <tr>
+                <td><strong>Download and Lock:</strong> <br /><p>When downloading an attachment, the system will provide a confirmation dialog to prompt if you wish to lock the  attachment. If yes, then the attachment will be placed into the  "Locked" status. An icon on the attachment (shown in grid view) will indicate it is in the locked state.</p><p>Other users  will still be able to download and view the  attachments which are locked. The lock prevents those other users from editing the locked attachment until the lock is cleared.</p></td>
+                <td>
+                    <img src="../../images/attachments/AttachmentManagerDownloadAttachment_002.png" alt="" />
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><strong>Lock/Unlock Restriction:</strong> <br /><p>In the Attachment Policy, the rules provide support for attachment content versioning. If this is enabled, the role required for attachment revisioning is also specified in the policy. The default  (empty) means anyone can revision an attachment. If a user does not have the role set to allow  revisioning then  the lock and unlock options are not available. If an attachment  does not have the rule to allow revisioning (set by the repository), then the lock and  unlock icons are not shown.  If the rule is set to not allow revisioning  but the role is set, then the role setting is overridden.</p></td>
+                <td>
+                    <img src="../../images/attachments/Attachment_Unlock.png" width="719" height="175" alt="" />
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><strong>Cancelling Lock:</strong> <br /><p>The user who locked the attachment is also able to cancel  the lock using the unlock button. The Attachment Policy (example to the right) allows you to identify an attachment revisioning admin role. Any user with this role can also clear  any other user's lock on the attachment. No other standard user will be able to unlock.</p></td>
+                <td>
+                    <img src="../../images/attachments/Attachment_Reversioning.png" width="417" height="51" alt="" />
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><strong>Viewing Version History:</strong>
+                    <br />
+                    <p>The policy rule setting to allow revisioning will hide or show this  icon. If the attachment does not allow  revisioning or is the current user is not permitted by role, no icon is available.</p>
+                </td>
+                <td>
+                    <img src="../../images/attachments/Attachment_History.png" width="734" height="177" alt="" />
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><strong>Reverting an Attachment:</strong> <br /><p>Only those users with the User Role for Attachment Revisioning (set in the policy) can revert an  attachment to an older version. Choose any version through the radio button. When you click "Promote as Current", the chosen version is copied to make the next higher version.</p></td>
+                <td>
+                    <img src="../../images/attachments/Attachment_Revert.png" width="537" height="406" alt="" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Object: sapphire.garbage</title>
+        <meta name="description" content="JavaScript Object for garbage collection." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> <a name="Objectsapphiregarbage"></a></p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.garbage</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">API for managing DOM and JavaScript memory leaks.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td><b>Property</b> </td>
+                <td><b>Type</b> </td>
+                <td><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">bin</td>
+                <td>Object Array</td>
+                <td> Contents of the bin.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">limit</td>
+                <td>Integer</td>
+                <td>Maximum number of items in the bin before emptying (defaults to 10).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">size</td>
+                <td>Integer</td>
+                <td>Number of items in the bin.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>add</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Adds an element/object to the garbage bin. After the 
+ bin has reached the maximum number of items, this empties the bin using the 
+ collect method (below). Adding an element to the bin removes the element from 
+ its parent (using removeChild).</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">vElement</td>
+                <td>Variant</td>
+                <td>Can be an identifier of an element, an object reference to an element, 
+ or an array of elements.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>collect</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Empties the bin, thus freeing any memory occupied 
+ by the elements/objects inside of the bin.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160; </p>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

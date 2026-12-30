@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Biobanking">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>BioBanking Policy</title>
+        <meta name="description" content="Describes the BioBanking Policy, which defines BioBanking configuration options." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial; font-size: 12pt; font-weight: bold; color: #FFFFFF"> 
+          BioBanking Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The BioBanking Policy defines system-level BioBanking configuration options.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" width="114" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" width="883" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines"><a name="SDCRules"></a>SDC Rules</td>
+                    <td class="lines"> Specifies which BioBanking SDC rules should be enforced 
+      in the system. Set each rule to either&#160;Active or&#160;Not Active: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines">Rule<b> Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">GLP Rule</td><td class="lines">Confirmation rule that maintains the GLP (Good Laboratory 
+            Practice) status of Samples. When a Sample is initially created it 
+            is given the GLP status set in the Study. As a Sample moves around 
+            the system it is possible for it to lose its GLP status. This occurs 
+            when the Sample is sent to a non-GLP Custodial Domain, is placed into 
+            a non-GLP Physical Store, is placed into the custody of a non-GLP 
+            trained user, or the Sample family changes to a non-GLP Study. In 
+            addition, if a Sample is in a Box or Package and the Box or Package 
+            meets the criteria to lose&#160;GLP status, as specified above for 
+            Samples, then all Samples in the Box or Package lose their GLP status. 
+            Once a Sample has lost its GLP status it cannot be restored. </td></tr><tr align="left" valign="top"><td class="lines">Study Has Protocol Rule</td><td class="lines">Validation rule that ensures a Study of Type "Clinical" 
+            also has an External Protocol Id defined. Rule check occurs when a 
+            Study is created or edited.</td></tr><tr align="left" valign="top"><td class="lines">Ambiguous Subject Rule</td><td class="lines">Validation rule that ensures a duplicate Subject is 
+            not used for the same "real" person when Subjects are assigned 
+            to Samples. When "Active" the Ambiguous Subject Rule checks 
+            that: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td>•</td><td>Each Subject has a unique External Participant Id in a Study.</td></tr><tr align="left" valign="top"><td>•</td><td>That no two Subjects have the same External Participant Id in a Study. </td></tr></tbody></table><p>The same person is determined if they have the same External Participant Id (specified during Sample receipt) for the same Study and Site. In addition, if the Sample's Study has an External Protocol Id, then the verification can span multiple Studies that all have the same External Protocol Id. </p><p>This rule is invoked when family attributes for the Sample (Subject Id, Site Id, External Subject Id, Approval details) are set or changed as well as when the External Protocol Id of a Study is set or changed.</p></td></tr><tr align="left" valign="top"><td class="lines">Active RC Rule</td><td class="lines">Validation rule that ensures a Study has at least 
+            one active Restriction Class before Samples can be assigned to the 
+            Study. Rule check occurs when Samples are created and assigned to 
+            a Study, as well as when a Restriction Class is made inactive to ensure 
+            it is not the last active Restriction Class for the Study.</td></tr><tr align="left" valign="top"><td class="lines">Dispose Rule</td><td class="lines">Validation rule that ensures the user disposing of 
+            Boxes or Plates is the current custodian of the Boxes or Plates. In 
+            addition, for Boxes to be disposed they must be empty. Rule check 
+            occurs when a Box or Plate is made inactive.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines"><a name="ClinicalSampleReceiveAction"></a>Clinical 
+      Sample Receive Action</td>
+                    <td class="lines">Action to execute when Samples are received for a Protocol 
+      driven Study. Called from the TrackItem PostEdit SDC Rule and only&#160;when 
+      the Sample's current status is "Allocated" or "Received".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines"><a name="NewStudy"></a>Add new study using 
+      templates<br /></td>
+                    <td class="lines"> Defines how new Studies are initially created: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"> Property Name</td><td bgcolor="#dcdcdc" class="lines"> Description</td></tr><tr align="left" valign="top"><td class="lines">Prompt for Template</td><td class="lines">Yes means the user will be prompted to select a Study 
+            template when creating a new Study.</td></tr><tr align="left" valign="top"><td class="lines">Default Study Template</td><td class="lines">Specifies the default Study template to use when creating 
+            a new Study. Only applicable when the user is not prompted to select 
+            a Study template, i.e. the Prompt for Template property is&#160;No.</td></tr><tr align="left" valign="top"><td class="lines">Prompt Page To Choose Template</td><td class="lines">Specifies the prompt dialog page to open when creating 
+            a new Study and the Prompt for Template property is&#160;Yes. The 
+            page has fields to select the Study template and enter the new Study 
+            Id.</td></tr><tr align="left" valign="top"><td class="lines">Prompt Page To Input Study Id</td><td class="lines">Specifies the prompt dialog page to open when creating 
+            a new Study and the Prompt for Template property is&#160;No. The page 
+            only has a field to&#160;enter the new Study Id.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#f5f5f5" width="114" class="lines"><a name="AutoCreateSubject"></a>Auto 
+      Create Subject<br /></td>
+                    <td width="883" class="lines">If&#160;Yes then new Subjects are automatically 
+      created when new Participants are added to a Protocol driven Study.<br /></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines"><a name="SampleApprovalRules"></a>Sample 
+      Approval Rules</td>
+                    <td class="lines"> Collection of rules available for the approval and conditional 
+      approval of Samples in a Study. Such approvals allow a Sample to become 
+      "In Circulation" and be freely processed in the Laboratory. Each Study can 
+      be configured to use any number of these rules: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Approval Rule Name</td><td class="lines">Name given to the rule and displayed in the Study 
+            Maintenance page.</td></tr><tr align="left" valign="top"><td class="lines">Active</td><td class="lines">Yes means the rule is available for use by a Study.</td></tr><tr align="left" valign="top"><td class="lines">Default Full Approval</td><td class="lines">Yes means this rule is by default applied for full 
+            approval in a new Study.</td></tr><tr align="left" valign="top"><td class="lines">Default Conditional Approval</td><td class="lines">Yes means this rule is by default applied for conditional 
+            approval in a new Study.</td></tr><tr align="left" valign="top"><td class="lines">Apply Rule for Study Type</td><td class="lines">Specifies for which types of Studies this rule should 
+            be available. Choose one of Protocol driven only, Non-Protocol driven 
+            only, or Both.</td></tr><tr align="left" valign="top"><td class="lines">Rule Conditions</td><td class="lines">Collection of conditions that defines the rule:&#160; 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Table Name</td><td class="lines">Database table from which the specified column 
+                  value is retrieved. Select from:<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td>•</td><td>s_study</td></tr><tr align="left" valign="top"><td>•</td><td>s_sample</td></tr><tr align="left" valign="top"><td>•</td><td>s_samplefamily</td></tr><tr><td>•</td><td>trackitem</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Column Name</td><td class="lines">Database column name from the specified table 
+                  from which the column value is retrieved.</td></tr><tr align="left" valign="top"><td class="lines">Operator&#160;</td><td class="lines">Defines the operation to perform on the column 
+                  value from the database. Select from:<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td>•</td><td>is Mandatory</td></tr><tr align="left" valign="top"><td>•</td><td>equals</td></tr><tr align="left" valign="top"><td>•</td><td>less than</td></tr><tr><td>•</td><td>less than or equals</td></tr><tr><td>•</td><td>greater than</td></tr><tr><td>•</td><td>greater than or equals</td></tr><tr><td>•</td><td>like</td></tr><tr><td>•</td><td>in</td></tr></tbody></table></td></tr><tr><td class="lines">Value</td><td class="lines">Specifies the value to compare with the retrieved 
+                  database column value using the specified operator. Required 
+                  if the Operator property is not&#160;is Mandatory.</td></tr><tr><td class="lines">Failure Message</td><td class="lines">Message to display if this rule condition fails.</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines"><a name="ReceiveSamplewhenPackageisReceived"></a>Receive 
+      Sample when Package is Received</td>
+                    <td class="lines"> Controls how Sample status is set when the Package containing 
+      the Samples is Received: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr><td>Yes</td><td>=</td><td>Status of Samples in a Package is set to Received when the Package 
+            is Received (default).</td></tr><tr><td>No</td><td>=</td><td>Status of Samples in a Package is not set to Received when the Package 
+            is Received.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Freeze Thaw Copy Down Policy for Child 
+      Samples</td>
+                    <td class="lines"> If the child_freezethawflag, child_freezethawcount, child_freezethawwarn, 
+      and child_freezethawmax properties are passed in from the <a href="../../actions/sapphire/action/MultiSampleChild.html">MultiSampleChild 
+      Action</a>, the Freeze Thaw values on Child Samples are set based on these 
+      properties. Otherwise, the copy-down strategy you define with the properties 
+      below are used for copying down the Freeze Thaw information from either 
+      the Parent Sample or the Child Sample's Sample Type. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td class="lines">For Aliquot</td><td class="lines">Conditions that define the copy-down for Aliquots:&#160; 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Copy Freeze That count from Parent</td><td class="lines">Yes/No</td></tr><tr align="left" valign="top"><td class="lines">Copy Warning Limit From</td><td class="lines">Parent or Sample Type</td></tr><tr align="left" valign="top"><td class="lines">Copy Maximum Limit From</td><td class="lines">Parent or Sample Type</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">For Derivative</td><td class="lines">Conditions that define the copy-down for Derivatives:&#160; 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Copy Freeze That count from Parent</td><td class="lines">Yes/No</td></tr><tr align="left" valign="top"><td class="lines">Copy Warning Limit From</td><td class="lines">Parent or Sample Type</td></tr><tr align="left" valign="top"><td class="lines">Copy Maximum Limit From</td><td class="lines">Parent or Sample Type</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">For Pooled Sample</td><td class="lines">Conditions that define the copy-down for Pooled Samples:&#160; 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Which Freeze That count to copy from Parent</td><td class="lines">Minimum, Maximum, or None</td></tr><tr align="left" valign="top"><td class="lines">Warning Limit to Copy</td><td class="lines">Minimum, Maximum, Sample type, or None</td></tr><tr align="left" valign="top"><td class="lines">Maximum Limit to Copy</td><td class="lines">Minimum, Maximum, Sample type, or None</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Add Event Behavior</td>
+                    <td class="lines">When adding Samples for a Protocol Study Event "Add Event Behavior" determines how Samples should be added based on whether or not multiple instances are permitted.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Option</b></td><td bgcolor="#dcdcdc" class="lines"><strong>When Multiple Instances is not Permitted</strong></td><td bgcolor="#dcdcdc" class="lines"><strong>When Multiple Instances are Permitted</strong></td></tr><tr align="left" valign="top"><td class="lines">Always add new event (Default)</td><td class="lines">Not allowed, an error occurs.</td><td class="lines">Adds a second instance of the Event and associates the Sample with this Event.</td></tr><tr align="left" valign="top"><td class="lines">Add new Event when permitted</td><td class="lines">Adds the Sample to the existing instance of the Event.</td><td class="lines">Adds a second instance of the Event and associates the Sample with this Event.</td></tr><tr align="left" valign="top"><td class="lines">Update Existing Event</td><td class="lines">Adds the Sample to the existing instance of the Event.</td><td class="lines">Adds the Sample to the existing instance of the Event.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Status of Child Samples On Creation</td>
+                    <td class="lines"> Determines the Status of Child Samples when they are created: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Child Sample Status</b></td></tr><tr align="left" valign="top"><td class="lines">Inherit</td><td class="lines">Inherited from the Parent Sample.</td></tr><tr align="left" valign="top"><td class="lines">In Prep</td><td class="lines">In Prep</td></tr><tr align="left" valign="top"><td class="lines">In Circulation</td><td class="lines">In Circulation</td></tr><tr align="left" valign="top"><td class="lines">Allocated</td><td class="lines">Allocated</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Optimize Child Sample Creation</td>
+                    <td class="lines">Whether or not to optimize the creation of Child Samples. The format of the parent_sampleid property passed to AddSDI on the Sample changes to use the new format when set to "Yes".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Storage Location Search</td>
+                    <td class="lines">Define which Storage Unit Types  to include when searching for available  space using the "Find Space" option (displays in the "Find" field dropdown).
+      Values defined here display as options in the "Find" field in the <a href="../../elims/storage/tismpage.htm#FindSpace">Find Space</a> dialog.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">title</td><td class="lines">title to appear in the "Find" field to identify the Storage Unit Type (such as Any Box, 9x9 Box).</td></tr><tr align="left" valign="top"><td class="lines">Show</td><td class="lines">Whether or not to show this Storage Unit Type.</td></tr><tr align="left" valign="top"><td class="lines">Search Property</td><td class="lines">Property on which to base the search.  Choose "storageunittype" or "linksdcid".</td></tr><tr align="left" valign="top"><td class="lines">Search Property Value</td><td class="lines">Value for the Search Property (such as Grid or LV_Box).</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Participant Creation Rule</td>
+                    <td class="lines">Beginning with LabVantage 8.4, only one Participant record 
+      is created for a Subject under a Study regardless of the number of different 
+      Sites from which Samples are collected (from that Subject). 
+      <p>For backward compatibility, this option lets you choose whether to create a single Participant record when a Subject enrolls in a Study (Study-Subject), or create a Participant record each time a Subject interacts with a Site. </p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Study-Subject </td><td class="lines">Creates one Study/Subject relationship (Participant record). If a Subject enrolls in a Study at Site A, then chooses to visit Site B for Sample Collection, 1 Participant  record will be created to identify the Study/Subject relationship. This is the default behavior.</td></tr><tr align="left" valign="top"><td class="lines">Study-Site-Subject </td><td class="lines">Creates a new Subject/Study relationship (Participant record) each time a Subject interacts with a new Site (Study, Subject and Site  combination). Primarily used for backward compatibility.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Storage Explorer</td>
+                    <td class="lines">"Refresh Statistics" determines whether  to update Storage statistics automatically (when Storage Units are created, deleted or moved) or manually.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><b>Property Name</b></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Manual Only</td><td class="lines">Storage Statistics are not updated automatically upon Storage Unit creation, deletion or movement.  Users must refresh the statistics manually or using the nightly task.</td></tr><tr align="left" valign="top"><td class="lines">On Storage Unit creation, deletion or movement</td><td class="lines">Updates Storage statistics as before (automatically) 
+            upon Storage Unit creation, deletion or movement.</td></tr></tbody></table><p>Freezer statistics can be updated using the "Refresh Count" button on the Storage Explorer list page. </p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#ebebeb" class="lines">Allow Participant enrollment in Completed study</td>
+                    <td class="lines"><span data-contrast="none" xml:lang="EN-US" lang="EN-US">Determines whether or not to allow Subject enrollment in a Completed or Cancelled study. </span>
+                        <p><span data-contrast="none" xml:lang="EN-US" lang="EN-US">When "No" users are prevented from enrolling a Subject into a Study that has been marked "Completed" or "Cancelled". </span>
+                        </p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

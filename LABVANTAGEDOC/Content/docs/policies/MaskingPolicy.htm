@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Masking Policy</title>
+        <meta name="description" content="Describes the Masking Policy, which specifies global settings for Data Masking." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+.style2
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Masking Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Masking Policy lets you establish a global Data Masking behavior. Define a set of rules that determine how sensitive information is either masked or displayed for an SDC. Define different rules for each column, as well as different types of data masking techniques (such as ***-**-1234). See <a href="../maint/data_masking.htm">Data Masking</a> for more detailed information.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Property Name</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Global Settings</td>
+                <td class="lines">Determine how Data Masking is implemented throughout LabVantage.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><strong>Property</strong></td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Masking Enabled?</td><td class="lines">When "Yes", Data Masking is enabled throughout 
+            LabVantage. Global Masking Rules are applied to sensitive information 
+            within those SDCs defined with the "Contains Sensitive Information" 
+            option checked.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Visibility Rule</td><td class="lines style1 style2">Specifies how LabVantage should determine which Users <strong>can</strong> view sensitive information. 
+              The Visibility Rule uses the existing Security structure (such as Role, Department Security or SDI Security) to enable visibility by individuals or groups of Users.
+              <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Option</strong></span></td><td class="linesblk"><span class="style2"><b>Sensitive Information can be viewed by...</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role Only </td><td class="lines style2">Any User having the Role defined in the "Role" field of the MaskingPolicy (below).
+                        
+                  <p>OOB, the Role "ViewMaskedData" is provided. All 
+                    Users with the Role "ViewMaskedData" can view sensitive 
+                    information. Optionally, choose to create your own Role for 
+                    this purpose.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role and SDC Visibility Rule</td><td class="lines style1 style2">Any User having the Role defined in the "Role" field, <strong>and</strong> who meet  Visibility Rules defined at the SDC level.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Role or SDC Visibility</td><td class="lines style2">Any User having the Role defined in the "Role" field of the Masking Policy, <strong>or</strong> if an SDC Visibility Rule is defined, meets the SDC Visibility Rule. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">SDC Visibility Rule Only</td><td class="lines style1 style2">Users who meet the Visibility Rules as defined at the SDC level.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Role</td><td class="lines style2">The Role Users must have in order to view sensitive information.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Apply Role to Adhoc Queries</td><td class="lines style2">When "Yes" the specified Role (above) will be used to enforce the Masking Policy in Adhoc Queries. The default is "Yes".</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Masking Level</td>
+                <td class="lines">Assign different Masking rules to a different  "Masking Level" (Reference Type).
+      You may find that in some cases you have  minimal masking 
+      requirements 
+      and in others more complete masking is needed.  
+      <p>For each Masking Level Reference Type value (such as High, Medium or Low) define a different set of masking rules. </p><p>Defined Levels  will display as a Custom Policy Node.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">SDCs</td>
+                <td class="lines">Include the SDCs whose information you want to mask.
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span></td></tr><tr align="left" valign="top"><td class="lines">SDC Id</td><td class="lines">The SDC Id for which these Masking properties are defined.</td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines">Whether or not to enable Data Masking for this SDC.</td></tr><tr align="left" valign="top"><td class="lines">Columns</td><td class="lines">Identify the Columns that contain sensitive information.  For each Column define the different Masking techniques to apply when sensitive information is displayed to unauthorized Users.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span></td></tr><tr align="left" valign="top"><td class="lines">Column Id</td><td class="lines">Id of the column that contains sensitive information (such as birthdt).</td></tr><tr align="left" valign="top"><td class="lines">Nested SQL Alias Id</td><td class="lines">Alias Id of the nested SQL column defined in the target element.</td></tr><tr align="left" valign="top"><td class="lines">Enable Masking?</td><td class="lines">Whether or not Masking Rules will be applied for this column.</td></tr><tr align="left" valign="top"><td class="lines"><a name="LimitedDataAccessSQL"></a>Limited Data Access SQL</td><td class="lines">SQL that can be used to retrieve User-Column access information. This dataset is available in the Groovy Expression of the Enable Column Masking property. Supported tokens are currentuser, keyid1, keyid2, keyid3, rsetid.</td></tr><tr align="left" valign="top"><td class="lines">Masking Properties</td><td class="lines">Define the Masking technique to use for this Column.
+                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><strong>Data Type</strong></td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Data Type</td><td class="lines">Choose the type of data you are Masking.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Text</td><td class="lines">Logic to use when masking Text data. Mask Text data by specifying a percentage of  the text to  be masked, or choose to show only initial characters (Joe Smith would be shown as JS).
+                            These are the Text Data Masking templates provided OOB:
+                            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Masking Logic</td><td class="lines style2">Choose the Masking Logic to apply to Text fields when Data Masking is enabled. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_PERCENT_CHAR
+                                      <p>LAST_N_PERCENT_CHAR</p></td><td class="lines style2">Define the length of text and the percentage to mask.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length Percent</td><td class="lines style2">The percentage of the total length of the value. 
+                                                For example, you might choose to mask the first 50% of 
+                                                text with an asterisk.
+                                                <p>Non zero, non negative integers only.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Character</td><td class="lines style2">Specify the replacement character. The characters or strings within the Length Percent are replaced with this character. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if "Replace each Character" is blank.
+                                                <p>Define the text to replace the characters or strings within the Length Percent. You might choose to replace the sensitive information with  the word [Restricted].</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_CHAR
+                                      <p>LAST_N_CHAR</p></td><td class="lines style1 style2">Define a specific number of characters at the beginning (FIRST_N_CHAR) or end (LAST_N_CHAR) of the text field.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length</td><td class="lines style2">The number of characters to replace.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character.
+                                                <p>For example, if you use the template "FIRST_N_CHAR" where "N" is 5, and specify an * as the replacement, a Social Security number would display as ***-**-1234. The first 5 digits are replaced with the specified character.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank.
+                                                <p>Define text to replace the specified number of characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">ONLY INITIALS</td><td class="lines style1 style2">The Split Delimiter field  specifies the delimiter used to determine  initials. The default is "Space". For example, if the data were "John Smith", the space between John and Smith is the delimiter, "JS" would display in the column. </td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Number</td><td class="lines style1"><span class="style2">Number data 
+                            can either be masked with a specified character or by a range of numbers. </span><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">RANGE SIZE</td><td class="lines style2">Size to determine the range. A Range Size of 10 would create ranges such as 0-10, 10-20, 20-30. The range replaces the number with the specified range of numbers.
+                                      <p>For example, if you are masking a person's age, you could choose to display their age within a range such as 20 - 30. If the person was 25, 20-30 would display.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">REPLACE_WITH</td><td class="lines style1 style2">Replaces each digit with the specified character.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you specify an *, a Social Security number would display as ***-**-****. Each digit will be replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Digit is blank.
+                                                <p>Define text to replace the characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Date</td><td class="lines style2">Date fields can be masked in the following ways:
+                            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">AGE_RANGE</td><td class="lines style2">Based on "today's date", age is calculated.  The birth date is then replaced with a specified range of numbers. For example,  you could choose to display ranges such as under 5, 18-25 or Over 70.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Range Size</td><td class="lines style2">After the age is calculated, the size to determine the range. A Range Size of 10 would create ranges such as 0-10, 10-20, 20-30.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style1 style2">After the age is calculated, this is the number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">MONTH_N_YEAR_ONLY</td><td class="lines style1 style2"><span class="style1 style2">Displays the month and year (July 1988)</span>.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">PATTERN</td><td class="lines style1 style2">Simple Date Format pattern tokens (such as mm/dd/yyyy).
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Pattern</td><td class="lines style2">Specify the pattern to use (such as mm/dd/yy).</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">REPLACE_WITH</td><td class="lines style1 style2">Replace the date with the specified character.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you specify an *, a Social Security number would display as ***-**-****. Each digit will be replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Digit is blank.
+                                                <p>Define text to replace the characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">YEAR_ONLY</td><td class="lines style1 style2">Displays the year only.
+                                      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Upper Age Limit</td><td class="lines style2">The number at which  the age is blank. For example, if the upper age limit is 70, any age calculated to be 70 and above will not display.</td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Expression</td><td class="lines style2">Define a custom Groovy Expression. Available Variables are: value, user, primary, columnid.
+                            <p>For example,</p><p>$G{primary.genderflag=="M"?value.replaceAll(".","*"):"Female Subject"}</p><p>The above expression can be used for the subjectdesc 
+                          column. It means, if the subject is female, then show 
+                          the text "Female Subject" or else replace 
+                          every character with *.</p><p>Note that when using an Expression type Masking Rule, 
+                          all masking logic performed is done by the groovy expression 
+                          itself.</p></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">Determines how Alias data will display when Data Masking is enabled. 
+        Field values are treated as Text.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Enable Masking</td><td class="lines style2">Whether or not to enable Data Masking when displaying Alias data. Defaults to "No".</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Masking Properties</td><td class="lines style2">Logic to use when masking data. Options include specifying a percentage of  the text to  be masked, or choose to show only initial characters (Joe Smith would be shown as JS).
+                  These are the Text Data Masking templates provided OOB.
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Masking Logic</td><td class="lines style2">Choose the Masking Logic template to apply when Data Masking is enabled.  Optionally, customize these templates using the properties described below. If no properties are defined, sensitive data is masked entirely, with asterisks.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_PERCENT_CHAR
+                            <p>LAST_N_PERCENT_CHAR</p></td><td class="lines style2">Define the length of text, and the percentage to mask.
+                            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Length Percent</td><td class="lines style2">The percentage of the total length of the value. 
+                                      For example, you might choose to mask the first 50% of 
+                                      text with an asterisk.
+                                      <p>Non zero, non negative integers only.</p></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Character</td><td class="lines style2">Specify the replacement character. The characters or strings within the Length Percent are replaced with this character. </td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank.
+                                      <p>Define text to replace the characters or strings within the Length Percent. You might choose to replace sensitive information with  the word [Restricted].</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">FIRST_N_CHAR
+                            <p>LAST_N_CHAR</p></td><td class="lines style1 style2">Define a specific number of characters at the beginning (FIRST_N_CHAR) or end (LAST_N_CHAR) of the text field.
+                            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><span class="style2"><strong>Property</strong></span></td><td class="linesblk"><span class="style2"><b>Description</b> </span></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace each Digit</td><td class="lines style2">Specify the replacement character. For example, if you use the template "FIRST_N_CHAR" and specify an *, a Social Security number would display as ***-**-1234. The first 5 digits are replaced with the specified character.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Replace with Text</td><td class="lines style1 style2">Applicable only if Replace each Character is blank.
+                                      <p>Define text to replace the specified number of characters. The digits are replaced  with  the specified text, 555-123-[Restricted] (LAST_4_CHAR).</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">ONLY INITIALS</td><td class="lines style1 style2">The Split Delimiter field  specifies the delimiter used to determine the initials, the default is " " (space). For example, if the data were "John Smith", the space between John and Smith is the delimiter and "JS" would display in the column. </td></tr></tbody></table></td></tr><tr align="left" valign="top"><td height="19" bgcolor="#f5f5f5" class="lines style2">Condition</td><td class="lines style2">Determines whether "All" Alias Types or only "Selected Types"  are masked. Defaults to "All". Define the specific Alias Types to be masked below.</td></tr><tr align="left" valign="top"><td bgcolor="#f5f5f5" class="lines style2">Alias Type</td><td class="lines style1 style2">Applicable when "Condition" (above) is "Selected Types". Specify which Alias Types will be Masked. </td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,311 @@
+<html>
+
+    <head><title>Search Policy</title>
+	<meta name="description" content="Describes the Search Policy, which specifies properties for System Search." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+</head>
+ <body bgcolor="#FFFFFF">   
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Search Policy</span></big> </p>
+                  </h1>
+                </td>
+            </tr>
+        </table>
+        
+<p>The Search Policy defines overall options for the <a href="../monitoring.htm#IndexingandSearching">Indexing 
+  and Searching</a> utility and the <a href="../maint/systemsearch.htm">System 
+  Search</a> feature. By default, neither Indexing nor Searching is enabled OOB. 
+  The Search Index is a collection of files created by Lucene in a server file 
+  location specified by this Policy. This location can be overridden, but make 
+  certain that the server location is as &quot;close&quot; as possible (in network 
+  terms) to the LabVantage automation server.</p>
+<p> SDC Indexing must be defined for each SDC you want to index and search. Adding 
+  an SDC to this Policy will index SDI primary records, Attributes, Notes, and 
+  Attachments (or you can restrict it to a subset of these). Restrict a set of 
+  SDIs by adding conditions to the SDC definition. For example, you might choose 
+  to index only &quot;Complete&quot; Samples.</p>
+<table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Property Name</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Indexing Configuration</td>
+    <td class="lines"> Configures Indexing properties. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td>
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Enabled</td>
+          <td class="lines">Enables/disables Lucene indexing and the <a href="../monitoring.htm#IndexingandSearching">Indexing 
+            and Searching</a> utility.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Index Location</td>
+          <td class="lines">Determines the location of the file based (Lucene) 
+            index. This defaults to LABVANTAGE_HOME\indexer\index\&lt;databaseid&gt;.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Poll Interval (secs)</td>
+          <td class="lines">Determines the length of time between indexing events.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Max Items Per Crawl</td>
+          <td class="lines">Determines the maximum number of items indexed in 
+            any given indexing event.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Analyzer</td>
+          <td class="lines">Language analyzer used for Indexing and Searching. 
+            This is typically used when a single language other than English is 
+            used. If not specified, the Standard Analyzer is used.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Stop Words</td>
+          <td class="lines">List of stop words for the selected Analyzer. These 
+            can replace the stop words for the selected Analyzer, or extend the 
+            selected Analyzer's stop words, depending on the value of &quot;Extend 
+            Standard Stop Words&quot; (below).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Extend Standard Stop Words</td>
+          <td class="lines"> &quot;Yes&quot; extends the stop words for the selected 
+            Analyzer by adding the list of &quot;Stop Words&quot; to the default. 
+            <p>&quot;No&quot; uses the default stop words for the selected Analyzer 
+              if no &quot;Stop Words&quot; are specified. If &quot;Stop Words&quot; 
+              are specified, they replace the default.</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td height="18" class="lines">Index Sensitive Data</td>
+          <td class="lines">Determines if sensitive columns defined by the Masking 
+            Policy are indexed. See <a href="../maint/data_masking.htm">Data Masking</a> 
+            for information regarding the Masking Policy configuration.</td>
+        </tr>
+        </tbody> 
+      </table>
+    </td>
+</tr>
+  <tr align="left" valign="top">
+    <td height="144" bgcolor="#EBEBEB" class="lines">Searching Configuration</td>
+    <td class="lines">Configures Searching properties. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td>
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Enabled</td>
+          <td class="lines">Enables/disables the <a href="../maint/systemsearch.htm">System 
+            Search</a> feature.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Search Box Text</td>
+          <td class="lines">Text displayed within the search box.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Search Box Page</td>
+          <td class="lines">Determines the search page to go to when using the 
+            layout search box.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td height="18" class="lines">Search Box Suggest</td>
+          <td class="lines"> Determines if the auto-suggest (which displays possible 
+            matches) is enabled. </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Default Search Limit</td>
+          <td class="lines">Sets a default limit on displayed search results.</td>
+        </tr>
+        </tbody> 
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td height="144" bgcolor="#EBEBEB" class="lines">SDC Configuration</td>
+    <td class="lines">Defines the set of SDCs that will be included in the indexing process.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td>
+          <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">SDC</td>
+          <td class="lines">Identifier of the SDC that will be indexed.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Indexing Enabled</td>
+          <td class="lines">Determines if Indexing is enabled for this SDC.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Datasets (defaults to all)</td>
+          <td class="lines">
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+              <tbody> 
+              <tr align="left" valign="top"> 
+                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td>
+                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">datasetname</td>
+                <td class="lines">Defines the datasets that will be included in 
+                  the indexing process.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">Search Columns</td>
+                <td class="lines">Defines columns that have a dedicated search 
+                  term and/or specialized simplified indexing. 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                    <tbody> 
+                    <tr align="left" valign="top"> 
+                      <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td>
+                      <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td height="18" class="lines">Column</td>
+                      <td class="lines">Identifier of the column with the search 
+                        term.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td height="18" class="lines">Search Term</td>
+                      <td class="lines">Name to display for the column.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td height="18" class="lines">Simplification Rule</td>
+                      <td class="lines">Allows simplified searching on an SDC 
+                        keyid1 (such as 1234 rather than DI01234).</td>
+                    </tr>
+                    </tbody> 
+                  </table>                </td>
+              </tr>
+              </tbody> 
+            </table>          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Conditions Operator</td>
+          <td class="lines">Specifies a logical operator to be used between each 
+            of the &quot;Conditions&quot; defined below. The choices are &quot;AND&quot; 
+            or &quot;OR&quot;.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Conditions</td>
+          <td class="lines">Defines one or more conditional expressions for what will be included in the indexing process. This is useful to do things such as keeping certain SDIs out of the index and therefore out of the system search results.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+              <tbody> 
+              <tr align="left" valign="top"> 
+                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td>
+                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">Column</td>
+                <td class="lines">SDC column to be evaluated.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">Value Operator</td>
+                <td class="lines">Logical operator to be used for this conditional 
+                  expression.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">Value1</td>
+                <td class="lines">First value to check if conditional.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td height="18" class="lines">Value2</td>
+                <td class="lines">Second value to check if conditional.</td>
+              </tr>
+              </tbody> 
+</table>          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td height="18" class="lines">Link Page</td>
+          <td class="lines">Specifies the default page to load when a link to 
+            an indexed item is required. If this is not specified, the [SDCId]Maint 
+            page is loaded.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td height="18" class="lines">Link Page Operation</td>
+          <td class="lines">When search results (for this SDC) are presented, define whether or not to validate an operation before granting the User access to the link.  If blank, no check is performed.<br />
+            The dropdown includes all operations present for the SDC.
+            <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top">
+          <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+          <td>&#160;</td>
+          <td class="lines">The &quot;List&quot; operation is used by default to show the results therefore it is not included in the dropdown.</td>
+        </tr>
+    </table></td>
+        </tr>
+        </tbody> 
+      </table>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top">
+          <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+          <td>&#160;</td>
+          <td class="lines"> SDI Notes are searched in association with their respective primary SDIs. Enabling searching on the SDINote SDC is not required (and will not work). SDI Notes are automatically indexed if the primary SDI of the note is indexed. </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<p>&#160;</p>
+ 
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

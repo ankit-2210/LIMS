@@ -1,0 +1,3596 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Object: sapphire.page</title>
+        <meta name="description" content="JavaScript Object for adding page events." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> <a name="Objectsapphirepage"></a></p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">API for page data.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Property</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">name</td>
+                <td class="lines">String</td>
+                <td class="lines"> Name of the current page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">data</td>
+                <td class="lines">Object</td>
+                <td class="lines">Client-side Property List of page data. This is populated 
+      only if jsdebug is enabled.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">disabled</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">True if page is disabled.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSDCId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the SDCId of the Maintenance, List, or DataEntry 
+ page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the current keyid1 property (semicolon-delimited 
+ list) from any Core Page Type. If you are on a List page, this method calls 
+ getSelectedItemsInAllPages and gets the first item in the returned list. If 
+ you are on a Maintenance page, it returns the keyid1 value from the keyid1 
+ field in the submitdata form. If you are on a Data Entry page, it uses the 
+ submitdata form (or find manually).</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId2</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the current keyid2 property (semicolon-delimited 
+ list) from any Core Page Type. If you are on a List page, this method calls 
+ getSelectedItemsInAllPages and gets the first item in the returned list. If 
+ you are on a Maintenance page, it returns the keyid2 value from the keyid2 
+ field in the submitdata form. If you are on a Data Entry page, it uses the 
+ submitdata form (or find manually).</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId3</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the current keyid3 property (semicolon-delimited 
+ list) from any Core Page Type. If you are on a List page, this method calls 
+ getSelectedItemsInAllPages and gets the first item in the returned list. If 
+ you are on a Maintenance page, it returns the keyid3 value from the keyid3 
+ field in the submitdata form. If you are on a Data Entry page, it uses the 
+ submitdata form (or find manually).</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>navigate</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Navigates to another URL from a LabVantage page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uses a form to submit a POST to a URL. It is compatible with multiple 
+ browsers, can pass large amounts of information, and can use a target.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>This method supersedes the navigateTo method in layout.js.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Beginning with R5.2 (DM0503), this method works with Unicode. Ninety percent 
+ of all LabVantage requests run through this method.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sUrl</td>
+                <td class="lines">String</td>
+                <td class="lines">URL of the page.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRleaseLockFlag</td>
+                <td class="lines">String</td>
+                <td class="lines">Setting this to Y releases the RSet locks when navigating.</td>
+            </tr>
+            <tr>
+                <td class="lines">sTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Form/link target.</td>
+            </tr>
+            <tr>
+                <td class="lines">oForm</td>
+                <td class="lines">Object</td>
+                <td class="lines">If you want to pass your own form object to submit to the 
+      URL, specify the object here.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the selected column values (specified in sColumn) 
+ in any List page, Maintenance page or Data Entry page. This method can also 
+ get the selected column values from detail elements on a Maintenance page 
+ by passing it the element id.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumn</td>
+                <td class="lines">String</td>
+                <td class="lines">Selected column values.</td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Detail elements from which to get the selected column values.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>maximizeLayout</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Maximizes a page so the layout menu bar is hidden.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None. </p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>minimizeLayout</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Minimizes a page so the layout menu bar is visible.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None. </p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>toggleLoading</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1"> Hides/shows the loading bar in the center of the 
+ screen.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">lShow</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">True forces the bar to show (will not toggle).</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getPageType</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the page type id for the current page. If 
+ no page type is found, returns an empty string.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>toggleDisable</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Pass true to disable and false to enable. Will place modal cover over page rendering the page unusable.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">lDisable</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to disable the page and false to enable the 
+      page.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.&#160;</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphirepagelist"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.list</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for List pages that are based on the MaintenanceList 
+  Page Type.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirelist.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>add</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the SDI Maintenance page for adding a new SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sAddPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for adding the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">sAddTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for add navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before adding the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">lStoreSelection</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to preserve the selection when returning from 
+      the add page.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>edit</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the SDI Maintenance page for editing an SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sEditPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for editing the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">sEditTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for edit navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before editing the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">lStoreSelection</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to preserve the selection when returning from 
+      the edit page.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>copy</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the copy popup that allows selected SDIs to 
+ be copied.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sCopyPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for editing SDIs after copying.</td>
+            </tr>
+            <tr>
+                <td class="lines">sCopyTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for copy navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before copying the SDI.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>view</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the SDI Maintenance page for viewing an SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sViewPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for viewing SDIs.</td>
+            </tr>
+            <tr>
+                <td class="lines">sViewTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for view navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before viewing the SDI.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>remove</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Deletes selected SDIs.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before removing the SDIs.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>report</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the Report page for reporting an SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sReportPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for reporting SDIs.</td>
+            </tr>
+            <tr>
+                <td class="lines">sReportTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for report navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before reporting the SDI.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Wrapper for getSelected, getSelectedInAllPages, getSelectedColumnValue 
+ and getSelectedColumnValueInAllPages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Returns the selected values as a semicolon-delimited list.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnIds</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of column ids. If not specified, 
+      returns all columns that have the return flag set to Yes.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInAllPages</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Target for report navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines"> If set to true, returns all selected values in all pages. 
+      <p> If set to false, returns the selected values on the current page.</p></td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>refresh</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Refreshes the List Element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sRsetList</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of rset ids.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getIsSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if any items are selected, or false 
+ if no items are selected.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Boolean.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSDCId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the SDC Id of the List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the SDC KeyId1 of the List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getQueryId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the current QueryId of the List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyColumns</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns a semicolon-delimited list of key columns 
+ for the SDC.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getDescColumn</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the description column for the SDC.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getColumnIds</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns a semicolon-delimited list of columns on 
+ a List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getReturnColumnIds</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns a semicolon-delimited list of columns that 
+ have been flagged as return columns.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRowColumnIds</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns a semicolon-delimited list of columns on 
+ the list page that are not return columns or key columns.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>SelectAll</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Selects all items on a List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>clearSelection</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Clears the selection on a List page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>expandOrCollapse</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Expands or collapses grouped bands.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Gets the keyid1 list (separated by %3B) of the selected items across 
+ all pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Works even if the keyid1 column is not a return column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Can be called from any frame, as long as a list_iframe is present on 
+ the page.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId2</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Gets the keyid2 list (separated by %3B) of the selected items across 
+ all pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Works even if the keyid2 column is not a return column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Can be called from any frame, as long as a list_iframe is present on 
+ the page.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId3</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Gets the keyid3 list (separated by %3B) of the selected items across 
+ all pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Works even if the keyid3 column is not a return column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Can be called from any frame, as long as a list_iframe is present on 
+ the page.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <table class="indent1" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Gets the keyid1/keyid2/keyid3 list (depending of the iKey value) of 
+ the selected items across all pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Works even if the keyid1/keyid2/keyid3 column is not a return column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Can be called from any frame, as long as a list_iframe is present on 
+ the page.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">iKey</td>
+                <td class="lines">Integer</td>
+                <td class="lines"> Specify 1 for keyid1, 2 for keyid2 or 3 for keyid3. 
+      <p> If not provided or another number is provided then will return all keys 
+        for selected items separated by ; and %3B.</p></td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectAll</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Selects all items on the page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>clearSelection</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Clears the selection on the page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>expandOrCollapse</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Expands or collapses groups on the page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>hideColumn</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Hides a column on the List page. The page iframe 
+ is refreshed after calling this function.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the column.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the column.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>showColumn</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Shows a column on the List page. The page iframe 
+ is refreshed after calling this function.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the column.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the column.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>addColumn</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Adds a column to the List page. The page iframe 
+ is refreshed after calling this function.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the column.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the column.</td>
+            </tr>
+            <tr>
+                <td class="lines">stitle</td>
+                <td class="lines">String</td>
+                <td class="lines">title for the column</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>showVersionStatus</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Shows items with the specified version status. The 
+ page iframe is refreshed after calling this function.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">lCurrent</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">A value of true shows Current items.</td>
+            </tr>
+            <tr>
+                <td class="lines">lExpired</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">A value of true shows Expired items.</td>
+            </tr>
+            <tr>
+                <td class="lines">lProvisional</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">A value of true shows Provisional items.</td>
+            </tr>
+            <tr>
+                <td class="lines">lActive</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">A value of true shows Active items.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the value of any selected column on the List 
+ page (semicolon- and pipe-delimited). This method does not need the column 
+ to be set as returnable.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vColumnIds</td>
+                <td class="lines">Variant</td>
+                <td class="lines">Can be a single column id or an array of column ids.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">String to return if no value is found.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedValueArray</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the value of any column on the List page that 
+ is selected in an array collection (rows and columns). This method does not 
+ need the column to be set as returnable.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vColumnIds</td>
+                <td class="lines">Variant</td>
+                <td class="lines">Can be a single column id or an array of column ids.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">String to return if no value is found.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">2D String Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the value of any column on the List page. This 
+ method does not need the column to be set as returnable.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">iPriRow</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Primary row number for the item.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Column id to get.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">String to return if no value is found.</td>
+            </tr>
+            <tr>
+                <td class="lines">sPrefix</td>
+                <td class="lines">String</td>
+                <td class="lines">Element/dataset prefix. Defaults to pr for primary.</td>
+            </tr>
+            <tr>
+                <td class="lines">oSelectorEl</td>
+                <td class="lines">Object</td>
+                <td class="lines">Rather than using the primary row (iPriRow), you can also 
+      provide the checkbox element for that row. Either this or the primary row 
+      is required.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getValueItem</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used internally to get selected items. Finds the 
+ column value from the provided collections.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">saKeyCols</td>
+                <td class="lines">String Array</td>
+                <td class="lines">Key columns.</td>
+            </tr>
+            <tr>
+                <td class="lines">saReturnCols</td>
+                <td class="lines">String Array</td>
+                <td class="lines">Return columns.</td>
+            </tr>
+            <tr>
+                <td class="lines">saOtherCols</td>
+                <td class="lines">String Array</td>
+                <td class="lines">Other columns that are not keys or returns.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDescCol</td>
+                <td class="lines">String</td>
+                <td class="lines">Description column.</td>
+            </tr>
+            <tr>
+                <td class="lines">saaKeyVals</td>
+                <td class="lines">String Array</td>
+                <td class="lines">2D array of keycolumn values.</td>
+            </tr>
+            <tr>
+                <td class="lines">saaReturnVals</td>
+                <td class="lines">String Array</td>
+                <td class="lines">2D array of return values.</td>
+            </tr>
+            <tr>
+                <td class="lines">saaOtherVals</td>
+                <td class="lines">String Array</td>
+                <td class="lines">2D array of other values.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Column id for which to obtain the value.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">Default value to use if the column is not found or its value 
+      is null.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getColumnValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns any value from any column on any row in 
+ a List page. The return is | delimited if more than one column.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">iRow</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Row number from which to get the value (row as it appears 
+      on page).</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of columns to return (columns must 
+      be included in list page).</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">Default string to return if a column value is blank.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getColumnValues</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns all values from every row for a single column 
+ on a List page. The return is %3B delimited if more than one row.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Single column id to return (column must be included in list 
+      page)</td>
+            </tr>
+            <tr>
+                <td class="lines">sDefault</td>
+                <td class="lines">String</td>
+                <td class="lines">Default string to return if a column value is blank.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphirepagelistutil"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.list.util</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">Utility methods for List pages.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirelist.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>findInArray</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used internally to get an item in an array. </p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">saArray</td>
+                <td class="lines">String Array</td>
+                <td class="lines">String array.</td>
+            </tr>
+            <tr>
+                <td class="lines">sValue</td>
+                <td class="lines">String</td>
+                <td class="lines">Value to find.</td>
+            </tr>
+            <tr>
+                <td class="lines">lIgnoreCase</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to ignore case when searching.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>rowsAndColumnsToString</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used internally to convert a 2D rows and columns 
+ array to a string that is semicolon- and pipe-delimited. </p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">saaArray</td>
+                <td class="lines">2D String Array</td>
+                <td class="lines">String array.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRowDelim</td>
+                <td class="lines">String</td>
+                <td class="lines">Row delimiter (default is |).</td>
+            </tr>
+            <tr>
+                <td class="lines">sColDelim</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Column delimiter (default is ;).</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphirepagemaint"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.maint</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for Maintenance pages that are based on the 
+  MaintenanceForm Page Type.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphiremaint.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Property</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">style</td>
+                <td class="lines">String</td>
+                <td class="lines"> Stores the style of the maintenance element.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>add</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the SDI Maintenance page for adding a new 
+ SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sAddPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for adding the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">sAddTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for add navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before adding the SDI.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>report</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the Report page for reporting an SDI.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sReportPage</td>
+                <td class="lines">String</td>
+                <td class="lines">Page to open for reporting the SDI.</td>
+            </tr>
+            <tr>
+                <td class="lines">sReportTarget</td>
+                <td class="lines">String</td>
+                <td class="lines">Target for report navigation.</td>
+            </tr>
+            <tr>
+                <td class="lines">oInitValidation</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to call before reporting the SDI.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>preSave</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Executes all pre-save validation scripts.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>save</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Saves the current Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>saveAsTemplate</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Saves the current Maintenance page as a Template.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>reset</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Resets the current Maintenance page back to its 
+ loaded state.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the selected key columns as a semicolon-delimited 
+ list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the selected KeyId1 columns as a semicolon-delimited 
+ list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId2</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the selected KeyId2 columns as a semicolon-delimited 
+ list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedKeyId3</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the selected KeyId3 columns as a semicolon-delimited 
+ list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>refresh</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Refreshes the maint Element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId1</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the KeyId1 of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId2</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the KeyId2 of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyId3</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the KeyId3 of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSDCId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the SDCId of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getQueryId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the current QueryId of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRSetId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the RSetId of the Maintenance page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getIsSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if any items are selected, or false 
+ if no items are selected.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Boolean.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSaveSuccessful</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if a save was successful, or false 
+ if not.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Boolean.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getPostSaveSuccessful</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if the post-save algorithms and Actions 
+ were successful, or false if not.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Boolean.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>setFieldValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Updates a field on the maint Element with the specified 
+ values.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sFormName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the form containing the field.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the field to update.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldValue</td>
+                <td class="lines">String</td>
+                <td class="lines">New value for the field.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnToExcludeIfBlank</td>
+                <td class="lines">String</td>
+                <td class="lines">Column to exclude if the value is blank.</td>
+            </tr>
+            <tr>
+                <td class="lines">lSetOnModifiedRowOnly</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> Set to true to update only modified rows. 
+      <p> Set to false to update the field even if it has not been modified.</p></td>
+            </tr>
+            <tr>
+                <td class="lines">lEnableFlag</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> Set to true to enable the field. 
+      <p>Set to or false to disable the field.</p></td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getFieldValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the column value for the specified column.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldName</td>
+                <td class="lines">String</td>
+                <td class="lines">Field name.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFormName</td>
+                <td class="lines">String</td>
+                <td class="lines">Form name (defaults to sdiedit).</td>
+            </tr>
+            <tr>
+                <td class="lines">sDataSetName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the result set (defaults to primary).</td>
+            </tr>
+            <tr>
+                <td class="lines">sPrefix</td>
+                <td class="lines">String</td>
+                <td class="lines">Result set prefix (defaults to pr).</td>
+            </tr>
+            <tr>
+                <td class="lines">iRow</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Row number.</td>
+            </tr>
+            <tr>
+                <td class="lines">oContainer</td>
+                <td class="lines">String</td>
+                <td class="lines">Container element (defaults to maint_iframe.document).</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelectedColumnValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the column value for the selected items in 
+ a semicolon-delimited list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the column.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRowCount</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the row count (grid or form) that the maint 
+ element is displaying.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sDataSetPrefix</td>
+                <td class="lines">String</td>
+                <td class="lines">Dataset id for the maint element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getAllColumnValues</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the values for all specified columns.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Delimited list of columns (or just one column) for which 
+      to obtain the values.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRowDelim</td>
+                <td class="lines">String</td>
+                <td class="lines">Delimiter to use for the rows.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColDelim</td>
+                <td class="lines">String</td>
+                <td class="lines">Delimiter to use for the columns.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Returns a delimited list of row and column values.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getLocked</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if the current element is locked because 
+ its SDIs are locked.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None. </p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Boolean.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getLockedBy</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the identifier of the user who has the SDI 
+ locked.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None. </p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>isGrid</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns true if style is a grid.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">The id of the maint element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">Boolean.</p>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphirepagerequest"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.request</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">API for viewing the request.</p>
+        <p class="indent1">The sapphire.page.request object is most useful when 
+  dynamically rendering Elements (such as when using Ajax). Consider passing a 
+  parameter from a List page to a Maintenance page using client-side script. The 
+  sapphire.page.request object is a client-side representation of the request 
+  data, i.e., the pagetaginfo object. By default, every page has access 
+  to simple string-based properties that are in the pagetaginfo Property List, 
+  and its daughter pagedata Property List. For example:</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Pass in KeyId1: 
+        
+      <p>var sKeyId1 = sapphire.page.request.getParameter( 'keyid1' ); </p><p>or </p><p>var sKeyId1 = sapphire.page.request.data.keyid1</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Get the page title: 
+        <p>var stitle = sapphire.page.request.data.pagedata.title;</p></td>
+            </tr>
+        </table>
+        <p class="indent1">Where this becomes even more powerful is in implementations such as the Dashboard, 
+ where all the information about the Elements is rendered client-side (to dynamically 
+ update properties). In this case, you can pass either the "jsrequest" 
+ parameter through the request, or add the "jsrequest" property to 
+ the pagedata Property List with these values (use a semicolon-delimited list 
+ to include several areas, e.g., pagedata;layout):</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> element<br />
+        The request renders any additional Pproperty Lists from the Elements on 
+ the page, e.g., sapphire.page.request.data.maint.columns[0].id. This is 
+ used by the Dashboard to bring all data for the gizmos to the client.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> layout<br />
+        The request renders the layout property as well.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>pagedata<br />
+        The simple string pagedata object is replaced with a full representation 
+ of the pagedata Property List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>full<br />
+        Renders everything in the pagetaginfo Property Llist into the request 
+ object. This is not used by default, as it renders a large volume of data.</td>
+            </tr>
+        </table>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirerequest.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Property</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">data</td>
+                <td class="lines">Object<br />
+      (Property List)</td>
+                <td class="lines"> A client-side representation of the LabVantage RequestContext 
+      object. It is rendered as a client-side LabVantage property list using the 
+      sapphire.util.propertyList class, and therefore has methods such as set/get. 
+      <p> By default, the property list renders the root of the request context 
+        (includes any request parameters) and the root of the pagedata. This can 
+        be altered by setting the page property "jsrequest" to either "element" 
+        (renders all element property lists), "layout" (renders the layout property 
+        list), "pagedata" (renders the full pagedata property list) and "full" 
+        (renders the full request context). Also the "jsrequest" property can 
+        be set to exclude properties using the "exclude=[propertyname]" syntax 
+        for example "exclude=FormLayout|FormProperties" will exclude both FormLayout 
+        property and FormProperties property from being rendered client side.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getParameter</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets a parameter from the request.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the parameter.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p><a name="ObjectsapphirepagedataEntry"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.dataEntry</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for Data Entry pages based on the DataEntry 
+  Page Type.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphiredataentry.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getQuerySelectedKeys</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">When the SDIs are rendered using a Query, the 
+ rendered SDIs are not found in request. This method reads the hidden fields 
+ and returns the SDI column returned by the Query.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sColumns</td>
+                <td class="lines">String</td>
+                <td class="lines">List of columns to return.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>makeEntriesUnique</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Removes duplicates from any values list.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sValues</td>
+                <td class="lines">String</td>
+                <td class="lines">List of values.</td>
+            </tr>
+            <tr>
+                <td class="lines">sDelimiter</td>
+                <td class="lines">String</td>
+                <td class="lines">Delimiter used in values list.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphirepageelements"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.elements</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for elements containted inside of a LabVantage 
+  page.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphireelements.js</p>
+        <p>&#160;</p>
+        <p><a name="ObjectsapphirepageelementsdataView"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.elements.dataView</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for the DataView element.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphireelements.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the selected values from the specified element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumns</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of columns to return. Gets all 
+      columns by default.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRowCount</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the number of rows in the specified element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>filterRows</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Filters rows in the element by the provided filter 
+ columns and filter values. This filter occurs client-side. Returns the new row 
+ count for the filter element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnList</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of columns on which to apply the 
+      filter.</td>
+            </tr>
+            <tr>
+                <td class="lines">sValuesList</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of values on which to apply the 
+      filter.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveUp</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves rows up in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRows</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of rows to move.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveDown</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves rows down in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRows</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimited list of rows to move.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectAll</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Selects all rows in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">lSelect</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">A value of true selects the rows. A value of false unselects 
+      the rows.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyColumns</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the key columns for an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getFieldValue</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Pass element id string, column id string and row integer.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnId</td>
+                <td class="lines">String</td>
+                <td class="lines">Column Id</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">String.</p>
+        <p>&#160;</p>
+        <p><a name="ObjectsapphirepageelementsdataViewevents"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.elements.dataView.events</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for controlling events on an element.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphireelements.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachAddEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the addition of new rows.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td>vFunction</td>
+                <td>Variant</td>
+                <td>JS script or function reference to execute on triggering of the event.</td>
+            </tr>
+            <tr>
+                <td>lInsertBefore</td>
+                <td>Boolean</td>
+                <td>Set to true to insert the event at the beginning of the event list. 
+ The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td>iTimeout</td>
+                <td>Integer</td>
+                <td>If you specify a timeout in milliseconds, the event waits the specified 
+ time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachRemoveEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the removal of rows.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td>vFunction</td>
+                <td>Variant</td>
+                <td>JS script or function reference to execute on triggering of the event.</td>
+            </tr>
+            <tr>
+                <td>lInsertBefore</td>
+                <td>Boolean</td>
+                <td>Set to true to insert the event at the beginning of the event list. The 
+ default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td>iTimeout</td>
+                <td>Integer</td>
+                <td>If you specify a timeout in milliseconds, the event waits the specified 
+ time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachUpEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the movement of rows upward in 
+ the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td>vFunction</td>
+                <td>Variant</td>
+                <td>JS script or function reference to execute on triggering of the event.</td>
+            </tr>
+            <tr>
+                <td>lInsertBefore</td>
+                <td>Boolean</td>
+                <td>Set to true to insert the event at the beginning of the event list. The 
+ default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td>iTimeout</td>
+                <td>Integer</td>
+                <td>If you specify a timeout in milliseconds, the event waits the specified 
+ time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachDownEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the movement of rows downward 
+ in the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td>vFunction</td>
+                <td>Variant</td>
+                <td>JS script or function reference to execute on triggering of the event.</td>
+            </tr>
+            <tr>
+                <td>lInsertBefore</td>
+                <td>Boolean</td>
+                <td>Set to true to insert the event at the beginning of the event list. The 
+ default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td>iTimeout</td>
+                <td>Integer</td>
+                <td>If you specify a timeout in milliseconds, the event waits the specified 
+ time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachResetEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the reseting (clicking the rset 
+ button) of the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Parameter</b>
+                </td>
+                <td><b>Type</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td>vFunction</td>
+                <td>Variant</td>
+                <td>JS script or function reference to execute on triggering of the event.</td>
+            </tr>
+            <tr>
+                <td>lInsertBefore</td>
+                <td>Boolean</td>
+                <td>Set to true to insert the event at the beginning of the event list. The 
+ default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td>iTimeout</td>
+                <td>Integer</td>
+                <td>If you specify a timeout in milliseconds, the event waits the specified 
+ time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160;</p>
+        <p><a name="ObjectsapphirepageelementssdcLinkMaint"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.elements.sdcLinkMaint</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for the sdclinkmaint element.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphireelements.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getLinkType</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the link type for the specified element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the selected values from the specified element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumns</td>
+                <td class="lines">String</td>
+                <td class="lines">Sem-colon-delimeted list of columns to return. Gets all 
+      columns by default.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRowCount</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the number of rows in the specified element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>filterRows</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Filters rows in the element by the provided filter 
+ columns and filter values. This filter occurs client-side. Returns the new row 
+ count for the filter element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sColumnList</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimeted list of columns on which to apply the 
+      filter.</td>
+            </tr>
+            <tr>
+                <td class="lines">sValuesList</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimeted list of values on which to apply the 
+      filter.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveUp</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves rows upward in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRows</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimeted list of rows to move.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveDown</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves rows downward in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">sRows</td>
+                <td class="lines">String</td>
+                <td class="lines">Semicolon-delimeted list of rows to move.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectAll</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Selects all rows in an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+            <tr>
+                <td class="lines">lSelect</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to select and false to unselect.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getKeyColumns</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Returns the key columns for an element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sElementId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the element.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <p>&#160;&#160;</p>
+        <p><a name="ObjectsapphirepageelementssdcLinkMaintevents"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.page.elements.sdcLinkMaint.events</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for controlling events on the element.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphireelements.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachAddEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the addition of new rows.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vFunction</td>
+                <td class="lines">Variant</td>
+                <td class="lines">JS script or function reference to execute on triggering 
+      of the event.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInsertBefore</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to insert the event at the beginning of the 
+      event list. The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td class="lines">iTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">If you specify a timeout in milliseconds, the event waits 
+      the specified time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachRemoveEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the removal of rows.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vFunction</td>
+                <td class="lines">Variant</td>
+                <td class="lines">JS script or function reference to execute on triggering 
+      of the event.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInsertBefore</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to insert the event at the beginning of the 
+      event list. The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td class="lines">iTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">If you specify a timeout in milliseconds, the event waits 
+      the specified time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachUpEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the movement of rows upward 
+ in the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vFunction</td>
+                <td class="lines">Variant</td>
+                <td class="lines">JS script or function reference to execute on triggering 
+      of the event.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInsertBefore</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to insert the event at the beginning of the 
+      event list. The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td class="lines">iTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">If you specify a timeout in milliseconds, the event waits 
+      the specified time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachDownEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the movement of rows downward 
+ in the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vFunction</td>
+                <td class="lines">Variant</td>
+                <td class="lines">JS script or function reference to execute on triggering 
+      of the event.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInsertBefore</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to insert the event at the beginning of the 
+      event list. The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td class="lines">iTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">If you specify a timeout in milliseconds, the event waits 
+      the specified time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>attachResetEvent</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Attaches an event to the reseting (clicking the 
+ rset button) of the element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">vFunction</td>
+                <td class="lines">Variant</td>
+                <td class="lines">JS script or function reference to execute on triggering 
+      of the event.</td>
+            </tr>
+            <tr>
+                <td class="lines">lInsertBefore</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to insert the event at the beginning of the 
+      event list. The default is to add the event to the top of the event pile.</td>
+            </tr>
+            <tr>
+                <td class="lines">iTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">If you specify a timeout in milliseconds, the event waits 
+      the specified time period before executing.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160; </p>
+        <p>&#160; </p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

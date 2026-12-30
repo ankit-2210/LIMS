@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>SDMS Policy</title>
+        <meta name="description" content="Describes the SDMS Policy, which determines the default behavior of Collectors and Data Captures." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          SDMS Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The SDMS Policy is used by the Scientific Data Management System module.</p>
+        <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/sdms/sdmsPolicy01.png" width="247" height="205" alt="" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="5">
+                </td>
+                <td>This policy has five groups for properties. They are:
+	  <ol><li type="1" value="1">Automation Setings</li><li type="1" value="2">Collector Defaults - used when a new Collector is added to the system</li><li type="1" value="3">Error Handling - The option to pause a collector or instrument when errors are encountered</li><li type="1" value="4">External Collector Installer Defaults - for installing Collectors on a host other than the LIMS host</li><li type="1" value="5">Data Capture Links - Default URLs for viewing SDIs from a Data Capture</li></ol></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table cellspacing="0" cellpadding="0">
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr height="20">
+                                <td colspan="2"><strong><p>Property values are set through System Admin &gt; Configuration &gt; Policies... SDMSPolicy &gt; Sapphire Custom</p></strong>
+                                </td>
+                            </tr>
+                            <tr valign="top" title="">
+                                <td nowrap="" bgcolor="">Automation Settings</td>
+                                <td>
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table border="1" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr height="20">
+                                                                <td colspan="2">
+                                                                    <p><strong>General Collector Properties</strong>
+                                                                    </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="How quickly internal collectors balance themselves across a cluster as nodes get added or removed">
+                                                                <td nowrap="" bgcolor="">Internal Collector Balancing</td>
+                                                                <td>
+                                                                    <p>How quickly in seconds internal collectors balance themselves across a cluster as nodes get added or removed</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="How frequently to poll data-caputre-folders for Indirect file transfer">
+                                                                <td nowrap="" bgcolor="">Poll Data Capture Folders</td>
+                                                                <td>
+                                                                    <p>How frequently in seconds to poll data-caputre folders for Indirect file transfers</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="How long the files/folder will be kept in the storage location">
+                                                                <td nowrap="" bgcolor="">Indirect Files/Folders Retention Time</td>
+                                                                <td>
+                                                                    <p>Indirect data capture files will be deleted automatically after they have reached this age. Should be set to Indefinate if attaching by reference.</p>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr valign="top" title="">
+                                <td nowrap="" bgcolor="">Collector Defaults</td>
+                                <td>
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table border="1" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr height="20">
+                                                                <td colspan="2">
+                                                                    <p><strong>Most intervals are in seconds (s)</strong>
+                                                                    </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Frequency with with a collector pings the SDMS">
+                                                                <td nowrap="" bgcolor="">Server Ping Interval (s)</td>
+                                                                <td>
+                                                                    <p>Frequency in seconds that a collector pings the server to update its status and make sure LIMS is alive.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Frequency with with a collector pings the SDMS when the Monitor page is open">
+                                                                <td nowrap="" bgcolor="">Fast Server Ping Interval (s)</td>
+                                                                <td>
+                                                                    <p>Same as “Server Ping”. This (shorter) frequency occurs when the collector is being viewed in the monitor dashboard and a user has enabled this faster ping.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="In the absence of any other information, with what frequency do we poll data sources">
+                                                                <td nowrap="" bgcolor="">Default Instrument Ping Interval (s)</td>
+                                                                <td>
+                                                                    <p>Frequency  (seconds) to poll the instruments (data sources) if no other values&#160; are set</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Time to wait before entering Isolated Mode">
+                                                                <td nowrap="" bgcolor="">Wait Before Isolated Mode (s)</td>
+                                                                <td>
+                                                                    <p>Length  of time (seconds) before a direct collector type will switch to indirect mode if  pings of the LIMS server are unsuccessful.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="This is the maximum size to enable hashing checks for (hashing enabled per collector) only applies to indirect transfers">
+                                                                <td nowrap="" bgcolor="">Hashing Max Size (GB)</td>
+                                                                <td>
+                                                                    <p>Files larger than this size will not be hashed. This applies only to indirect collectors where hashing is enabled.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="How frequently to check the min disk space on a collector">
+                                                                <td nowrap="" bgcolor="">Diskspace Check Interval (s)</td>
+                                                                <td>
+                                                                    <p>Recommended value is 3600 seconds. This would mean once an hour, the collector checks the disk space on its host and signals an alert if the availabe space falls below the threshold you have on your collector. Checking available disk space can put a demand on system resources. It is recommended to keep this at a minimum.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="How many poll intervals must be missed to alert a collector might be hung">
+                                                                <td nowrap="" bgcolor="">Missed Poll Interval Count</td>
+                                                                <td>
+                                                                    <p>How many poll intervals must be missed to alert a collector might be hung. This may occur if your collector is busy capturing files when the next interval check is supposed to occur.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Memory-base Log - Max Age (hours)</td>
+                                                                <td>
+                                                                    <p>Limits the amount of log information available to be viewed through the dashboard. Recommended max is 48 hours to reduce memory allocated to this feature.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Memory-base Log - Max Rows</td>
+                                                                <td>
+                                                                    <p>Recommended max is 5000.</p>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr valign="top" title="">
+                                <td nowrap="" bgcolor="">Error Handling</td>
+                                <td>
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table border="1" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr height="20">
+                                                                <td colspan="2">
+                                                                    <p><strong>Pause or continue collecting after an error</strong>
+                                                                    </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">On Collection Failure</td>
+                                                                <td>
+                                                                    <p>Allows you to temporarily suspend all data captures when the instrument's collector type encounters an error. You will be required to manually resume collection of additional instrument data.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">On Handler Execution Failure</td>
+                                                                <td>
+                                                                    <p>Allows you to temporarily suspend all data captures when the instrument's Attachment Handler encounters an error. You will be required to manually resume collection of additional instrument data once resolved.</p>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr valign="top" title="">
+                                <td nowrap="" bgcolor="">External Collector Installer Defaults</td>
+                                <td>
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table border="1" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr height="20">
+                                                                <td colspan="2">
+                                                                    <p><strong>This section only applies to External Collectors. If you are not deploying external to the LIMS application server, these properties are not used.</strong>
+                                                                    </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">External URL back to LIMS</td>
+                                                                <td>
+                                                                    <p>External  collectors will communicate with LIMS at this address</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Install Image Folder</td>
+                                                                <td>
+                                                                    <p>Defaults to:</p>
+                                                                    <p>[labvantagehome]/console/install/externalapps/sdmscollector/product</p>
+                                                                    <p>This is a path on the LabVantage application server. It is created when you install LIMS. When an external collector's installer is created, LabVantage will read the Windows or UNIX files in this path. The files will then be zipped and presented to the user for download through the browser. Specify the full path. This could use a variable such as is shown in the default. </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Product Jar Folder</td>
+                                                                <td>
+                                                                    <p>Defaults to:</p>
+                                                                    <p>[labvantagehome]/console/install/ear</p>
+                                                                    <p>When an external collector's installer is created, LabVantage will read the sapphire.jar and sdmscollector.jar files in this directory. This could use a variable such as is shown in the default. </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Custom Jar Folder</td>
+                                                                <td>
+                                                                    <p>Defaults to:</p>
+                                                                    <p>[labvantagehome]/console/install/externalapps/sdmscollector/custom</p>
+                                                                    <p>When an external collector's installer is created, LabVantage will read any custom JAR files you placed in this directory and include them in the download. This is necessary if you have created any custom Collector Types. </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">JRE Option</td>
+                                                                <td>
+                                                                    <p>Choose Bundle, Local Path, or Local Java Home</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Initial Heap Size</td>
+                                                                <td>
+                                                                    <p>Java parameter for memory allocated to this process.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Max Heap Size</td>
+                                                                <td>
+                                                                    <p>Java parameter for memory allocated to this process.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Additional JRE Options</td>
+                                                                <td>
+                                                                    <p>For advanced users.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Log Level for log file output">
+                                                                <td nowrap="" bgcolor="">loglevel</td>
+                                                                <td>
+                                                                    <p>Choose None, Fatal, Error, Warn, Status, Info, or Debug to control the level of detail in your log files.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Maximum size that the log file will be allowed to grow">
+                                                                <td nowrap="" bgcolor="">Max Size( Mb )</td>
+                                                                <td>
+                                                                    <p>If a log file grows to this size, the Collector spawn a new log file.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Maximum number of rolled log files which will be allowed before old files are deleted">
+                                                                <td nowrap="" bgcolor="">Max Files</td>
+                                                                <td>
+                                                                    <p>After this number of log files are in the logs directory, the oldest log file will be deleted before creating a new log file.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Used to configure how the Wrapper monitors a JVM for deadlocked threads">
+                                                                <td nowrap="" bgcolor="">Check Deadlock</td>
+                                                                <td>
+                                                                    <p>Yes enables the detection of deadlocks. If detected, the system can send you an email. See below.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="When set to TRUE this property will log detailed information at the INFO level each time an email is sent">
+                                                                <td nowrap="" bgcolor="">Log INFO level information</td>
+                                                                <td>
+                                                                    <p>Yes will log detailed information at the INFO level each time an email is sent.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Configures the SMTP host which the Wrapper will attempt to connect to when sending email">
+                                                                <td nowrap="" bgcolor="">SMTP Host</td>
+                                                                <td>
+                                                                    <p>The Wrapper will attempt to connect to this email host.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Configures the SMTP port which the Wrapper will attempt to connect to when sending email">
+                                                                <td nowrap="" bgcolor="">SMTP Port</td>
+                                                                <td>
+                                                                    <p>The port number of your SMTP host when sending email.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Configures the subject of the email">
+                                                                <td height="29" nowrap="" bgcolor="">Subject</td>
+                                                                <td>
+                                                                    <p>Configures the subject of the email.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies the from address of the email">
+                                                                <td nowrap="" bgcolor="">Sender</td>
+                                                                <td>
+                                                                    <p>Specifies the from address of the email.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies the recipient(s) of the emails. When more than one email is specified, they must be separated by a semicolon (;)">
+                                                                <td nowrap="" bgcolor="">Recipient (s)</td>
+                                                                <td>
+                                                                    <p>Specifies the recipient(s) of the emails. When more than one email is specified, they must be separated by a semicolon (;)</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether email will be sent when the Wrapper process first starts.">
+                                                                <td nowrap="" bgcolor="">Email When Wrapper Starts</td>
+                                                                <td>
+                                                                    <p>Yes or No</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether email will be sent whenever a thread deadlock is detected within the JVM ">
+                                                                <td nowrap="" bgcolor="">Email When Deadlock Is Detected</td>
+                                                                <td>
+                                                                    <p>Assumes deadlock detection is enabled above.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether email will be sent whenever the JVM has exited in a state which results in a restart">
+                                                                <td nowrap="" bgcolor="">Email When JVM Fails</td>
+                                                                <td>
+                                                                    <p>Occurs whenever the JVM has exited in a state which results in a restart.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether the email will be sent whenever the JVM has exited in a state which results in a restart and the total number of consecutive failed invocations is more than 5">
+                                                                <td nowrap="" bgcolor="">Email When JVM Fails Even After Trying Repeatedly</td>
+                                                                <td>
+                                                                    <p>Occurs whenever the JVM has exited in a state which results in a restart and the total number of consecutive failed invocations is more than 5</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether the email will be sent whenever the JVM process disappears for an unexpected reason">
+                                                                <td nowrap="" bgcolor="">Email When JVM Unexpectedly Exits</td>
+                                                                <td>
+                                                                    <p>Occurs whenever the JVM process disappears for an unexpected reason.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies whether the email will be sent  when the Wrapper has killed a JVM which it believed to be frozen">
+                                                                <td nowrap="" bgcolor="">Email When JVM Is Killed</td>
+                                                                <td>
+                                                                    <p>Occurs whenever the JVM process is terminated.</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="Specifies the email body to be sent when JVM restart event occurs">
+                                                                <td nowrap="" bgcolor="">JVM Restart Email body</td>
+                                                                <td>
+                                                                    <p>Specifies the email body to be sent when JVM restart event occurs.</p>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr valign="top" title="">
+                                <td nowrap="" bgcolor="">Data Capture Links</td>
+                                <td>
+                                    <table cellpadding="0" cellspacing="0">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table border="1" cellspacing="0" cellpadding="0">
+                                                        <tbody>
+                                                            <tr height="20">
+                                                                <td colspan="2">
+                                                                    <p><strong>Allows a URL to be created within LIMS linking a Data Capture to items affected by an Attachment Handler.</strong>
+                                                                    </p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">SDC</td>
+                                                                <td>
+                                                                    <p>Choose an SDC. For example "Sample". This provides a link to this SDC's primary table data from the Data Capture</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Link</td>
+                                                                <td>
+                                                                    <p>Specify which page to open. For example: SampleView</p>
+                                                                </td>
+                                                            </tr>
+                                                            <tr valign="top" title="">
+                                                                <td nowrap="" bgcolor="">Target</td>
+                                                                <td>
+                                                                    <p>Add a value here (such as _blank) if the link should open the page in a new window.</p>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <br />
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

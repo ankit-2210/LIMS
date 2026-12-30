@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Stellar Query Arguments</title>
+        <meta name="description" content="Queries in the Query Bar of a Stellar list page can accept different arguments from users through different input styles. This article describes how the portal page accepts query input based on the query input style defined in the page." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Stellar Query Arguments</h1>
+        <p>When a query is added to the query bar of a Stellar list page, the query may be configured to utilize a LabVantage query ID. When queries are defined in LabVantage, they can be configured to accept input from the user. This input is called an argument. Several argument input styles are supported in LabVantage. This article describes how your choice of style in the query will influence the user's experience in the portal.</p>
+        <h1>Queries and Query Arguments</h1>
+        <p>Queries are defined by a system administrator through System Admin &gt; Configuration &gt; Queries. <a href="../maint/queries.htm#QueryArguments">Query Arguments</a> allow for nine different argument types that include strings, numbers, dates, and more. Additionally, different editor styles can be defined. There are ten different modes available for for an editor style including check box, dropdown combo and others. Your design of a query to include input arguments, argument style, and editor style will influence how a user executes a query in the query bar. Queries that allow user input will be added to the query list collection of a <a href="list-stellar-page-types.htm">StellarListPageType</a>.</p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+    Query Arguments Rendered in the Query Bar
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Argument Type</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>String</p>
+                    </td>
+                    <td>
+                        <p>Any textual value is allowed even if this would result in no rows returned by the query. If an editor style is chosen with a mode of 'input', this is the same plain text input mode.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-text.png" width="304" height="73" alt="String input" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Number</p>
+                    </td>
+                    <td>
+                        <p>Only numbers are allowed. Rolling up and down arrows are provided.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-number.png" width="304" height="73" alt="Number input" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Date</p>
+                    </td>
+                    <td>
+                        <p>Date and Time. Offers a calendar for selection of both the date and time. Time is prompted for after the date is selected.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-date.png" width="354" height="419" alt="Date and time input" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Date Only</p>
+                    </td>
+                    <td>
+                        <p>Date without a time. This infers midnight the morning of the selected date (00:00:00 am). Offers a calendar for selection of the date.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-dateonly.png" width="354" height="68" alt="Date Only input" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>SDC</p>
+                    </td>
+                    <td>
+                        <p>The value the user enters is expected to be a value in the primary column of a LabVantage System Data Collection. This will be a textual entry with no visibility of valid values. This is equivalent to 'String' for portal users.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-sdc.png" width="304" height="73" alt="SDC" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>SDC Dropdown</p>
+                    </td>
+                    <td>
+                        <p>The user can select from a droplist of values. The list shows both the primary column and the description for a record in the identified SDC..</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-sdcdropdown.png" width="413" height="113" alt="SDC Dropdown" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>SQL Dropdown<br />
+      SQL Lookup</p>
+                    </td>
+                    <td>
+                        <p>Structured Query Language is used to retrieve a list of values from a table. These two types will behave the same in the portal. They both offer the user a droplist of values.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-sql.png" width="304" height="120" alt="SQL Dropdown or Lookup" />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Ref Type</p>
+                    </td>
+                    <td>
+                        <p>Presents a droplist of values from a Reference Type. This example uses the RefType 'RequestStatus'.</p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/query-reftype.png" width="400" height="138" alt="Reference Type" />
+                        </p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>When a query is configured to use an <a href="../editorstyles/EditorStyles.htm">Editor Style</a>, there are six different behaviours that can be exhibited in the portal based on the mode that is chosen for the editor style.</p>
+        <p>&#160;</p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+    Behavior of the argument input for editor style modes
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Behaviour</p>
+                    </th>
+                    <th scope="col">
+                        <p>Editor Style Mode</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Plain text input</p>
+                    </td>
+                    <td>
+                        <p>Input, lookup (lookup pages are not supported in portal)</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Larger area for plain text input</p>
+                    </td>
+                    <td>
+                        <p>Input Area</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Checkbox selection</p>
+                    </td>
+                    <td>
+                        <p>Checkbox</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Droplist</p>
+                    </td>
+                    <td>
+                        <p>Dropdownlist, and radiobutton</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Droplist with option to enter text directly</p>
+                    </td>
+                    <td>
+                        <p>Dropdowncombo</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Calendar</p>
+                    </td>
+                    <td>
+                        <p>Datelookup</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>The editor style mode of password cannot be used with queries.</p>
+        <br />
+        <br />
+        <br />
+    </body>
+</html>

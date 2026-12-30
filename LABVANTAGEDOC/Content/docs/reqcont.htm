@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|Request Controller">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Request Controller</title>
+        <meta name="description" content="Describes the Request Controller servlet, which (among other things) passes properties to pages." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Request Controller</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="550">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="0" width="230">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#Overview">Overview</a>
+                    </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#CallingtheRequestController">Calling the Request 
+ Controller</a>
+                    </p>
+                    <p class="index2"><a href="#RCPrinciple">Principle</a>
+                    </p>
+                    <p class="index2"><a href="#RCSyntax">Syntax</a>
+                    </p>
+                    <p class="index2"><a href="#RCRequestParameters">Request Parameters</a>
+                    </p>
+                    <p class="index3"><a href="#RCRequestParametersDefinition">Definition</a>
+                    </p>
+                    <p class="index3"><a href="#RCRequestParametersAboutJavaScriptCharacters">About JavaScript Characters</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellpadding="0" cellspacing="0" width="99%" class="heading">
+            <tr>
+                <td width="90%">
+                    <h2><a name="Overview"></a>Overview</h2>
+                </td>
+                <td width="10%">
+                    <p align="right" class="topjump"><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></p>
+                </td>
+            </tr>
+        </table>
+        <p>When you log into a <a name="PRODUCT_NAME"></a>LabVantage Web Application or attempt to access a <a name="PRODUCT_NAME"></a>LabVantage 
+  web page, you must pass through the Request Controller servlet. The Request 
+ Controller: </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Acts as <a name="PRODUCT_NAME"></a>LabVantage's security gate between clients (web browsers) and the 
+ Application Server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Allows property values to be passed to a page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Exposes instances of JSTL objects that support JSTL tags.</td>
+            </tr>
+        </table>
+        <p>The Request Controller exposes the following <a name="PRODUCT_NAME"></a>LabVantage functionality:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>
+                    <p style="margin-top: 0em;margin-bottom: 0.5em;"><a name="PRODUCT_NAME"></a>LabVantage Custom Tags.<br />
+      The <a href="tags.htm"><a name="PRODUCT_NAME"></a>LabVantage Custom Tag Reference</a> describes and provides 
+ examples of these tags.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> PageTagInfo class, which allows values of the following properties to 
+ be passed to a page: 
+      <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Page properties (properties passed from page to page).</td></tr><tr align="left" valign="top"><td>•</td><td> Request properties (properties submitted to the Request Controller 
+ from a form or URL).</td></tr><tr align="left" valign="top"><td>•</td><td>Session properties (information about the current user).</td></tr></table><p style="margin-top: 0em;"><a name="PRODUCT_NAME"></a>LabVantage Custom 
+        Tags automatically execute methods in the PageTagInfo class. For information 
+        concerning these methods, see the <a href="../javadoc/index.html" target="blank">Javadoc 
+        for the sapphire.* Packages</a>.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Instances of JSTL objects that support JSTL tags. The <a href="wpd06.htm#JSTLObjects">JSTL 
+ Objects</a> section of the topic <a href="wpd06.htm">Web Page Designer</a> describes how JSTL objects work with <a name="PRODUCT_NAME"></a>LabVantage pages.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellpadding="0" cellspacing="0" width="99%" class="heading">
+            <tr>
+                <td width="90%">
+                    <h2><a name="CallingtheRequestController"></a>Calling the Request Controller</h2>
+                </td>
+                <td width="10%">
+                    <p align="right" class="topjump"><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="RCPrinciple"></a>Principle</h2>
+                </td>
+            </tr>
+        </table>
+        <p>You can call the Request Controller only after logging into the <a name="PRODUCT_NAME"></a>LabVantage Web 
+ Application you are developing. After logging in, you 
+ load pages into the browser by issuing commands to the Request Controller through 
+ the URL. During page development, the general format of a page request through 
+ the URL is:</p>
+        <p class="code1">http://&lt;hostname&gt;:&lt;port&gt;/&lt;root&gt;/rc?command=[value]&amp;[value]=[target]</p>
+        <p class="indbig3">where</p>
+        <p class="indbig3">&lt;hostname&gt; is the name of your application server.</p>
+        <p class="indbig3">&lt;port&gt; is the port number at which the Application Server 
+ listens for http requests (the default is 8080 for JBoss).</p>
+        <p class="indbig3">&lt;root&gt; is the root folder of the Web Application (typically labvantage).</p>
+        <p class="indbig3">rc is the Request Controller variable assigned to the Web Application. 
+  We recommend that you do not change this variable.</p>
+        <p class="indbig3">[value] is the value of the command parameter.</p>
+        <p class="indbig3">[target] is the designator for the page you want to load.</p>
+        <p class="indbig2">Example using testpage.jsp in the root folder of the mydir 
+ Web Application:</p>
+        <p class="code2">http://hostname:8080/mydir/rc?command=file&amp;file=testpage.jsp</p>
+        <p>The calls you issue depend on the kind of page you want to load. For example, 
+ the URL</p>
+        <p class="code1">http://hostname:8080/mydir/rc?command=page&amp;page=MyPage</p>
+        <p>calls a web page that is registered with <a name="PRODUCT_NAME"></a>LabVantage (MyPage is the identifier 
+ of the WebPage SDI).</p>
+        <p>The variable rc is assigned to the Request Controller. Its parameters tell 
+  it what to do. In the first example above, the command parameter with a value 
+  of file (<span style="font-family: Courier New;font-size: 9pt;">command=file</span>) 
+  tells the Request Controller that you want a JSP file. The file parameter with 
+  a value of testpage.jsp (<span style="font-family: Courier New;font-size: 9pt;">file=testpage.jsp</span>) 
+  tells the Request Controller which file you want.<strong> For security reasons, this file will still require registration within LabVantage as a page and this page must be assigned the category of "File Command" before LabVantage will allow this file to be loaded as a page using the command=file request</strong>. In the second example, <span style="font-family: Courier New;font-size: 9pt;">command=page&amp;page=MyPage</span> 
+  tells the Request Controller that you want a web page that is registered with <a name="PRODUCT_NAME"></a>LabVantage as "MyPage". This might be a data-driven page as opposed to a JSP file.</p>
+        <p> When you register a JSP with <a name="PRODUCT_NAME"></a>LabVantage, you use the Web Page Designer 
+ to associate a custom JSP with a WebPage SDI. <a name="PRODUCT_NAME"></a>LabVantage automatically registers 
+ "data-driven" pages you make with the Web Page Designer.</p>
+        <p>When you request a registered JSP (number 1 below), the Request Controller 
+ calls the WebPage SDI (2). <a name="PRODUCT_NAME"></a>LabVantage sends the WebPage information to the JSP 
+ engine (3), which uses this information to locate and load the page (4).</p>
+        <p style="margin-left: 1em;margin-top: 1em;margin-bottom: 1em;">
+            <img src="../images/base/regwebpage.jpg" width="600" height="159" />
+        </p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="RCSyntax"></a>Syntax</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Recall that the value of the command parameter tells the Request Controller 
+ what you want to do. The following table describes command parameter values 
+ and the parameter-value pairs associated with each. The examples call the Request 
+ Controller in a URL and assume the default requestcontrollername value rc.</p>
+        <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td colspan="2"><b>Possible Values of the <span style="font-family: Courier New;font-size: 9pt;">command</span> 
+      Parameter</b> </td>
+            </tr>
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td width="80"><b>Value</b> </td>
+                <td><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">file</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Requests a JSP file.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr>
+                            <td width="80">file</td>
+                            <td>Name of the JSP file you want to load.</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=file&amp;file=mydir/testpage.jsp</span>
+                    </p>
+                    <p style="margin-left: 1em;">request the file testpage.jsp, which is in 
+        the folder mydir within your deployed application or compiled EAR.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80"><a name="RCpage"></a>page</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Requests a JSP that is registered with <a name="PRODUCT_NAME"></a>LabVantage.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr>
+                            <td width="80">page</td>
+                            <td>Identifier of the WebPage SDI.</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=page&amp;page=MyPage</span>
+                    </p>
+                    <p style="margin-left: 1em;">request the JSP associated with the WebPage 
+        SDI MyPage.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">login</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Logs a <a name="PRODUCT_NAME"></a>LabVantage 
+        Full Named User into the Web Application.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">username</td>
+                            <td>UserId of a <a name="PRODUCT_NAME"></a>LabVantage User.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">password</td>
+                            <td>User's password.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">database</td>
+                            <td>Database Id (name of the Connection Cache the Application Server 
+            utilizes to connect the current user to the <a name="PRODUCT_NAME"></a>LabVantage 
+            Database in use). 
+            <p /></td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">nexturl</td>
+                            <td>Request Controller parameter-value pairs specifying the page that 
+            loads following login. You must use URL Encoded Characters in place 
+            of the equality and ampersand characters (see the Example below).</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=login&amp;username=JDrake&amp;password=JD<br />
+        &amp;database=LV8&amp;nexturl=command%3Dpage%26page%3DSiteMap</span>
+                    </p>
+                    <p style="margin-left: 1em;">log user JDrake into the Web Application, connect 
+        to the LV8 database, and load the registered SiteMap page after login.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">logoff</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Logs a <a name="PRODUCT_NAME"></a>LabVantage 
+        Full Named User off of the Web Application.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">url</td>
+                            <td>JSP that loads following logoff.</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=logoff&amp;url=logon.jsp</span>
+                    </p>
+                    <p style="margin-left: 1em;">logs the current user off of the Web Application and 
+        loads logon.jsp after logoff.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80" height="168">bulletin</td>
+                <td height="168"><b>Purpose </b>
+                    <p style="margin-left: 1em;">Requests the display of a bulletin with a specific identifier.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">bulletin</td>
+                            <td>Identifier of the Bulletin SDI.</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=bulletin&amp;bulletin=B0000001</span>
+                    </p>
+                    <p style="margin-left: 1em;">request the JSP associated with Bulletin SDIId 
+        B0000001.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">wizard</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Calls a custom wizard you have made.</p>
+                    <p><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 1em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">wizard</td>
+                            <td>URL of the wizard XML file, which contains the XML file defining 
+            the series of pages that make up the wizard.</td>
+                        </tr>
+                    </table>
+                    <p><b>Example</b> </p>
+                    <p style="margin-left: 1em;">The parameter-value pairs</p>
+                    <p class="code1">rc?command=wizard&amp;wizard=mystuff/newpage.xml</p>
+                    <p style="margin-left: 1em;">calls the wizard defined by newpage.xml. For 
+        more details concerning custom wizards, see <a href="wpd06.htm#CreatingCustomWizards">Creating 
+        Custom Wizards</a> in the <a href="wpd06.htm">Advanced Operations section 
+        of the Web Page Designer</a>.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80"><a name="action"></a>action</td>
+                <td><b>Purpose </b>
+                    <p style="margin-left: 1em;">Executes a <a name="PRODUCT_NAME"></a>LabVantage 
+        Action and loads a JSP after the Action executes. You can call Actions 
+        by ActionId or class.</p>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calling 
+            by ActionId</b> </td>
+                        </tr>
+                    </table>
+                    <p style="margin-left: 1em;"><b>Associated Parameter-Value Pairs</b> </p>
+                    <table style="margin-left: 2em;" width="95%" border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td width="80"><b>Parameter</b> </td>
+                            <td><b>Value</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">actionid</td>
+                            <td>Identifier of the Action to execute.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">actionversionid</td>
+                            <td>Version number of the Action (defaults to 1).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">nextpage</td>
+                            <td>JSP to load after the Action successfully executes.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="80">property-value pairs for the Action</td>
+                            <td>Name and value of each Action property (see the example below).</td>
+                        </tr>
+                    </table>
+                    <p style="margin-left: 1em;"><b>Example</b> </p>
+                    <p style="margin-left: 2em;">Assume the current page in the Web Application 
+        is security/userlist.jsp. Buttons on this page let you list, add, and 
+        delete Users. A button to delete a User could issue the following call 
+        to the Request Controller:</p>
+                    <p class="code2">rc?command=action&amp;amp;actionid=DeleteSDI&amp;amp;sdcid=User&amp;amp;keyid1=' 
+        + keyid1 + '&amp;amp;nextpage=rc?command=file&amp;amp;file=security/userlist.jsp</p>
+                    <p style="margin-left: 2em;">executes the DeleteSDI Action. The property 
+        sdc is set to User, the property keyid1 is set to the SDI key of the User 
+        to be deleted (retrieved by a getSelected() method). After deleting this 
+        User, the same JSP reloads. The result is a User has been deleted, and 
+        the page has been updated. </p>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calling 
+            by Class</b> </td>
+                        </tr>
+                    </table>
+                    <p style="margin-left: 1em;"><b>Example</b> </p>
+                    <p style="margin-left: 2em;">To call a class, use the following syntax, 
+        replacing <span class="code0">com.labvantage.sapphire.actions.ClassName</span> 
+        with your package and class:</p>
+                    <p class="code2">rc?command=action&amp;actionclass=com.labvantage.sapphire.actions.ClassName</p>
+                    <p style="margin-left: 2em;">Because there is no ActionId, the method processAction( 
+        sapphire.xml.PropertyList) should be overridden.</p>
+                    <p style="margin-left: 2em;">This is supported through ActionProcessor.processActionClass( 
+        String class, HashMap props) and ActionBlock.setActionClass(String name, 
+        String class, HashMap props). ActionIds and classes can occupy the same 
+        block. </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">attachment</td>
+                <td>See the <a href="wpd04/AttachmentManagerPageType.htm#RequestControllerCommand">Request 
+      Controller Command</a> for the <a href="wpd04/AttachmentManagerPageType.htm">AttachmentManager 
+      Page Type</a>.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="RCRequestParameters"></a>Request 
+ Parameters</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="RCRequestParametersDefinition"></a>Definition</b>
+                </td>
+            </tr>
+        </table>
+        <p><b>Request Parameters</b> pass specific instructions to values (they are attributes 
+ of a value). For example, the following call requests the JSP associated with 
+ the WebPage SDI MyPage. This is the same example as <a href="#RCpage">page</a> 
+  above; however, this time three Samples are passed into MyPage:</p>
+        <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">rc?command=page&amp;page=MyPage&amp;sdcid=Sample&amp;keyid1=S01;S02;S03</span>
+        </p>
+        <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>where</td>
+                <td>&#160;</td>
+                <td><span style="font-family: Courier New;font-size: 9pt;"><b>page</b></span> 
+      is the command parameter</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>&#160;</td>
+                <td><span style="font-family: Courier New;font-size: 9pt;"><b>MyPage</b></span> 
+      is the value of the command parameter</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>&#160;</td>
+                <td><span style="font-family: Courier New;font-size: 9pt;"><b>sdcid </b></span>and<b></b><span style="font-family: Courier New;font-size: 9pt;"><b>keyid1</b></span> 
+      are Request Parameters.</td>
+            </tr>
+        </table>
+        <p>Note that for multiple values of a Request Parameter, you must use a semicolon 
+ to separate each.</p>
+        <p>The following example shows how to declare a variable as the value of a Request 
+ Parameter in the code of a JSP:</p>
+        <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">String sdcid = pageinfo.getProperty("sdcid");</span>
+        </p>
+        <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">String keyid1 = pageinfo.getProperty("keyid1");</span>
+        </p>
+        <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">String keyid2 = pageinfo.getProperty("keyid2");</span>
+        </p>
+        <p style="margin-left: 2em;"><span style="font-family: Courier New;font-size: 9pt;">String keyid3 = pageinfo.getProperty("keyid3");</span>
+        </p>
+        <p>For information concerning the <span style="font-family: Courier New;font-size: 9pt;">pageinfo</span> instance, see:</p>
+        <p style="margin-left: 1em;"><a href="../javadoc/index.html" target="blank">Javadoc 
+  for the sapphire.* Packages</a> </p>
+        <p style="margin-left: 1em;"><a href="tags.htm#PageTags">Page Tags</a> in the <a href="tags.htm"><a name="PRODUCT_NAME"></a>LabVantage Custom 
+ Tag Reference</a></p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="RCRequestParametersAboutJavaScriptCharacters"></a>About JavaScript Characters</b>
+                </td>
+            </tr>
+        </table>
+        <p>Request Parameters must not contain invalid JavaScript characters (such as 
+ !@#$%^&amp;*()-~,'&lt;.&gt;/?). They generate client-side syntax errors.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

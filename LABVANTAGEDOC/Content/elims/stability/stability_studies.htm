@@ -1,0 +1,2138 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Stability">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Stability Studies</title>
+        <meta name="description" content="Specific to Stability Module. Describes initiating a Study with a Study Request, creating and managing Studies, and Study completion." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Stability Studies</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;<span class="style1">&#160;</span></p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#StudyMechanics">Study Mechanics</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#StudyFlow">StudyFlow</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#StudyStatusRulesandTransitions">Study 
+ Status Rules and Transitions</a>
+                                                </p>
+                                                <p class="index2"><a href="#StatusRules">Status Rules</a>
+                                                </p>
+                                                <p class="index2"><a href="#ValidStatusTransitions">Valid 
+ Status Transitions</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#StudyEvolution">Study Evolution</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CreatingaStudyRequest">Creating 
+ a Study Request</a>
+                                                </p>
+                                                <p class="index2"><a href="#OptionsforCreatingaStudyRequest">Options 
+ for Creating a Study Request</a>
+                                                </p>
+                                                <p class="index2"><a href="#StudyPage">Study Page</a>
+                                                </p>
+                                                <p class="index3"><a href="#StudyForm">Study Form </a>
+                                                </p>
+                                                <p class="index3"><a href="#PlanForm">Plan Form </a>
+                                                </p>
+                                                <p class="index3"><a href="#AddingPlanstoaStudy">Adding Plans 
+ to a Study</a>
+                                                </p>
+                                                <p class="index3"><a href="#AssociatingApprovalswithaStudy">Associating 
+ Approvals with a Study</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ApprovingaStudyRequest">Approving 
+ a Study Request</a>
+                                                </p>
+                                                <p class="index2"><a href="#SubmittingforApproval">Submitting 
+ for Approval</a>
+                                                </p>
+                                                <p class="index2"><a href="#ReviewinganApproval">Reviewing 
+ an Approval</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CreatingaNewStudy">Creating a New Study</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ApprovingaStudy">Approving a Study</a>
+                                                </p>
+                                                <p class="index2"><a href="#ReviewingChanges">Reviewing Changes</a>
+                                                </p>
+                                                <p class="index2"><a href="#ApprovingandRejectingStudyPlanConditions">Approving 
+ and Rejecting Study Plan Conditions</a>
+                                                </p>
+                                                <p class="index2"><a href="#StartingtheStudy">Starting the 
+ Study</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#WorkingwithActiveStudies">Working 
+ with Active Studies</a>
+                                                </p>
+                                                <p class="index2"><a href="#AccessingActiveStudies">Accessing 
+ Active Studies</a>
+                                                </p>
+                                                <p class="index2"><a href="#ChangingStudyPlanConditionStatusinanActiveStudy">Changing 
+ Study Plan Condition Status in an Active Study</a>
+                                                </p>
+                                                <p class="index2"><a href="#RecordinganIncidentforanActiveStudy">Recording 
+ an Incident for an Active Study</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#AuditingStudies">Auditing Studies</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ReviewingaPlan">Reviewing a Plan</a>
+                                                </p>
+                                                <p class="index2"><a href="#ReviewSamplesbyTimepoint">Review Samples by Timepoint</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#StudyCompletion">Study Completion</a>
+                                                </p>
+                                                <p class="index2"><a href="#StudyCompletionOverview">Study 
+ Completion Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#DefiningaTaskforStudyCompletion">Defining 
+ a Task for Study Completion</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ViewingHistoricalStudies">Viewing Historical Studies</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="StudyMechanics"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Study Mechanics</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <td>
+            <p>As shown in <a href="stability_relationships.htm">Fundamental Relationships</a>, 
+ a Study is a mechanism for executing one or more Plans. In <a href="stability_plans.htm">Stability 
+ Plans</a>, we saw that the essential purpose of a Plan was to organize Tasks 
+ by Condition as a function of Time Point. It follows that the Study's primary 
+ purpose is to execute these Tasks.</p>
+            <p>For simplicity, consider a Study with a single Plan having a single Condition. 
+ Three Pull Sample Tasks are to be executed on each of the three consecutive 
+ days following the start of the Study. After the Study starts, an internal 
+ mechanism called the <b>Event Scheduler</b> will populate a database table 
+ with all Tasks for all Conditions in all Plans in the Study. These are called 
+    <b>Scheduled Events</b>. Each Scheduled Event defines the execution of a Task 
+ at a Time Point.</p>
+            <p>
+                <img class="imageborder" src="../../images/elims/stability/stability_studytaskexecute02.jpg" width="650" height="223" />
+            </p>
+            <p>When each Time Point arrives, another internal mechanism called the <b>Task 
+ Executor</b> executes each Task. In the example above, three Pull Sample Tasks 
+ have each had a Sample created for the Pull. The entire Stability application 
+ drives to this point. This is the gist of what a Study does.</p>
+            <p>Most Studies will contain multiple Plans, and most Plans will contain multiple 
+ Conditions. An important concept is the difference between "starting 
+ a Study" and "starting a Plan Condition". For each Condition 
+ within a Plan, you can specify a Start Date and other requirements necessary 
+ for the Condition to start. When you "start a Study", it means that 
+ all Conditions for all Plans that meet the start requirements will start. 
+ In the example below, you could start the Study today, but have a different 
+ Start Date and other start requirements for each Condition in each Plan. </p>
+            <p>
+                <img class="imageborder" src="../../images/elims/stability/stability_studytaskplanstart01.jpg" width="550" height="284" />
+            </p>
+            <p>Throughout the following discussions concerning Studies, we often use the 
+ terms <b>Study Plan</b> to refer to a Plan that is associated with a Study, 
+ and <b>Study Plan Condition</b> to refer to a Condition within a Plan that 
+ is associated with a Study. The terms <b>Plan</b> and <b>Condition</b> are 
+ used where the distinction is irrelevant, or when otherwise more appropriate 
+ (such as when emphasizing that something applies to "all Conditions within 
+ all Plans").</p>
+            <p><strong>Unit Validation</strong> is performed throughout Stability and Studies.  When Specifying a Container in a Study, all units in   the Plans of the Study will be validated against the Container unit.  See <a href="stability_unitvalidation.htm">Stability Unit Validation</a> for more details about Unit Validation.</p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="StudyFlow"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Study Flow</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>A general flow of the Study is shown below.</p>
+            <p>
+                <img class="imageborder" src="../../images/elims/stability/stability_studystatechart01.jpg" width="477" height="500" />
+            </p>
+            <p>Each Study Plan Condition and each Study has a Status:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="80">&#160;</td>
+                    <td colspan="2" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" bgcolor="#DCDCDC" class="linesblk">
+                        <p style="margin-top: 1.7em;margin-bottom: 0em;"><b>Status</b>
+                        </p>
+                    </td>
+                    <td width="250" bgcolor="#DCDCDC" class="linesblk"><b>Study Plan Condition 
+ Status:</b>
+                        <p style="margin-left: 1em;margin-bottom: 0em;"><b>The Study Plan Condition...</b>
+                        </p>
+                    </td>
+                    <td width="250" bgcolor="#DCDCDC" class="linesblk"><b>Study Status:</b>
+                        <p style="margin-left: 1em;margin-bottom: 0em;"><b>The Study...</b>
+                        </p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>Request Draft</strong>
+                    </td>
+                    <td class="lines">Not applicable to Study Plan Conditions.</td>
+                    <td class="lines">...has been requested for creation.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>Pending Approval</strong>
+                    </td>
+                    <td class="lines">Not applicable to Study Plan Conditions.</td>
+                    <td class="lines">...has been requested for approval.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" width="80" class="lines"><b>Not Started</b>
+                    </td>
+                    <td width="250" class="lines">...has never been started.</td>
+                    <td width="250" class="lines">...has never been started.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Running</b>
+                    </td>
+                    <td class="lines">...has been started and is currently capable of executing 
+ Tasks.</td>
+                    <td class="lines">...has been started and is currently capable of starting 
+ its Study Plans.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" width="80" class="lines"><b>Active</b>
+                    </td>
+                    <td width="250" class="lines">Not applicable to Study Plan Conditions.</td>
+                    <td width="250" class="lines">...has been started and is running.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" width="80" class="lines"><b>Suspended</b>
+                    </td>
+                    <td width="250" class="lines">...has been momentarily halted.</td>
+                    <td width="250" class="lines">...has been momentarily halted.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" width="80" class="lines"><b>Complete</b>
+                    </td>
+                    <td width="250" class="lines">...has been declared "finished".</td>
+                    <td width="250" class="lines">...has been declared "finished".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" width="80" class="lines"><b>Cancelled</b>
+                    </td>
+                    <td width="250" class="lines">...has been cancelled.</td>
+                    <td width="250" class="lines">...has been cancelled.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="StudyStatusRulesandTransitions"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Study Status Rules and Transitions</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StatusRules"></a><b>Status Rules</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>This is how the Status of a Study Plan Condition affects the Status of its 
+ Study:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>If...</b>
+                    </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>The Study Status is...</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="lines">All Conditions in all Plans are Not Started</td>
+                    <td class="lines">Not Started</td>
+                </tr>
+                <tr>
+                    <td class="lines">One Condition in any Plan is Running or Suspended</td>
+                    <td class="lines">Active</td>
+                </tr>
+                <tr>
+                    <td class="lines">All Conditions in all Plans are Suspended</td>
+                    <td class="lines">Suspended</td>
+                </tr>
+                <tr>
+                    <td class="lines">All Conditions in all Plans are Complete</td>
+                    <td class="lines">Complete</td>
+                </tr>
+                <tr>
+                    <td class="lines">All Conditions in all Plans are Cancelled</td>
+                    <td class="lines">Cancelled</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ValidStatusTransitions"></a><b>Valid 
+ Status Transitions</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Each Status can transition to a finite number of other statuses:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Status</b>
+                    </td>
+                    <td class="linesblk"><b>Can transition to...</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Request Draft</td>
+                    <td class="lines"> Pending Approval</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Pending Approval</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td>Approved</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td> Rejected</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Not Started</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td>Cancelled</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td> Running</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Suspended</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td>Cancelled</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td> Complete</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td>Running</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Complete</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td>Cancelled</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td width="10">•</td>
+                                <td> Running</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Cancelled</td>
+                    <td class="lines">Running</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="StudyEvolution"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Study Evolution</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>A Study evolves through these phases. A separate List Page displays Studies 
+ in each phase:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Phase</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                    <td class="linesblk"><b>Applicable Section</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Request</b>
+                    </td>
+                    <td class="lines"> "Creating a Study Request" means creating a 
+ new Study to be submitted for review.</td>
+                    <td class="lines"><a href="#CreatingaStudyRequest">Creating a Study Request</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>Pending Approval</strong>
+                    </td>
+                    <td class="lines"> An authorized person approves the Study request.</td>
+                    <td class="lines"><a href="#ApprovingaStudyRequest">Approving Study Request</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>New</b>
+                    </td>
+                    <td class="lines"> After the request is reviewed, a new Study is created.</td>
+                    <td class="lines"><a href="#CreatingaNewStudy">Creating a New Study</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Approval</b>
+                    </td>
+                    <td class="lines"> An authorized person approves and starts the Study.</td>
+                    <td class="lines"><a href="#ApprovingaStudy">Approving a Study</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Activation</b>
+                    </td>
+                    <td class="lines"> Each Study becomes Active after it is started. An authorized 
+ person can work with the Study while it is Active.</td>
+                    <td class="lines"><a href="#WorkingwithActiveStudies">Working with Active 
+ Studies</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>History</b>
+                    </td>
+                    <td class="lines"> Historical Studies are those that have been cancelled 
+ or declared complete.</td>
+                    <td class="lines"><a href="#ViewingHistoricalStudies">Viewing Historical 
+ Studies</a>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="CreatingaStudyRequest"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Creating a Study Request</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr height="27">
+                        <td class="subsectionrow1">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OptionsforCreatingaStudyRequest"></a><b>Options for Creating 
+ a Study Request</b></span>
+                            </h2>
+                        </td>
+                        <td class="subsectionrow2">&#160; </td>
+                    </tr>
+                </table>
+                <p>Choose the Study Request menu item. The Study Request List Page 
+      opens.</p>
+            </div>
+            <p>In the Study Request List Page, click "Create Study Request".</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyrequestlist01.png" width="347" height="306" />
+            </p>
+            <p>Choose how the Study will be created:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><b>From Scratch</b> lets you build a Study using only Plans and no Protocol. 
+ This may be useful when developing testing requirements on an experimental 
+ basis (as during research and development). In this case, you can <a href="#AddingPlanstoaStudy">add 
+ Plans directly to the Study</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><b>From Protocol</b> lets you base the Study on an existing Protocol. 
+ You must also choose one Product. All Plans associated with that 
+ Product will be executed by the Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><b>Copy Existing</b> lets you create a Study that is a duplicate of 
+ an existing Study.</td>
+                </tr>
+            </table>
+            <p>The Study Page opens. This is where you setup your Study request. 
+ The Study Request Page consists of a Study Form, Approvals and may contain 
+ one or more Plan Forms.</p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StudyPage"></a><b>Study Page</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><a name="StudyForm"></a>Study Form</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>The Study form (below) is where you specify Study management details.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studypage01a_989x445.png" style="width: 989;height: 445;" />
+            </p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#DCDCDC" align="left" valign="top">
+                    <td class="linesblk"><b>Field</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Study</b>
+                    </td>
+                    <td class="lines">Shows the automatically generated identifier of the Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Description</b>
+                    </td>
+                    <td class="lines">Enter a text description if desired.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Status</b>
+                    </td>
+                    <td class="lines">Shows the current <a href="#StudyFlow">Study Status</a>. 
+ When Study request is created, it has the status of "Request Draft".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Protocol</b>
+                    </td>
+                    <td class="lines">Shows the Protocol (if any) on which the Study is based.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Start Date</b>
+                    </td>
+                    <td class="lines"> Choose the date and time when the Study will start. This 
+ will make all Tasks in all Study Plan Conditions Plans available for execution 
+ (see <a href="#StudyMechanics">Study Mechanics</a>).      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Product</b>
+                    </td>
+                    <td class="lines">Shows the Product associated with the Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Batch</b>
+                    </td>
+                    <td class="lines">Choose a Batch if you want to associate one with the Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Manuafactured Date</b>
+                    </td>
+                    <td class="lines">Choose a Manufactured Date if you want to associate one 
+ with the Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Manufacturing Location</b>
+                    </td>
+                    <td class="lines">Enter a location if desired.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Container</b>
+                    </td>
+                    <td rowspan="3" class="lines">Shows information copied from the Protocol.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Size</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Units</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>Disable Auto Complete</strong>
+                    </td>
+                    <td class="lines">Disables the Auto Complete functionality. Optionally a Study will automatically become Complete when all necessary pre-requisites are completed. If disabled you will need to manually complete the Study. See <a href="#StudyCompletion">Study Completion</a> for details on Completing Studies.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Pull</b><strong> Type</strong> </td>
+                    <td class="lines">Select the type of  pull.
+                    <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Pull Type</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Whole Pull</td><td class="lines">Whole containers are always pulled. Enough whole containers are pulled to distribute to each distinct laboratory.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Partial Pull</td><td class="lines">Allows a fractional container to be pulled. The fractional containers are distributed (the raw units are pulled and distributed) to the different distinct laboratories.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Partial Distribution</td><td class="lines">Whole containers are pulled, but the required fractional amounts are distributed (shared)  between the different laboratories.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Purpose</b>
+                    </td>
+                    <td rowspan="2" class="lines">Enter this information if desired.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Notes</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><a name="PlanForm"></a>Plan Form</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>If you based the Study on an existing Protocol or copied the Study on an 
+ existing Study containing Plans, a Plan form (below) is displayed for each 
+ Study Plan in the Study.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studypage01b.png" width="476" height="362" />
+            </p>
+            <p>The Plan Form lets you control selected variables for each Study Plan Condition.</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#DCDCDC" align="left" valign="top">
+                    <td class="linesblk"><b>Field</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Current Status</b>
+                    </td>
+                    <td class="lines">Shows the current status of the Study Plan Condition. 
+ Initial status of the Plan is "Not Started".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b> Start Criteria </b>
+                        <p><b>and</b>
+                        </p>
+                        <p><b>Start Date</b>
+                        </p>
+                    </td>
+                    <td class="lines"><b>Start Criteria</b> specifies the origin of the Start 
+ Date. 
+        <p><b>Start Date</b> is the date and Time the Study Plan Condition will 
+ start. This will make all Tasks in the Condition available for execution 
+ (see <a href="#StudyMechanics">Study Mechanics</a>).</p><p>Choosing <b>User Defined</b> as the Start Criteria lets you choose 
+ any date/time as the Start Date. Do this by clicking the Calendar icon 
+ in the Start Date field.</p><p>If you want to automatically populate the Start Date with any of the 
+ following dates/times, choose appropriately:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Start Criteria</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><b>createdt</b></td><td class="lines">Date the Study was created.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><b>moddt</b></td><td class="lines">Date the Study was last modified.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><b>s_manufacturedt</b></td><td class="lines">Manufactured Date you chose in the <a href="#StudyPage"> 
+              Study Form</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><b>s_startdt</b></td><td class="lines">Start Date you chose in the <a href="#StudyPage">Study 
+ Form</a>.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Initial Quantity</b>
+                    </td>
+                    <td class="lines">Total amount of quantity originally loaded at the start 
+ of a Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Future Quantity Required</b>
+                    </td>
+                    <td class="lines">
+                        <p>This is the quantity that is required to execute the Study from any 
+ point forward. </p>
+                        <p>As the Study progresses, this quantity changes.</p>
+                        <p>This field indicates whether the current number of containers is sufficient 
+ to complete the remaining Study or more containers is needed.</p>
+                        <p><u>For Example:</u>
+                        </p>
+                        <table border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td colspan="4" class="linesblk">
+                                    <div align="center" style="margin-left: 10em;"><strong>Initial Number 
+ of Containers Defined - 2</strong>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><strong>Tasks</strong>
+                                </td>
+                                <td class="linesblk"><strong>Status</strong>
+                                </td>
+                                <td class="linesblk"><strong>Future Quantity Required (Approx.)</strong>
+                                </td>
+                                <td class="linesblk"><strong>Actual Quantity Consumed</strong>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">A</td>
+                                <td class="lines">Completed</td>
+                                <td class="lines">1 Containers</td>
+                                <td class="lines">1 Containers</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">B</td>
+                                <td class="lines">Pending</td>
+                                <td class="lines">1 Containers</td>
+                                <td class="lines">-</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td colspan="4">
+                                    <div>Therefore quantity needed in future to execute Task A &amp; 
+ B = 2 Containers</div>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>The details of how this quantity is calculated are determined from 
+ the Inventory Detail Report accessible from striking the <img src="../../images/elims/stability/stability_iconinvdrpt.png" width="21" height="17" /> icon next to 
+ the amount.</p>
+                        <p>
+                            <img src="../../images/elims/stability/stability_studyplanprop01.PNG" width="494" height="276" />
+                        </p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b>Orientation</b>
+                    </td>
+                    <td class="lines">This shows (and lets you change) the Orientation you set 
+ in the Plan.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><b><a name="StudyPlanFormStorageandQuantities"></a>Storage 
+ and Quantities</b>
+                    </td>
+                    <td class="lines">
+                        <p>This is the current amount of quantity that currently exists in storage.</p>
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Recommended Storage</b>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>This mimics (and lets you change) the total number of containers needed 
+ for a Study condition.</p>
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Track</b>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>This shows the method of <a href="stability_protocols.htm#ContainerTracking">Container 
+ Tracking</a> you chose when you added a Product to the Protocol. Like 
+ Container Tracking, this requires familiarity with <a href="../storage/trackitems.htm">Trackable 
+ Items</a> and <a href="../storage/storagelocations.htm">Storage Locations</a>.</p>
+                        <div style="margin-left: 1em;">
+                            <p>In the Protocol, if you chose <b>Together</b>, a single Trackable 
+ Item was created. In the <a href="#PlanForm">example Plan Form</a> 
+            shown above, the Total Pull Quantity is 40 ml, specified in 4 Containers. 
+ Tracking them Together creates a single Trackable Item of Quantity 
+ = 4 Containers. Clicking <b>Together</b> opens the <b>Manage Trackitems 
+ Page</b>, which shows the single Trackable Item (below). Choose the 
+ Storage Location, and you can track the quantity with respect to it.</p>
+                            <p style="margin-left: 1em;">
+                                <img src="../../images/elims/stability/stability_trackitemmanage01.png" width="726" height="190" />
+                            </p>
+                            <p>In the Protocol, if you chose <b>Individually</b>, a Trackable Item 
+ was created for each Container. Referring back to the <a href="#PlanForm">example 
+ Plan Form</a> shown above, the Total Pull Quantity is 2000mg, specified 
+ in 20 Containers. Tracking them Individually creates 20 Trackable 
+ Items, each of Quantity = 100mg. Clicking <b>Individually</b> opens 
+ the <b>Manage Trackitems Page</b>, which shows the 20 Trackable Items 
+ (below). Choose the Storage Location for each, and you can track the 
+ quantity with respect to each location. </p>
+                            <p style="margin-left: 1em;">
+                                <img src="../../images/elims/stability/stability_trackitemmanage02.png" width="710" height="234" />
+                            </p>
+                        </div>
+                        <p>In either case, when you return to the Plan Form, the Quantity for 
+ each Storage Location is shown. An <b>Edit Trackitems</b> button is 
+ then added to the Plan Form. Click it to reload the Manage Trackitems 
+ Page (above) if you want to add, delete, or otherwise edit the items.</p>
+                        <p>All Trackitems you create here will be available for viewing and editing 
+ on the Trackitem List Page (see <a href="../storage/trackitems.htm">Trackable 
+ Items</a>).</p>
+                        <p>&#160;</p>
+                        <p><strong>Unit validation</strong> will be performed on Trackitems in the Study. Consider adding <a href="../../docs/maint/units.htm">Unit Conversions</a> if Trackitem Units might be different from Container Units. See <a href="stability_unitvalidation.htm">Unit Validation</a> for more detailed information.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>T<sub>0</sub> Samples</strong>
+                    </td>
+                    <td class="lines">Sometimes an initial or base Sample must be associated 
+ with the Study when conducting a test. It is generally associated with the 
+ Pull task at 0 day, 0 month, 0 year in a Plan condition,  
+ before the start of the Study. As it is added at the "zero" 
+ timepoint, it is referred as T<sub>0</sub> Sample. 
+        <p>If the Study Plan condition has a zero timepoint the Sample is associated 
+ in the following ways:</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#DCDCDC">Add Sample</td><td>Make reference to a Sample from the list of the existing Samples, 
+ provided that the Test Methods of both the Study Plan condition 
+ and the Sample are same. </td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC">Create Sample</td><td> After plan defines a Pull task at 0 day, 0 month, 0 year, etc., 
+ then three options exist: 
+              <ol><li value="1"> If no reference is made to any Sample, then Stability logs/creates 
+ a new Sample (as any other timepoint sample).</li><li value="2"> If reference is made to a Sample, and the referenced Sample 
+ has all tests completed (as required by the Stability Plan), 
+ then Stability does not schedule a new Sample (as in previous 
+ case).</li><li value="3">If reference is made to a Sample, and the referenced Sample 
+ has only partial set of the tests (as required by the Stability 
+ Plan), then the Stability schedules a new Sample with only the 
+ missing tests.</li></ol></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><strong>Adhoc Workorders</strong>
+                        <br />
+                    (displays only when samples have been created for a Condition)</td>
+                    <td class="lines">Sometimes for investigation or retesting purposes a Stability Sample may need to be pulled on an ad-hoc basis.  To record the additional inventory pull from an existing Stability Sample you can generate an Adhoc WorkOrder. The Add Workorder button displays on the Plan Form only when Samples have been created for a Condition of the Study. <br /><br /><img src="../../images/elims/stability/stability_adhocWorkorders.png" width="293" height="72" /><br /><br />
+                  Upon clicking the Add Workorder button the Workorder page displays. You are required to select a Pull Inventory Sample, enter a Pull Amount and Unit. See <a href="stability_workorders.htm">Adding a Workorder</a> for a description of the fields on the Workorder page.<br /></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">
+                        <p><b>To change or remove the Plan:</b>
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;"><b>Review Plan</b> opens the <a href="stability_plans.htm#PlanGridMaintenance">Plan 
+ Grid Maintenance Page</a>, where you can edit the Study Plan.</p>
+            <p style="margin-left: 1em;"><b>Delete Plan</b> removes the Study Plan from the 
+ Study.</p>
+            <p>&#160;</p>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><a name="AddingPlanstoaStudy"></a>Adding Plans 
+ to a Study</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>You can add Plans directly to the Study by clicking <b>Add Plan</b> without 
+ associating it with any Protocol.</p>
+            <p>Note that, if a Plan is added to a Study (without Protocol), then based on 
+ the <strong>Container</strong> selected in the "Study" tab, the 
+ inventory is auto-calculated and displayed in the <strong>Initial Quantity</strong>, 
+    <strong>Future Quantity Required</strong> and <strong>Storage &amp; Quantities</strong> 
+    fields.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_addplantostudy01.png" width="347" height="298" />
+            </p>
+            <p>In the dialog:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td>Supply a <b>Plan Label</b>. This is an identifier for the Plan.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Choose how the Plan will be created: 
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td><table style="margin-top: 0em;" width="500" border="0" cellspacing="0" cellpadding="0"><tr style="padding-top: 0em;" align="left" valign="top"><td><b>From Scratch</b> lets you create a new Plan. Clicking 
+                    "OK" inserts a placeholder for the new Plan into the 
+ Study Page (right). 
+                    <p>Clicking <b>Review Plan</b> opens the <a href="stability_plans.htm#PlanGridMaintenance">Plan 
+ Grid Maintenance Page</a>, in which you can build the Plan. 
+ This page will be labeled <b>Study Plan</b>.</p></td><td width="10">&#160;</td><td><img src="../../images/elims/stability/stability_addplantostudy02.png" width="234" height="233" /></td></tr></table></td></tr><tr align="left" valign="top"><td>•</td><td><b>From a Template</b> lets you choose an existing Plan Template. 
+ Clicking "OK" inserts the Plan Template into the Study Page.</td></tr></table></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><a name="AssociatingApprovalswithaStudy"></a>Associating 
+ Approvals with a Study</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>Approval is associated to the Study request for review and approval.</p>
+            <p>"Add Type" button displays the "Select ApprovalType" 
+ lookup page to select an approval type.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_addplantostudy03.png" width="731" height="133" />
+            </p>
+            <p>Approval properties:</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>Property</b>
+                    </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Type</td>
+                    <td class="lines">Type of the approval for the Study request.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Step</td>
+                    <td class="lines">Default steps for the approval.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Role</td>
+                    <td class="lines">Role to perform the approval step.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Mandatory</td>
+                    <td class="lines">Flag indicating that the approval step mandatory or not.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Assigned To</td>
+                    <td class="lines">User to perform the approval step. Note that the lookup 
+ page displays only the relevant user(s) that has the required role.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Status</td>
+                    <td class="lines">Status of the approval.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Notes</td>
+                    <td class="lines">Additional notes for future reference.</td>
+                </tr>
+            </table>
+            <p>If you need to add another approval step for the selected type, click on 
+ the "Add Step" button.</p>
+            <p>&#160;</p>
+            <p><a name="ApprovingaStudyRequest"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Approving a Study Request</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SubmittingforApproval"></a><b>Submitting for Approval</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>To submit a Study Request for Approval you can do so while creating the new request or from the Study Request List, navigate to LIMS → Studies → Study Requests. The Study Requests list page displays.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyrequestapproval01.png" width="1012" height="278" />
+            </p>
+            <p>Select the Study you want to send for Approval and click "Edit". Use this page to Edit the Study and make changes as required prior to Study Approval. 
+ See <a href="#CreatingaStudyRequest">creating 
+ a Study Request</a> for information about the fields on the Study Request page.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyrequestapproval02.png" width="838" height="422" />
+            </p>
+            <p>When the information 
+            on the Study is correct and needs no further modification click "Send For Approval". Once clicked, the Study is displayed on the "Study Request List" 
+            page in the "Study Requests for Approval" section with a status 
+          of "Pending Approval".</p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReviewinganApproval"></a><b>Reviewing an Approval</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Approve or reject Study request from the Study Request List page, 
+ which shows all Study requests with the status as "Pending Approval". 
+ This page is accessed through the option Study Requests for Approval.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyapprovallist01_834x147.png" style="width: 834;height: 147;" />
+            </p>
+            <p>To approve or reject Study, click "Review".</p>
+            <p> Study request page gets displayed in view mode. To approve or reject, click 
+ on the "Approve/Reject" button.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyapprovallist02_778x350.png" style="width: 778;height: 350;" />
+            </p>
+            <p>The approve/reject page gets displayed on a new window.</p>
+            <p>The page shows the status of the approval steps specific for the current 
+ user.</p>
+            <p> Here you pass or fail the approval step and enter comment about the approval 
+ step.</p>
+            <p>Multiple steps appear if the user is authorized to approve them all.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyapprovallist03.png" width="437" height="120" />
+            </p>
+            <p>The Study request has any of the following status.</p>
+            <ul>
+                <li value="1">Not Started- When all the approval steps are passed.</li>
+                <li value="2">Rejected - When any/all the approval steps are failed.</li>
+            </ul>
+            <p>Once the Study request is approved, it is then displayed as "New Studies" 
+ in the New Study/Request Review List Page.</p>
+            <p>&#160;</p>
+            <p><a name="CreatingaNewStudy"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Creating a New Study</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Once the Study Request is Approved, it becomes a New Study and is  displayed in the New Study/Request Review List Page. </p>
+            <p>This section also offers the ability to create and edit Studies (without 
+ creating a Study request), plus the ability to Delete a Study.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyrequestreview01.png" width="1072" height="274" />
+            </p>
+            <p>You can still  make changes as needed before starting the Study. Each Condition of the Plan must be started in the Plan Form. In the Plan Form you can Request the following for each Condition:</p>
+            <ul>
+                <li value="1"><strong>Request Running:</strong> Study Plan condition is started.</li>
+                <li value="2"><strong>Request Cancelled:</strong> Study Plan condition is cancelled.</li>
+            </ul>
+            <p>Check Request Running for the Condition you want to Start and "Save". The Status becomes "Set Running Requested".</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td><b>Status not set during Study Request:</b>
+                    </td>
+                    <td width="10">&#160;</td>
+                    <td><b>Status set during Study Request:</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>
+                        <img src="../../images/elims/stability/stability_studyplanconditionstatus01.png" width="290" height="99" />
+                    </td>
+                    <td>&#160;</td>
+                    <td>
+                        <img src="../../images/elims/stability/stability_studyplanconditionstatus02.png" width="231" height="88" />
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>After you set  the Study Plan condition  to Running or  Cancelled, the Running Request must be approved.</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p><a name="ApprovingaStudy"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Approving a Study</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReviewingChanges"></a><b>Reviewing Changes</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>When a Study Plan Condition Running Request is submitted, the Study moves to the "Study for Approval" list.</p>
+            <p>To Approve or Reject Study Plan Conditions, select the Study and click "Review Changes".  </p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyapproval01.png" width="1088" height="226" />
+            </p>
+            <p>Choose to "Approve" the running request or "Reject" the request.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyplanconditionstatus03.png" width="239" height="106" />
+            </p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ApprovingandRejectingStudyPlanConditions"></a><b>Approving and 
+ Rejecting Study Plan Conditions</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Clicking <b>Approve</b> for at least one Study Plan Condition allows the 
+ Study to start (see <a href="#StudyMechanics">Study Mechanics</a>). 
+ All Tasks in the approved Study Plan Condition(s) will then be available for 
+ execution on their respective Start Dates.</p>
+            <p>Clicking <b>Reject</b> prevents a Study Plan Condition from starting. All 
+ Tasks in rejected Study Plan Condition(s) will not be executed.</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StartingtheStudy"></a><b>Starting the Study</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>To start the Study, click "Save", then enter your Electronic Signature. 
+ The Study Status is now "Active", as described in <a href="#StudyStatusRulesandTransitions">Study Status Rules and Transitions</a>.</p>
+            <p>&#160;</p>
+            <p><a name="WorkingwithActiveStudies"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Working with Active Studies</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AccessingActiveStudies"></a><b>Accessing Active Studies</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Work with Active Studies from the "Active Studies List Page".</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyactive01_1088x369.png" style="width: 1088;height: 369;" />
+            </p>
+            <p>Editing functionality is the same as you used when <a href="#CreatingaNewStudy"> 
+    Creating a New Study</a>. The difference is that you can change any Study 
+ Plan Condition Status.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyplanconditionstatus04.png" width="234" height="85" />
+            </p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ChangingStudyPlanConditionStatusinanActiveStudy"></a><b>Changing 
+ Study Plan Condition Status in an Active Study</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>You can change any Study Plan Condition Status. This affects the Study in 
+ accordance with the <a href="#StudyStatusRulesandTransitions">Status 
+ Rules</a>. All Status changes on an Active Study require approval. </p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><a name="Suspended"></a><b>Suspended</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Checking <b>Suspended</b> suspends the Study Plan Condition, with consequences 
+ for the Study defined by the <a href="#StudyStatusRulesandTransitions">Status 
+ Rules</a>.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td> Check Suspended, then click "Save" and enter your Electronic 
+ Signature.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td>The Study is now listed in the <a href="#ApprovingaStudy">Studies 
+ for Approval List Page</a> as Suspended.</td>
+                </tr>
+            </table>
+            <p>You can restart the Study by editing it and choosing Request Running 
+    and (see <a href="#StudyFlow">Study Flow</a>).</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><a name="RequestComplete"></a><b>Request Complete</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Checking Request Complete declares the Study Plan Condition as having 
+ been completed, with consequences for the Study defined by the <a href="#StudyStatusRulesandTransitions">Status 
+ Rules</a>.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td> Check Request Complete, then click "Save" and enter your 
+ Electronic Signature. 
+                      <p>The Study is now listed in the <a href="#ApprovingaStudy">Studies for 
+ Approval List Page</a> as an Active Study with Approval Required 
+          (you have requested approval for completion).</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Click Review Changes. In the <a href="#PlanForm">Plan 
+ Form</a> of the Study Page, the Study Plan Condition Status shows Set 
+ Complete Requested, with an Approve and Reject button 
+ below it: 
+        <p style="margin-left: 1em;"><img src="../../images/elims/stability/stability_studyplanconditionstatus04.png" width="234" height="85" /></p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>To declare any Study Plan Conditions as being Completed, click "Approve".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>d.</td>
+                    <td>Click "Save", then enter your Electronic Signature.</td>
+                </tr>
+            </table>
+            <p>If these actions have resulted in the Study now being Complete (as defined 
+ by the <a href="#StatusRules">Status Rules</a>), 
+ it is now a Historical Study. These are shown on the <a href="#ViewingHistoricalStudies">Historical 
+ Studies List Page</a>.</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><a name="RequestCancelled"></a><b>Request Cancelled</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Checking Request Cancelled cancels the Study Plan Condition, affecting 
+ the Study according to the <a href="#StatusRules">Status 
+ Rules</a>.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td> Check Request Cancelled, then click "Save" and enter your 
+ Electronic Signature. 
+                      <p>The Study is now listed in the <a href="#ApprovingaStudy">Study 
+ for Approval List Page</a> as an Active Study with Approval 
+ Required (you have requested approval for cancellation).</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Click "Review Changes". In the <a href="#PlanForm">Plan 
+ Form</a> of the Study Page, the Study Plan Condition Status shows Set 
+ Cancelled Requested, with an Approve and Reject button 
+ below it: 
+        <p style="margin-left: 1em;"><img src="../../images/elims/stability/stability_studyplanconditionstatus06.png" width="234" height="82" /></p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>To cancel any Study Plan Conditions, click "Approve".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>d.</td>
+                    <td>Click "Save", then enter your Electronic Signature.</td>
+                </tr>
+            </table>
+            <p>This is now a Historical Study, and is shown on the <a href="#ViewingHistoricalStudies">Historical 
+ Studies List Page</a>.</p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RecordinganIncidentforanActiveStudy"></a><b>Recording an Incident 
+ for an Active Study</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Record an unplanned deviation or a planned modification on Study using the 
+ "Record Incident" button on the "Active Study List" page.</p>
+            <p>this is handled by the Lab Investigations module.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyactive01_1088x369.png" style="width: 1088;height: 369;" />
+            </p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RunNWAAnalysis" id="RunNWAAnalysis"></a><b>Run NWA Analysis</b></span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>LabVantage uses NWA Quality Analyst to provide Stability Analytics on data 
+      collected in one or more Studies. Select one or Studies and click "Run NWA Analysis". See <a href="../nwa/runningnwaanalyses.htm">Running NWA Analysis</a> for details.</p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PrintStudySummary" id="RunNWAAnalysis2"></a><b>Print Study Summary</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Print a Summary for the selected Study. Select the Study, open the Other Tasks menu and click "Print Study Summary". The Study Summary displays.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studysummary.PNG" width="461" height="657" />
+            </p>
+            <p>&#160;</p>
+            <p><a name="AuditingStudies"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Auditing Studies</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Making changes to an active Study requires suspending the Study conditions 
+ first. After changes are made, the condition is then approved (typically by 
+ another user). </p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyaudit01.png" width="450" height="362" />
+            </p>
+            <p>An audit view of the condition is provided to the approver, to know what 
+ has changed.</p>
+            <p>Click on this <img src="../../images/elims/stability/stability_studyaudit02.png" width="36" height="25" /> 
+    icon to open a popup page showing the details of the Study condition changes.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyaudit03.png" width="322" height="127" />
+            </p>
+            <p>&#160;</p>
+            <p><a name="ReviewingaPlan"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Reviewing a Plan</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>To see the Tasks executed by each Study Plan Condition, click "Review Plan".  </p>
+            <p>
+                <img src="../../images/elims/stability/stability_studytaskreviewplan.png" width="602" height="367" />
+            </p>
+            <p>This opens the <a href="stability_plans.htm#PlanGridMaintenance">Plan Grid Maintenance Page</a>, 
+ which shows execution progress. The example below shows the Cold Condition with three completed Tasks. Note 
+ the Study Plan Condition Start Date (Oct 19 4:41), with the corresponding execution 
+ date of each Task determined by the Time Point.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studytaskreviewplan01.png" width="497" height="277" />&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReviewSamplesbyTimepoint" id="ReviewSamplesbyTimepoint"></a>Review Samples by Timepoint</span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Users with the the Role "Stability Timepoint Review" can easily review  the Samples of a Timepoint  within the Plan Grid.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_timpointobject.PNG" width="496" height="341" />
+            </p>
+            <h2>View All Samples</h2>
+            <p>When multiple Samples are defined, reviewers can view all Samples associated with a timepoint in one page. Clicking "View All Samples" for the timepoint: Cold at 2 hours, displays the following:</p>
+            <p>
+                <img src="../../images/elims/stability/stability_timpointobjectviewall.PNG" width="549" height="224" />
+            </p>
+            <h2>Specification Evaluation Result</h2>
+            <p>When Specification limits are defined for a Sample, an icon appears next to the Sample indicating the results. Hovering over the icon displays a tool tip with the actual disposition.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>
+                        <img src="../../images/elims/stability/stability_timpointobject4.PNG" width="195" height="221" />
+                    </td>
+                    <td>&#160;</td>
+                    <td>
+                        <p>The following icons may display:</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><b>Icon</b>
+                                </td>
+                                <td class="linesblk"><b>Result</b>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td bgcolor="#F5F5F5" class="lines">
+                                    <img src="../../images/elims/stability/stability_timpointobject4b.PNG" width="21" height="22" />
+                                </td>
+                                <td class="lines">Spec Passed</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td bgcolor="#F5F5F5" class="lines">
+                                    <img src="../../images/elims/stability/stability_timpointobject4a.PNG" width="19" height="21" />
+                                </td>
+                                <td class="lines">Spec Failed</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td bgcolor="#F5F5F5" class="lines">
+                                    <img src="../../images/elims/stability/stability_timpointobject4c.PNG" width="21" height="22" />
+                                </td>
+                                <td class="lines">No Specifications</td>
+                            </tr>
+                        </table>
+                        <p>Note: The icons shown need not be the actual icon used for a spec condition.  The <a href="../../docs/policies/DataEntryPolicy.htm">Data Entry Policy</a> provides a mapping of the actual spec condition to the interpretation for either Pass, Warn or Fail.</p>
+                        <p>&#160;</p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <h2>Approve or Reject the Timepoint</h2>
+            <p>When all Samples associated with a timepoint are Completed, the Accept and Reject buttons become available. Clicking the Accept or Reject button dims the button, the background of the timepoint becomes green when the Accept button is clicked or red for when Reject button is clicked. </p>
+            <p>The disposition is not applied until you click "Save", upon Saving you are asked to enter you Electronic Signature, then either the Reject or Accept disposition is applied. The background becomes green or red and an Information icon displays in the upper right corner of the timepoint. Clicking the icon displays the details of the disposition. Optionally the reviewer can reverse their decision by clicking "Reset and Close", clearing the disposition.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>
+                        <img src="../../images/elims/stability/stability_timpointobject2.PNG" width="482" height="280" />
+                    </td>
+                    <td>&#160;</td>
+                    <td>
+                        <img src="../../images/elims/stability/stability_timpointobject3.PNG" width="473" height="280" />
+                    </td>
+                </tr>
+            </table>
+            <p>Once a timepoint disposition is set you can no longer edit the associated Samples.</p>
+            <p>
+            </p>
+            <p>&#160;</p>
+            <p><a name="StudyCompletion"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Study Completion</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StudyCompletionOverview"></a><b>Study Completion Overview</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">
+                        <h2>Auto Completion of Study</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>You have the option to automatically complete a Study or disable  auto completion. To automatically complete a Study you must <a href="#DefiningaTaskforStudyCompletion">define 
+ a task</a> having an action that governs the auto-completion of Study.</p>
+            <p>The study is completed when the following pre-requisites are fulfilled:</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="332" class="lines">
+                        <ol class="olol">
+                            <li value="1">All the conditions are completed. The condition status automatically detects 
+                  that the Study status should change to "Completed"�.</li>
+                            <li value="2">The condition completes upon completion of all the tasks in the condition. 
+                  If the task is a Workorder, then the Workorder is also completed.</li>
+                            <li value="3">For the Pull Sample task, all the corresponding Samples are reviewed. </li>
+                        </ol>
+                    </td>
+                    <td width="400" class="lines">
+                        <img src="../../images/elims/stability/stability_studycompletion01.png" width="379" height="178" />
+                    </td>
+                </tr>
+            </table>
+            <p>As all the above conditions are fulfilled for a Study,  it is automatically 
+ completed (unless you chose to Disable Auto Complete on the Study Maintenance page). It is then displayed in the Historical List Page with the 
+ status as Completed.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyhistorical01_1088x182.png" style="width: 1088;height: 182;" />
+            </p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">
+                        <h2>Manual Completion of Study</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>Apart from automatically completing a Study, you also have the option to 
+ manually complete a Study. For this you do not need to define any Task (having 
+ action).</p>
+            <p>For this the Plan associated with the active Study must have the Request 
+ Complete option checked. For this you need to select an Active Study 
+ from the Active Study List page and click on the "Edit" button.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studycompletion02.png" width="186" height="125" />
+            </p>
+            <p>The Plan associated with the Study completes, provided the following pre-requisites 
+ are fulfilled:</p>
+            <ol class="olol">
+                <li value="1">All the conditions are completed. The condition status automatically detects 
+      that the Study status should change to Completed�.</li>
+                <li value="2">The condition completes upon completion of all the tasks in the condition. 
+ If the task is a Workorder, then the Workorder is also completed.</li>
+                <li value="3">For the Pull Sample task, all the corresponding Samples are reviewed. 
+    </li>
+            </ol>
+            <p>Next you need to approve the Study. For this you need to select the Study 
+ from the Studies for Approval List page and click on the 
+    "Review Changes" button.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studycompletion06.png" width="235" height="107" />
+            </p>
+            <p>Click on the "button" to approve the Study. As the 
+ Study is approved and saved, it is automatically  completed.</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DefiningaTaskforStudyCompletion"></a><b>Defining a Task for Study 
+ Completion</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>For auto-completion of a Study, you need to add a Schedule Task. The task should 
+ have the action AutoCompleteStudies.</p>
+            <p> The task executes the action to detect when the Study conditions are completed 
+ and marks the Study as Completed.</p>
+            <p>This transition from Active to Completed does not 
+ require approval.</p>
+            <p>To add a Task navigate to  System Admin → Scheduling and Events → Tasks.</p>
+            <p>In the Task List page, click  "Add".</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studycompletion04.png" width="1089" height="232" />
+            </p>
+            <p>The <strong>Add Task</strong> maintenance page gets displayed.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studycompletion05.png" width="662" height="374" />
+            </p>
+            <p>Enter the following details:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#DCDCDC" align="left" valign="top">
+                    <td class="linesblk"><b>Field</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Task</td>
+                    <td class="lines">Name of the task.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Description</td>
+                    <td class="lines">Enter a text description if desired.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action</td>
+                    <td class="lines">Choose the action to be performed. Click on the info icon 
+ to open the Action lookup page in a new window. In the left search panel, 
+ select the option "Stability" to view the related actions. Choose 
+ the action "AutoCompleteStudies" from the list.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Version</td>
+                    <td class="lines">Action version is by default "1".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Active</td>
+                    <td class="lines">Option to make the action in the task active.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Delete when finished</td>
+                    <td class="lines">Option to delete the task when the action executes and 
+ completes.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Back Fill Missed Events</td>
+                    <td class="lines">How should the Scheduler handle missed Events.<br />
+No, the Scheduler will not create events with an Event date prior to the current date.<br />
+Yes, the Scheduler will create events with Event dates in the past and the future.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Type</td>
+                    <td class="lines">Choose the Type of task to execute: 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Unscheduled Task</strong></td><td class="lines">Task executes the action when you manually click 
+ on the button on the page header Add to To Do List. 
+ You can execute the action multiple times by clicking on the button 
+ as required.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Scheduled Task</strong></td><td class="lines">Task executes the action on a particular date and 
+ time you select. In this case the action executes only once.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Recurring Task</strong></td><td class="lines">Task executes the action on a recurring basis after 
+ scheduled interval. This is recommended to continually detect when 
+ the Study conditions are complete. 
+              <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Action Interval</strong></td><td class="lines">The intervals at which the action of the task 
+ executes: 
+                    <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Time</strong></td><td class="lines">The hour:minute:second interval in a 
+ day when the task action will execute. The action executes 
+ on an hourly basis.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong> Day</strong></td><td class="lines">The days in a week when the task action 
+ will execute. The action executes on a daily basis.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Week</strong></td><td class="lines">The weekly frequency when the task action 
+ will execute. You also need to mention the day(s) in 
+ a week when it will execute.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Month</strong></td><td class="lines">The monthly frequency when the task 
+ action will execute.</td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Year</strong></td><td class="lines">The yearly frequency when the task action 
+ will execute.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><strong>Action Schedule</strong></td><td class="lines">Particular date and time on which the above-mentioned 
+ action interval will start to execute.</td></tr></table></td></tr></table></td>
+                </tr>
+            </table>
+            <p>As you create the task, it automatically gets associated with the application 
+ and executes.</p>
+            <p>&#160;</p>
+            <p><a name="ViewingHistoricalStudies"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Viewing Historical Studies</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The Historical Studies List Page shows Studies that have been cancelled, 
+ as well as those that have been declared complete.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_studyhistorical01_1088x182.png" style="width: 1088;height: 182;" />
+            </p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </td>
+    </body>
+</html>

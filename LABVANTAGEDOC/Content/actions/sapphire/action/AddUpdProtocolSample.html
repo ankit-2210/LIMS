@@ -1,0 +1,134 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>AddUpdProtocolSample Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:30 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">AddUpdProtocolSample</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Creates and/or updates Sample and LV_SampleFamily SDIs</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_SAMPLEID"><DIV CLASS="p6"><SPAN CLASS="f6">sampleid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of existing Sample to associate with a Sample Family.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if externalsampleid, and visitedsiteid are not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EXTERNALSAMPLEID"><DIV CLASS="p6"><SPAN CLASS="f6">externalsampleid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Externally assigned identifier of the Sample to create and associate with a Sample Family.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if sampleid is not provided. If no sampleid is provided then new Samples will be created and the externalsampleid value will become the Sample's external alias.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_STUDYID"><DIV CLASS="p6"><SPAN CLASS="f6">studyid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study in which to register Samples.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_STUDYCODE"><DIV CLASS="p6"><SPAN CLASS="f6">studycode</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Unique alias identifier for the Study. Used to determine the studyid.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITEID"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsiteid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study Site which the Participant visited to collect the Samples.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if sampleid is not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDDEPARTMENTID"><DIV CLASS="p6"><SPAN CLASS="f6">visiteddepartmentid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Department associated with the Study Site which the Participant visited to collect the Samples. Used to determine the Visited Site Id.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITENAME"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsitename</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Name of the Study Site which the Participant visited to collect the Samples. Used to determine the Visited Site Id.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_PARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">participantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Participant to associate with the registered Samples. Used to determine the External Participant Id as well as the visitedsiteid (if visitedsiteid, visitesitename and visiteddepartmentid are not provided) for the Participant to set in a new LV_SampleFamily SDI.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EXTERNALPARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">externalparticipantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Assigned externally by the Enrolling Site to identify the Participant associated with the Samples. Used to determine the Participant Id, as well as set the External Subject in a new LV_SampleFamily SDI.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTID"><DIV CLASS="p6"><SPAN CLASS="f6">eventid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Event that created the Samples. Used to find relevant LV_SampleFamily SDIs to associate with the Samples as well as find the Participant Id associated with the Event if participantid and externalparticipantid are not provided.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTLABEL"><DIV CLASS="p6"><SPAN CLASS="f6">eventlabel</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Label of the Event in the Protocol to which the Samples are associated.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COLLECTIONDATE"><DIV CLASS="p6"><SPAN CLASS="f6">collectiondate</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Date on which the registered Samples were collected and should be recorded with the Samples.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SAMPLETYPEID"><DIV CLASS="p6"><SPAN CLASS="f6">sampletypeid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Sample Type to assign to the registered Samples.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITREASON"><DIV CLASS="p6"><SPAN CLASS="f6">auditreason</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITACTIVITY"><DIV CLASS="p6"><SPAN CLASS="f6">auditactivity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITSIGNEDFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">auditsignedflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KITID"><DIV CLASS="p6"><SPAN CLASS="f6">kitid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the collection Kit used by the registered Samples. The Kit status will be updated to Used. This property is relevant only if the kittrackitemid is not provided.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_KITTRACKITEMID"><DIV CLASS="p6"><SPAN CLASS="f6">kittrackitemid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the TrackItem that is associated with the collection Kit used by the registered Samples. The Kit status will be updated to Used.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_SPECIMENTYPE"><DIV CLASS="p6"><SPAN CLASS="f6">specimentype</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Specimen Type (such as Container Type) to assign to the registered Samples.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_RESTRICTCLASSID"><DIV CLASS="p6"><SPAN CLASS="f6">restrictclassid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study Restriction Class to assign to the LV_SampleFamily SDI. Must have an Active status otherwise an error is generated.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_NEWSAMPLEFAMILYID"><DIV CLASS="p6"><SPAN CLASS="f6">newsamplefamilyid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the newly added LV_SampleFamily SDI or the modified LV_SampleFamily SDI.  If more than one SDI has been added or modified, this is a semicolon-delimited list.</SPAN></DIV></DD></DL>
+<A NAME="RETURN_NEWSAMPLEID"><DIV CLASS="p6"><SPAN CLASS="f6">newsampleid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the newly added Sample SDI or the modified Sample SDI.  If more than one SDI has been added or modified, this is a semicolon-delimited list.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">If no Sample SDI can be found in the database, either from matching the sampleid property or the externalsampleid, studyid and visitedsiteid properties, then a new Sample SDI is created using the provided property values. Otherwise the found Sample SDI is updated using the provided property values.
+ <p/>
+ New Sample SDIs, will be linked to a newly created LV_SampleFamily SDI. When a LV_SampleFamily SDI is created, the provided properties are used to set the column values as well as link the LV_SampleFamily SDI to the specified Study, Subject (via Participant), Protocol and Restriction Class.
+ <p/>
+ If Kit information is provided the Kit status is updated to Used and the Kit is associated with the LV_SampleFamily SDI.
+ <p/>
+ This action is normally called from the RegisterProtocolSamp action or from Form processing when a completed Document is submitted. The RegisterProtocolSamp action is called during the processing of saving the TISM page when the newly received Samples are created. At this time the necessary Participants, Events and Sample Families are also created. This is when this action is called to create or update the Samples and Sample Families.
+ <p/>
+ Similarly, when a completed Document of the appropriate type is submitted, the Form processing rules could be configured to call this action to create or update a Sample and Sample Family.
+ <p/>
+ All arguments are expressed to the same width, or a single value.  Example:<br>
+ externalsampleid = s01;s02;s03<br>
+ siteid = site01;site02;site03<br>
+ studyid = Diabetes<br>
+ sampletypeid = Blood<br>
+ participanteventid = pe01<br>
+ In this case studyid is expanded as if it was passed as Diabetes;Diabetes;Diabetes. Similarly sampletypeid and participanteventid is expanded. The action will create 3 samples.
+ <p/>
+ This Action affects records in the Sample, LV_SampleFamily SDC tables and the SDIAlias table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

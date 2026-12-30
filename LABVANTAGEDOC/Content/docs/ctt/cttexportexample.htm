@@ -1,0 +1,99 @@
+
+    <head><title>CTT Export Example</title>
+	<meta name="description" content="Example CTT export script." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+<body bgcolor="white" topmargin="0">
+<table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          <a name="Top"></a>CTT Export Example</span></big>                        </p>
+              </h1>                </td>
+  </tr>
+        </table>
+<p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="CreatingtheExportDirectory"></a>Creating the Export Directory</b>                </td>
+            </tr>
+        </table>
+        <p class="code0">&lt;?xml version="1.0"?&gt;</p>
+        <p class="code0">&lt;project name="ExportData" default="exportdata" 
+ basedir="."&gt;</p>
+        <p class="code1"><b><span style="color: #FF0000;">&lt;property name="project.root&quot; value="c:\development\customer\abc&quot;/&gt;</span></b>        </p>
+<p class="code1"><b><span style="color: #FF0000;">&lt;property name="project.data&quot; value="${project.root}\data&quot;/&gt;</span></b>        </p>
+<p class="code1"><b><span style="color: #FF0000;">&lt;target name="exportdata"&gt;</span></b>        </p>
+        <p class="code2"><b><span style="color: #FF0000;">&lt;mkdir dir="${project.data}"/&gt;</span></b>        </p>
+        <p class="code0">&lt;/target&gt;</p>
+        <p class="code0">&lt;/project&gt;</p>
+        <p class="code0">&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DeclaringtheExportandDatabase"></a>Declaring the Export and Database</b>                </td>
+            </tr>
+        </table>
+        <p class="code0">&lt;?xml version="1.0"?&gt;</p>
+        <p class="code0">&lt;project name="ExportData" default="exportdata" 
+ basedir="."&gt;</p>
+        <p class="code1"><b><span style="color: #FF0000;">&lt;!-- &lt;taskdef&gt; declares the 
+ export (defines custom tasks). It is required only if you do not use the LabVantage 
+ "Run Ant" feature to execute the script --&gt;</span></b>        </p>
+        <p class="code1"><span style="color: #FF0000;"><b>&lt;taskdef name="exportXML&quot;</b></span></p>
+        <p class="code1"><span style="color: #FF0000;"><b>classname="com.labvantage.sapphire.xml.ant.ExportXMLTask&quot; classpath="&lt;PATH TO SERVER DIR&gt;\java\lib\sapphire.jar" /&gt;</b></span> </p>
+<p class="code1">&lt;property name="project.root&quot; value="c:\development\customer\abc&quot;/&gt;</p>
+        <p class="code1">&lt;property name="project.data&quot; value="${project.root}\data&quot;/&gt;</p>
+        <p class="code1">&lt;target name="exportdata"&gt;</p>
+        <p class="code2">&lt;mkdir dir="${project.data}"/&gt;</p>
+        <p class="code2"><span style="color: #FF0000;"><b>&lt;exportXML dir="${project.data}&quot;&gt;</b></span>        </p>
+<p class="code3"><b><span style="color: #FF0000;">&lt;connection server="myserver&quot; sid="lvs10&quot; port="1521&quot; </span></b></p>
+<p class="code3"><b><span style="color: #FF0000;">username="sapphire&quot; password="sapphire&quot;/&gt;</span></b> </p>
+<p class="code2"><b><span style="color: #FF0000;">&lt;/exportXML&gt;</span></b>        </p>
+        <p class="code0">&lt;/target&gt;</p>
+        <p class="code0">&lt;/project&gt;</p>
+        <p class="code0">&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ExportingSDIs"></a>Exporting SDIs</b>                </td>
+            </tr>
+        </table>
+        <p class="code0">&lt;?xml version="1.0"?&gt;</p>
+        <p class="code0">&lt;project name="ExportData" default="exportdata" 
+ basedir="."&gt;</p>
+        <p class="code1">&lt;property name="project.root&quot; value="c:\development\customer\abc&quot;/&gt;</p>
+        <p class="code1">&lt;property name="project.data&quot; value="${project.root}\data&quot;/&gt;</p>
+        <p class="code1">&lt;target name="exportdata"&gt;</p>
+        <p class="code2">&lt;mkdir dir="${project.data}&quot;/&gt;</p>
+        <p class="code2">&lt;exportXML dir="${project.data &quot;&gt;</p>
+        <p class="code3">&lt;connection dbms="ORA&quot; jndiname="sapphire&quot;/&gt;</p>
+        <p class="code3"><span style="color: #FF0000;"><b>&lt;sdi sdcid="Action&quot; categoryid="abc&quot; </b></span></p>
+        <p class="code3"><span style="color: #FF0000;"><b>exportroles="false&quot; exportcategories="false&quot;/&gt;</b></span> </p>
+<p class="code3"><span style="color: #FF0000;"><b>&lt;sdi sdcid="ParamList&quot; categoryid="abc&quot; exportid="Custom&quot;/&gt;</b></span>        </p>
+<p class="code2">&lt;/exportXML&gt;</p>
+        <p class="code0">&lt;/target&gt;</p>
+        <p class="code0">&lt;/project&gt;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

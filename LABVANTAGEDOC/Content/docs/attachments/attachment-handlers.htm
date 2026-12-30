@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Attachment Handlers</title>
+<meta name="description" content="Describes Attachment Handlers as they relate to processing of attachments." />
+<link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<a name="Top"></a>
+<h1>Attachment Handlers</h1>
+<p>Describes Attachment Handlers as they relate to processing of attachments.</p>
+<div class="toc">
+  <h2>Content</h2>
+    <ol>
+        <li class="squarebullet">
+        <a href="#Introduction" tabindex="1">Introduction</a></li>
+        <li class="squarebullet">
+        <a href="#AttachmentHandlersListPage" tabindex="2" title="The Attachment Handlers List Page">The Attachment Handlers List Page</a></li>
+        <li class="squarebullet">
+        <a href="#AttachmentHandlerMaint" tabindex="3" title="Attachment Handlers Maint Page">Adding or Editing an Attachment Handler</a></li>
+        <p>
+        <a href="#SetupVariables" tabindex="4" title="Setup Variables for Attachment Operations">Setup Variables for Attachment Operations</a></p>
+        <li class="squarebullet">
+        <a href="#Implementing an Attachment Handler" title="Implementing an Attachment Handler">Implementing an Attachment Handler</a></li>
+        <li class="squarebullet">
+        <a href="#ExampleHandlerClass">Example Code for a Custom Handler Class</a></li>
+    </ol>
+</div>
+<a id="Introduction"></a>
+    <p>&#160;</p>
+<h2>Introduction</h2>
+  <p>An Attachment Handler provides a simple means to allow files that are included as attachments to be parsed and processed. As an example, Attachment Handlers act upon files collected during a data capture when using the SDMS module. The first step in creating an Attachment Handler is deciding how you will compile your code. One option to extract, transform, and load your data is to use Talend®. Talend offers an open source graphical tool for building and compiling your code. Almost no programming knowledge is required. A second option is to write your own Handler Class in Java extending LabVantage's BaseAttachmentHandler public class using the tool of your choice. You will need to make sure you compile your code before adding it to LabVantage. </p>
+  <p>Once your code is compiled either through Talend or through some other means, you can add it to the classpath of your server's Java virtual machine. If your Handler class or Talend job are outside of LIMS (not included in the classpath) then you can choose to attach the JAR file and its related library JARs to the Attachment Handler. These Java libraries will be dynamically loaded at run time and cached internally using a specialized class loader. This class loader is spawned from our main class loader. This means it has access to the entire public and private API. It is built as a top down class loader which means it puts priority on the library files loaded more recently. For example, if your handler requires a different POI package than what is in the LabVantage classpath, you can load that POI here and your Handler will use that while the rest of the application will continue using another version. This prevents collisions within the code library. As of LabVantage 8.5, our development team recommends Talend Open Studio version 7.2 for Data Integration. Please see: <a href="https://www.talend.com/products/data-integration/data-integration-open-studio/" title="Talend ETL for Data Integration" target="_blank">https://www.talend.com/products/data-integration/data-integration-open-studio/</a> </p>
+  <p>A Handler takes one or more attachments and can:</p>
+  <ol type="1">
+      <li type="1">Extract data to be sent to LIMS</li>
+      <li type="1">Generate Samples, Datasets or other records as needed</li>
+      <li type="1">Extract meta-data to be stored as attributes</li>
+      <li type="1">Generate new attachments. For example, extract a table out of an attached PDF and create a new XLSX file</li>
+  </ol>
+<a id="AttachmentHandlersListPage"></a>
+<p>&#160;</p>
+<h2>The Attachment Handlers List Page</h2>
+  <p>Navigate to Lab Admin &gt; SDMS &gt; Attachment Handlers</p>
+  <p>Use the list page to add or edit your Handlers.</p>
+  <p>&#160;</p>
+  <p>&#160;<img src="../../images/sdms/attachmenthandlerlist.png" alt="Image showing a list of attachment handler items on a page."/></p>
+  <p>&#160;</p>
+  <table>
+    <tbody>
+      <tr class="graycolumnheading">
+        <td class="linesblk">Button</td>
+        <td class="linesblk">Description</td>
+      </tr>
+      <tr>
+        <td class="rowheading">Add</td>
+        <td class="lines">Add an Attachment Handler</td>
+      </tr>
+      <tr>
+        <td class="rowheading">Edit</td>
+        <td class="lines">Edit the selected record to include viewing attachments, executions and other operations described below.</td>
+      </tr>
+      <tr>
+        <td class="rowheading">List Control</td>
+        <td class="lines">Allows a selected Attachment Handler to be deleted, viewed or copied.</td>
+      </tr>
+      <tr>
+        <td class="rowheading">Other Tasks</td>
+        <td class="lines">Export, show, or hide records.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>&#160;</p>
+  <p>When an Attachment Handler is processed it creates an execution record. You can view these executions on either the data capture by the data capture maintenance page or the data capture dashboard. </p>
+  <a name="Attachment Handler Maintenance" id="AttachmentHandlerMaint"></a>
+    <p>&#160;</p>
+<h2>Adding or Editing an Attachment Handler</h2>
+  <p>On the  Attachment Handler Maintenance you can configure a new handler. The Type drop down allows you to pick between a <a href="#ExampleHandlerClass">Handler Class</a> (a class built in Java which extends BaseAttachmentHandler) or a <a href="../sdms/talend.htm">Talend Job</a> (a class sitting inside a Talend library file). The Handler Class input field is the full package name to the class whether it is the Talend Job main run class or the Handler class. Uploading your class files to the Handler Library tab will dynamically load your code into the Attachment Handler. To attach files of this type may require that you adjust your security settings in the <a href="../policies/SecurityPolicy.htm" title="Opens the Security Policy help topic">Security Policy</a>. The default value for &quot;Enable On Attachment Handlers&quot; is <b>No</b>. In such a case, the Handler Libraries tab will not be visible.</p>
+  <p>This is an example showing how the Security Policy can be modified to allow Java-based attachments on Attachment Handlers.</p>
+  <p><img src="../../images/attachments/javabased_attachment_policy.png" width="534" height="76" alt="Showing settings that can be made in the policy"/></p>
+  <p>&#160;</p>
+  <p>This example shows the Attachment Handler maintenance page with a Java-based attachment already added.</p>
+  <p><img src="../../images/sdms/attachmenthandlermaint.png" width="631" height="356" alt="Image of the LabVantage Attachment Handler maintenance page" border="2" /></p>
+  <p>&#160;</p>
+  <p>You can  upload example files on the <strong>Example Files</strong> detail tab which are the typical  files your handler will process. Once you have examples defined, you can then use the <strong>Test Handler</strong> button which will take the example file, create an ad-hoc data capture, attach the example file to it and process it with your Handler. It will then update the data capture with any run information and execution details. For clustered environments, this does not need to be repeated as each application server will dynamically get the handler code from the repository upon execution.&#160;Thus each server has a copy of the job (synchronized). All attachment handlers are processed by our todolist and use our automation server to run across the cluster.</p>
+  <a name="Setup Variables for Attachment Operations" id="SetupVariables"></a>
+    <p>&#160;</p>
+  <h3>Setup Variables for Attachment Operations</h3>
+  <p>In the attachment Handler, you can define setup variables with default values. These will be used during the processing. In the Attachment Handler main page, under Setup Variables tab, use add/delete/move up/down buttons to manage setup variables as shown below.</p>
+  <p>&#160;</p>
+  <img src="../../images/sdms/attachmenthandlersetup.png" alt="Image showing Setup Variables for an Attachment Handler" border="2" />
+  <p>The assumption here is that these attachment handler setup variables will be passed into and accepted by any Java or Talend Job that will be executed by this handler.</p>
+  <a name="Implementing an Attachment Handler" id="ImplementingAttachmentHandler"></a>
+    <p>&#160;</p>
+<h2>Implementing an Attachment Handler</h2>
+  <p>Attachment Handlers are linked to Instruments. For convienence, you can link the handler to an Instrument Model thus providing a default configuration for any new instrument you add using a model. Navigate to Lab Admin &gt; Certifications &amp; Resources &gt; Instrument Models.	Edit your Instrument Model. You can add your Attachment Handler using the Attachment Operations detail tab. Any operations and any set up variables defined at the model can be over-ridden or added to when the model is linked to an Instrument. </p>
+  <p>&#160;</p>
+  <p><img src="../../images/sdms/attachmentoperationsonmodels.png" border="2" alt="Image highlighting the detail maintenance for an instrument model" /></p>
+  <p>&#160;</p>
+  <p>Click the ellipsis under <strong>Properties</strong> to adjust the Setup Variables for this model as needed.</p>
+  <p>&#160;</p>
+  <p><img src="../../images/sdms/attachmenthandlerproperty.png" alt="Image showing setup variables"/></p>
+  <p>&#160;</p>
+  <p>At the Instrument Model, these property values can be either</p>
+  <ol>
+    <li>Inherited from the Attachment Handler  or</li>
+    <li>Set specifically for and saved with this model</li>
+  </ol>
+  <p>The presence of this downward pointing arrow indicates the value was inherited. If overridden, this icon will not appear. The save button allows you to persist any overrides. If any changes are made to the inherited values by altering the Attachment Handler setup, those changes are automatically reflected at the Instrument Model level.</p>
+  <p>&#160;</p>
+  <h2>Setup Variable Inheritance</h2>
+    <p>As demonstrated above, setup variables can be set on an Attachment Handler. When this handler is linked to an Instrument Model, the values can be inherited or overridden.</p>
+  <p>This continues when you add an Instrument based on an Instrument Model. Values can be overridden for a specific Instrument. The dialog will load up the layers of property lists and override accordingly. This starts at the attachment handler, goes to instrument model, and then to instrument.</p>
+  <p>In the example below, we are showing Instrument Setup Variables. The first three values were inherited from the Attachment Handler. The tip text indicates this fact with the phrase  &quot;Inherited from Attachment Handler&quot; when the mouse pointer hovers  over the downward pointing arrow. Shown in this picture is an example of a  value that was first defined on the attachment hander then overridden and  inherited from the instrument model. The last property was overridden at the  Instrument level and therefore has no inheritance icon.</p>
+  <img src="../../images/sdms/attachmenthandlerproperty02.png" alt="Image showing icon indicating inherited verses local variables."/>
+  <p>&#160;</p>
+  <h2>Asynchronous Processing Groups</h2>
+  <p>Included in the configuration of an Attachment Operation is the option to execute the Handler in asynchronous mode. In this mode, you can also elect to group items. Let's consider an example. If the system is processing a large PDF data file into an XLS document and then parsing that XLS document into LIMS, I will want it to run asynchronously. I need to have the XLS document creation done before it can be parsed into LIMS. Therefore I would add both operations into the same processing group and have the PDF parsing first. In other words, if step two does not wait until step one is complete, you are likely to encounter errors.</p>
+  <p>Asynchronous indicates that the Operation is to be added to the Automation Service todo list. It will be processed the next time the service processes items on the list. Asynchronous Group allows the system to execute a set of operations in series. The operations in the same group will be processed on the todo list in the order that you have them listed in the operations (usersequence). By default, this will be unchecked (syncronousflag will be Y). The operation will start immediately as soon as the data capture state is either "Captured" or "Ready". See <a href="../sdms/sdms_data_captures.htm" title="SDMS Data Captures">Data Captures</a> for an explaination of these statuses. </p>
+  <p>&#160;</p>
+  <p><img src="../../images/sdms/asynchronousgroups.png" alt="Image of a LabVantage Data Handler" border="2" /> <a name="Example Handler Class" id="ExampleHandlerClass"></a></p>
+  <p>&#160;</p>
+      <h2>Example Code for a Custom Handler Class</h2>
+        <p>The example data that loads when you install LabVantage will include four example Attachment Handlers. One of them is called the SampleCreation handler. This example demonstrates how a compiled Java class can be called as an Attachment Handler. Below is the source code for sapphire.attachmenthandler.SampleCreationHandler. This is provided here as an example of how you could write your own Java code following this model.</p>
+  <p>&#160;</p>
+  <p class="code1">package sapphire.attachmenthandler;</p>
+  <p class="code1">import com.labvantage.sapphire.actions.sdi.AddSDI;<br />
+    import com.labvantage.sapphire.util.file.FileTransfer;<br />
+    import com.labvantage.sapphire.util.file.FileTransferOptions;<br />
+    import org.apache.commons.io.IOUtils;<br />
+    import org.json.JSONObject;<br />
+    import sapphire.SapphireException;<br />
+    import sapphire.attachment.Attachment;<br />
+    import sapphire.util.ActionBlock;<br />
+    import sapphire.xml.PropertyList;</p>
+  <p class="code1">import java.io.ByteArrayOutputStream;<br />
+    import java.io.InputStream;<br />
+    import java.nio.file.Files;<br />
+    import java.nio.file.Path;<br />
+    import java.util.Iterator;<br />
+    import java.util.List;</p>
+  <p class="code1">/**<br />
+    * Created by <br />
+    */<br />
+    public class SampleCreationHandler extends BaseAttachmentHandler {</p>
+  <p class="code2"> public void handleData( List&lt;Attachment&gt; attachments, PropertyList properties ) throws SapphireException {<br />
+    //        if (true)<br />
+    //            throw new SapphireException( &quot;Test Failure- can not compute SECOND!&quot;  );<br />
+  </p>
+  <blockquote>
+    <p><a href="SampleCreationHandler.java.txt" target="new">See the entire class definition here</a></p>
+  </blockquote>
+  <p class="code2">}</p>
+  <p class="code1">}</p>
+  <p>An alternative to writing and compiling your own Java code is to use Talend's ETL.</p>
+  <p>Talend is a trademark of Talend, Inc.</p>
+<p>&#160;</p>
+<button class="top">
+  <a href="#Top" class="top">Top <img src="../../images/base/arwup.gif" width="11" height="11" alt="Return to top of page" border="0"></a>
+</button>
+<p>&#160;</p>
+</body>
+</html>

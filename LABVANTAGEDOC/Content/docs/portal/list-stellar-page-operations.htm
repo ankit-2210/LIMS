@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Stellar Operations for Portal List Pages</title>
+        <meta name="description" content="Describes how to configure operation buttons for a Stellar list page." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Stellar Operations for Portal List Pages</h1>
+        <p>List pages offer the option to include buttons in the toolbar, as a floating action button, or as operations that can be clicked for a displayed row. As an administrator, you can configure placement, appearance, and outcome. This article describes how these operations are configured on Stellar list pages.</p>
+        <p>There are two possible outcomes when an operation button is clicked on a list page. The resulting function can either launch a page or execute an <a href="../../concepts/concepts_actions.htm" title="Concepts of Actions">Action</a>. As an administrator, you will design your client portal to meet the requirements of your customers by designing these operation buttons to carry out the functions required by your users.</p>
+        <h1>Anatomy of a Stellar List Page</h1>
+        <p>A list page will include a list element. This element can feature buttons for each row. It can also allow a row or rows to be selected so that an operation can be executed on multiple rows. Buttons can be placed in the toolbar area of the header, in line with the row, in the floating action button, or can be called when a field is clicked in the data grid. Here is an example of a page that has buttons in the toolbar, buttons in the floating action collection, and buttons in line with each row. These are defined as operations for the page type.</p>
+        <p>
+            <img src="../../images/portal/operation-buttons.png" width="600" height="357" alt="" />
+        </p>
+        <p>For additional descriptions of the features included in a list page, please see <a href="list-stellar-page-types.htm">Stellar List Page Types</a></p>
+        <h1>Operation Properties</h1>
+        <p>When you edit a list page, you will find many properties that can be configured to determine the buttons on your page. These are grouped under Operations in the StellarListPageType or within the pagedata for your list page.</p>
+        <p>
+            <img src="../../images/portal/operation-properties.png" width="554" height="191" alt="" />
+        </p><a name="OperationProperties"></a>
+        <p>This article describes how each property can be configured to the requirements of your user experience.</p>
+        <table border="1" cellspacing="0" cellpadding="0">
+            <tbody>
+                <tr valign="top" title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Id</p>
+                    </td>
+                    <td>
+                        <p>The unique identifier for this operation on this page. Users do not see the Id. This is used internally by the system.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Type</p>
+                    </td>
+                    <td>
+                        <p>Select Button, Row, or FAB. Your selection will determine where the button will be placed on the page.
+	 This property will not be visible when configuring a Fab Operation on a dashboard. On a dashboard page, the type will always be FAB.</p>
+                        <ul>
+                            <li value="1">Button - These will appear in the toolbar area of the page header</li>
+                            <li value="2">Row - These will appear in line with the data in the grid</li>
+                            <li value="3">FAB - Floating Action Button. The first button in the Operations collection that is configured as a FAB will be used as the primary operation. Additional operations can be configured as a FAB. These will appear when the user points to the large FAB button on the page.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr valign="top" title="Set to false to hide button or row operation. If you wish to set visibility for a row operation on a rule then use behaviours below.">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Show</p>
+                    </td>
+                    <td>
+                        <p>Select Yes or No. If No, the button will not be visible to the user.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Appearance</p>
+                    </td>
+                    <td>
+                        <p>These four properties control the visual attributes of the button.</p>
+                        <ul>
+                            <li value="1">Title - The text that will appear on the face of the button if the Operation Button Appearance is Button.</li>
+                            <li value="2">Icon - Image that will appear on the face of the button.</li>
+                            <li value="3">Tool Tip - Text that will appear when the user hovers the pointer over the button</li>
+                            <li value="4">Color - Hexadecimal color code or theme color class for the button background. The icon color will be black or white to optimize contrast.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr valign="top" title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Function</p>
+                    </td>
+                    <td>
+                        <p>Select Full Save, Save as Draft, Launch Page or Execute Action
+	         </p>
+                        <ul>
+                            <li value="1">Full Save - Applies to maintenance pages only. When the button is pressed, it will validate that all required fields are entered. The record is saved without a draft status.</li>
+                            <li value="2">Save as Draft - Applies to maintenance pages only. When the button is pressed, Save as Draft will store the records with a draft status. This is allowed without entering all the required fields.</li>
+                            <li value="3">Launch Page - By selecting this option, you are indicating that the user will be navigating to a different page within this application. This will hide or reveal additional properties below.</li>
+                            <li value="4">Execute Action - This option allows you to leverage the LabVantage APIs to perform transactions against the database. </li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="LaunchPage"></a>
+        <br />
+        <h1>Function = Launch Page</h1>
+        <p>These properties apply when your operation function is Launch Page</p>
+        <table border="1">
+            <tr valign="top" title="">
+                <td nowrap="" bgcolor="wheat">
+                    <p>Page Id</p>
+                </td>
+                <td>
+                    <p>Offers a drop list of web pages that are registered within LabVantage as the target page to launch. Be sure to include this target page in the same app as this origination page.</p>
+                </td>
+            </tr>
+            <tr valign="top" title="">
+                <td nowrap="" bgcolor="wheat">
+                    <p>Target</p>
+                </td>
+                <td>
+                    <p>Select Page or Dialog. Page will navigate to the target page. Dialog will superimpose the page over the current page. When the target page is closed, the user is returned to the calling page.</p>
+                </td>
+            </tr>
+        </table>
+        <h2>Function = Launch Page and Target = Page</h2>
+        <p>These properties apply when the Function is set to Launch Page and the Target is set to Page</p>
+        <table id="root_0_operations_0__PROPERTYLIST" border="1" cellspacing="0" cellpadding="0">
+            <tbody>
+                <tr id="root_0_operations_0_parameters_ROW" title="">
+                    <td width="120" nowrap="" bgcolor="wheat">
+                        <p>Parameters</p>
+                    </td>
+                    <td>
+                        <p>Click the Add button to include page load parameters such as mode = view.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Selection Mode</p>
+                    </td>
+                    <td>
+                        <p>Applies when operation Type is not Row. Select None, Single, or Multiple. Before the button is clicked, should the user have selected only one row or at least one row?</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Behavior</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Type is Row.    
+        </p>
+                        <p>Hidden If will hide the button using the Behavior Rules. Disabled If will show the button but deactivate it. </p>
+                        <p>And / Or - If you add more than one Behavior Rule, these will be applied in either an And or an Or fashion.</p>
+                        <p>Behavior Rules: If a rule is matched, the button will either be hidden or disabled</p>
+                        <ul>
+                            <li value="1">Column ID - Enter a column that exists in the list element</li>
+                            <li value="2">Operator - Select a comparison from the list. Example: Greater Than</li>
+                            <li value="3">Value - Enter the value to which the column value will be compared</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Prompt for Information</p>
+                    </td>
+                    <td>
+                        <p>Allows for fields to be defined as input to be passed into the target page
+        </p>
+                        <ul>
+                            <li value="1">Id - Identifier of the field</li>
+                            <li value="2">Title - Title that will be the field label</li>
+                            <li value="3">Default Value - Supply a value if desired</li>
+                            <li value="4">Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+                            <li value="5">Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Validation</p>
+                    </td>
+                    <td>
+                        <p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Function = Launch Page and Target = Dialog</h2>
+        <p>These properties apply when the Function is set to Launch Page and the Target is set to Dialog</p>
+        <table border="1" cellspacing="0" cellpadding="0">
+            <tbody>
+                <tr title="">
+                    <td width="120" nowrap="" bgcolor="wheat">
+                        <p>Dialog Title</p>
+                    </td>
+                    <td>
+                        <p>Text that will appear in the title bar of the dialog frame that will open.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Dialog Size</p>
+                    </td>
+                    <td>
+                        <p>When the dialog opens, it can either take up the full screen, take up most of the screen thus showing only a portion of the calling page behind it, or be automatically sized to the content of the dialog.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Title Icon</p>
+                    </td>
+                    <td>
+                        <p>Image that will appear next to the title in the title bar of the resulting dialog frame.      </p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Title Color</p>
+                    </td>
+                    <td>
+                        <p>Background color for the title bar.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Prompt for Information</p>
+                    </td>
+                    <td>
+                        <p>Allows for fields to be defined as input to be passed into the target page
+        </p>
+                        <ul>
+                            <li value="1">Id - Identifier of the field</li>
+                            <li value="2">Title - Title that will be the field label</li>
+                            <li value="3">Default Value - Supply a value if desired</li>
+                            <li value="4">Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+                            <li value="5">Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Validation</p>
+                    </td>
+                    <td>
+                        <p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Function = Execute Action</h1>
+        <p>These properties apply when the Function is Execute Action</p>
+        <table border="1" cellspacing="0" cellpadding="0">
+            <tbody>
+                <tr title="">
+                    <td width="120" nowrap="" bgcolor="wheat">
+                        <p>Behavior</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Type is Row.    
+        </p>
+                        <p>Hidden If will hide the button using the Behavior Rules. Disabled If will show the button but deactivate it. </p>
+                        <p>And / Or - If you add more than one Behavior Rule, these will be applied in either an And or an Or fashion.</p>
+                        <p>Behavior Rules: If a rule is matched, the button will either be hidden or disabled</p>
+                        <ul>
+                            <li value="1">Column ID - Enter a column that exists in the list element</li>
+                            <li value="2">Operator - Select a comparison from the list. Example: Greater Than</li>
+                            <li value="3">Value - Enter the value to which the column value will be compared</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Prompt for Information</p>
+                    </td>
+                    <td>
+                        <p>Allows for fields to be defined as input to be passed into the target page
+        </p>
+                        <ul>
+                            <li value="1">Id - Identifier of the field</li>
+                            <li value="2">Title - Title that will be the field label</li>
+                            <li value="3">Default Value - Supply a value if desired</li>
+                            <li value="4">Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+                            <li value="5">Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Action Block</p>
+                    </td>
+                    <td>
+                        <p>Click <strong>Edit Action Block</strong> to invoke the <a href="../actionblock/actionblock.htm">Action Block Editor</a>.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>Validation</p>
+                    </td>
+                    <td>
+                        <p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p>
+                    </td>
+                </tr>
+                <tr title="">
+                    <td nowrap="" bgcolor="wheat">
+                        <p>E-signature</p>
+                    </td>
+                    <td>
+                        <p>See <a href="../../concepts/concepts_auditing.htm#ESigPromptExamples" title="Concepts of Auditing">ESig Prompt Examples</a> for a description of the options.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Appearance and FAB Position</h1>
+        <p>Operation buttons can appear in one of two styles in the toolbar. Floating Action Buttons (FAB) can appear in one of two positions. These two settings apply to all operation or FAB buttons on the page.</p>
+        <table width="100%" border="1" cellspacing="2" cellpadding="2">
+            <tbody>
+                <tr>
+                    <th scope="col">Property</th>
+                    <th scope="col">Description</th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Operation Button Appearance</p>
+                    </td>
+                    <td>
+                        <p>Choose Icons or Button. Operation buttons that appear in the toolbar will be either just an icon or an icon with the button title as text.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Operation FAB Position</p>
+                    </td>
+                    <td>
+                        <p>When a button is set to the type of FAB, the browser will either position the floating action button in the toolbar or floating in the bottom right depending on the pixel width of the browser. You can either disable this responsive positioning or you can set the position of the FAB for different screen resolutions.</p>
+                        <table class="lines">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/desktop.svg" alt="Desktop icon" />
+                                        </p>
+                                    </td>
+                                    <td>
+                                        <p>Desktop - Pixel width is more than 1280</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/tablet.svg" alt="Tablet icon" />
+                                        </p>
+                                    </td>
+                                    <td>
+                                        <p>Tablet - Pixel width is between 600 and 1280</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/phone.svg" alt="Phone icon" />
+                                        </p>
+                                    </td>
+                                    <td>
+                                        <p>Phone - Pixel width is less than 600</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p>
+                            <img src="../../images/portal/deleteresolution.gif" width="14" height="14" alt="Delete response to resolution" /> - Click this icon to collapse these options and use only one position for the FAB regardless of available pixel width in the browser.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Other Topics for Your Consideration</h1>
+        <ul>
+            <li value="1"><a href="list-stellar-page-types.htm">Stellar List Page Types</a>
+            </li>
+            <li value="2"><a href="commands.htm">Stellar Commands</a>
+            </li>
+        </ul>
+    </body>
+</html>

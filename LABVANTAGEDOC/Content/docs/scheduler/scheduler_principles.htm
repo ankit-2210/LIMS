@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Scheduler Principles</title>
+        <meta name="description" content="Describes the use and mechanics of the Scheduler, which adds and manages Scheduled Tasks." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+.style2
+{
+	color: #000000;
+	font-weight: bold;
+}
+
+.style4
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Scheduler Principles</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#FundamentalBuildingBlocks">Fundamental 
+                    Building Blocks</a> </p>
+                                            <p class="index2"><a href="#ScheduleTasksandScheduledItems">Schedule 
+                    Tasks and Scheduled Items</a> </p>
+                                            <p class="index2"><a href="#PlanItemsSourcesFoldersandPlans">Plan 
+                    Items, Sources, Folders, and Schedule Plans</a> </p>
+                                            <p class="index3"><a href="#PlanItemsFoldersSourcesandPlansDefinitions">Definitions</a>
+                                            </p>
+                                            <p class="index3"><a href="#PlanItemsFoldersSourcesandPlansBasicExample">Basic 
+                    Example</a> </p>
+                                            <p class="index2"><a href="#AddingFoldersandPlanItemstoaPlan">Adding 
+                    Folders and Plan Items to a Schedule Plan</a> </p>
+                                            <p class="index3"><a href="#AddingFoldersandPlanItemstoaPlanOverview">Overview</a>
+                                            </p>
+                                            <p class="index3"><a href="#AddingFoldersandPlanItemstoaPlanFolders">Folders</a>
+                                            </p>
+                                            <p class="index3"><a href="#AddingFoldersandPlanItemstoaPlanUsingSDIsasSources">Using 
+                    SDIs as Sources</a> </p>
+                                            <p class="index3"><a href="#AddingFoldersandPlanItemstoaPlanPlanItems">Plan 
+                    Items</a> </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SchedulerMechanics">Scheduler Mechanics</a>
+                                            </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsOverviewofInternalMechanisms">Overview 
+                    of Internal Mechanisms</a> </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsInternalMechanismsTheEventScheduler">The 
+                    Event Scheduler: Generating Scheduled Events</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerFunctionality">Functionality</a>
+                                            </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerEventDate">Event 
+                    Date</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerScheduleDetails">Schedule 
+                    Details</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerExcludingEvents">Excluding 
+                    Events</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerStatus">Status</a>
+                                            </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerPollingInterval">Polling 
+                    Interval</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheEventSchedulerLockingandTimeouts">Locking 
+                    and Timeouts</a> </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsInternalMechanismsTheTaskExecutor">The 
+                    Task Executor: Executing Schedule Tasks</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsInternalMechanismsTheTaskExecutorExecuteAhead">Execute 
+                    Ahead</a> </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsInternalMechanismsPolling">Polling</a>
+                                            </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsInternalMechanismsLockingandtheTimeoutPollInterval">Locking 
+                    and the Timeout Poll Interval</a> </p>
+                                            <p class="index2"><a href="#SchedulerMechanicsStatus">Status</a>
+                                            </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsStatusPlan">Plan</a>
+                                            </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsStatusFolder">Folder</a>
+                                            </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsStatusPlanItem">Plan 
+                    Item</a> </p>
+                                            <p class="index3"><a href="#SchedulerMechanicsStatusStatusRules">Status 
+                    Rules</a> </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">&#160; </td>
+                                        <td>
+                                            <p class="index1">&#160;</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="FundamentalBuildingBlocks"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Fundamental Building Blocks</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ScheduleTasksandScheduledItems"></a>Schedule 
+        Tasks and Scheduled Items</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Scheduler module performs <b>Schedule Tasks</b> on a recurring basis. A 
+  Schedule Task performs an operation on an SDI, such as adding Samples to the 
+  database. The SDI is the <b>Scheduled Item</b>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PlanItemsSourcesFoldersandPlans"></a>Plan Items Sources Folders and Plans</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><a name="PlanItemsFoldersSourcesandPlansDefinitions"></a><b>Definitions</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td colspan="2">A <b>Plan Item</b> specifies a Schedule Task and the times 
+ at which it will run.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td colspan="2"> A <b>Source </b>is an SDI associated with a Plan Item. For 
+ example, if a Plan Item adds WaterSample SDIs, a Source could be an SDI 
+ that indicates the well from which the water sample was taken (the origin 
+ of the samples).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td colspan="2"><b>Folders</b> help you organize Plan Items. Similar to Windows 
+ Explorer folders, they serve as a container for Plan Items. A Folder can 
+ represent an SDI, or it can be just a named storage area.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td colspan="2"> A <b>Schedule Plan</b> defines a scheduling strategy for 
+ all Plan Items in the Schedule Plan.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td>
+                    <p style="margin-top: 0.5em;">
+                        <img src="../../images/scheduler/scheduler_tree.jpg" width="400" height="254" />
+                    </p>
+                </td>
+                <td>&#160;&#160;</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;padding-top: 0;"><b>Schedule 
+ Plan Structure</b>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>The structure of a Schedule Plan follows a tree model, a example of which 
+ is shown at the left. The root node of the tree is "Schedule Plan".</p>
+                    <p> When creating a Schedule Plan, you can associate:</p>
+                    <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>One or more Plan Items directly with the root node.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> One or more Folders with a Schedule Plan.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> One or more Plan Items with a Folder.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>One or more Folders with another Folder. </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>One Source with each Plan Item.</td>
+                        </tr>
+                    </table>
+                    <p>&#160;</p>
+                    <p>&#160;</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><a name="PlanItemsFoldersSourcesandPlansBasicExample"></a><b>Basic Example</b>
+                </td>
+            </tr>
+        </table>
+        <p>Although you can build a Schedule Plan to accommodate almost any scheduling 
+ situation, the following example shows a logical use for a Schedule Plan, Folders, 
+ Sources, and Plan Items.</p>
+        <p>A recent taste test revealed that Reflux Springs should waste no time building 
+ the following scheduling strategy for water tests conducted at their wells: 
+</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Water samples will be taken from two of their wells.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Each well is a different depth (300 and 400 feet).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Samples from the 300-foot well will be taken directly from the well. 
+      <p style="margin-top: 0.3em;margin-bottom: 0em;">Water from the 400-foot 
+ well will be stored in a container. Samples will be taken from the container. 
+      </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> The schedule must add (to the database) two water samples per well, and 
+ indicate when each sample must be taken.</td>
+            </tr>
+        </table>
+        <p>In this case:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Schedule Task is to add a Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Scheduled Item is the Sample SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> The Schedule Plan defines three Folders. Each Folder represents: 
+      <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>300-foot well.</td></tr><tr align="left" valign="top"><td>2.</td><td>400-foot well.</td></tr><tr align="left" valign="top"><td>3.</td><td>Container holding the 400-foot well samples.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The 300-foot Folder is associated with two Plan Items. Each Plan Item 
+ specifies when one of the 300-foot Samples is scheduled to be taken from 
+ that well. The Source of each Plan Item will be the 300-foot well.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The 400-foot Folder contains another Folder, which represents the container.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The container Folder is associated with two Plan Items. Each Plan Item 
+ specifies when one of the 400-foot Samples is scheduled to be taken from 
+ that well. Reflux has decided that the Source of each Plan Item should be 
+ the 400-foot well (not the container).</td>
+            </tr>
+        </table>
+        <p>The Schedule Plan for Reflux could look something like this:</p>
+        <table style="margin-left: 1em;" width="750" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td>
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Schedule 
+ Plan: Add water samples</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Folder: 
+ 300-foot well&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="100" height="18" background="../../images/base/menubranch.jpg">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Plan 
+ Item: Add a water sample. Schedule it to be taken on June 10th.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Plan 
+ Item: Add a water sample. Schedule it to be taken on June 12th.</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Folder: 
+ 400-foot well</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="18">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Folder: 
+ Container for the 400-foot sample&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="23" height="18" background="../../images/base/menubranch.jpg">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Plan 
+ Item: Add a water sample. Schedule it to be taken on June 15th.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="18">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">Plan 
+ Item: Add a water sample. Schedule it to be taken on June 20th.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>Each Plan Item indicates the Source of the sample, in this case the 300- or 
+  400-foot well. You can choose any SDI as the Source of a Plan Item, or relate 
+  the Source to the Plan Item's Folder. More about this in the next section.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddingFoldersandPlanItemstoaPlan"></a>Adding Folders and Plan Items to a Plan</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddingFoldersandPlanItemstoaPlanOverview"></a>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <p>We demonstrate the interface for dealing with Folders and Plan Items in <a href="scheduler_interface.htm#CreatingFolders">Creating 
+  Folders</a> and <a href="scheduler_interface.htm#CreatingPlanItems">Creating 
+  Plan Items</a>. However, the following concepts are fundamental. You 
+  should not wait until you are staring at the interface to familiarize yourself 
+  with them.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddingFoldersandPlanItemstoaPlanFolders"></a>Folders</b>
+                </td>
+            </tr>
+        </table>
+        <p>Most scheduling applications would benefit from organizing Plan Items into 
+ Folders. Each of these child Folders would be the parent of their Plan Items 
+ (such as Well-300 is the parent of WaterSample-300-001 in the previous example).</p>
+        <p>When you add a Folder (covered in <a href="scheduler_interface.htm#CreatingFolders">Creating 
+ Folders</a>), you are offered the following choices that let you choose 
+ what the Folder represents:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Create Any Folders</b>
+                    <p>This creates a Folder that does not represent an SDI. When adding Plan 
+ Items to the Folder, you can associate any Source with each Plan Item. 
+      </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Create Folders for source SDIs from SDC</b>
+                    <p>This creates a Folder that represents an SDI. This SDI becomes the Source 
+ for all Plan Items added to the Folder.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Create Folders from linked records of Sample:S-040622-00069 from Sample 
+ Filter Whereclause</b>
+                    <p>This choice is available only when you add a Folder to another Folder 
+ that represents an SDI. This creates a Folder that represents an SDI linked 
+ to the current Folder from another SDI.</p>
+                    <p>Again, the SDI represented by the Folder becomes the Source for all Plan 
+ Items added to the Folder.</p>
+                </td>
+            </tr>
+        </table>
+        <p>Note the relationship between Folders and Sources:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If a Folder represents an SDI, that SDI becomes the Source for all Plan 
+ Items added to the Folder. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If a Folder does not represent an SDI, you can associate any Source with 
+ each Plan Item in the Folder. </td>
+            </tr>
+        </table>
+        <p>The section below on <a href="#AddingFoldersandPlanItemstoaPlanPlanItems">Plan 
+ Items</a> expands this concept. </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddingFoldersandPlanItemstoaPlanUsingSDIsasSources"></a>Using 
+ SDIs as Sources</b>
+                </td>
+            </tr>
+        </table>
+        <p>If you want to use an SDI as a Source, you must enable the <b>May Be Scheduled</b> 
+  option in the SDC Definition Page. When you enable this option for an SDC, all 
+ SDIs for the SDC can be Sources.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddingFoldersandPlanItemstoaPlanPlanItems"></a>Plan 
+ Items</b>
+                </td>
+            </tr>
+        </table>
+        <p>Adding Plan Items (covered in <a href="scheduler_interface.htm#CreatingPlanItems">Creating 
+ Plan Items</a>) has subtle differences, depending on the the nature of the Folder 
+ to which you add them:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> When you add a Plan Item directly to the root node of the Schedule Plan 
+ (below left), or to a Folder that does not represent an SDI (below right), 
+ you must choose the Source (SDI that is associated with the Plan Item). 
+      <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="padding-top: 5;padding-right: 0;padding-bottom: 5;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Add 
+ to Root</b></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td><td style="padding-top: 5;padding-right: 0;padding-bottom: 5;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Add 
+ to Folder that does not Represent an SDI</b></td></tr><tr align="left" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;"><table border="0" cellspacing="0" cellpadding="0"><tr><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Schedule 
+ Plan (root node)</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;<img src="../../images/base/menubranch.jpg" width="18" height="18" /><img src="../../images/base/menubranch.jpg" width="18" height="18" />&#160;</td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Plan 
+ Item</td></tr></table></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;"><table border="0" cellspacing="0" cellpadding="0"><tr><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" colspan="3">Schedule 
+ Plan</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;&#160;</td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td></tr><tr><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;"><img src="../../images/base/menucorner.jpg" width="18" height="18" /></td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;<img src="../../images/base/folder_dirtyopen.jpg" width="21" height="15" /></td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;Folder 
+ (non-SDI) </td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;<img src="../../images/base/menubranch.jpg" width="18" height="18" /><img src="../../images/base/menubranch.jpg" width="18" height="18" />&#160;</td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Plan 
+ Item</td></tr></table></td></tr></table><p>After clicking Add Item, a new window opens, offering only one choice:</p><p><b>Create Plan Items for source SDIs from SDC</b></p><p>The SDI you choose here will be the Source for the Plan Item.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> When you add Plan Items to a Folder that represents an SDI (below), the 
+ Scheduler automatically uses that SDI as the Source for all Plan Items in 
+ the Folder. 
+      <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="padding-top: 5;padding-right: 0;padding-bottom: 5;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Add 
+ to Folder that Represents an SDI</b></td></tr><tr align="left" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;"><table border="0" cellspacing="0" cellpadding="0"><tr><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" colspan="3">Schedule 
+ Plan</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;&#160;</td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td></tr><tr><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;"><img src="../../images/base/menucorner.jpg" width="18" height="18" /></td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;<img src="../../images/base/folder_cleanopen.jpg" width="21" height="15" /></td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;Folder 
+ (SDI) </td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;<img src="../../images/base/menubranch.jpg" width="18" height="18" /><img src="../../images/base/menubranch.jpg" width="18" height="18" />&#160;</td><td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Plan 
+ Item</td></tr></table></td></tr></table><table width="505" border="1" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;"><tr><td><table width="490" border="0" cellspacing="0" cellpadding="0"><tr><td width="67" align="center" valign="top"><p style="margin-top: 1.6em;"><img src="../../images/base/warning_w.jpg" width="47" height="42" /></p></td><td width="423"><p style="margin-top: 0em;margin-bottom: 0.5em;">If you add 
+ a Plan Item to a Folder that represents an SDI, but the SDI 
+ no longer exists, the Scheduler interface informs you that 
+ the SDI no longer exists. It then removes the association 
+ between the Folder and the SDI, marks the folder with a black 
+ square, then treats the Folder as though it does not represent 
+ an SDI. The identifier of the SDI remains unchanged. You must 
+ rename it (as described in <a href="scheduler_interface.htm#CreatingFolders">Creating Folders</a>).</p></td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p><a name="SchedulerMechanics"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Scheduler Mechanics</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulerMechanicsOverviewofInternalMechanisms"></a>Overview of Internal Mechanisms</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Before attempting to build a schedule or trying to interpret any of the information 
+ it reports, you must know how the Scheduler works. Behind the interface, the 
+ Scheduler uses separate engines to build and run the schedule:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Event Scheduler</b>
+                    <br />
+      The Event Scheduler generates <b>Scheduled Events</b>. Each Scheduled Event 
+ defines when a Schedule Task is due to be run.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Task Executor</b>
+                    <br />
+      After all Scheduled Events have been generated, the Task Executor runs each 
+ Schedule Task at times specified by the Schedule Plan and its Plan Items. 
+    </td>
+            </tr>
+        </table><a name="IllustrationSchedulerInternalMechanisms"></a>
+        <p style="margin-left: 1em;">
+            <img src="../../images/scheduler/schedulermechanics.jpg" width="650" height="463" />
+        </p>
+        <p>From a configuration standpoint, note that the SchedulePlan SDC is a System 
+  SDC, i.e., it is extendable. The MaintenanceForm page for editing SchedulePlan 
+  SDCs can therefore be configured to show/hide these user columns.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulerMechanicsInternalMechanismsTheEventScheduler"></a>The 
+ Event Scheduler: Generating Scheduled Events</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerFunctionality"></a>Functionality</b>
+                </td>
+            </tr>
+        </table>
+        <p>To create Scheduled Events, the Event Scheduler uses information from both 
+ the Plan Items and the Schedule Plan. Here are simplified definitions (to be 
+ developed farther along in this discussion):</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b>Information 
+ from the Plan Items:</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td><b>Column</b>
+                </td>
+                <td><b>Simplified Definition</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Schedule Task</td>
+                <td>Operation performed on an SDI. For example, CreateSDI is a Schedule Task 
+ that creates an SDI in the database.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Schedule Rule</td>
+                <td>Date and time the operation defined by the Schedule Task is due to be 
+ performed. For example, if you want a sample to be taken daily at 6 p.m., 
+ you could use the CreateSDI Schedule Task, and the Schedule Rule "Every 
+ Day @ 18:00". When the Scheduler creates the SDI, it will be marked 
+ as due to be taken daily at 6 p.m.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Start Date</td>
+                <td>Date and time all Scheduled Events will be generated.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Stop Date<br />
+      (optional) </td>
+                <td>If you do not want to generate all Scheduled Events (meaning you want 
+ to stop the schedule prematurely), you can optionally enter a Stop Date. 
+ We will explain this further when we get to our examples.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b>Information 
+ from the Schedule Plan:</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="123"><b>Column</b>
+                </td>
+                <td><b>Simplified Definition</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="123">Schedule Ahead</td>
+                <td>Duration of the Schedule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="123">Execute Ahead</td>
+                <td> The Task Executor uses this value (discussed later in <a href="#SchedulerMechanicsInternalMechanismsTheTaskExecutor">The 
+ Task Executor</a>). We mention it here only because it is part of the Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="123">Schedule Exclude<br />
+      (optional) </td>
+                <td>Days on which Scheduled Events will not be generated.</td>
+            </tr>
+        </table>
+        <p>How the Event Scheduler creates Scheduled Events is probably best shown by 
+ example. We will use our previous Water Test Plan example, simplified to contain 
+ just one Folder and one Plan Item.</p>
+        <table style="margin-left: 1em;" width="600" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td colspan="2" style="padding-top: 5;padding-right: 0;padding-bottom: 5;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Plan 
+ with Folder</b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 5;padding-right: 0;padding-bottom: 5;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Plan 
+ Item</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Water 
+ Test Plan</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" align="left" height="18">Well-300&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">WaterSample-300-001</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>The Plan Item is set to AddSDIs as follows:</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="130"><b>Plan Item Column</b>
+                </td>
+                <td width="140"><b>Value</b>
+                </td>
+                <td><b>Meaning</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="130">Schedule Task</td>
+                <td width="140">CreateSDI</td>
+                <td rowspan="4"> At 2 p.m. on June 1, Scheduled Events will be generated. 
+ Each Schedule Task (CreateSDI) will add a WaterSample to the database, 
+ with a due date of 6 p.m. each day. 
+      <p>If you specify a Stop Date, Scheduled Events will be generated only until 
+ that date. For example, if the Stop Date is 6/02/04, only two days' worth 
+ of Scheduled Events will be generated. For simplicity in our example, 
+ we have no Stop Date.</p><p>If you want to setup a schedule but not actually generate it, do not 
+ specify a Start Date.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="130">Schedule Rule</td>
+                <td width="140">Every day @ 18:00</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="130">Start Date</td>
+                <td width="140">6/01/04 2:00 PM</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="130">Stop Date (optional) </td>
+                <td width="140">None</td>
+            </tr>
+        </table>
+        <p>Before generating Scheduled Events to do this, the Scheduler needs to know 
+ the total time duration of the schedule. The Schedule Rule has told the Event 
+ Scheduler to add a WaterSample daily, but for how many days to you want this 
+ to occur? The Schedule Plan's <b>Schedule Ahead</b> value specifies this. In 
+ our example, the Schedule Plan is set as follows:</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Schedule Plan Column</b>
+                </td>
+                <td bgcolor="#DCDCDC" width="45"><b>Value</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100">Schedule Ahead</td>
+                <td width="45">7 days</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b>What 
+ this means...</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>On the Start Date (2 p.m. on June 1), 7 Scheduled Events will be generated 
+ to add a WaterSample to the database every day. The last Event is June 7th. 
+  </p>
+            <p style="margin-left: 1em;">
+                <img src="../../images/scheduler/schedevent01_notask.jpg" width="375" height="201" />
+            </p>
+            <p>At 2 p.m. on each day thereafter, the Event Scheduler generates another Event 
+ to maintain a total of 7 Scheduled Events on any given day. In this example, 
+ the Event Scheduler generates an 8<sup>th</sup> event at 2 p.m. on June 2nd, 
+ a 9th Event at 2 p.m. on June 3rd, and so on until you turn off the Plan Item, 
+ its Folder, or its Schedule Plan.</p>
+            <p style="margin-left: 1em;">
+                <img src="../../images/scheduler/schedevent02_notask.jpg" width="330" height="342" />
+            </p>
+        </div>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerEventDate"></a>Event Date</b>
+                </td>
+            </tr>
+        </table>
+        <p>Each of these days in the Schedule defines an <b>Event Date</b>. In the example 
+ above, June 01 is the first Event Date, June 02 is the second Event Date, and 
+ so on.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerScheduleDetails"></a>Schedule Details</b>
+                </td>
+            </tr>
+        </table>
+        <p>When you view each Plan Item using the interface, the Plan Item reports details 
+ concerning the schedule. Continuing with our example:</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td><b>Plan Item Detail</b>
+                </td>
+                <td><b>Meaning</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Next Schedule</td>
+                <td>When the Event Scheduler will generate the next Event. After 2 p.m. on 
+ June 1, the Next Schedule will be 2 p.m. on June 2.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Scheduled To</td>
+                <td>Last Event that is currently scheduled. After 2 p.m. on June 1, the Schedule 
+ To would be June 7. After 2 p.m. on June 2, the Schedule To would be June 
+ 8.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Last Scheduled</td>
+                <td>When the most recent Event was generated. After 2 p.m. on June 1, the 
+ Last Scheduled would be at 2 p.m. on June 1.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerExcludingEvents"></a>Excluding Events</b>
+                </td>
+            </tr>
+        </table>
+        <p>If you do not want Scheduled Events generated for certain days, you can define 
+ a Schedule Exclude for the Schedule Plan. For example, if you want to generate 
+ Scheduled Events only for weekdays, you can setup a Schedule Exclude to skip 
+ all weekends. For simplicity, we have left this to be discussed later in the 
+ interface description (see <a href="scheduler_interface.htm#ScheduleExcludes">Excluding 
+ Events</a>). </p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerStatus"></a>Status</b>
+                </td>
+            </tr>
+        </table>
+        <p>It is now worth mentioning that you must turn on the Schedule Plan, Folder, 
+ and Plan Item in order for the Event Scheduler to do anything. Don't worry about 
+ this now (it is covered later in <a href="#SchedulerMechanicsStatus">Status</a>).</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerPollingInterval"></a>Polling Interval</b>
+                </td>
+            </tr>
+        </table>
+        <p>Also worthy of mention is the Polling Interval. This determines the exact time 
+ Scheduled Events are generated. Since this does not affect construction of the 
+ schedule, we defer discussion to the section on <a href="#SchedulerMechanicsInternalMechanismsPolling">Polling</a>.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheEventSchedulerLockingandTimeouts"></a>Locking and Timeouts</b>
+                </td>
+            </tr>
+        </table>
+        <p>Trying to leave nothing to chance, this is also a good time to mention that 
+  you will be locked out of the Scheduler unless you set your timeouts accordingly. 
+  We defer this discussion to the section on <a href="#SchedulerMechanicsInternalMechanismsLockingandtheTimeoutPollInterval">Timeout 
+  Poll Interval</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulerMechanicsInternalMechanismsTheTaskExecutor"></a>The 
+ Task Executor: Executing Schedule Tasks</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>After Scheduled Events have been generated, the Task Executor runs the Schedule Tasks for each Event.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheTaskExecutorExecuteAhead"></a>Execute Ahead</b>
+                </td>
+            </tr>
+        </table>
+        <p>The Plan's <b>Execute Ahead</b> determines how far in advance to schedule all 
+ Schedule Tasks in the Schedule Plan. Extending our example, the Schedule Plan 
+ is set as follows:</p>
+        <div style="margin-left: 1em;">
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td><b>Schedule Plan Column</b>
+                    </td>
+                    <td bgcolor="#DCDCDC"><b>Value</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Schedule Ahead</td>
+                    <td>7 days</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Execute Ahead</td>
+                    <td>3 days</td>
+                </tr>
+            </table>
+            <p>Immediately after the Event Scheduler generates all Scheduled Events, the 
+ Task Executor will run Schedule Tasks for the first 3 days' worth of Scheduled 
+ Events: </p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td> At 2 p.m. on June 1: 
+        <table style="margin-top: 0.1em;" border="0" cellspacing="0" cellpadding="0"><tr><td>1.&#160;</td><td>The 7 Scheduled Events will be generated as shown in the previous example of the
+			 <a href="#SchedulerMechanicsInternalMechanismsTheEventScheduler">
+			Event Scheduler</a>.</td></tr><tr><td>2.&#160;</td><td>3 days' worth of WaterSample SDIs will be added to the database 
+ (the Plan Item calls for adding 1 WaterSample per day, so 3 are 
+ added).</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> At 2 p.m. on June 2: 
+        <table style="margin-top: 0.1em;" border="0" cellspacing="0" cellpadding="0"><tr><td>1.&#160;</td><td>Another WaterSample SDI is added.</td></tr><tr><td>2.&#160;</td><td>Another Event is appended to the schedule.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>The Scheduler repeats step b on each day until you stop the Plan Item, 
+ its Folder(s), or its Schedule Plan (see <a href="#SchedulerMechanicsStatus">Status</a>).</td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;">
+                <img src="../../images/scheduler/schedevent03_execahead.jpg" width="375" height="234" />
+            </p>
+            <p>The idea is to always maintain a 7-day schedule, with 3 days' worth of Tasks 
+ already having been run.</p>
+            <p style="margin-left: 1em;">
+                <img src="../../images/scheduler/schedevent04_execahead.jpg" width="425" height="396" />
+            </p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;" height="16"><b><a name="SchedulerMechanicsInternalMechanismsTheTaskExecutorExecuteDate"></a>Execute Date</b>
+                    </td>
+                </tr>
+            </table>
+            <p>In our example, when the WaterSample SDIs are added to the database, the 
+ Schedule Rule specifies their <b>Execute Date</b> (Every Day @ 18:00). This 
+ is the date the samples are due to be taken, moved, or whatever you want people 
+ to do with them.</p>
+            <p> Execute Date is the difference between the Event Date and the Execute Ahead. 
+ For an Execute Ahead of 3 days:</p>
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+                <tr bgcolor="#DCDCDC">
+                    <td><b>Event Date</b>
+                    </td>
+                    <td><b>Execute Date</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td>June 04 @ 14:00</td>
+                    <td>June 01 @ 14:00</td>
+                </tr>
+                <tr>
+                    <td>June 05 @ 14:00</td>
+                    <td>June 02 @ 14:00</td>
+                </tr>
+                <tr>
+                    <td>June 06 @ 14:00</td>
+                    <td>June 03 @ 14:00</td>
+                </tr>
+            </table>
+            <p>When you setup the properties of your Schedule Task, you create a column 
+    in the Scheduled Item to hold the Execute Date (below). For example, if the 
+    Schedule Task is CreateSDI, and the SDI is a Sample SDI, you add a column 
+    to your Sample SDC. Then, use the Schedule Task properties to write the Execute 
+    Date into this column. The Execute Date tells everyone when this Sample is 
+    due for whatever has to be done to it. This is described in the section <a href="scheduler_tasks.htm">Scheduled 
+    Tasks</a>. Although you would probably not bother creating an Event Date column, 
+    the example below includes it to show its relationship to the Execute Date. 
+    Create Date is the date the Samples were actually created.</p>
+            <p style="margin-left: 1em;margin-top: 1em;">
+                <img src="../../images/scheduler/schedevent05_executedate.jpg" width="475" height="365" />
+            </p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p> A zero execute ahead would set the Execute Date to be the same as the Event 
+ Date. Therefore the execution of the task would not occur until the first 
+ poll after the Event Date, not necessarily at the Start Date.<br /></p>
+        </div>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="SchedulerMechanicsInternalMechanismsStartDateRelativetoScheduleRule"></a>Start Date Relative to Schedule Rule</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Not to add unnecessary complexity here, but this one caught me off guard when 
+ I was trying to figure out how all of this worked.</p>
+        <p>In the previous examples, the time specified by the Start Date was earlier 
+  than that specified by the Schedule Rule. Recall that on June 1st, we generated 
+  our Scheduled Events at 2 p.m., with the Schedule Rule specifying "daily at 
+  6 p.m". I found that if the time specified by the Start Date is later than that 
+  specified by the Schedule Rule, you will see something subtly different. Assume 
+  everything in the previous example is the same, but your Schedule Rule says 
+  "Every Day @ 06:00". At the Start Date, the Scheduler generates an extra Event 
+  for the first day of the schedule, and executes it ahead of schedule. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulerMechanicsInternalMechanismsPolling"></a>Polling</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Both the Event Scheduler and the Task Executor constantly poll (query) the 
+ SchedulePlanItem table to determine if any Events must be generated or any Tasks 
+ are scheduled to be run. You can set the polling interval using the Schedule 
+ Poll Interval property in <a href="../sysconfig.htm#PollandSchedulingOptions">System 
+ Tools</a>.</p>
+        <p>It follows that neither the Event Scheduler nor the Task Executor do anything 
+ until the next polling interval following the time specified by the Start Date. 
+ For example, if your polling interval is set for 60 seconds, and the Start Date 
+ is June 01 at 14:00, the Scheduled Events will actually be generated within 
+ a 60-second period after 14:00 (whenever the next 60-second polling interval 
+ begins). This is really not an issue, since the exact time Events are generated 
+ is of little consequence when generating a schedule... it is the Execute Date 
+ that tells users when to take action. If you want to generate Events more quickly, 
+ you can decrease your Schedule Poll Interval; however, this makes your machine 
+ work harder.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="SchedulerMechanicsInternalMechanismsLockingandtheTimeoutPollInterval"></a>Locking and the Timeout 
+ Poll Interval</h2>
+                </td>
+            </tr>
+        </table>
+        <p>When you access a Schedule Plan or Plan Item, <a name="PRODUCT_NAME"></a>LabVantage locks all data associated 
+ with it. When locked, no other user can access these data.</p>
+        <p>Following a successful logon, <a name="PRODUCT_NAME"></a>LabVantage assigns each user a Connection Id. This 
+ unique identifier is held in the Connection table of the <a name="PRODUCT_NAME"></a>LabVantage schema. The 
+ Timeout Poll Interval properties in <a href="../sysconfig.htm#PollandSchedulingOptions">System 
+ Tools</a> monitor the Connection Id, performing various functions if configurable 
+ periods of time expire. One of these properties affects data locking:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Remove locks that have not been used for more than 'n' seconds</td>
+            </tr>
+        </table>
+        <p>Assume you set this for 3600 seconds. If you create a Schedule Plan with some 
+  Plan Items, and do not modify them, they will be unlocked after one hour.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulerMechanicsStatus"></a>Status</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>You can set the Status of any Schedule Plan, Folder, and Plan Item to On or 
+ Off. The following information describes this behavior.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SchedulerMechanicsStatusPlan"></a>Schedule Plan</b>
+                </td>
+            </tr>
+        </table>
+        <p>You can turn a Schedule Plan on or off only in the Schedule Plan List Page 
+ (shown later in the section on <a href="scheduler_interface.htm#CreatingaSchedulePlan">Creating 
+ Plans</a>).</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td width="80"><b>Status of Schedule Plan</b>
+                </td>
+                <td><b>Behavior</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80"> On 
+      <p><img src="../../images/scheduler/sched_onicon.png" width="17" height="17" /></p></td>
+                <td>
+                    <table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>On the Start Date of any Plan Item that is turned on in the Schedule 
+ Plan, the Event Scheduler generates Scheduled Events for the Plan 
+ Item.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>If the Plan Item is in a Folder, the Folder must also be on (see 
+            <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> below).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Turning on a Schedule Plan does not automatically turn on any Folders 
+ or Plan Items in the Schedule Plan tree... you must turn each of them 
+ on individually.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>A green icon (left) indicates a Schedule Plan is on.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80"> Off 
+      <p><img src="../../images/scheduler/sched_officon.png" width="17" height="18" /></p></td>
+                <td>
+                    <table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Plan before a Plan Item's Start Date, the Event 
+ Scheduler does not generate Scheduled Events for that Plan Item.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Plan after a Plan Item's Start Date, the Event 
+ Scheduler deletes all Scheduled Events for all Plan Items. It does 
+ not delete Completed Events, since the Task Executor has already run 
+ these Schedule Tasks.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn the Plan back on, the Scheduled Events will be re-populated 
+ when the next polling interval begins (see <a href="#SchedulerMechanicsInternalMechanismsPolling">Polling</a>).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Turning off a Plan does nothing to Completed Events, since the Task 
+ Executor has already run these Schedule Tasks.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>All of this assumes the Plan Item and its Folder (if any) are on... 
+ see <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> 
+            below.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>If you change the Status of a Plan, the Status of its Folders and 
+ Plan Items remains unchanged. However, changing the Status of a Plan 
+ does determine whether or not its Plan Items generate Scheduled Events 
+ (see <a href="#SchedulerMechanicsStatusFolder">Folder</a> and <a href="#SchedulerMechanicsStatusPlanItem">Plan 
+ Item</a> below).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>A red icon (left) indicates a Plan is on.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SchedulerMechanicsStatusFolder"></a>Folder</b>
+                </td>
+            </tr>
+        </table>
+        <p>The Status information below applies to all Folders whether or not they represent 
+ SDIs. Turning a Folder on or off also turns all of its child Folders on or off, 
+ respectively.</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td width="80"><b>Status of Folder</b>
+                </td>
+                <td><b>Behavior</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">On</td>
+                <td>On the Start Date of any Plan Item that is turned on for the Folder, the 
+ Event Scheduler generates Scheduled Events for the Plan Item. The Plan must 
+ also be on (see <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> below).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80"> Off 
+      <p><img src="../../images/scheduler/sched_officon.png" width="17" height="18" /></p></td>
+                <td>
+                    <table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Folder before a Plan Item's Start Date, the 
+ Event Scheduler does not generate Scheduled Events for that Plan Item.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Folder after a Plan Item's Start Date, the Event 
+ Scheduler deletes all Scheduled Events that have been generated for 
+ that Plan Item. It does not delete Completed Events, since the Task 
+ Executor has already run these Schedule Tasks.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn the Folder back on, the Scheduled Events will be re-populated 
+ when the next polling interval begins (see <a href="#SchedulerMechanicsInternalMechanismsPolling">Polling</a>).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> All of this assumes the Schedule Plan and Plan Item are on... see 
+            <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> below.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>If you change the Status of a Folder, the Status of its Plan Items 
+ remains unchanged. However, changing the Status of a Folder does determine 
+ whether or not its Plan Items generate Scheduled Events (see <a href="#SchedulerMechanicsStatusPlanItem">Plan 
+ Item</a> below).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>A red icon (left) indicates a Folder is off.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SchedulerMechanicsStatusPlanItem"></a>Plan 
+ Item</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td width="80"><b>Status of Plan Item</b>
+                </td>
+                <td><b>Behavior</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">On</td>
+                <td>On the Start Date, the Event Scheduler generates Scheduled Events for 
+ the Plan Item. The Plan and the Plan Item's Folder (if any) must also be 
+ on (see <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> below).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="80">Off</td>
+                <td>
+                    <table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Plan Item before its Start Date, the Event Scheduler 
+ does not generate Scheduled Events for that Plan Item.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn off a Plan Item after its Start Date, the Event Scheduler 
+ deletes all Scheduled Events that have been generated for that Plan 
+ Item. It does not delete Completed Events, since the Task Executor 
+ has already run these Schedule Tasks.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When you turn the Plan Item back on, the Scheduled Events will be 
+ re-populated when the next polling interval begins (see <a href="#SchedulerMechanicsInternalMechanismsPolling">Polling</a>).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>This assumes the Schedule Plan and Plan Item's Folder (if any) are 
+ on... see <a href="#SchedulerMechanicsStatusStatusRules">Status Rules</a> 
+            below.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>If you change the Status of the Plan or a Folder, the Status of 
+ its Plan Items remains unchanged, but this action affects the behavior 
+ of the Plan Item. If a Plan Item is on and you turn off its Schedule 
+ Plan or Folder, all of the Plan Item's Scheduled Events are deleted, 
+ but the Plan Item remains on.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SchedulerMechanicsStatusStatusRules"></a>Status 
+ Rules</b>
+                </td>
+            </tr>
+        </table>
+        <p>In the nodes of the Schedule Plan tree, Status behaves according to the rules 
+ below. A Status of N/A means the Status does not matter (it can be either on 
+ of off).</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="padding-top: 5;padding-right: 5;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">1.</td>
+                <td style="padding-top: 5;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">Turning 
+ off a parent prevents all of its children from generating Scheduled Events.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example 
+ 1 </b>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Turning off the root node Plan-001 prevents all Plan Items from generating 
+ Scheduled Events.</p>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td colspan="5" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Schedule 
+ Plan Tree </b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Status</b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;">&#160;</td>
+                            <td width="200" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Scheduled 
+ Events Generated?</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="5" style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Plan-001</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Off</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="4" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" align="left" height="18">Folder-A</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">PlanItem-003</p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-004</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="4">Folder-B</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="3">Folder-C</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-008</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-009</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example 
+ 2 </b>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>Folder-A and Folder-C are off. Consequently, their PlanItems cannot generate 
+ Scheduled Events. </p>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td colspan="5" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Schedule 
+ Plan Tree </b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Status</b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;">&#160;</td>
+                            <td width="200" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Scheduled 
+ Events Generated?</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="5" style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Plan-001</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">On</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="4" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" align="left" height="18">Folder-A</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">Off</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">PlanItem-003</p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-004</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="4">Folder-B</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="3">Folder-C</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Off</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-008</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-009</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">N/A</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td style="padding-top: 5;padding-right: 5;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">2.</td>
+                <td style="padding-top: 5;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;">You 
+ can selectively turn Plan Items on and off. Those that are on will generate 
+ Scheduled Events if their parent nodes are on.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example</b>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td colspan="5" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Schedule 
+ Plan Tree </b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Status</b>
+                            </td>
+                            <td width="10" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;">&#160;</td>
+                            <td width="200" style="padding-top: 0;padding-right: 0;padding-bottom: 3;padding-left: 0;border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Scheduled 
+ Events Generated?</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="5" style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Plan-001</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">On</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="4" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" align="left" height="18">Folder-A</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">&#160;</td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">PlanItem-003</p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">Off</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-004</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">Yes</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="4">Folder-B</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="3">Folder-C</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-008</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">Off</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">No</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">PlanItem-009</td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;">On</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="10">&#160;</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 0;" width="200">Yes</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <tr valign="top">
+            <td>&#160;
+</td>
+        </tr>
+    </body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>CreateProtocol Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:30 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">CreateProtocol</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Creates a new Clinical Protocol for a Clinical Study.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_CLINICALSTUDYID"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalstudyid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Study to which to add the new Protocol (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_COPYPROTOCOLFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">copyprotocolflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Y = the versionid and the revision of the source Protocol are copied to the new Protocol.<br>
+ N = the version of the new Protocol is '1' and the revision is the new revision supplied as input.<br>
+ If no revision is supplied or the revision is the same as the revision of the source Protocol, a new version of the source Protocol is created.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALPROTOCOLID"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Protocol to use as a template or create a new version (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if newclinicalprotocolrevision is not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALPROTOCOLVERSIONID"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolversionid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Clinical protocol version id (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if clinicalprotocolid is provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_CLINICALPROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">clinicalprotocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Clinical protocol revision (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if clinicalprotocolid is provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_NEWCLINICALPROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">newclinicalprotocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">New Protocol Revision to create (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Required if clinicalprotocolid is not provided.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_NEWCLINICALPROTOCOLDESC"><DIV CLASS="p6"><SPAN CLASS="f6">newclinicalprotocoldesc</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Description of the new Protocol created.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_RETURNNEWCLINICALPROTOCOLID"><DIV CLASS="p6"><SPAN CLASS="f6">returnnewclinicalprotocolid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the newly created Protocol (single value).</SPAN></DIV></DD></DL>
+<A NAME="RETURN_RETURNNEWCLINICALPROTOCOLVERSIONID"><DIV CLASS="p6"><SPAN CLASS="f6">returnnewclinicalprotocolversionid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">New clinical protocolversion id (single value).</SPAN></DIV></DD></DL>
+<A NAME="RETURN_RETURNNEWCLINICALPROTOCOLREVISION"><DIV CLASS="p6"><SPAN CLASS="f6">returnnewclinicalprotocolrevision</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">New clinical protocol revision id (single value).</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">Notes on usage:<br>
+ Case 1:<br>
+ If protocolid is not specified, the Action calls addSdi() to create a new Protocol SDI with the input revision number (alphanumeric).  Protocol version is 1 and status is Provisional.<br>
+ Case 2:<br>
+ If protocolid is specified, the Protocol versionid and revision are mandatory inputs (to identify the source Clinical Protocol).
+ In this case, if a new Clinical Protocol revision is not specified or if it is the same as the source Protocol revision,
+ a new version of the selected Protocol is created by calling the addSdiVersion() Action.
+ If the revision is not the same, the addSDI action is called to create a new Protocol with version = 1 and status = Provisional using the selected source Protocol as a template.
+ <p>This Action affects records in the LV_ClinicalProtocol and LV_EventDef SDC table and their detail tables.</p></SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

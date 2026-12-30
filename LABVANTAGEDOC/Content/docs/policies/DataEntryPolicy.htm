@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="en">
+    <head><title>Data Entry Policy</title>
+	<meta name="description" content="Describes the Data Entry Policy which determines feedback and visual cues for Data Entry pages using the gwtdataentrygrid Element." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+ <body bgcolor="#FFFFFF">   
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Data Entry Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        
+<p>The Data Entry Policy determines feedback and visual cues for <a href="../../elims/tests/gwtdataentrypages.htm" title="Link to Data Entry pages help topic">Data 
+  Entry pages</a> (which use the <a href="../wpd05/gwtdataentrygridElement.htm" title="Link to data entry grid element help topic">gwtdataentrygrid 
+  Element</a>). Additional visual cues can be configured with image mapping of 
+  values with additional primary, sdidata and sdidataitem attibute values.</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+    <td class="linesblk"><b>Property</b></td>
+    <td class="linesblk"><b>Description</b></td>
+    <td class="linesblk"><b>Default Setting</b></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Live Limit Check</td>
+    <td class="lines"> During data entry, you enter a value. After you stop typing, the system waits this time interval (seconds) before it checks the Spec Limits. The outcome of this evaluation is determined by the &quot;Visual Policies&quot; settings below. Choose a value from the droplist which includes the option to turn off 'live' limit checking and require the user to save a value before an evaluation is made against the specification limits.</td>
+    <td class="lines">1 second</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Allow Auto Load Detail Info</td>
+    <td class="lines"> Determines if Detail information is automatically loaded 
+      each time a cell receives focus.</td>
+    <td class="lines">Yes</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Allow Release Blank</td>
+    <td class="lines"> Determines if and how a null value can be Released: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td align="right">Yes</td>
+          <td>=</td>
+          <td>Allows null values to be Released.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">Yes<br />
+            (For Non-Mandatory Item Only)</td>
+          <td>=</td>
+          <td> Allows null mandatory values to be skipped. When you Release data, 
+            a check is conducted to determine if any mandatory Data Item selected 
+            for Release has a null value. If Yes, a warning message prompts you, 
+            and those items are skipped. </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">No</td>
+          <td>=</td>
+          <td>Does not allow null values to be Released.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+    <td class="lines">Yes</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Entered Optional Result Require Release</td>
+    <td class="lines" colspan="2">Determines if optional (non-Mandatory) entered 
+      Data Items must be Released before the Data Set can transition to &quot;Complete&quot;: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td align="right">Yes</td>
+          <td>=</td>
+          <td>All entered Data Items must be Released before the Data Set can 
+            transition to &quot;Complete&quot;. UnReleasing any Data Items (Mandatory 
+            or non-Mandatory) will return the status to &quot;In Progress&quot;. 
+            This is the default.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">No</td>
+          <td>=</td>
+          <td>Data Set status transitions to &quot;Complete&quot; when all Mandatory 
+            Data Items are Released (regardless of non-Mandatory Data Item status). 
+            UnReleasing non-Mandatory Data Items will not return the status to 
+            &quot;In Progress&quot;. </td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Enable Dynamic Audit of Result Entry</td>
+    <td class="lines" colspan="2"> Determines if &quot;Dynamic Auditing&quot; 
+      is enabled during Data Entry. See <a href="../../concepts/concepts_auditing.htm#DynamicAuditing" title="Link to dynamic auditing">Dynamic 
+      Auditing</a> for a complete description of this feature with examples.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Simple Instrument Result Options</td>
+    <td class="lines" colspan="2"> When &quot;Enable Dynamic Audit of Result Entry&quot; (above) is &quot;No&quot;, use these options to determine how the Data Entry page behaves when results are populated by Simple Instruments.
+<p>When &quot;Enable Dynamic Audit of Result Entry&quot; 
+        is  &quot;Yes&quot;, this property is hidden and the behavior becomes what is described for &quot;Save Instrument 
+      Results Immediately on Receive&quot;. </p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Option</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Allow Manually Edit Unsaved Instrument 
+            Results</td>
+          <td class="lines"> <p> Allows results populated by simple instruments on a data entry page
+            to be manually edited by users before saving to the database. These manual alterations of the data are not audited. This 
+            option is the legacy behavior of LabVantage prior to version 8.3.</p>
+            <p>Here is an example scenario demonstrating how the SDIDataItem records might be affected by this choice</p>
+            <ol>
+              <li type="1">User opens the Data Entry page and manually enters a value for a result. Example: 1.5. Save will store this result to SDIdataitem.</li>
+              <li type="1">On the same data item, the user then opens the Instrument Popup to establish a connection with an instrument. When the value is returned from the instrument, it is 2.0. User elects to manually change this value to 2.5 and save.</li>
+              <li type="1">SDIDataItem now shows 2.5. The value 2.0 is not stored in SDIDataItem nor in the audit tables. The first value, 1.5 is visible in the audit table.</li>
+            </ol></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Do Not Allow Manually Edit Unsaved 
+            Instrument Results</td>
+          <td class="lines"><p>Results populated by simple instruments cannot be manually edited by users before saving to the database. When 
+            a Data Entry cell is populated with a result from a Simple Instrument, 
+            the result becomes read only. After saving, the cell becomes editable and users 
+            can edit the result. The original result and any new results will be stored to SDIdataitem and moved to the audit table when updates are saved. Compared to 
+            &quot;Allow Manually Edit Unsaved Instrument Results&quot;, this option 
+          has the added benefit of preventing a user from accidentally overriding instrument results before saving. However, if a user exits the data entry page without saving, the results are not stored to an audit table.</p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Save Instrument Results Immediately 
+            on Receive</td>
+          <td class="lines"><p>Like the prior option, results populated by simple instruments cannot be manually edited by users before saving to the database. The difference here is that results are immediately saved to the Dynamic Audit table and can be viewed in the Audit View page. The user is still required to save the results for them to be stored in SDIdataitem. If the user exits the data entry page without saving, this will be evident in the dynamic audit table even when dynamic auditing is disabled for other data entry activities.</p>
+            <p>Here is an example scenario demonstrating how the SDIDataItem records might be affected by this choice&#160;</p>
+            <ol><li type="1">User opens the Data Entry page with no values entered for the data item.</li>
+              <li type="1">The user then opens the Instrument Popup to establish a connection with an instrument. When the value is returned from the instrument, it is 4.0. A record is entered in the Dynamic Audit table.</li>
+              <li type="1">User attempts to manually change this value to 4.5 and observes that the value cannot be modified.</li>
+              <li type="1">User then decides to exit the data entry page without saving. User acknowledges the message indicating that they want to exit without saving.</li>
+              <li type="1">The entered result in SDIDataItem remains empty. The value 4.0 is visible in the Dynamic Audit table.&#160;</li>
+            </ol></td>
+        </tr>
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Generate Release Events on Edit</td>
+    <td class="lines" colspan="2">Determines if pre- and post-ReleaseData events 
+      are generated when the EditDataItem Action modifies the releasedflag column 
+      in SDIDataItem. This captures events fired from SDC Rules and Event Plans 
+      generated from Data Entry pages. Note that events fired from SDC Rules and 
+      Event Plans are generated in the same code line.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="UpdateReleasedCalcs"></a>Update 
+      Released Calcs</td>
+    <td class="lines" colspan="2"> Determines how Released calculated values are 
+      treated: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td>Yes</td>
+          <td>=</td>
+          <td>Whether or not data are Released, if you change the calculated value, 
+            the system will accept your change and update the Released value. 
+            This is the default value if this property is left blank.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td>No</td>
+          <td>=</td>
+          <td> Depends on whether the calculated Data Type is N or NC: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>For NC Data Types: Changing data values that cause a Released 
+                  NC-type to be recalculated will generate an error.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>For N Data Types: Changing data values that cause a Released 
+                  N-type to be recalculated will not generate an error. The newly 
+                  entered data are saved, but the N-calculated value is not updated.</td>
+              </tr>
+            </table>          </td>
+        </tr>
+        </tbody> 
+      </table>
+      <p>Recall that a Numeric Calculation (NC) cannot be manually changed in 
+        Data Entry (readonly), and a Numeric with Calculation Expression (N) can 
+        be manually changed in Data Entry (editable). For N-Type data, the Calculation 
+        is not necessarily honored because the Calculated value can be manually 
+        changed during Data Entry.</p>
+      <p>This property addresses the following scenarios (A, B, C, and D are Parameters):</p>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Case 1: C is a Numeric Calculation 
+            (NC)</td>
+        </tr>
+      </table>
+      <table style="margin-left: 2em;" border="0" cellpadding="2" cellspacing="0">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td align="right">A</td>
+          <td>=</td>
+          <td>10</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">B</td>
+          <td>=</td>
+          <td>20</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">C</td>
+          <td>=</td>
+          <td>A + B</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">&#160;</td>
+          <td>=</td>
+          <td>30</td>
+        </tr>
+        </tbody> 
+      </table>
+      <p style="margin-left: 2em;">Someone Releases C. Another User then changes 
+        A to 15. If the "Update Release Calcs" property is set to "Yes", C updates 
+        to 35. If the property is set to "No", an error is generated.</p>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Case 2: D is a Numeric with Calculation 
+            Expression (N)</td>
+        </tr>
+      </table>
+      <table style="margin-left: 2em;" border="0" cellpadding="2" cellspacing="0">
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td align="right">A</td>
+          <td>=</td>
+          <td>10</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">B</td>
+          <td>=</td>
+          <td>20</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">D</td>
+          <td>=</td>
+          <td>A + B</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td align="right">&#160;</td>
+          <td>=</td>
+          <td>30</td>
+        </tr>
+        </tbody> 
+      </table>
+      <p style="margin-left: 2em;">Someone Releases D. Another User changes A 
+        to 15. If the "Update Released Calcs" property is set to "Yes", D updates 
+        to 35. If the property is set to "No", the entered value of A (15) is 
+        saved, but D is not updated to 35.</p>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Entered Limit Met</td>
+    <td class="lines" colspan="2"> If entered data is a value defined by a Parameter 
+      Limit Type, this forces the defined Limit to be met. 
+      <p> This is used for situations when you have defined a Limit Rule that 
+        applies a Transform Rule when a Parameter Limit is met.</p>
+      <p>Example: A "BDL" Parameter Limit Type is associated with a Parameter 
+        Limit of &lt;10. When this limit is met, a Transform Value of 5 is applied. 
+        If the user enters "BDL", the Data Entry page displays the Transform Value 
+        of 5. The Entered Value and Transfom Value are null values in the SDIDataItem 
+        table. This works only if the Transform Value is a literal. For example, 
+        it does not work if the Transform Value is a Calculation such as [this]/2.      </p>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Reset Approvals on UnRelease</td>
+    <td class="lines" colspan="2"> If a Released Data Item is UnReleased, setting 
+      this to Yes resets any completed SDI Data Approval. Approval will then need 
+      to be conducted again. </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"> Translate Validated Reference Type</td>
+    <td class="lines" colspan="2">This is equivalent to the translate property 
+      on the classic dataentrygrid and dataentrylist elements. Furthermore, the 
+      Data Entry page presents the RefValue's DisplayValue if defined rather than 
+      only showing the RefValueID.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="EnterDefaultValuesOnAdd"></a>Enter 
+      Default Values On Add</td>
+    <td class="lines" colspan="2"> This determines how a Parameter &quot;Default 
+      Value&quot; is handled with regard to the Data Entry process. The Default 
+      Value is specified for each Parameter in the Parameter List Maintenance 
+      page, and persisted in the ParamListItem.DefaultValue column.
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Value</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Yes</td>
+          <td class="lines"> Results in this behavior: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The Parameter's &quot;Default Value&quot; is automatically entered 
+                  as data.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The AddDataSet and AddDataItem Actions enter the Parameter 
+                  &quot;Default Value&quot; as data into SDIDataItem.EnteredText 
+                  and SDIDataItem.EnteredValue unless a Transformation Rule 
+                  is defined.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The CopyDataSet Action does not copy entered data, but it 
+                  copies the Default Value.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>When using an SDI Template, the AddSDI Action  does not copy 
+                  any Default Value.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td> The Default Value is not shown in the Data Entry grid cell. 
+                  This prevents a User from seeing the Default Value if the user 
+                  clears entered text.</td>
+              </tr>
+              <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td>The entered value is not compared to the specification limits and given a specification condition until another data item is saved using a data entry page.</td>
+              </tr>
+              <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td>The decimal separator for the current User's locale 
+            will display the Numeric value using the appropriate comma or period convention. The system 
+            saves the Default Value with the decimal separator defined by the 
+            system local.</td>
+              </tr>
+            </table>
+          <p>'Yes' is the behavior of LabVantage 6.x and earlier and is made available for legacy reasons. The recommended option is 'No'.</p>          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">No</td>
+          <td class="lines"> Results in this behavior: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The Parameter &quot;Default Value&quot; is handled by the 
+                  Data Entry page, which displays the Default Values and lets 
+                  the user accept them. Until then, the value is only held as a default value.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The AddDataSet and AddDataItem Actions do not enter the Parameter 
+                  &quot;Default Value&quot; as data into into SDIDataItem.EnteredText 
+                  and SDIDataItem.EnteredValue.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The CopyDataSet Action does not copy entered data, but it 
+                  copies the Default Value.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>The AddSDI Action when using an SDI Template copies the Default 
+                  Value (from ParamListItem.DefaultValue to SDIDataItem.DefaultValue).</td>
+              </tr>
+            </table>          </td>
+        </tr>
+      </table>
+      <p>The <a href="../../actions/sapphire/action/AddDataSet.html" title="Link to Add Data Set action help topic">AddDataSet 
+        Action</a> always copies down the Parameter &quot;Default Value&quot; 
+    to the SDIDataItem.DefaultValue column regardless of the Yes or No selection for this property.</p>      </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Data Set Indexing</td>
+    <td class="lines" colspan="2"> &quot;Yes&quot; indexes Data Sets when entering 
+      values for Data Items. This can result in a performance increase. Rather 
+      then iterating through large result sets to filter and find items, the filter/find 
+      operations use lightweight indexes to quickly find the requested rows.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Exclude Cancelled Datasets In Calculations</td>
+    <td class="lines" colspan="2">When &quot;'Yes&quot;, cancelled datasets are excluded from calculations.
+      Cancelled datasets are shown in the Data Entry page with a gray backround. 
+      <p>Any previously calculated dataitems (for the cancelled dataset)
+        will not be updated provided the dataset is cancelled, and the enteredtext
+      value of the dataitem has not changed.  </p>
+      <p>When the &quot;Exclude Cancelled Datasets in Calculations&quot; property is set to 'Yes', RedoCalculations will be triggered upon Cancelling any Dataset(s) of an SDI. Upon UnCancelling, the RedoCalculations Action will always be triggered.</p>
+      <p>This property works in tandem with the &quot;Include Cancelled Datasets&quot; property of the &quot;Spec Rules Evaluation Options&quot; property (below).  The &quot;Exclude Cancelled Datasets in Calculations&quot; property will have precedence. If &quot;Exclude Cancelled Datasets in Calculations&quot; is set to 'Yes', then cancelled datasets are excluded.  The &quot;Spec Rule Evaluation Options&quot;, &quot;Include Cancelled Datasets&quot; property  should not be set to &quot;Yes&quot; (meaning cancelled datasets cannot participate in spec evaluation). </p>
+    <p>For backward compatibility set this property to &quot;No&quot; (include all datasets in a calculation).</p></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="VisualPolicies"></a>Visual Policies</td>
+    <td class="lines" colspan="2"> Maps "Applicable Id" columns to styles or icons. 
+      Any column can be mapped from SDIData, SDIDataItem, or the primary. SpecCondition 
+      and IsUserCertified can also be mapped (see note below).
+<table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Applicable Id</td>
+          <td class="lines">Column to map.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">title</td>
+          <td class="lines">Displayed title.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Visual Mode</td>
+          <td class="lines"> &quot;CSS style&quot; maps the &quot;Applicable Id&quot; 
+            column to the styles defined by &quot;Value Displays&quot; (below). 
+            This is the default mode if left blank.
+<p>&quot;Icon&quot; maps the &quot;Applicable Id&quot; column to the 
+              icon defined by &quot;Icon from RefType&quot; and &quot;Value Icons&quot; 
+              (below).</p>
+            <p>An &quot;Applicable Id&quot; cannot mix &quot;CSS style&quot; and 
+              &quot;Icon&quot; for different values. </p>          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Value Displays</td>
+          <td class="lines"> <p> If &quot;Visual Mode&quot; is &quot;CSS style&quot;, 
+            this defines the CSS attribute and CSS value applied to the rendered 
+            value.</p>
+            <p><strong>Value</strong>: Supply a value that if matched, will produce the display effect identified in StyleAttribute.</p>
+            <p><strong>StyleAttribute</strong>: When the Value is matched, an attribute about the display of this value will be set. Choose from font, background, or border.</p>
+          <p><strong>StyleValue</strong>: For the given Value and StyleAttribute, supply a valid CSS attribute value.</p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Icon from RefType</td>
+          <td class="lines"> If &quot;Visual Mode&quot; is &quot;Icon&quot;, this 
+            is the Reference Type that defines the icon to be rendered in the 
+            Data Entry cell. 
+            <p>Alternatively, you can specify a value and icon using &quot;Value 
+              Icons&quot; (below).</p>          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Value Icons</td>
+          <td class="lines">If you do not specify an &quot;Icon from RefType&quot;, 
+            you can specify a value and corresponding icon image source path or 
+            URL here.</td>
+        </tr>
+      </table>
+      <p>Icons are rendered next to the entry field or after the display units 
+        (if any).</p>
+      <p> If a column is configured the same as an applied Visual Policy, the 
+        Visual Policy is applied to the column with the column position preserved.</p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB"><b>NOTE:</b></td>
+          <td class="lines"> IsUserCertified is an attribute of the Data Set for 
+            a Data Item. It does not represent a column in SDIDataItem. This "Analyst 
+            Certification" value is determined server-side, then rendered as though 
+            it is a column in SDIDataItem. 
+            <p> Certification is valid if ParamList.s_TrainingReqFlag is "Y", 
+              the user has CertificationStatus = "Valid" or "In Training", and 
+              the Certification has not expired (according to the Expired Date 
+              and Grace Period). </p>
+            <p>If ParamList.s_OverrideAllowedFlag is "Y", the value of isusercertified 
+              is "A"... otherwise, it is "N". When saving overridden cell values, 
+              SDIDataItem.s_ACOverriddenFlag is set to "Y" for Data Items that 
+              have changed.</p>
+            <p>The result is cached by the ConnectionId (equivalent to user session) 
+              to prevent the same session from being checked twice.</p>
+            <p>All possible values of this property are:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td align="right">(null)</td>
+                <td>=</td>
+                <td>Does not require certification.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td align="right">N</td>
+                <td>=</td>
+                <td>Analyst not certified, do not allow override.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td align="right">A</td>
+                <td>=</td>
+                <td>Analyst not certified, allow override.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td align="right">Y</td>
+                <td>=</td>
+                <td>Analyst certified.</td>
+              </tr>
+            </table>          </td>
+        </tr>
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Spec Condition Display Option</td>
+    <td class="lines" colspan="2"> <font color="#FF0000"></font> When an SDI has 
+      multiple Specifications for the same Data Item, this determines if the SDI 
+      Condition is evaluated using the &quot;Worst Matching Spec&quot; (worst 
+      OOS Spec Condition evaluated for a Data Item) or &quot;First Matching Spec&quot; 
+      (first OOS Spec Condition evaluated for a Data Item). In the OOB configuration, 
+      this is set to &quot;Worst Matching Spec&quot;. Switch to &quot;First Matching 
+      Spec&quot; for backward-compatibility.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Spec Conditions<br />
+      (Best First, Worst Last)</td>
+    <td class="lines" colspan="2"> <font color="#FF0000"></font> These properties 
+      essentially map a Spec Condition to an interpretation that can be represented 
+      by text or an icon.
+<p>Spec Conditions should be specified in best-to-worst order. This can 
+        be seen in the OOB configuration, where Spec Conditions are set in the 
+        order Pass, Notification, Warning, Fail, Undetermined.</p>
+      <p>The &quot;SpecCondition&quot; <a href="../maint/referencetypes.htm">Reference 
+        Type</a> is not editable. It is maintained here. If the &quot;Sync to 
+        Spec Condition RefType&quot; property is set to &quot;Yes&quot;, changes 
+        made here (such as adding/removing Spec Conditions, changing their order, 
+        etc.) are also made in the Spec Condition Reference Type.</p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Spec Condition</td>
+          <td class="lines">Spec Condition to be mapped. This is free text to 
+            facilitate adding new Spec Conditions from here.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Interpretation</td>
+          <td class="lines">Interpretation mapped to the Spec Condition (Fail, 
+            Pass, or Warning).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Warning on COA</td>
+          <td class="lines">Indicates if Warnings are noted in the COA Report.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Icon</td>
+          <td class="lines">Icon displayed for the Spec Condition.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Sync to Spec Condition RefType</td>
+          <td class="lines"> Synchronizes the Spec Conditions defined here to 
+            Reference Values in the SpecCondition Reference Type when the Data 
+            Entry Policy is saved. </td>
+        </tr>
+      </table>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td class="linesblk" bgcolor="#EBEBEB"><b>NOTE:</b></td>
+          <td class="lines">If these Spec Conditions are not synchronized with 
+            the SpecCondition Reference Type, saving the <a href="../../elims/tests/gwtdataentrypages.htm" title="Link to Data Entry Pages help topic">Data 
+            Entry page</a> or calling the <a href="../../actions/sapphire/action/EnterDataItem.html" title="Link to Enter Data Item action">EnterDataItem 
+            Action</a> will issue an error message that tells the User to synchronize. 
+            This may be the case during upgrades.</td>
+        </tr>
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Rule for Undetermined Spec Limits</td>
+    <td class="lines" colspan="2">Determines how to handle cases where a Specification 
+      Limit cannot be evaluated:<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Honor Entered Operator in Limit 
+            Evaluation</td>
+          <td class="lines">Ignores the operator in entered data. This can be 
+            used for backward-compatibility with versions prior to LabVantage 
+            6. </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Use Condition For Undetermined Condition</td>
+          <td class="lines">Sets the specified Spec Condition (&quot;Pass&quot;, 
+            &quot;Notification&quot;, &quot;Fail&quot;, or &quot;Warning&quot;) 
+            if the entered data contains an operator and does not fall within 
+            the defined Specification Limits.</td>
+        </tr>
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Rule for Undetermined Param Limits</td>
+    <td class="lines" colspan="2">Determines how to handle cases where a Parameter 
+      Limit cannot be evaluated:<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Honor Entered Operator in Limit 
+            Evaluation</td>
+          <td class="lines">Ignores the operator in entered data. This can be 
+            used for backward-compatibility with versions prior to LabVantage 
+            6. </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Use Limit For Undetermined Condition</td>
+          <td class="lines">Sets the specified Condition (&quot;Limit Met&quot;, 
+            &quot;Limit Not Met&quot;, or &quot;Skip Limit&quot;) if the entered 
+            data contains an operator and does not fall within the defined Parameter 
+            Limits.</td>
+        </tr>
+      </table>    </td>
+  </tr>
+</table>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="HonorNullProperties">Note:</a></td>
+    <td class="lines"> With regard to the next two properties (&quot;Honor Null 
+      in Relational Expressions&quot; and &quot;Honor Null in AND/OR Conditional 
+      Expressions&quot;), the following definitions apply when evaluating an if(b, 
+      t, f) function that contains null values: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td>&#8226;</td>
+          <td>&quot;Backward-Compatible&quot; null evaluation refers to LabVantage 
+            R5.0 MR10 and lower. In these older versions, if any Parameter in 
+            the expression was null, the function returned a null.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td>&#8226;</td>
+          <td>&quot;Current&quot; null evaluation refers to LabVantage R5.0 MR11 
+            and higher. In these newer versions, nulls are logically evaluated 
+            to provide more consistent results.</td>
+        </tr>
+      </table>
+      <p>Examples of &quot;Backward Compatible&quot; and &quot;Current&quot; null 
+        evaluation:</p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr> 
+          <td>&#160;</td>
+          <td>&#160;</td>
+          <td colspan="2" bgcolor="#DCDCDC" class="lines"><b>Value Returned</b></td>
+        </tr>
+        <tr bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Expression</b></td>
+          <td class="lines"><b>Value of p1</b></td>
+          <td class="lines"><b>Backward-Compatible</b></td>
+          <td class="lines"><b>Current</b></td>
+        </tr>
+        <tr> 
+          <td class="lines">if ( isnull( [p1] ) or [p1] &lt; 1 , true, false )</td>
+          <td class="lines">null</td>
+          <td class="lines">null</td>
+          <td class="lines">true</td>
+        </tr>
+        <tr> 
+          <td class="lines">if ( [p1] &lt; 1 , true, false )</td>
+          <td class="lines">null</td>
+          <td class="lines">null</td>
+          <td class="lines">false</td>
+        </tr>
+      </table>
+      <p>Note that setting both properties to &quot;Yes&quot; results in &quot;Backward-Compatible&quot; 
+        null evaluation.</p>
+      </td>
+  </tr>
+</table>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Honor Null in Relational Expressions</td>
+    <td class="lines" colspan="2">Applies to expressions using a relational operator 
+      ( =&#160;&#160;&#160;&#160;!=&#160;&#160;&#160;&#160;&lt;&#160;&#160;&#160;&#160;&gt;&#160;&#160;&#160;&#160;&lt;=&#160;&#160;&#160;&#160;&gt;= ):<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Value</b></td>
+          <td class="lines"><b>Behavior</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Yes</td>
+          <td class="lines">&quot;Backward-Compatible&quot; null evaluation (returns 
+            null if any Parameter of a relational expression is null as shown 
+            in the examples above).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">No</td>
+          <td class="lines">&quot;Current&quot; null evaluation (returns true 
+            or false whether or not any operand is null as shown in the examples 
+            above).</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Honor Null in AND/OR Conditional Expressions</td>
+    <td class="lines" colspan="2">
+      This is applicable only if &quot;Honor Null in Relational Expressions&quot; 
+        is set to &quot;Yes&quot;:
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Value</b></td>
+          <td class="lines"><b>Behavior</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Yes</td>
+          <td class="lines">&quot;Backward-Compatible&quot; null evaluation (returns 
+            null if either side of a conditional AND/OR expression is null).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">No</td>
+          <td class="lines"> &quot;Current&quot; null evaluation. Behavior depends 
+            on the type of expression: 
+            <table border="0" cellspacing="5" cellpadding="2">
+              <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+                <td class="lines"><b>Type of Expression</b></td>
+                <td class="lines"><b>Behavior</b></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines" bgcolor="#EBEBEB">Conditional AND</td>
+                <td class="lines"> 
+                  <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>If both sides of the conditional expression are null, 
+                        returns null.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>If both sides of the conditional expression are true, 
+                        returns true.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>Otherwise, returns false.</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines" bgcolor="#EBEBEB">Conditional OR</td>
+                <td class="lines"> 
+                  <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>If both sides of the conditional expression are null, 
+                        returns null.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>If either side of the conditional expression is true, 
+                        returns true.</td>
+                    </tr>
+                    <tr align="left" valign="top"> 
+                      <td>&#8226;</td>
+                      <td>Otherwise, returns false.</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="EmptyTextParameterMode">Empty 
+      Text Parameter Mode</a></td>
+    <td class="lines" colspan="2">For &quot;Text&quot; Data Type, determines whether 
+      a null or an empty string is returned if no value is entered for a Parameter:<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Value</b></td>
+          <td class="lines"><b>Behavior</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Always Return Null</td>
+          <td class="lines">Returns a null.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Always Return Empty String</td>
+          <td class="lines">Returns an empty string.</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB"><a name="WorkitemForceNew">Workitem Force 
+      New</a></td>
+    <td class="lines" colspan="2">Determines behavior of the <a href="../maint/testmethods.htm#ForceNewandRepeatCount" title="Link to force new and repeat count settings in the test method">Force 
+      New option for Test Methods</a>:<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Retain Selective Force New</td>
+          <td class="lines"> When set to Yes, these areas of the OOB LabVantage 
+            configuration will continue to work as they did in LabVantage 6.0.2 
+            and earlier, i.e., they will call the AddSDIWorkitem Action with Force 
+            New = Yes, which is the equivalent of Force New = Yes in LabVantage 
+            6.0.2 and earlier: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>AddSDI Action when applying SDIWorkitems associated with Sample 
+                  Templates.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td> &quot;Add Tests&quot; button on the Sample List page.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>Automatic addition of Tests in a Biobanking Study.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>&#8226;</td>
+                <td>CopySDIDetail Action when used &quot;Quick Login&quot; to 
+                  add Tests by copying down from Product SDI to Sample SDI.</td>
+              </tr>
+            </table>
+            <p>When set to No (default), Force New for the functionality listed 
+              above is set to Force New = No, and the Always Force New property 
+              below is enabled.</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Always Force New</td>
+          <td class="lines"> When set to Yes (and Retain Selective Force New is 
+            set to No), all areas of LabVantage that call the AddSDIWorkitem Action 
+            will be set to Force New = Yes. The Force New setting is disabled 
+            in the Test Method (SDI Workitem) Maintenance page and cannot be changed. 
+            <p>When set to No (default), Force New depends on the <a href="../maint/testmethods.htm#ForceNewandRepeatCount" title="Link to the force new and repeat count settings in test methods">setting 
+              in the Test Method Maintenance page</a>.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Require All Mandatory Approval Steps</td>
+    <td class="lines" colspan="2"> Determines how Approval Steps are handled with 
+      regard to Data Set Status: 
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Value</b></td>
+          <td class="lines"><b>Behavior</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Yes</td>
+          <td class="lines">The system waits for all Mandatory Approval Steps 
+            to be completed before the Data Set Status transitions to &quot;Completed&quot;. 
+            This is the default.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">No</td>
+          <td class="lines"> The system does not wait for all Mandatory Approval 
+            Steps to be completed before making a determination on the Data Set. 
+            Data Set Status transitions to &quot;Completed&quot; if final Approval 
+            is unambiguously determined (such as if the ApprovalFlag is P or F 
+            (Pass or Fail) and there is no other ambiguity).</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">Auto Add Instrument to Calibration Data 
+      Set </td>
+    <td class="lines" colspan="2"> When set to &quot;Yes&quot; (default), the 
+      InstrumentId column of the SDIData table is populated with the Instrument 
+      associated with the Certification Sample, providing the Parameter List for 
+      the Sample is associated with the same Instrument Model (or Instrument Type).</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines" bgcolor="#EBEBEB">WorkItemItem Rule</td>
+    <td class="lines" colspan="2"> Defines the SDC or Reference Type used for 
+      Include Rules in Test Methods. See <a href="../maint/testmethods.htm#Rules" title="Link to Test Method Rules" id="TestMethodRules">Test 
+      Methods &#8594; Rules</a>. 
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Property</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Include Rule Column</td>
+          <td class="lines"> Defines conditions under which Availability or Add 
+            Rules are applied. 
+            <table border="0" cellspacing="5" cellpadding="2">
+              <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+                <td class="lines"><b>Property</b></td>
+                <td class="lines"><b>Description</b></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines" bgcolor="#EBEBEB">Column Id</td>
+                <td class="lines">ColumnId to check when applying the Rule.</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines" bgcolor="#EBEBEB">Column Display Value</td>
+                <td class="lines">Text used to display value in the Test Method 
+                  Rule interface.&#160;</td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td class="lines" bgcolor="#EBEBEB">Editor style Id</td>
+                <td class="lines">Editor style to use for this interface.&#160;</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines" bgcolor="#EBEBEB">Spec Rules Evaluation Options</td>
+    <td class="lines" colspan="2"> When a Data Set is Cancelled, Remeasured or 
+      Retested, or Data Items are marked as Outliers, the relevant Specification 
+      Rules can be re-evaluated to arrive at a new SDI Condition based on these 
+      options:
+<table border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="lines"><b>Option</b></td>
+          <td class="lines"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Include Cancelled Data Sets</td>
+          <td class="lines">&quot;Yes&quot; includes Cancelled Data Sets when 
+            evaluating Specification Rules. &quot;No&quot; ignores them.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Include Remeasured Data Sets</td>
+          <td class="lines"> &quot;Yes&quot; includes Remeasured Data Sets when 
+            evaluating Specification Rules. &quot;No&quot; ignores them.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Include Retested Data Sets</td>
+          <td class="lines">&quot;Yes&quot; includes Retested Data Sets when evaluating 
+            Specification Rules. &quot;No&quot; ignores them.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Include Outlier Data Items</td>
+          <td class="lines">&quot;Yes&quot; includes Outlier Data Items when evaluating 
+            Specification Rules. &quot;No&quot; ignores them.</td>
+        </tr>
+      </table>
+      <p>In the OOB configuration, these options are set to &quot;No&quot; (ignore) 
+        in the Sapphire Product node. If required, backward-compatibility can 
+        be maintained using these options.</p>
+    </td>
+  </tr>
+</table>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+    <head><title>Logon Page Language Configuration</title>
+	<meta name="description" content="Answers a frequently asked question about translations." />
+        <link rel="stylesheet" href="../../../../css/sphsty.css" type="text/css" /></head>
+ <body bgcolor="#FFFFFF">
+<p>&#160;</p>
+<p><a name="Question" id="Question"></a> </p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">Can the LabVantage Logon page be translated?</span> </h1></td>
+    <td class="sectionrow4"></td>
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+</table>
+<p>We have a multinational deployment of LabVantage. How do we configure the logon page to present prompts and messages in a user's local language?</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Answer" id="Answer"></a>Answer</span> </h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>&#160;</p>
+ <p>Beginning in LabVantage 8.5, a user can select which language they would like to see on the logon page. Here is an example:</p>
+ <p>&#160;</p>
+ <p><img src="../../../../images/language/labvantagelogon.png" alt=""/></p>
+ <p>The solution requires that you have access to the operating system where the application server is running. You will also need access to the LabVantage Console for certain steps. To accomplish this, you will make copies of the labvantagelogin.xml file. This file is located on the application server within LABVANTAGE_HOME\applications\<em>&lt;application_name&gt;</em>. If you discover that you do not have such a file, you can use the LabVantage Console to create one or you can use <a href="labvantagelogon.xml.txt">this one</a>. The example below will demonstrate the creation of a second language: Español (Spanish).</p>
+ <p>&#160;</p>
+<table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+  <tr align="left" valign="top">
+    <td width="20"><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span> </td>
+      </tr>
+    </table></td>
+    <td><p>Access the LabVantage Console. If you cannot or prefer not to use the Console to generate a configuration XML file, an example is provided from a LabVantage 8.5.0 installation <a href="labvantagelogon.xml.txt">here</a>.</p></td>
+  </tr>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+  <tr align="left" valign="top">
+    <td width="20"><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span> </td>
+      </tr>
+    </table></td>
+    <td><p>Navigate to Applications &gt; [application_name]</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+          <tr>
+            <td><img src="../../../../images/language/consoleappnavigation.png" alt=""/></td>
+          </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Click the <strong>Logon Page Configuration</strong> section.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/logonpageconfig.png" alt=""/></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Make changes to each Logon Page property value that will be observed by your users. Start by modifying the text that will be observed by English-speaking users. Even if you do not feel changes are needed for English-speakers, make a small change so that each property will be written to the XML file. Any properties that retain the default value will not go to the XML file making it more challenging for you to translate them. You may revert the changes later for English speakers if necessary by deleting the XML file that will be generated in step 6. Or, you may avoid this by translating <a href="labvantagelogon.xml.txt">this</a> example file.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/logonpageenglish.png" alt=""/></td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Near the bottom of this page, add two languages as shown. If you plan to add more languages, each language will require its own unique identifier. This identifier will be appended to the XML files you will create later.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/consolelanguages.png" alt=""/></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Save changes. You will now have a labvantagelogon.xml file in your&#160;LABVANTAGE_HOME\applications\&lt;application_name&gt; directory on the server.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/labvantagelogonxml.png" alt=""/></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Make  a copy of the labvantagelogon.xml file and rename the copy to labvantagelogon_en.xml.</p>
+      <p>Make a second copy of this file and rename the copy to labvantagelogon_es.xml</p>
+    <p>Note the syntax for these file names. You are appending an underscore ( _ )and your Language ID to the end of the file name while retaining the .xml extension.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>8.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Edit the labvantagelogon_es.xml file. Translate the texts you find within the CDATA[ ] tags. An example is highlighted with a blue background below.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/unedited_xml.png" alt=""/></td>
+        </tr>
+    </table><p>Save all changes you have made to the translated XML file.</p>
+    <p>Example:</p>
+    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/edited_xml.png" alt=""/></td>
+        </tr>
+    </table></td>  
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td width="10" bgcolor="#000000" style="padding-top: 0em;padding-bottom: 0em;"><span style="color: #FFFFFF;"><b>9.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Access the LabVantage logon URL in your browser. Observe the selectable languages at the bottom of the page.</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/language/logonpagespanish.png" alt=""/></td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td width="10" bgcolor="#000000" style="padding-top: 0em;padding-bottom: 0em;"><span style="color: #FFFFFF;"><b>10.</b></span></td>
+        </tr>
+    </table></td>
+    <td><p>If you have duplicate language selections, delete (or rename) the original labvantagelogon.xml file from your server.</p></td>
+  </tr>
+ </table>
+<p>&#160;</p>
+<p>The last language selection you choose is stored as a browser cookie. Future use of the LabVantage logon page will default to the chosen language.</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

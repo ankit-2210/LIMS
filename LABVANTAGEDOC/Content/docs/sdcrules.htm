@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>SDC Rules</title>
+        <meta name="description" content="Provides information about defining SDC Rules to apply conditional logic to a System Action." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          SDC Rules</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#Overview">Overview</a>
+                                </p>
+                            </td>
+                            <td width="20">&#160;</td>
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#Examples">Examples</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#CreatingSDCRules">Creating SDC Rules</a>
+                            </td>
+                            <td>&#160;</td>
+                            <td width="15">&#160; </td>
+                            <td>&#160;</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Description"></a>Description</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An "SDC Rule" (also known as "Custom Business Rule", "Programmable 
+  Business Rule", or "Business Rule") is an SDC-specific custom class 
+  that you create by extending <a href="../javadoc/sapphire/action/BaseSDCRules.html" target="_blank">sapphire.action.BaseSDCRules</a> 
+  (see <a href="#CreatingSDCRules">Creating SDC Rules</a>). Essentially, you generate 
+  code that applies conditional logic to a System Action, then execute your code 
+  using methods in <a href="../javadoc/sapphire/action/BaseSDCRules.html" target="_blank">sapphire.action.BaseSDCRules</a>. 
+  The BaseSDCRules class provides a number of utility methods to support execution 
+  of the rule. Methods that control code excution are prefixed by "pre" or "post" 
+  to indicate when the method executes your code:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Prefix</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Method Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Executes your code...</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">pre</td>
+                <td class="lines">pre-insert</td>
+                <td class="lines">...before database inserts.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">post</td>
+                <td class="lines">post-insert</td>
+                <td class="lines">...after database inserts, but prior to commit.</td>
+            </tr>
+        </table>
+        <p>The Javadoc for class <a href="../javadoc/sapphire/action/BaseSDCRules.html" target="_blank">sapphire.action.BaseSDCRules</a> 
+  specifies the System Actions to use when overriding each method with to add 
+  the required logic before or after database inserts.</p>
+        <p>As an example, here is a comparison of how the <a href="../actions/sapphire/action/AddSDI.html">AddSDI 
+  Action</a> runs with and without using SDC Rules:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Without SDC Rule</b>
+                </td>
+                <td class="linesblk"><b>With Pre-Insert Method</b>
+                </td>
+                <td class="linesblk"><b>With Post-Insert Method</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>Get Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>Parse Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td>Build Inserts</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>4.</td>
+                            <td>Do Inserts</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>5.</td>
+                            <td>Commit</td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>Get Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>Parse Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td><b>Execute Method</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>4.</td>
+                            <td>Build Inserts</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>5.</td>
+                            <td>Do Inserts</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>6.</td>
+                            <td>Commit</td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>Get Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>Parse Properties</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td>Build SQL</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>4.</td>
+                            <td>Do Transaction</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>5.</td>
+                            <td><b>Execute Method</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>6.</td>
+                            <td>Commit</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"> 
+        SapphireException</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>SDC Rule methods can throw SapphireExceptions (class sapphire.SapphireException) 
+  to force Action failure, thereby making them suitable for add/edit/delete validation 
+  rules.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"> 
+        Example Usage</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Pre-Insert Methods</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">Suppose you want to ensure that a column is always populated with a certain 
+ value whenever an SDI is created. In this case, you could write a preAdd() method 
+ to poplulate the column every time the AddSDI Action executes.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Post-Insert Methods</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">Assume you have a Project SDC with a column specifying the number of Samples 
+ in the Project. You want to execute an AddSDI Action that updates the number 
+ of Samples in the Project each time the Action adds a Sample. Without SDC Rules, 
+ you would have to write a custom Action to execute an AddSDI (for Sample) and 
+ EditSDI (for Project). With SDC Rules, you could execute the AddSDI (for Sample), 
+ then write a postAdd() method to update the number of Samples in the Project 
+ prior to commit. </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                </td>
+                <td>Advanced users can also use these methods to process another Action prior 
+ to commit (such as SendMail). However, be advised the email would be sent 
+ whether or not a commit has occurred. Therefore, in such a case, it would 
+ be wiser to use the AddToDoListEntry Action to put the SendMail Action into 
+ the ToDo List. The email would then be sent only following commit.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="CreatingSDCRules"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Creating SDC Rules</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"> 
+        General Procedure</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In general:</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Create your new class by extending <a href="../javadoc/sapphire/action/BaseSDCRules.html" target="_blank">sapphire.action.BaseSDCRules</a>. 
+        Note that: </p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Your new class must have the same name as the relevant SDC (such 
+            as Sample.class).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>You must put your class in a custom package (such as sapphire.custom.myapp.rules).</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Register the custom package as a LabVantage "Profile Property" 
+        by adding the package information to the ProfileProperty table. This allows 
+        your custom SDC Rule (such as Sample.class) to be executed after the LabVantage 
+        core SDC Rules.</p>
+                    <p>If you are registering a single package, you can do this simply by specifying 
+        the package name under "Custom Business Rules" in the <a href="sysconfig.htm#APIOptions">"API 
+        Options" section of the System Configuration</a>. If you are registering 
+        multiple packages, see "Defining Multiple Packages" below.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"> 
+        Defining Multiple Packages</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Requirements</b>
+                </td>
+            </tr>
+        </table>
+        <p>You can define (create and register) multiple SDC Rule packages. When defining 
+  multiple packages:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Each set of SDC Rule classes must exist in a unique package name.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>
+      Each package name must be registered in the ProfileProperty table with 
+        the following column values:
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>ColumnId</b> </td><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td></tr><tr align="left" valign="top"><td class="lines">ProfileId</td><td class="lines">System</td></tr><tr align="left" valign="top"><td class="lines">PropertyId</td><td class="lines">Must begin with this string: customrulesjavapackage</td></tr><tr align="left" valign="top"><td class="lines">SysUserId</td><td class="lines">(system)</td></tr><tr align="left" valign="top"><td class="lines">PropertyValue</td><td class="lines">Must specify the custom package name.</td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Execution 
+      Order </b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;"><b>Default Behavior</b>
+        </p>
+        <p style="margin-left: 1em;">By default, SDC Rules from multiple packages are executed in alphabetical order. 
+  Example:</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Package Names</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Execution Order</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">
+                    <p style="margin-top: 0.1em;">customrulesjavapackage_abc</p>
+                    <p> customrulesjavapackage</p>
+                    <p> customrulesjavapackage_xyz</p>
+                </td>
+                <td class="lines">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>customrulesjavapackage</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>customrulesjavapackage_abc</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td>customrulesjavapackage_xyz</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;"><b>Custom Sequences</b>
+        </p>
+        <p style="margin-left: 1em;">To define a custom sequence, add an additional Profile 
+  Property to the ProfileProperty table called "customrulessequence". 
+  The value of this property defines the sequence of execution. Example:</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Package Names</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Value of customrulesequence</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Execution Order</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">
+                    <p style="margin-top: 0.1em;">customrulesjavapackage_abc</p>
+                    <p> customrulesjavapackage</p>
+                    <p> customrulesjavapackage_xyz</p>
+                </td>
+                <td class="lines">customrulesjavapackage_xyz;customrulesjavapackage_abc;customrulesjavapackage</td>
+                <td class="lines">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>customrulesjavapackage_xyz</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>customrulesjavapackage_abc</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td>customrulesjavapackage</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;"><b>SDC-Specific Sequences</b>
+        </p>
+        <p style="margin-left: 1em;">You can further refine a custom sequence to be specific for a particular SDC. 
+  Do this by adding additional Profile Properties in the format customrulessequence_[SDC]. 
+  For example, if there is a specific sequence in which your Sample rules must 
+  execute, you can add a Profile Property called "customrulessequence_Sample" 
+  and specify the correct semicolon-delimited package sequence.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>NOTE:</b> </td>
+                <td>If you specify a package under "Custom Business Rules" in the 
+      <a href="sysconfig.htm#APIOptions">"API Options" section of the 
+      System Configuration</a>, that class is stored in the ProfileProperty table 
+      with the PropertyId = customrulesjavapackage. Any additional packages you 
+      define must be manually added to the ProfileProperty table. At execution 
+      time, all Profile Properties starting with customrulesjavapackage are loaded 
+      - first customrulesjavapackage, then any you added manually. They are executed 
+      in the order you define as shown above.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Examples"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Examples</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Here are links to the source code for two LabVantage core classes in sapphire.jar/com/labvantage/sapphire/admin/ddt, 
+  which demonstrate implementations of SDC Rules:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="examples/sdcruleexamples/RefType.java">RefType.java</a> creates 
+      the RefType class by overriding BaseSDCRules. The preAdd and preDelete methods 
+      are demonstrated.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="examples/sdcruleexamples/SampleType.java">SampleType.java</a> 
+      creates the SampleType class by overriding BaseSDCRules. The preAdd, postAdd, 
+      preEdit, postEdit, preDelete, and postDelete methods are demonstrated.</td>
+            </tr>
+        </table>
+        <p>&#160; &#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

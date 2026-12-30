@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Batch Management">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Batch Life Cycle</title>
+        <meta name="description" content="Specific to Batch Management Module. Describes the Batch Life Cycle (states, state transitions, disposition, incidents, etc.)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <div>
+            <h1><a name="Top"></a>
+            </h1>
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+            Batch Life Cycle</span></big>
+                            </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                        </td>
+                    </tr>
+                    <tr height="27">
+                        <td width="100%">
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                <tr align="left" valign="top">
+                                    <td width="178" rowspan="2">
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#BatchStates">Batch States</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#AutomaticStatusTransitions">Automatic Status 
+ Transitions</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#FinishedSamples">Finished Samples</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#BatchDispositionStatus">Batch Disposition Status</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#BatchAutoRelease">Batch Auto Release</a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="15" height="14">
+                                        <table class="squarebullet">
+                                            <tr>
+                                                <td />
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="122" rowspan="2">
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td width="114"><a href="#OpenIncidents">Open Incidents</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="114">&#160; </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td>&#160;</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div align="left">
+                <p>&#160;</p>
+                <p><a name="BatchStates"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Batch States</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>&#160;</p>
+            <p style="margin-left: 1em;">
+                <img src="../../images/elims/gqm/gqm_batchlifecycle.png" width="600" height="192" />
+            </p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>State</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                    <td class="linesblk"><b>Notes</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Initial</td>
+                    <td class="lines">Initial status for a Raw Material Batch.</td>
+                    <td class="lines"> The initial status is specified in the Batch Template.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Received</td>
+                    <td class="lines">Indicates that the Batch has been Received at the facility 
+ (such as when a Raw Material arrives at the loading dock).</td>
+                    <td class="lines"> Note that is not the same as "Sample Receipt", 
+ which occurs when the Sample is already in the laboratory. 
+        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>The Initial → Receive transition 
+ is a manual operation using the "Receive" button on the 
+ Active Batch List page. </td></tr><tr align="left" valign="top"><td>•</td><td>Batches with a Batch Type of "Finished Goods" need not 
+ be Received. They start from the Active state.</td></tr><tr align="left" valign="top"><td>•</td><td> Data Entry may be conducted prior to Receiving (Initial → 
+              Enter Data (remains in Initial state) → 
+              Receive). 
+              <p> This allows personnel Receiving the Batch to record information 
+ about the Sample prior to sending it to the laboratory.</p></td></tr><tr align="left" valign="top"><td>•</td><td>Although Initial → Receive 
+ is a manual operation, Received → 
+              Active automatically occurs when one of the Samples is Received 
+ in the laboratory.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Active</td>
+                    <td class="lines">Indicates that Samples are Received or being tested in 
+ the Lab.</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>A Batch is created with an "Active" status if the Batch Type (which 
+              is defined by the Batch Template) is "Finished Goods".</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>Batch status automatically transitions to Active when Samples 
+ in a Batch are "Received" or at least one of the Samples 
+ in the Batch is "In Progress" (Data Entry is in process).</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Pending<br />
+        Release</td>
+                    <td class="lines">Indicates that all testing is Finished.</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> A Batch automatically transitions to this state when all Samples 
+ in the Batch are "Finished", where "Finished" 
+ is defined by the Sample's SampleReviewRequiredFlag (which is typically 
+ set in the Sample Template): 
+              <p style="margin-left: 1em;"> If SampleReviewRequiredFlag = "Yes", 
+ the "Pending Release" transistion occurs when all Samples 
+ are Reviewed.</p><p style="margin-left: 1em;">If SampleReviewRequiredFlag = "No", 
+ the "Pending Release" transistion occurs when all Samples 
+ are Completed.</p><p>Note that in either case, transition to "Pending Release" 
+ can occur only after all Data Entry and Data Approval have been 
+ done.</p></td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>Skip Lot Batches transition to this state after being Received 
+ (they contain no Samples).</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Preliminary<br />
+        Release</td>
+                    <td class="lines">An optional state to allow certain Samples to be Released 
+ prior to completing their required testing. "Preliminary Release" 
+ is typically followed by an official release.</td>
+                    <td class="lines">
+                        
+        Transition to this state is a manual operation using the "Preliminary 
+          Release" button in Active and Pending Batch List pages.
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Released</td>
+                    <td class="lines">Final completion point for a Batch, indicating satisfactory 
+ completion of all operations. </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>Approvals are required to Release a Batch. Approval Types are 
+ specified by the Batch Template.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>If you want to decide whether to Fail or Pass a Batch based on 
+              testing against Specifications, transition to this state is a manual 
+              operation using the <a href="../../concepts/concepts_versions.htm">SDI 
+              Approval</a> mechanism from the Batches Pending Release List page. 
+            </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>However, if you want to fail a Batch if any associated Specifications 
+              fail, "Auto Release Batch" can be used by specifying it in 
+              the Product associated with the Batch. In this case, Batches are 
+              automatically Released when all Specifications associated with the 
+              Product have passed.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>If a Specification fails for a Sample, Auto Release is prevented. 
+ Batch Status transitions to "Pending Release". From this 
+ point, the Batch can be manually Released by the appropriate user.</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Rejected</td>
+                    <td class="lines">Indicates that the Batch was not Released.</td>
+                    <td class="lines"> A Batch is Rejected by failing the Approval during the 
+ Release process, or by manually setting status to "Rejected" 
+ using the "Reject" button on the relevant List page. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">OnHold</td>
+                    <td class="lines">Indicates that the Batch has been placed On Hold.</td>
+                    <td class="lines"> A Batch can be manually put On Hold using the "Hold" 
+        button on the relevant Batch List page. Sample testing continues even 
+        if a Batch is On Hold.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="AutomaticStatusTransitions"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Automatic Status Transitions</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>"Automatic Status Transitions" describe automatic transition of 
+ Batch Status statrting from the "Received" State.</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Transition</b>
+                    </td>
+                    <td class="linesblk"><b>Occurs when...</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Received → 
+        Active</td>
+                    <td class="lines"> Any sample in the Batch is Received or InProgress.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Active → 
+        PendingRelease</td>
+                    <td class="lines">All Samples in the Batch are finished (see Finished Samples 
+ below).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">PendingRelease → 
+        Active</td>
+                    <td class="lines"> Any finished Sample is UnReleased or UnReviewed, i.e., 
+ InProgress.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Active → 
+        Released</td>
+                    <td class="lines"> Auto Release is enabled in the Product associated with 
+ the Batch. In this case, when all Samples in the Batch are finished, the 
+ Batch is released by (system).</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="FinishedSamples"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Finished Samples</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>In the context of Samples, the word "Finished" is not a status. 
+ "Finished" means "Samples are done", based on whether 
+ or not Samples require Review. This is controlled by the s_sample.ReviewRequiredFlag, 
+ and is typically specified in the Sample Template.</p>
+            <table style="margin-top: 0em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If Sample Review is not required, the Sample is considered "Finished" 
+ when Sample status is "Completed" (Completed = Finished).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If Sample Review is required, the Sample is considered "Finished" 
+ when Sample status is "Reviewed" (Completed → 
+        Reviewed = Finished).</td>
+                </tr>
+            </table>
+            <p>This is summarized in the table below:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>ReviewRequiredFlag</b>
+                    </td>
+                    <td class="linesblk"><b>Last Sample status transition</b>
+                    </td>
+                    <td class="linesblk"><b>Batch Status</b>
+                    </td>
+                    <td class="linesblk"><b>Notes</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">No</td>
+                    <td class="lines"> Goes to Completed</td>
+                    <td class="lines">Transitions to Pending Release</td>
+                    <td class="lines">&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Yes</td>
+                    <td class="lines">Goes to Completed</td>
+                    <td class="lines">Stays at Active</td>
+                    <td class="lines">Sample is not finished until Reviewed</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Yes</td>
+                    <td class="lines">Goes to Reviewed</td>
+                    <td class="lines">Transitions to Pending Release</td>
+                    <td class="lines">&#160;</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="BatchDispositionStatus"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Batch Disposition Status</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>The "Batch Disposition" indicates whether or not a Batch was successfully 
+ tested. Many Skip Lot and Reduced Testing rules (controlled by the <a href="gqm_productvariantrules.htm">Product 
+ Variant Rule</a>) are based on the Batch Disposition.</p>
+            <table style="margin-top: 0em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> During Auto Release, "Batch Disposition Status" is automatically 
+ set to "Passed" or "Failed" based on the Approval 
+ status of the Batch when it is Released.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>During Manual Release, "Batch Disposition Status" is manually 
+ set by the user.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"Batch Disposition Status" is used by the <a href="gqm_productvariantrules.htm#TransitionRules">Transition 
+ Rules</a> associated with the <a href="gqm_samplingplans.htm">Sampling 
+ Plan</a>.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="BatchAutoRelease"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Batch Auto Release</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Batches can be automatically Released by specifying this behavior in the 
+    <a href="../../docs/maint/products.htm">Product</a> associated with the Batch.</p>
+            <p>Batch Auto Release controls when a Batch transitions to "Pending Release". 
+ Batch status transitions to "Released" if all Samples have passed 
+ their Specifications.</p>
+            <p>In the Batch SDC, the ReleasedDt and ReleasedBy columns store the "who" 
+ and "when" for the "Release" operation. When a Batch is 
+ Auto Released, these are set to "now" and "(system)".</p>
+            <p>This is summarized in the table below:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk">Auto Release Flag</td>
+                    <td class="linesblk">When Batch transitions to Pending Release</td>
+                    <td class="linesblk">Batch Status</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines" rowspan="2">No</td>
+                    <td class="lines">All Sample Specifications Pass</td>
+                    <td class="lines">Stays at Pending Release, waiting for Manual Release</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">At least one Specification does not Pass</td>
+                    <td class="lines">Stays at Pending Release, waiting for Manual Release</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines" rowspan="2">Yes</td>
+                    <td class="lines">All Sample Specifications Pass</td>
+                    <td class="lines">Transitions to Released</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">At least one Specification does not Pass</td>
+                    <td class="lines">Stays at Pending Release, waiting for Manual Release</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="OpenIncidents" id="OpenIncidents"></a> </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Open Incidents</span> </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <p>The Batch Life Cycle considers any open incidents on the Batch, Stage or Samples 
+  under them. Your <a href="../../docs/policies/BatchSamplePolicy.htm">BatchSamplePolicy</a> 
+  defines how the Batch Life Cycle handles open incidents:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="100" class="linesblk"><strong>Policy Option</strong>
+                </td>
+                <td width="1089" class="linesblk"><strong>Result</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Block</td>
+                <td class="lines">Prevents the   Batch from Finishing when there are open 
+              incidents for the Batch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Warn</td>
+                <td class="lines">Confirm whether or not to proceed with Finishing the Batch when open incidents are found.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Allow</td>
+                <td class="lines">Batches will continue to Finished whether or not there are open incidents.</td>
+            </tr>
+        </table>
+        <p>Note: Decisions you make in <a href="../../docs/policies/BatchSamplePolicy.htm">BatchSamplePolicy</a> 
+  determine how the <a href="gqm_batchstages.htm#StageLifeCycle">Stage Life Cycle</a> 
+  impacts the Batch Life Cycle. Your BatchSamplePolicy decision determines whether 
+  or not Stages must be released before a Batch can be released. </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

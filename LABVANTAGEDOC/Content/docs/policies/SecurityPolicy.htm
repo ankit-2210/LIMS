@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Security Policy</title>
+        <meta name="description" content="Describes the Security Policy, which determines the level of security to which the system is configured." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Security Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Security Policy determines the level of security to which the system is 
+  configured.</p>
+        <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/policies/securitypolicy001.png" width="162" height="176" alt="" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="5">
+                </td>
+                <td> Although all Users are subject to the same Security Policy, you can provide 
+      more stringent security for Virtual Users using the Virtual Custom node. 
+      Standard Users can thereby derive their security settings from the Sapphire 
+      Custom node, while Virtual Users derive their security settings from the 
+      Virtual Custom node.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">REST Services</td>
+                <td class="lines"> Determines the level of security when running REST Web 
+      Services: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines"> Determines if REST Web Services are enabled within 
+            a configuration: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>REST Web Service requests will be accepted.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>REST Web Service requests will be rejected. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Enforce SSL</td><td class="lines"> Determines if REST Web Services must be run over 
+            an HTTPS (SSL/TLS) connector: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>REST Web Service requests will be accepted only if they run 
+                  over an HTTPS (SSL/TLS) connector. This is the default.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>REST Web Service requests will be accepted whether or not 
+                  they run over an HTTPS (SSL/TLS) connector.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Host Access List</td><td class="lines"> This is provided to allow "host checking", 
+            which restricts the machines that can process a REST Web Service request. 
+            You can define a list of hostnames or IP addresses here, then REST 
+            Web Services can be run only if the request is sent to one of these 
+            hosts. 
+            <p>Note that if you add an item to this property collection, it assumes 
+              you are doing host checking - even if all three of the properties 
+              below are left blank.</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Type</td><td class="lines">Determines whether the "IP Address" 
+                  or "Host Name" is used to conduct host checking.</td></tr><tr align="left" valign="top"><td class="lines">IP or Host Name</td><td class="lines">IP Address or Host Name used to conduct host 
+                  checking, depending on which you specified above.</td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"> Provides control over each host: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Enables the connection.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Disables the connection.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Action Processing and Permitted Actions</td><td class="lines">As of LabVantage 8.5, these settings have been moved to the <a href="RESTPolicy.htm">REST Policy</a>.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Web Services</td>
+                <td class="lines"> Determines the level of security when running Axis/JAX 
+      Web Services: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines"> Determines if Axis/JAX Web Services are enabled within 
+            a configuration: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Web Service requests will be accepted.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Web Service requests will be rejected. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Action Processing</td><td class="lines"> Determines the scope of Action processing supported 
+            by Axis/JAX Web Services: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                  the LabVantage System Action Public Interfaces.</td></tr><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>Prevents all Action processing. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Permitted Actions" 
+                  (below) to be called and processed.</td></tr><tr align="left" valign="top"><td align="right">Defined By Roles</td><td>=</td><td>Allows only the Actions allowed by the User's Role Level Access 
+                  to be called and processed. To use this option, you must grant 
+                  the desired Role-Level Access to each required Action using 
+                  the "Manage Roles" button on the <a href="../maint/actions.htm#ActionListPage">Action 
+                  List Page</a>.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Permitted Actions</td><td class="lines">Actions that can be called and processed if "Action 
+            Processing" (above) is "Restricted":<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">Action that can be called and processed.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Allow Action Class Processing</td><td class="lines">Determines whether or not (Yes/No) Action classes 
+            can be used in Action or Action Block processing calls. The default 
+            is No.</td></tr><tr align="left" valign="top"><td class="lines">Allow Unregistered SQL</td><td class="lines">Determines the type of query arguments that can be 
+            processed: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not allow SQL text to be processed on the Application 
+                  Server when received from Web Services. This allows only a sqlcode 
+                  (integer), which equates to the SQL text in the SQL register. 
+                  This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows SQL text to be processed on the Application Server. 
+                  This is provided for backward-compatibility with LabVantage 
+                  6.0.2 and earlier.</td></tr></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Action Command</td>
+                <td class="lines"> Determines the scope of Action processing supported when 
+      POSTing and GETing URL requests: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">POST Action Processing</td><td class="lines"> Determines the scope of Action processing supported 
+            when POSTing the URL request 
+            <p style="margin-left: 1em">rc?command=action&amp;actionid=[actionid] 
+              URL request</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                  the LabVantage System Action Public Interfaces.</td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Permitted Actions" 
+                  (below) to be called and processed. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">GET Action Processing</td><td class="lines"> Determines the scope of Action processing supported 
+            when GETing the URL request 
+            <p style="margin-left: 1em">rc?command=action&amp;actionid=[actionid] 
+              URL request</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                  the LabVantage System Action Public Interfaces.</td></tr><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>Prevents all Action processing. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Permitted Actions" 
+                  (below) to be called and processed.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Permitted Actions</td><td class="lines">Actions that can be called and processed if "POST 
+            Action Processing" or "GET Action Processing" (above) 
+            is "Restricted":<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">Action that can be called and processed.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Allow Action Class Processing</td><td class="lines">Determines whether or not (Yes/No) Action classes 
+            can be used in Action or Action Block processing calls. The default 
+            is No.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Web Requests</td>
+                <td class="lines"> Determines the scope of Action processing supported by 
+      the ProcessAction request:
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action Processing</td><td class="lines">Determines the scope of Action processing supported 
+            by the ProcessAction Ajax request: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                  the LabVantage System Action Public Interfaces.</td></tr><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>Prevents all Action processing. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Permitted Actions" 
+                  (below) to be called and processed.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Permitted Actions</td><td class="lines">Actions that can be called and processed if "Action 
+            Processing" (above) is "Restricted":<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">Action that can be called and processed.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">POST Only</td><td class="lines">Determines whether or not (Yes/No) Ajax calls must 
+            use the POST request method. The default is Yes.</td></tr><tr align="left" valign="top"><td class="lines">Allow Action Class Processing</td><td class="lines">Determines whether or not (Yes/No) Action classes 
+            can be used in Action or Action Block processing calls. The default 
+            is No.</td></tr><tr align="left" valign="top"><td class="lines">Allow Unregistered SQL</td><td class="lines">Determines the type of query arguments that can be 
+            processed: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not allow SQL text to be processed on the Application 
+                  Server when received from Ajax requests. This allows only a 
+                  sqlcode (integer), which equates to the SQL text in the SQL 
+                  register. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows SQL text to be processed on the Application Server. 
+                  This is provided for backward-compatibility with LabVantage 
+                  6.0.2 and earlier.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Allow Unregistered File Command</td><td class="lines"><p>Yes or No. Default is No. If 'Yes' the LabVantage browser interface allows any file to be called using the command=file request controller parameter. The only restriction is access to files within the deployment directories.</p><p>Example: /rc?command=file&amp;file=/WEB-CORE/web-core.props</p><p>When this property is set to 'No' and the page is not registered, the application will return an error stating that access to the requested resource has been denied.</p><p>To register a page, navigate to System Admin &gt; Web Page Designer &gt; Pages</p><p>Query the existing page and edit.</p><p>Assign the category "File Command"</p><p><img src="../../images/policies/securitypolicy003.png" width="264" height="212" alt="" /></p></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Remote Java API</td>
+                <td class="lines"> Determines the scope of Action processing supported by 
+      remote Java API calls from sapphire.accessor classes constructed using a 
+      RAK file (Remote Access Key): 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action Processing</td><td class="lines"> Determines the scope of Action processing supported 
+            by remote Java API calls from sapphire.accessor classes constructed 
+            using a RAK file (Remote Access Key): 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                  the LabVantage System Action Public Interfaces. This is the 
+                  default.</td></tr><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>Prevents all Action processing. </td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Permitted Actions" 
+                  (below) to be called and processed.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Permitted Actions</td><td class="lines">Actions that can be called and processed if "Action 
+            Processing" (above) is "Restricted":<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">Action that can be called and processed.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Allow Action Class Processing</td><td class="lines">Determines whether or not (Yes/No) Action classes 
+            can be used in Action or Action Block processing calls. The default 
+            is Yes.</td></tr><tr align="left" valign="top"><td class="lines">Allow Unregistered SQL</td><td class="lines">Determines the type of query arguments that can be 
+            processed: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not allow SQL text to be processed on the Application 
+                  Server when received from a remote Java Public API call. This 
+                  allows only a sqlcode (integer), which equates to the SQL text 
+                  in the SQL register. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows SQL text to be processed on the Application Server. 
+                  This is provided for backward-compatibility with LabVantage 
+                  6.0.2 and earlier.</td></tr></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Session Management</td>
+                <td class="lines"> Determines session security: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+            NOTE:</span></td><td class="lines"> Only "Session Binding", "Encrypt ConnectionId", 
+            "Allow ConnectionId In Request", and "Dedicated ConnectionId 
+            In Request" can be used with REST Services.</td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Session Binding</td><td class="lines"> Determines if a browser connection is bound to a 
+            specific entity: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>Connection is not bound. This is the default.</td></tr><tr align="left" valign="top"><td align="right">IP Address</td><td>=</td><td>All browser requests must originate from the same IP address 
+                  as the original connection. This restricts transfer of a ConnectionId 
+                  from one host to another.</td></tr><tr align="left" valign="top"><td align="right">Host Name</td><td>=</td><td>All browser requests must originate from the same hostname 
+                  as the original connection. This restricts transfer of a ConnectionId 
+                  from one host to another. Be advised that hostnames may not 
+                  always be resolvable or resolved (as per servlet specification) 
+                  and will revert to IP address.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Encrypt ConnectionId</td><td class="lines">Determines whether or not (Yes/No) the ConnectionId 
+            is encrypted. The default is No.</td></tr><tr align="left" valign="top"><td class="lines">Allow ConnectionId In Request</td><td class="lines">Determines if the ConnectionId (specified in the cookie) 
+            can be submitted to the server through the URL (using GET) or a form 
+            (using POST): 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Prevents the ConnectionId to be submitted to the server using 
+                  a GET or POST by disabling functionality that derives the ConnectionId 
+                  from the request object. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows the ConnectionId to be submitted to the server using 
+                  a GET or POST. This is provided for backward-compatibility with 
+                  LabVantage 6.0.2 and earlier.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Match ConnectionId In Session</td><td class="lines">Ensures that the ConnectionId submitted to the server 
+            matches the one stored in the User's session object on the Application 
+            Server: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Prevents the ConnectionId from being submitted to the server 
+                  by setting the connectionid cookie on the client browser. This 
+                  matches the ConnectionId in the cookie with the ConnectionId 
+                  in the server session object.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows the ConnectionId to be submitted to the server by setting 
+                  the connectionid cookie on the client browser. This is provided 
+                  for backward-compatibility with LabVantage 6.0.2 and earlier. 
+                  This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Match User Agent In Session</td><td class="lines">Determines how security is implemented for the UserAgent 
+            string: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Prevents the browser UserAgent details sent with the original 
+                  connection to be matched to the browser UserAgent details in 
+                  the server session object. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Matches the browser UserAgent details sent with the original 
+                  connection to the browser UserAgent details in the server session 
+                  object. This is provided for backward-compatibility with LabVantage 
+                  6.0.2 and earlier.</td></tr></table><p>Note that this is only a deterrent. Even with a value of "No", 
+              two browsers can have the same UserAgent string (especially Chrome).</p></td></tr><tr align="left" valign="top"><td class="lines">Dedicated ConnectionId</td><td class="lines"> Ensures that a ConnectionId obtained through a User 
+            logon cannot be used in REST or Axis/Jax Web Service requests, and 
+            a ConnectionId obtained through a REST or Axis/JAX Web Service cannot 
+            be used to access LabVantage through a User logon in the browser: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Allows a ConnectionId obtained through a User logon from being 
+                  used in REST or Axis/JAX Web Service requests. Allows a ConnectionId 
+                  obtained through a REST or Axis/JAX Web Service from being used 
+                  to access LabVantage through a User logon in the browser.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Prevents a ConnectionId obtained through a User logon from 
+                  being used in REST or Axis/JAX Web Service requests. Prevents 
+                  a ConnectionId obtained through a REST or Axis/JAX Web Service 
+                  from being used to access LabVantage through a User logon in 
+                  the browser. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Show Page Name in URL</td><td class="lines"> Determines whether or not the LabVantage page name 
+            is displayed in the Request Controller command displayed in the URL 
+            on the browser address bar: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Prevents the LabVantage page name from being displayed in 
+                  the URL. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Allows the LabVantage page name to be displayed in the URL.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Share History Entries</td><td class="lines">Determines if Users can access other Users' history 
+            entries: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Checks the history entry against the current User. If the 
+                  history entry was created by a different User, history retrieval 
+                  is blocked for the current User. This prevents Users from accessing 
+                  other Users' history entries and accessing pages by copying 
+                  the URL and state identifiers and sending them to another User. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Does not block history retrieval.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Show Environment Details</td><td class="lines">Determines whether or not environment details are shown in the debug console. "No" is the default.</td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+            NOTE:</span></td><td class="lines"> The ConnectionId is random and is not generated in 
+            any defined sequence.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Request Filter</td>
+                <td class="lines"> Determines how the request is filtered: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines">Determines whether or not (Yes/No) any of the request 
+            filter options should be enforced. This assumes that the filter has 
+            been correctly configured and not disabled elsewhere. The default 
+            is Yes.</td></tr><tr align="left" valign="top"><td class="lines">Sanitize Request</td><td class="lines"> Determines whether or not (Yes/No) the request should 
+            be sanitized if violations are detected. Sanitizing simply modifies 
+            the violation to make it harmless. The default is Yes.</td></tr><tr align="left" valign="top"><td class="lines">Do Not Filter Query Strings</td><td class="lines"> Determines how query strings are filtered: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Query String</td><td class="lines"> Defines a set of query strings (request parameters) 
+                  that should not be filtered. If the query string is found in 
+                  the request, it will be ignored and passed on to the request 
+                  controller for normal processing. 
+                  <p>Query strings accept wild cards to define generic requests. 
+                    For example, "*nodemaintenance*" will ignore all 
+                    requests with the word nodemaintenance in the query string.</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Do Not Filter Parameters</td><td class="lines"> Determines how request parameters are filtered: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Parameter</td><td class="lines">Defines a set of request parameters that should 
+                  not be filtered.<br />
+                  These parameters will be ignored when checking parameters for 
+                  security violations. However, other parameters in the request 
+                  will still be checked.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">JS Injections</td><td class="lines"> Defines a set of JavaScript injections and associated 
+            replacements: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">JS Injection</td><td class="lines">Defines a set of JavaScript injections (or script 
+                  parts) that may be expected in a request. This is the minimum 
+                  script required to identify a security violation. All parameter 
+                  values are checked for JS injections.</td></tr><tr align="left" valign="top"><td class="lines">JS Replacement</td><td class="lines">If "Sanitize Request" is enabled, 
+                  this is the equivalent text modified to render the security 
+                  violation harmless.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Check for JS Parameters</td><td class="lines"> Defined parameters checked for JS injections: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Parameter</td><td class="lines">Set of parameters that are checked for JS injections 
+                  (in addition to the value).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Blocked GET Parameters</td><td class="lines"> Defined parameters blocked by a GET: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Parameter</td><td class="lines">Set of parameters that cannot be submitted using 
+                  the GET method. They must be part of a POST request.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Protect from CSRF Attack</td><td class="lines"> "Yes" enables protection against Cross-Site 
+            Request Forgery (CSRF). This is implemented by generating a User session-specific 
+            csrf token. All form submissions have the csrf token as a parameter 
+            that is added on page load when forms are proxied. The value is checked 
+            on the server-side to match the token stored in the User's session. 
+            <p>An exception to this protection occurs when a page renders a form 
+              and submits it immediately before the page finishes loading. In 
+              this case, you must take either of the following actions:</p><p style="margin-left: 1em">Either</p><table style="margin-top: 0.2em;margin-left: 2em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Change your code to include the csrf token by calling sapphire.page.addCSRFToken( 
+                  oForm ).</td></tr></table><p style="margin-left: 1em">or</p><table style="margin-top: 0.2em;margin-left: 2em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Add the URL to the "URLs to Exclude from CSRF Protection" 
+                  property below.</td></tr></table><p>As an example of how this works, consider the following page:</p><p class="code1">&lt;html&gt;</p><p class="code1">&lt;body onload='document.CSRF.submit()'&gt;</p><p class="code1">&lt;form action='http://hostname:8443/labvantage/rc?command=page&amp;page=UserList' 
+              method='POST' name='CSRF'&gt;</p><p class="code2">&lt;input type='hidden' name='keyid1' value='admin'&gt;</p><p class="code2">&lt;input type='hidden' name='sdcid' value='User'&gt;</p><p class="code1">&lt;/form&gt;</p><p class="code1">&lt;/body&gt;</p><p class="code1">&lt;/html&gt;</p><p>Without CSRF protection, calling this page from the local machine 
+              when a User has already logged on will show the User List page. 
+              With CSRF protection, the violation is logged or an error is returned 
+              stating that the csrf token invalid, depending on whether the Violation 
+              Handling property (below) is set to "Ignore" or "Error".</p></td></tr><tr align="left" valign="top"><td class="lines">URLs to Exclude from CSRF Protection</td><td class="lines">As noted above, if a page renders a form and submits 
+            it immediately before the page finishes loading, your code must either 
+            include the csrf token, or you must add the URLs to exclude from protection 
+            here.</td></tr><tr align="left" valign="top"><td class="lines">Enable Host Header Injection Filter</td><td class="lines"><p>Yes or No. Default is No. With this set to no, there is a potential for an attacker to send out a malicious link to a system that can deceive a user. With this set to yes, any client URL that does not directly access an Allowed Host Name will be denied access to LabVantage.  Proxy servers, load balancers, IP addresses and some custom portals must be populated accurately before enabling. Once enabled, the application will be accessible through URLs employing the names in the list in addition to localhost, 127.0.0.1, local server name, and server IP address.</p></td></tr><tr align="left" valign="top"><td class="lines">Allowed Host Names</td><td class="lines"><p>A collection of hosts or IP addresses through which LabVantage can be accessed via a URL. Example: limsprod.xyz.com, www.lims.xyz.com, 35.209.190.206. In order to prevent host header injection attacks, provide a list of all valid host names or IP addresses that can be used in a URL.  It is recommended to access LabVantage via localhost, 127.0.0.1, or server hostname (rather than via proxy or load balancer) whilst making this change, as these names are always allowed. Add your fully qualified domain name before enabling host header injection filtering (above).</p><p>Using the example provided here, this system could be accessed through:</p><ul><li value="1">http://limsprod   (including the case where this is not specified in the list and LIMS is running on this host)</li><li value="2">http://12.345.67.89 (where this is the IP address of the application server)</li><li value="3">http://www.lims.xyz.com</li><li value="4">http://35.209.190.206</li><li value="5">http://localhost    (browser launched on the LIMS server)</li><li value="6">http://127.0.0.1    (browser launched on the LIMS server)</li></ul><img src="../../images/policies/securitypolicy002.png" width="653" height="120" alt="" /></td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+            NOTE:</span></td><td class="lines"> A hardcoded filter blocks certain patterns in the 
+            Request Controller command=file request. For example, a User cannot 
+            access the XML configuration files in the application deployment descriptors.          </td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+            NOTE:</span></td><td class="lines"> To avoid clickjacking attacks, the Add Headers filter 
+            in the default LabVantage application deployment descriptor (web.xml) 
+            includes the X-Frame-Options HTTP response header. This header is 
+            set to SAMEORIGIN, which allows only the current site to render a 
+            page in a &lt;frame&gt; or an &lt;iframe&gt;. All other sites are 
+            blocked from framing the content in the browser. For more information, 
+            see <a href="https://www.owasp.org/index.php/Clickjacking_Defense_Cheat_Sheet">https://www.owasp.org/index.php/Clickjacking_Defense_Cheat_Sheet</a>.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Server Side File Browser</td>
+                <td class="lines"> Determines what Users can see and access in the LabVantage 
+      server-side file browser dialog. This creates a filter that blocks certain 
+      patterns in the Request Controller command=parameter pair (such as a WAR 
+      deployment descriptor). 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Show Full Path</td><td class="lines"> Determines the file path visible to the User: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Shows the file path.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Hides the file path and displays only the file location set 
+                  in the <a href="FileLocationPolicy.htm">File Location Policy</a>. 
+                  This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Allow Root Path</td><td class="lines"> Determines if the file path is passed into the file 
+            browser: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Passes the file path into the file browser.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Stops the path from being passed into the file browser. It 
+                  then defaults to the file location set in the <a href="FileLocationPolicy.htm">File 
+                  Location Policy</a>.<b><font color="#FF0000"> </font></b>This 
+                  is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Navigation Lock</td><td class="lines"> Determines how the User is allowed to navigate through 
+            the file browser file tree: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">None</td><td>=</td><td>No navigation restrictions.</td></tr><tr align="left" valign="top"><td align="right">Lock Up</td><td>=</td><td>Prevents navigation up the tree. This is the default.</td></tr><tr align="left" valign="top"><td align="right">Full Lock</td><td>=</td><td>(Default) Prevents navigation up and down the tree.</td></tr><tr align="left" valign="top"><td align="right">File Locations</td><td>=</td><td>Allows navigation to only the file locations specified in 
+                  the <a href="FileLocationPolicy.htm">File Location Policy</a>.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Enable Serverside File Browsing</td><td class="lines">Default is 'No'. All browsing of the server's directories is disabled. Change to 'Yes' if the above restrictions/allowances are to be enabled.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Groovy Script Filter</td>
+                <td class="lines"> Provides a mechanism to prevent Java packages, classes, 
+      and methods from being called from within Groovy scripts. At runtime, all 
+      class and method calls are checked against a "White List" (allowed 
+      calls) and "Black List" (disallowed calls). A call is allowed 
+      only if it is included in the White List and not included in the Black List. 
+      A security error is generated if a call is made on a Black List item. Security 
+      violations are rendered in the page when available. An error is generated 
+      in the log file based on the configuration of the "Violation Handling" 
+      collection (below).
+<p>After a Groovy script passes the security filter check for the first 
+        time, the unintercepted script is cached and used for subsequent run time 
+        script evaluation to avoid a runtime performance penalty.</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines">Enables/disables the Groovy Script Filter. </td></tr><tr align="left" valign="top"><td class="lines">White List</td><td class="lines"> Java package, class, or method that is allowed to 
+            be called in addition to these, which are always allowed: java.lang, 
+            java.util, java.math, sapphire, com.labvantage.sapphire, and all expression 
+            namespaces in the LV_Expression SDC. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Allowed Java package, class, or method</td><td class="lines">This can be a Java package name, fully-qualified 
+                  Java class name, or a specific class method separating class 
+                  and method with a hash character (#). Examples are java.io, 
+                  java.io.File, and java.io.File#length.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Black List</td><td class="lines"> Java package, class, or method that is not allowed 
+            to be called in addition to these, which are never allowed: java.lang.System#exit, 
+            java.lang.Runtime, java.lang.Thread. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Not allowed Java package, class, or method</td><td class="lines">This can be a Java package name, fully-qualified 
+                  Java class name, or a specific class method separating class 
+                  and method with a hash character (#). Examples are java.io, 
+                  java.io.File, and java.io.File#delete.</td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Query Where Filter</td>
+                <td class="lines"> "Query Where Filter" lets you define a "Black 
+      List" of SQL functions and database syntaxes and a "White List" 
+      of specific query where clauses. Query where clauses submitted from the 
+      browser client that contain any items from the "Black List" (which 
+      typically can be used in Boolean-based SQL injection to retrieve any column 
+      value using a hacking tool such as sqlmap) will result in the request being 
+      rejected for violation of security. To avoid falsely-rejected query where 
+      clauses, specifically allowed query where clauses can be configured in the 
+      "White List". 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines">Determines if query where clauses submitted by the 
+            client are checked against the "White List" and "Black 
+            List":<br /><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td> All query where clauses submitted by the client are checked 
+                  to determine if any contain items defined in the "White 
+                  List" and "Black List" (below). If any items 
+                  in the "Black List" are found, the query where clauses 
+                  are blocked. Specific query where clauses in the "White 
+                  List" are not blocked. 
+                  <p>In order to enable this feature and filter only client-side 
+                    formed query where clauses, the "SQL Obfuscation" 
+                    property in <a href="../sysconfig.htm#RSetandSQLControl">System 
+                    Admin → System Configuration → Miscellaneous Options 
+                    → RSet and SQL Control</a> must be set to "Yes".</p></td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Query where clauses submitted by the client are neither checked 
+                  nor blocked.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">White List</td><td class="lines"> Specific query where clauses allowed in the request: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Allowed Query Where Clause</td><td class="lines">Query where clause allowed when submitted by 
+                  the client.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Black List</td><td class="lines"> Items that are blocked: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Not Allowed SQL Function or Syntax</td><td class="lines">SQL function or syntax to be blocked if it exists 
+                  in query where clauses submitted by the client.</td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Java Based Attachments</td>
+                <td class="lines">
+                    <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                        <tbody>
+                            <tr align="left" valign="top">
+                                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span>
+                                </td>
+                                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Java Attachments Role</td>
+                                <td class="lines">Select a Role. Any user who has been granted this role will be permitted to add JAR files to Attachment Handlers and/or Reports if enabled. If no role is specified, all users have this permission assuming this is enabled below.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Enable On Attachment Handlers</td>
+                                <td class="lines">A component of the SDMS Module, <a href="../attachments/attachment-handlers.htm">Attachment Handlers</a> can use Java or Talend code to process Data Captures. If "No", any JAR files on an Attachment Handler will be ignored.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Enable on Reports</td>
+                                <td class="lines"><a href="../maint/reports.htm">Reports</a> can use Java or Talend code to generate output. If "No", any JAR files on a Reports Library will be ignored.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Run Ant</td>
+                <td class="lines">Determines whether or not to allow ANT scripts to be run from within LabVantage. When set to "No", the Run ANT wizard is disabled and any user who navigates to System Admin &gt; System Tools &gt; Run ANT will see the message "Run Ant functionality is not available on this  system".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">File Upload and Download</td>
+                <td class="lines">
+                    <p>Works in conjunction with the Known File Types settings in the <a href="FileLocationPolicy.htm">File Location Policy</a> to enable checking the signature of a file and block the upload if the file type is not verified. Also enables or disables inline viewing of attachments.</p>
+                    <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                        <tbody>
+                            <tr align="left" valign="top">
+                                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span>
+                                </td>
+                                <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Check File Type on Upload</td>
+                                <td class="lines">Yes or No. Default is Yes. If the contents of the file do not match the file type according to settings in the File Location policy (magic bytes), the upload will be blocked. If set to 'No' this is not checked and files with allowed extensions will be permitted without checking the signature.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Max File Size for File Type check in Megabytes</td>
+                                <td class="lines">Default is -1 or unlimited. Checking very large files could take an extended amount of time. Any files larger than this file size (number) will not be checked.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td class="lines">Suppress Inline Attachment Viewing</td>
+                                <td class="lines">Yes or No. Default is No. Yes would not allow inline viewing of attachments and would require the user to download attachments locally for viewing or editing. Users would need to re-upload the file if changes were made.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Violation Handling</td>
+                <td class="lines"> Determines what happens when a security violation occurs: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Notification</td><td class="lines">Determines if you want to receive security violation notificaitons via email.<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                    Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                    Description</span></td></tr><tr align="left" valign="top"><td class="lines">Email</td><td class="lines">Determines if violations are sent by email:<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enable</td><td class="lines">Yes = violations are sent by email. The 
+                            default is No.</td></tr><tr align="left" valign="top"><td class="lines">EmailTo</td><td class="lines">Destination email address.</td></tr><tr align="left" valign="top"><td class="lines">EmailFrom</td><td class="lines">Source email address.</td></tr></tbody></table></td></tr></tbody></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right" bgcolor="#DCDCDC"><b>NOTE:</b></td><td>&#160;</td><td>Security violations are written to the security log for review. Processing is rejected and an appropriate error is returned to the client (depending on the source of the violation).</td></tr></table></td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|Product-Specific JavaScript|DataEntry">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>de_dataentry.js</title>
+        <meta name="description" content="Specialized JavaScript function not implemented in the JavaScript Global API." />
+        <link rel="stylesheet" href="../../../css/sphsty.css" type="text/css" />
+        <script src="../../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF" text="#000000" style="margin-left: 0.5em; margin-top: 0.5em; margin-right: 0.5em">
+        <table width="99%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3"><big><font color="#FFFFFF">dataentry.js for Data Entry 
+      Pages </font></big>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsUsage">Usage</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Functions for Data Entry pages.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsLocation">Location</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>WEB-OPAL\pagetypes\dataentry\scripts\dataentry.js</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsFunctions">Functions</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b>All 
+      Public Functions</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0em" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#getActionButtonIframe">getActionButtonIframe()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#getActionButtonPage">getActionButtonPage()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#getChangesMade">getChangesMade()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#getCurrentPage">getCurrentPage()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#getCurrentUser">getCurrentUser()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#getDataEntryRsetList">getDataEntryRsetList()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#getKeyid1">getKeyid1()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#getQueryId">getQueryId()</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="10">&#160;</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150">
+                                <p class="index1"><a href="#getRSetId">getRSetId()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150">
+                                <p class="index1"><a href="#getSdcId">getSdcId()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150">
+                                <p class="index1"><a href="#getSelectedDataitems">getSelectedDataitems()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150"><a href="#getSelectedDatasets">getSelectedDatasets()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150"><a href="#getSelectedIds">getSelectedIds()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150"><a href="#getSelectedPrimary">getSelectedPrimary()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150"><a href="#setESigReason">setESigReason(reason)</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="150"><a href="#setPageLoadCompleted">setPageLoadCompleted()</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="10">&#160;</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">&#160; </td>
+                            <td> 
+            &#160;
+          </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getActionButtonIframe"></a>getActionButtonIframe()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Gets the iframe containing the server-side code that 
+  executes Action buttons.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getActionButtonPage"></a>getActionButtonPage()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Gets the page containing the server-side code that 
+  executes Action buttons.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getChangesMade"></a>getChangesMade()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Determines whether or not the data entry page has 
+  changed.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">true</td>
+                <td>Page has changed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">false</td>
+                <td>Page has not changed.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getCurrentPage"></a>getCurrentPage()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Returns the URL of the current page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>This function assumes the variables <b>pagedataCommand</b> and <b>pagedataPage</b> 
+      are populated in the page.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getCurrentUser"></a>getCurrentUser()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns the current User.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getDataEntryRsetList"></a>getDataEntryRsetList()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Gets the <b>rset</b> list from the dataentrylist or 
+  dataentrygrid Element.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getKeyid1"></a>getKeyid1()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns keyid1.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">keyid1</td>
+                <td> Value of keyid1 in the <b>submitdata</b> form. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getQueryId"></a>getQueryId()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns Query Id.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getRSetId"></a>getRSetId()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Gets the <b>rsetid</b>.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getSdcId"></a>getSdcId()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns SDC Id.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getSelectedDataitems"></a>getSelectedDataitems()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns selected Data Items.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">selecteddataitems</td>
+                <td> Selected Data Items in the format: 
+      <p style="margin-left: 1em; margin-bottom: 0em"> keyid1|keyid2|keyid3|paramlistid|paramlistversionid|variantid|dataset|paramid|paramtype|replicateid</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getSelectedDatasets"></a>getSelectedDatasets()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns selected Data Sets.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">selectedDatasets</td>
+                <td> Selected Data Sets in the format: 
+      <p style="margin-left: 1em; margin-bottom: 0em"> keyid1|keyid2|keyid3|paramlistid|paramlistversionid|variantid|dataset</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getSelectedIds"></a>getSelectedIds()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns keyids of selected SDIs.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Ids</td>
+                <td> Selected SDI keys in the format: 
+      <p style="margin-left: 1em"> keyid1|keyid2|keyid</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="getSelectedPrimary"></a>getSelectedPrimary()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Returns keyids of selected SDIs only when the SIDs 
+  are selected using the checkbox in the Data Entry page.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Ids</td>
+                <td> Selected SDI keys in the format: 
+      <p style="margin-left: 1em"> keyid1|keyid2|keyid3</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setESigReason"></a>setESigReason( 
+      reason )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Sets the Audit reason back onto the opener page, which 
+  is called from the ESig popup page.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">reason</td>
+                <td>Audit reason.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setPageLoadCompleted"></a>setPageLoadCompleted()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Hides the progress bar &lt;div&gt; and sets the <b>_pageLoaded</b> 
+  variable to true.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None. </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p style="margin-left: 2em">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

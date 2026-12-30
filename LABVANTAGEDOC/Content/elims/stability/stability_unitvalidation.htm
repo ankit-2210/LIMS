@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Stability">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Stability Unit Validation</title>
+        <meta name="description" content="Specific to Stability Module. Describes Unit validation throughout the Stability module." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1>&#160;</h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Stability Unit Validation</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>Throughout Stability and Studies you will define Units of Measure. Unit Validation will be performed at each level to ensure proper calculations. If the Units do not match, and a conversion has not been defined, an error occurs. Consider establishing Unit Conversions when different Units may be defined at each level. See <a href="../../docs/maint/units.htm">Units</a> for detailed information about defining Unit Conversions. You should define a Conversion to and from each possible Unit.</p>
+        <p>&#160;</p>
+        <p>Unit Validation occurs at the following levels:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="5">•</td>
+                <td width="478">When a container is   specified in a Protocol or a Study. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When a Container is specified at the Plan/Product   combination level of a Protocol, all Units of the Plan will be validated against   the Container unit. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Specifying a Container in a Study, all units in   the Plans of the Study will be validated against the Container unit. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Changing the unit at different levels of a   Plan, Unit Validation will occur with the Container unit of the Study or of the   ProtocolProductPlan. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When a Trackitem unit is added to or edited in a   Study.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Study Container Unit and Pull Amount Unit in   PlanItem Property are validated against the TrackItem unit. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>PlanItem WorkItem Units are validated against   Container Unit only when TrackItem inventory calculation converts them to   Container Unit of the Study before the calculation.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>PlanWorkItem units are excluded from validation as   they are meant to be definition data only, they become real on applying at the   PlanItem level. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>On Approval of a Study, all units are   validated. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <td>
+            <h2>Error Messages</h2>
+            <p>Each time units are validated, if the Units do not match and there is no Unit Conversion defined, an error message defining the missing conversion will be generated. </p>
+            <p>For example: </p>
+            <p>When creating a Study you specify a Container Unit, all units in   the Plans of the Study will be validated against this Container unit. In this example the Container Unit in the Study is ml.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_uvstudyunitml.png" width="838" height="178" />
+            </p>
+            <p>&#160;</p>
+            <p> When you attempt to add a Plan with a Pull Amount Unit different from the Study Container unit, the 
+          following error is generated.</p>
+            <p>
+                <img src="../../images/elims/stability/stability_unitvalidationerror2.png" width="771" height="395" />
+            </p>
+            <p>&#160;</p>
+            <p>You can avoid this error by defining Unit Conversions from ml to mg and vice versa. The unit conversion rule must be defined from Pull Amount Unit to Study Container unit.</p>
+            <p>See <a href="../../docs/maint/units.htm">Unit Conversions</a> for more information.</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </td>
+    </body>
+</html>

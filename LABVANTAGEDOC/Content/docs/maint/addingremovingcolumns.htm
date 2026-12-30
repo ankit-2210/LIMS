@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Adding Or Removing Columns</title>
+<meta name="description" content="Altering these Oracle tables will require an app server restart." />
+<link href="../../css/lvs.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<h1>Altering These Oracle Tables Will Require an App Server Restart</h1>
+	<p>LabVantage provides a mechanism for altering tables through the LabVantage application. Examples of alterations include adding or deleting columns to/from a table. If your database is Oracle,  data model changes to the below tables are known to result in "package  state" errors. An example of such is ORA-04068: existing state of packages has been discarded. These are not errors per se, but rather simply a condition whereby some database-level cached data needed to be reset due to the data mode change. The most common tables to which additions are made include department, sysuser, and sdidata (SDCs: Department, User, and DataSet).</p> 
+	<p>To avoid package state conditions, the app server software should be restarted immediately after making data model changes to the below tables. If an ORA-04068 error is observed, restart the app server software being that JBoss, WebLogic or WebSphere. This will clear out all existing database connections and place all new connections in the same state.</p>
+	<p>The below list is not to be taken as permission to modify these tables without consequence. Only the tables marked with an asterisk ( * ) are those that are represented in LabVantage as part of an SDC. The remainder are system tables with which the users of the LabVantage application cannot directly interact. All data model changes should be made through the LabVantage application.</p>
+	<ul>
+	  <li>changelog*      </li>
+	  <li>connection	    </li>
+	  <li>connectionlog	    </li>
+	  <li>department*	    </li>
+	  <li>departmentsysuser	    </li>
+	  <li>productqueryarg	    </li>
+	  <li>productqueryunion	    </li>
+	  <li>query*	    </li>
+	  <li>queryarg	    </li>
+	  <li>queryrep	    </li>
+	  <li>queryunion	    </li>
+	  <li>role*	    </li>
+	  <li>rset	    </li>
+	  <li>rsetitems	    </li>
+	  <li>rsetitemsds	    </li>
+	  <li>rsetitemsnl	    </li>
+	  <li>rsetlog	    </li>
+	  <li>sdc*	    </li>
+	  <li>sdcsecurity	    </li>
+	  <li>sdidata*	    </li>
+	  <li>sdirole	    </li>
+	  <li>sdisecuritydepartment	    </li>
+	  <li>sdisecurityset	    </li>
+	  <li>securitysetitem	    </li>
+	  <li>securitysetsdc	    </li>
+	  <li>sysref	    </li>
+	  <li>sysrefcolumn	    </li>
+	  <li>sysuser*	    </li>
+	  <li>sysuserrole	    </li>
+	  <li>taskexec* </li>
+</ul>
+<p>&#160;</p>
+</body>
+</html>

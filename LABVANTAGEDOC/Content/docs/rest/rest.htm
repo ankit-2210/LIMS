@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|Web Services|REST Web Services|Introduction">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage REST Web Services</title>
+        <meta name="description" content="Describes the LabVantage REST API with examples.  This API allows client requests to be issued and executed    using Web Services that are compliant with the REST architectural style for    networked hypermedia applications." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          LabVantage REST Web Services</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Introduction">Introduction</a>
+                                                </p>
+                                                <p class="index2"><a href="#Overview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#Terminology">Terminology</a>
+                                                </p>
+                                                <p class="index2"><a href="#Security">Security</a>
+                                                </p>
+                                                <p class="index2"><a href="#ClientTools">Client Tools</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1">
+                                                <p class="index1"><a href="#LabVantageRESTAPI">LabVantage 
+                      REST API</a> </p>
+                                                <p class="index2"><a href="#SecurityPolicyandRESTPolicy">SecurityPolicy 
+                      and RESTPolicy</a>
+                                                </p>
+                                                <p class="index2"><a href="#CreatingaConnection">Creating 
+                      a Connection</a>
+                                                </p>
+                                                <p class="index2"><a href="#BuiltInAPIDocumentation">Built-In 
+                      API Documentation</a>
+                                                </p>
+                                                <p class="index2"><a href="#Examples">Examples</a>
+                                                </p>
+                                                <p class="index3"><a href="#Connections">Connections</a>
+                                                </p>
+                                                <p class="index3"><a href="#Actions">Actions</a>
+                                                </p>
+                                                <p class="index3"><a href="#SDCs">SDCs</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#HTTPS">HTTPS</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="Introduction"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Introduction</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Overview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>LabVantage REST Web Services allow client requests to be issued and executed 
+  using Web Services that are compliant with the REST architectural style for 
+  networked hypermedia applications. REST defines a formal set of constraints, 
+  as defined in <a href="http://www.ics.uci.edu/%7Efielding/pubs/dissertation/rest_arch_style.htm">http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm</a>. 
+  LabVantage provides its own REST API that complies with these constraints as 
+  follows:</p>
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2" width="100%">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk" width="10%"><b>REST Constraint</b>
+                </td>
+                <td class="linesblk" width="45%"><b>Description of REST Constraint</b>
+                </td>
+                <td class="linesblk" width="45%"><b>LabVantage REST API Compliance</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Client-Server</td>
+                <td class="lines">A uniform interface separates clients from servers. This 
+      separation of concerns means that, for example, clients are not concerned 
+      with data storage, which remains internal to each server, so that the portability 
+      of client code is improved. Servers are not concerned with the user interface 
+      or user state, so that servers can be simpler and more scalable. Servers 
+      and clients may also be replaced and developed independently, as long as 
+      the interface between them is not altered.</td>
+                <td class="lines">The LabVantage REST API makes no assumptions about the client 
+      implementation other than it must support the ability to submit and receive 
+      HTTP GET, PUT, POST and DELETE requests and the creation and interpretation 
+      of JSON string data. The API and resource URIs are agnostic to the data 
+      structures and implementation patterns in the LabVantage server application 
+      and database.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Stateless</td>
+                <td class="lines">The clientserver communication is further constrained 
+      by no client context being stored on the server between requests. Each request 
+      from any client contains all the information necessary to service the request, 
+      and session state is held in the client. The session state can be transferred 
+      by the server to another service such as a database to maintain a persistent 
+      state for a period and allow authentication. The client begins sending requests 
+      when it is ready to make the transition to a new state. While one or more 
+      requests are outstanding, the client is considered to be in transition. 
+      The representation of each application state contains links that may be 
+      used the next time the client chooses to initiate a new state-transition.</td>
+                <td class="lines">The LabVantage REST API assumes that each request is independent 
+      of the last and self-contained in its definition. However, each request 
+      (with a few exceptions) must contain a connection token (ConnectionId) that 
+      represents the LabVantage authentication of the request. See <a href="#CreatingaConnection">Creating 
+      a Connection</a> for details.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Cacheable</td>
+                <td class="lines">As on the World Wide Web, clients and intermediaries can 
+      cache responses. Responses must therefore, implicitly or explicitly, define 
+      themselves as cacheable, or not, to prevent clients from reusing stale or 
+      inappropriate data in response to further requests. Well-managed caching 
+      partially or completely eliminates some clientserver interactions, 
+      further improving scalability and performance.</td>
+                <td class="lines">The LabVantage REST API caches responses where possible. 
+      However, due to the dynamic nature of the data, this is often impractical.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Layered System</td>
+                <td class="lines">A client cannot ordinarily tell whether it is connected 
+      directly to the end server, or to an intermediary along the way. Intermediary 
+      servers may improve system scalability by enabling load balancing and by 
+      providing shared caches. They may also enforce security policies.</td>
+                <td class="lines">The LabVantage REST API makes no assumptions about layers 
+      of hardware and/or software between the client and the server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Code on Demand (optional)</td>
+                <td class="lines">Servers can temporarily extend or customize the functionality 
+      of a client by the transfer of executable code. Examples of this may include 
+      compiled components such as Java applets and client-side scripts such as 
+      JavaScript. "Code on demand" is the only optional constraint of 
+      the REST architecture.</td>
+                <td class="lines">The LabVantage REST API does not implement code on demand.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" rowspan="5">Uniform Interface</td>
+                <td class="lines">The uniform interface constraint is fundamental to the design 
+      of any REST service. The uniform interface simplifies and decouples the 
+      architecture, which enables each part to evolve independently. The four 
+      constraints for this uniform interface are:</td>
+                <td>&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Identification of Resources 
+      <p>Individual resources are identified in requests using URIs as resource 
+        identifiers. The resources themselves are conceptually separate from the 
+        representations that are returned to the client. For example, the server 
+        may send data from its database as HTML, XML or JSON, none of which are 
+        the server's internal representation.</p></td>
+                <td class="lines">See <a href="#LabVantageRESTAPI">LabVantage REST API</a> 
+      for request details. Additional request data and all server responses are 
+      sent using JSON representations.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Manipulation of Resources through these Representations 
+      <p>When a client holds a representation of a resource, including any metadata 
+        attached, it has enough information to modify or delete the resource.</p></td>
+                <td class="lines">See the <a href="#LabVantageRESTAPI">LabVantage REST API</a> 
+      for details of the JSON representation manipulation process through GET, 
+      POST, PUT and DELETE. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Self-Descriptive Messages 
+      <p>Each message includes enough information to describe how to process the 
+        message. For example, which parser to invoke may be specified by an Internet 
+        media type (previously known as a MIME type). Responses also explicitly 
+        indicate their cache-ability.</p></td>
+                <td class="lines">Each LabVantage REST API request is self-contained in its 
+      definition.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Hypermedia as the Engine of Application State (HATEOAS) 
+      <p>Clients make state transitions only through actions that are dynamically 
+        identified within hypermedia by the server (e.g., by hyperlinks within 
+        hypertext). Except for simple fixed entry points to the application, a 
+        client does not assume that any particular action is available for any 
+        particular resources beyond those described in representations previously 
+        received from the server.</p></td>
+                <td class="lines">The LabVantage REST API does not currently implement HATEOAS.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Terminology"></a>Terminology</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The LabVantage REST API follows the standardized patterns and conventions described 
+  using the LabVantage terminology below.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>Resources</b><p>"Resources" identify the LabVantage entities that are exposed 
+        in the REST API. Generally, these are SDCs (such as Samples). Resources 
+        are defined in the RESTPolicy.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>Collections</b><p>"Collections" are arrays of resources (such as a collection 
+        of Samples) that are often generated as a result of a resource request, 
+        but may be manually created for updating resources.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>Endpoints</b><p>"Endpoints" are the URLs that represent the resources, collections, 
+        sub-resources and sub-resource collections that are defined in the RESTPolicy. 
+        For example, /rest/sdc/samples/S1 represents the Sample S1, whereas /rest/sdc/samples?queryid=TodaysSamples 
+        represents the collection of Samples for today. </p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>"System endpoints" define a basic set of resources for 
+            checking to determine if the REST API is operational and accessing 
+            the built-in API documentation, establishing connection with the REST 
+            API, and finding/executing LabVantage System Actions.</td></tr><tr align="left" valign="top"><td>•</td><td> "SDC endpoints" provide access to SDC data using HTTP 
+            methods and LabVantage Actions. SDC endpoints are defined using the 
+            RESTPolicy. The RESTPolicy contains several OOB endpoints defined 
+            for entities such as Samples, Sample Tests, Sample Data Sets, Sample 
+            Data Items, etc. Additional SDC endpoints can also be defined. An 
+            SDC Resource can point to a "Primary Resource" or a "Sub 
+            Resource": 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>A "Primary Resource" is an SDC or sub-classed SDC, 
+                  the latter queried using a restrictive where to restrict the 
+                  type of Primary Resource exposed (such as only a "QC" 
+                  Sample Type).</td></tr><tr align="left" valign="top"><td>•</td><td>A "Sub Resource" defines the details linked to an 
+                  SDC (such as Tests, Data Sets, Data Items, detail tables, etc.). 
+                  Sub Resources are defined in the same manner as Primary Resources, 
+                  but can be used only in conjunction with Primary Resources. 
+                  Sub Resources cannot be requested independently of a Primary 
+                  Resource. A Primary Resource will have a defined set of Sub 
+                  Resources that can be accessed. Sub Resources can also be represented 
+                  as collections.</td></tr><tr align="left" valign="top"><td>•</td><td>A "Reverse FK Sub Resource" is a specialized Sub 
+                  Resource that is used to define reverse foreign-key relationships 
+                  (such as Batch Samples).</td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>HTTP Methods</b><p>HTTP methods identify the type of request being sent to the API as described 
+        below. The term "generally used for" is applied to POST, PUT 
+        and DELETE methods, as the methods are mapped to LabVantage System Actions 
+        that may not exactly create, update or delete data. For example, a DELETE 
+        method on a Sample may mark the Sample as deleted rather than actually 
+        deleting it. These mappings are defined in the RESTPolicy. </p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>GET is used for retrieving data (such as "get the list (collection) 
+            of Samples created today").</td></tr><tr align="left" valign="top"><td>•</td><td>POST is generally used for creating data (such as "create a 
+            new Sample with the following column values"). POST sends data 
+            to the server to add a Primary or Sub Resource and returns a JSON 
+            object containing a collection/array of the resource data created 
+            along with a definition of the Action call made.</td></tr><tr align="left" valign="top"><td>•</td><td>PUT is generally used for updating data (such as "update the 
+            Sample description"). PUT sends data to the server to update 
+            a primary or sub-resource. When PUTting data to the root resource, 
+            the PUT data must contain a collection of keys and data values identified 
+            with the resource path for the resource that requires modification 
+            (see Sample example below). Multiple PUT methods can be added to the 
+            root resource request to define a set of potential Actions that can 
+            be performed on a resource.</td></tr><tr align="left" valign="top"><td>•</td><td>DELETE is generally used for deleting data (such as "delete 
+            a Sample").</td></tr></table><p>HTTP methods may be applied to Primary Resources and Sub Resources (such 
+        as "get the list (collection) of Tests for a Sample", "add 
+        a Test to a Sample", "update a Sample Test" and "delete 
+        a Sample Test").</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>Resource Root and Resource Id</b><p>Resource requests to SDC endpoints are made to either the "Resource 
+        Root" or a specific "Resource Id". These are defined in 
+        the RESTPolicy.</p><p>Requests to the "Resource Root" can be used for primary SDC 
+        data or Sub Resource data. For example:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> /rest/sdc/samples 
+            <p>This is a Resource Root request to the samples resource.</p><p style="margin-left: 1em">GET typically returns a collection of Samples.</p><p style="margin-left: 1em">POST typically creates a new Sample.</p><p style="margin-left: 1em">PUT typically updates a collection of Samples.</p><p style="margin-left: 1em">DELETE is not supported.</p></td></tr><tr align="left" valign="top"><td>•</td><td>
+            /rest/sdc/samples/S1/tests
+            <p>This is a Resource Root request on the sampletests resource.</p><p style="margin-left: 1em">GET typically returns a collection of Tests for a Sample.</p><p style="margin-left: 1em">POST typically creates a new Test on a Sample.</p><p style="margin-left: 1em">PUT typically updates a collection of Tests for a Sample.</p></td></tr></table><p>Requests to the "Resource Id" can be used for detail SDC data 
+        or a specific Sub Resource. For example:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> /rest/sdc/samples/S1
+            <p>This is a Resource Id request to the samples resource.</p><p style="margin-left: 1em">GET typically returns details about a Sample.</p><p style="margin-left: 1em">POST is not supported.</p><p style="margin-left: 1em">PUT typically updates a single Sample.</p><p style="margin-left: 1em">DELETE typically deletes a single Sample.</p></td></tr><tr align="left" valign="top"><td>•</td><td> /rest/sdc/samples/S1/tests/MoistureAnalysis
+            <p>This is a Resource Id request on the sampletests resource.</p><p style="margin-left: 1em">GET typically returns details about a Test on a Sample.</p><p style="margin-left: 1em">POST is not supported.</p><p style="margin-left: 1em">PUT typically updates a single Test on a Sample.</p><p style="margin-left: 1em">DELETE typically deletes a single Test from a Sample.</p></td></tr></table><p>The RESTPolicy defines separate sets of rules for Resource Root requests 
+        and Resource Id requests, defining the action to be taken for each of 
+        the HTTP methods.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>JSON</b><p>JSON is used to represent the request and response data. Certain HTTP 
+        requests require JSON data to be added to the request body. For example, 
+        when POSTing to a Sample endpoint, the JSON data may represent the Sample 
+        column values to be added. All responses contain a string representation 
+        of a JSON object, which contains (as a minimum) the HTTP status and code 
+        of the request. Additional data is added on a per-request basis. Invalid 
+        requests will return a JSON object with the appropriate error details.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Security"></a>Security</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The REST API is open to the Web and HTTP requests. Therefore, security is paramount. 
+  Accordingly, REST services should be run over an HTTPS (SSL/TLS) connector as 
+  a basic level of security. In addition, the LabVantage <a href="../policies/SecurityPolicy.htm">SecurityPolicy</a> 
+  provides a variety of security measures to protect unsolicited and malicious 
+  requests. These include (but are not limited to):</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The REST API can be enabled/disabled.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The HTTPS (SSL/TLS) restriction can be overridden.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>REST API Action processing can be restricted.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Session Management options "Session Binding", "Allow 
+      ConnectionId In Request", "Encrypt ConnectionId", and "Dedicated 
+      ConnectionId" apply to REST services.</td>
+            </tr>
+        </table>
+        <p>Additional security control is provided in the <a href="../policies/RESTPolicy.htm">RESTPolicy</a>. 
+  For example, requests to Resources and Sub Resources can be enabled/disabled.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ClientTools"></a>Client 
+        Tools </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>REST is an HTTP client API. As such, it has no traditional UI. Various tools 
+  exist to test REST APIs, such as Postman (available at www.getpostman.com and 
+  the Google App Store), which is used to generate the examples in this documentation. 
+  Alternatively, you can write your own client application (Java Public API class 
+  <a href="../../javadoc/sapphire/servlet/RestClient.html">sapphire.servlet.RestClient</a> 
+  is provided to help you do this).</p>
+        <p>&#160;</p>
+        <p><a name="LabVantageRESTAPI"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        LabVantage REST API</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SecurityPolicyandRESTPolicy"></a>SecurityPolicy and RESTPolicy</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In order to issue requests using the LabVantage REST API, you must enable and 
+  configure the desired functionality in the <a href="../policies/SecurityPolicy.htm">SecurityPolicy</a> 
+  (REST Services section) and the <a href="../policies/RESTPolicy.htm">RESTPolicy</a>. 
+  In addition to those highlighted in the <a href="#Security">Security</a> overview, 
+  these Policies contain many interactive settings. You must therefore familiarize 
+  yourself with all of those Policy options, then enable/configure the Policies 
+  according to your security requirements and functional needs.</p>
+        <p> <i><b>At a minimum:</b></i></p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>In <a href="../policies/SecurityPolicy.htm">SecurityPolicy → REST 
+      Services</a>, enable the REST service and setup all other properties as 
+      desired.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> 
+      In <a href="../policies/RESTPolicy.htm">RESTPolicy → System Resources 
+        and RESTPolicy → SDC Resources</a>, enable the resources you will be using.
+    </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaConnection"></a>Creating a Connection</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>All requests require a valid ConnectionId to execute. You must therefore create 
+  a ConnectionId at the beginning of your session. When using a client tool (such 
+  as Postman), you can do this by calling POST /rest/connections, and passing 
+  the databaseid, username and password with the request as body data (see the 
+  <a href="#POSTrestconnections">Example of POST /rest/connections</a>). This 
+  will create a ConnectionId and return it. It will also add the ConnectionId 
+  as a cookie, which you can see in the returned header data. For the duration 
+  of the session, each subsequent request (until you close the client) will have 
+  the cookie sent to the server to authenticate the request. Note that a ConnectionId 
+  cannot be passed in the body data.</p>
+        <p>In general, there are three ways a ConnectionId can be passed with a request:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>As a cookie. This is the technique previously discussed by calling POST 
+      /rest/connections.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>As an Authenticate token in the header. This may be the desired technique 
+    for automated processes. If you are using the recommended approach and have a LabVantage <a href="../security/auth_token_externalapps.htm">External Application Token</a>, 
+        your HTTPS header should contain a line like this:
+      <p class="code0">Authorization: Token <em>authtoken</em></p>
+        … where authtoken is the string generated by LabVantage.<br />
+    If you are connecting to LabVantage as a user account with a password, your HTTPS header should contain a line like this:
+        <p class="code0">Authorization: Token <em>connectionid</em></p>
+        … where the connectionid has been obtained through a POST to /rest/connections.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>As a query parameter in the URL. However, this is subject to rejection 
+      if the SecurityPolicy setting "Session Management → Allow ConnectionId 
+      in Request" is set to No.</td>
+            </tr>
+        </table>
+        <p> It is worth mentioning that there are only two requests that can execute without 
+  a ConnectionId: GET /rest and POST /rest/connections. These use a DatabaseId 
+  that is passed into the request. They are not generally used.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BuiltInAPIDocumentation"></a>Built-In API Documentation</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Online documentation for the LabVantage REST API can be accessed by issuing 
+  a URL request to /rest/api. If labvantagedoc.war is deployed, this documentation 
+  can also be accessed through the "Help" icon in the application, but 
+  only if the User has the Role specified by the "REST API Role" property 
+  in the <a href="../gizmos/helpgizmo.htm">helpgizmo</a>. The REST documentation 
+  shows the APIs for only the resources you have enabled in the <a href="../policies/RESTPolicy.htm">RESTPolicy</a>.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/rest/001_RESTAPIDocumentation.png" width="720" height="356" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Examples"></a>Examples</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Here are some examples to demonstrate requests that act on Connections, Actions, 
+  and SDCs.</p>
+        <table border="0" cellspacing="0" cellpadding="2" width="1050">
+            <tr align="left" valign="top">
+                <td bgcolor="#B5CEDE"><b><a name="Connections">Connections</a></b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b><a name="POSTrestconnections">POST /rest/connections</a></b><p>This example creates and returns a new ConnectionId.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/002_RESTAPI_POSTrestconnections.png" width="1000" height="543" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>PUT /rest/connections/{connectionid}</b><p>This example pings a ConnectionId.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/003_RESTAPI_PUTrestconnectionsconnectionid.png" width="1000" height="473" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>GET /rest/connections/{connectionid}</b><p>This example checks if a ConnectionId is valid.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/004_RESTAPI_GETrestconnectionsconnectionid.png" width="1000" height="424" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>DELETE /rest/connections/{connectionid}</b><p>This example clears a ConnectionId.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/005_RESTAPI_DELETErestconnectionsconnectionid.png" width="1000" height="468" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" width="1050">
+            <tr align="left" valign="top">
+                <td bgcolor="#B5CEDE"><b><a name="Actions">Actions</a></b> </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>GET /rest/actions</b><p>This example returns the set of Actions that can be used in the REST 
+        API.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/006_RESTAPI_GETrestactions.png" width="1000" height="575" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>GET /rest/actions/{actionid}</b><p>This example returns the properties for the specified Action.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/007_RESTAPI_GETrestactionsactionid.png" width="1000" height="566" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>POST /rest/actions</b><p>This example executes an Action Block defined in the request body.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/008_RESTAPI_POSTrestactions.png" width="1000" height="831" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>POST /rest/actions/{actionid}</b><p>This example executes the specified Action using the properties defined 
+        in the request body.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/009_RESTAPI_POSTrestactionsactionid.png" width="1000" height="519" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" width="1075">
+            <tr align="left" valign="top">
+                <td bgcolor="#B5CEDE"><b><a name="SDCs">SDCs</a></b> </td>
+            </tr>
+        </table>
+        <p>For SDC Resources in general, returned columns are defined in the RESTPolicy.&#160;</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> Here we have three examples that demonstrate selectivity on the same 
+      basic request. 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0"><tr><td /></tr></table></td><td> <b>GET /rest/sdc/samples?queryid={queryid}</b><p>Retrieves and returns a list of Sample details using a LabVantage 
+              Query with no params specified. </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/010_RESTAPI_GETrestsdcsamplesqueryid.png" width="1000" height="600" /></td></tr></table></td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0"><tr><td /></tr></table></td><td> <b>GET /rest/sdc/samples?queryid={queryid}&amp;param1={param}</b><p>Retrieves and returns a list of Sample details using a LabVantage 
+              Query and params defined in the request.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/011_RESTAPI_GETrestsdcsamplesqueryidparam.png" width="1000" height="728" /></td></tr></table></td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0"><tr><td /></tr></table></td><td> <b>GET /rest/sdc/samples?keyid1={keyid1}</b>&#160; 
+            <p>Retrieves and returns a list of Sample details using a defined 
+              key list.&#160;</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/012_RESTAPI_GETrestsdcsampleskeyid1.png" width="1000" height="725" /></td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>GET /rest/sdc/samples/{sampleid}</b><p>Retrieves and returns details for a single Sample.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/013_RESTAPI_GETrestsdcsamplessampleid.png" width="1000" height="526" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>POST /rest/sdc/samples</b><p>Adds a new Sample using the details/properties posted in the request 
+        body and returns the Sample properties.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/014_RESTAPI_POSTrestsdcsamples.png" width="1000" height="650" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>PUT/rest/sdc/samples/{sampleid}</b><p>Updates a single Sample using the details/properties posted in the request 
+        body, and returns the Sample properties.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/015_RESTAPI_PUTrestsdcsamplessampleid.png" width="1000" height="633" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>DELETE /rest/sdc/samples/{sampleid}</b><p>Deletes a single Sample and returns the deleted SampleId.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/016_RESTAPI_DELETErestsdcsamplessampleid.png" width="1000" height="485" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>GET /rest/sdc/samples/{sampleid}/tests</b><p>Retrieves the list of Tests for a Sample.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/017_RESTAPI_GETrestsdcsamplessampleidtests.png" width="1000" height="710" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>POST /rest/sdc/samples/{sampleid}/tests</b><p>Adds one or more Tests to a specified Sample using the details posted 
+        in the request body, and returns the Tests added.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/018_RESTAPI_POSTrestsdcsamplessampleidtests.png" width="1000" height="831" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>PUT /rest/sdc/samples/{sampleid}/tests</b><p>Updates Test details for a specified Sample using the details posted 
+        in the request body, and returns the edited Test details.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/019_RESTAPI_PUTrestsdcsamplessampleidtests.png" width="1000" height="1025" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>PUT /rest/sdc/samples/{sampleid}/tests/{testid}</b><p>Updates details for a specified Sample Test using the details posted 
+        in the request body, and returns the edited Test details.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/020_RESTAPI_PUTrestsdcsamplessampleidteststestid.png" width="1000" height="698" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>PUT /rest/sdc/samples/{sampleid}/tests/{testid}?action={methodqualifier}</b><p>Executes the Test action for the Sample for the PUT method (qualified 
+        by the specified action) using details posted in the request body. In 
+        this example, the action method qualifier is cancel, so it will cancel 
+        the Test.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/021_RESTAPI_PUTrestsdcsamplessampleidteststestidactionmethodqualifier.png" width="1000" height="683" /></td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <b>DELETE /rest/sdc/samples/{sampleid}/tests/{testid}</b><p>Deletes the specified Test from the specified Sample and returns a confirmation.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/rest/022_RESTAPI_DELETErestsdcsamplessampleidteststestid.png" width="1000" height="504" /></td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="HTTPS"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        HTTPS</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>For guidelines concerning use of REST Web Services over HTTPS connections, 
+  see <a href="../webservices_https.htm">Guidelines for Using Web Services over 
+  HTTPS</a>.&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

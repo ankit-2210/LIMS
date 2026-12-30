@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Reporting">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Adhoc Queries</title>
+        <meta name="description" content="Describes the Adhoc Query tool, which provides an interface to build and execute SDI-centric queries without using SQL." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Adhoc Queries</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#BuildingAdHocQueries">Building Adhoc 
+                    Queries</a> </p>
+                                            <p class="index2"><a href="#Operations">Operations</a> </p>
+                                            <p class="index2"><a href="#ChoosingSDCColumnstoQuery">Choosing 
+                    SDC Columns to Query</a> </p>
+                                            <p class="index3"><a href="#MakingSDCsandColumnsSearchable">Making 
+                    SDCs and Columns Searchable</a> </p>
+                                            <p class="index3"><a href="#AddingExtendedColumns">Adding Extended 
+                    Columns</a>
+                                            </p>
+                                            <p class="index3"><a href="#SupportedDetailTablesofSearchableSDCs">Supported 
+                    Detail Tables of Searchable SDCs</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddingandMaintainingQueries">Adding 
+                    and Maintaining Queries</a> </p>
+                                            <p class="index3"><a href="#AddingQueries">Adding Queries</a>
+                                            </p>
+                                            <p class="index3"><a href="#MaintainingQueries">Maintaining 
+                    Queries</a> </p>
+                                            <p class="index2"><a href="#BuildingaQuery">Building a Query</a>
+                                            </p>
+                                            <p class="index3"><a href="#BuildingaQueryDescription">Description</a>
+                                            </p>
+                                            <p class="index3"><a href="#CriteriaGroups">Criteria Groups</a>
+                                            </p>
+                                            <p class="index3"><a href="#CriteriaArguments">Criteria Arguments</a>
+                                            </p>
+                                            <p class="index3"><a href="#QueryOperations">Query Operations</a>
+                                            </p>
+                                            <p class="index3"><a href="#GroupedReturns">Grouped Returns</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1">
+                                            <p class="index1"><a href="#CreatingAdHocQueryPages">Creating 
+                    AdhocQuery Pages</a>&#160;</p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1">
+                                            <p class="index1"><a href="#ListPageIntegration">List Page Integration</a>
+                                            </p>
+                                            <p class="index2"><a href="#ListPageGeneralOperations">General 
+                    Operations</a>
+                                            </p>
+                                            <p class="index2"><a href="#ListPageGrouping">Grouping</a>&#160;</p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SystemSearchIntegration">System 
+                    Search Integration</a>&#160;</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p><a name="Overview"></a>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Overview</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><a name="PRODUCT_NAME"></a>LabVantage Adhoc Query tools provide an interface 
+  to build and execute SDI-centric queries without using SQL. Queries are generated 
+  by Red Hat<span style="font-size: 7pt;"></span> Hibernate, a Java open source 
+  object-relational persistence and query tool. For more information, visit <a href="http://www.hibernate.org">www.hibernate.org</a>. 
+  <a name="PRODUCT_NAME"></a>LabVantage dynamically generates object-relational 
+  mappings according to the data model. At runtime, Hibernate Query Language (HQL) 
+  is generated from the search criteria. Hibernate then generates SQL script using 
+  the corresponding database dialect.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>General Capabilities</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Build and run queries.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Save queries and share (or restrict) access to them.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Create Adhoc Query pages based on the <a href="wpd04/AdHocQueryPageType.htm">AdHocQuery 
+ Page Type</a>.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Formatting and Translation</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Data Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">String</td>
+                <td class="lines">Language can be translated by configuring AdhocQuery page 
+      properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"> Date and<br />
+      Number </td>
+                <td class="lines"> Data are formatted and adjusted to the user's Locale and 
+      Time Zone (see <a href="m18n.htm"><a name="PRODUCT_NAME"></a>LabVantage 
+      M18N Support</a>). 
+      <p>Search criteria values are stored in a fixed format.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="BuildingAdHocQueries"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Building Adhoc Queries</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Operations"></a>Operations</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The necessary order of things:</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><a href="#ChoosingSDCColumnstoQuery">Choose the SDC columns to query.</a>
+                    </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><a href="#AddingandMaintainingQueries">Add (create) a query.</a>
+                    </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>c.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><a href="#BuildingaQuery">Build the query.</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ChoosingSDCColumnstoQuery"></a>Choosing SDC Columns to Query</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MakingSDCsandColumnsSearchable">Making SDCs and Columns Searchable</a></span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Before querying SDC columns, you must make them "searchable". In 
+ an Adhoc Query page, only searchable columns can be queried.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                </td>
+                <td>The SysColumn table defines SDC columns.</td>
+            </tr>
+        </table>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>In System Admin, choose Reporting → Adhoc Searchables.</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_Searchable_001.png" width="1044" height="164" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Choose the SDCs you want to make searchable by checking the box, then 
+        clicking "Save".</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_Searchable_002.png" width="1046" height="164" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>c.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Choose the SDC columns to query by clicking the radio button, then clicking 
+        "Manage Searchable Columns".</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_Searchable_003.png" width="1046" height="163" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>d.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Check the columns you want to make searchable.</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_Searchable_004.png" width="1046" height="185" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>For the "Column title", enter the string that will identify 
+        the column in the AdhocQuery page. Click "Save".</p>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                            </td>
+                            <td>Each searchable SDC is listed in the left frame of this page, so 
+ you can just click one to manage its columns.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>e.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>If you want to add columns that are not in the SysColumn table, see <a href="#AddingExtendedColumns">Adding Extended 
+ Columns</a>.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>f.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>If you want to choose another SDC, click "Back to Manage Searchable 
+        SDCs" and repeat steps b through d.</p>
+                    <p>Otherwise, you can now proceed to <a href="#AddingandMaintainingQueries">Adding 
+ and Maintaining Queries</a> to query the columns.</p>
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddingExtendedColumns">Adding Extended Columns</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>You can add "Extended Columns" to the list of Searchable Columns. 
+ Extended Columns are SDC columns that are not in the SysColumn table (such as 
+ those that define links between SDCs, or those created by executing database 
+ functions).</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                </td>
+                <td>The SysExtendedColumn table defines Extended Columns.</td>
+            </tr>
+        </table>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Under the Extended Columns tab, click "Add Extended Column".</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_SearchableExtended_004.png" width="1046" height="134" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>For the "Column Alias", enter an identifier for this column. 
+        This will be used as the columnid in the SysExtendedColumn table.</p>
+                    <p>For the "Column title", enter the string that will identify 
+        the column in the Adhoc Query page.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Enter the "Column Definition", using these examples as syntax 
+        guidelines:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>•</b></span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p><b>Foreign Keys</b>
+                                </p>
+                                <p>Assume you are currently managing the Sample SDC, which has a foreign 
+ key pointing to the Batch SDC. To query the Batch Description: </p>
+                                <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                    <tr bgcolor="#DCDCDC">
+                                        <td class="linesblk"><b>Foreign Key in Sample SDC</b> </td>
+                                        <td class="linesblk"><b>SDC with Primary Key</b> </td>
+                                        <td class="linesblk"><b> Column Definition</b> </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="lines">batchid</td>
+                                        <td class="lines">Batch</td>
+                                        <td class="lines">batchid.batchdesc</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>•</b></span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p><b>Reverse Foreign Keys</b>
+                                </p>
+                                <p>Assume the same foreign key link exists (s_sample.batchid linked 
+ to the Batch SDC), but now you are managing the Batch SDC. To query 
+ the Sample Id in the Batch: </p>
+                                <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                    <tr bgcolor="#DCDCDC">
+                                        <td class="linesblk"><b> Column Definition</b> </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="lines">s_sample_batchid.s_sampleid</td>
+                                    </tr>
+                                </table>
+                                <p style="margin-top: 0em;">The syntax for reverse foreign keys is:</p>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>1.</td>
+                                        <td> The table with the foreign key (s_sample), followed by an 
+ underscore</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>2.</td>
+                                        <td> The foreign key column (batchid), followed by a dot</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>3.</td>
+                                        <td>Any column in the table to which the foreign key points (s_sampleid)</td>
+                                    </tr>
+                                </table>
+                                <p>When you search reverse foreign keys in the Adhoc Query page, remember 
+ that the query is on the column in the table to which the foreign 
+ key points. For example, if you are searching the Batch SDC and 
+ you:</p>
+                                <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                    <tr bgcolor="#DCDCDC">
+                                        <td class="linesblk"><b>Search for...</b> </td>
+                                        <td class="linesblk"><b>In the column...</b> </td>
+                                        <td class="linesblk"><b> It returns...</b> </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="lines">8</td>
+                                        <td class="lines">s_sample_batchid.s_sampleid</td>
+                                        <td class="lines">All Batches associated with Sample identifiers 
+                  containing the number 8.</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table spacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>•</b></span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p><strong>Get the value from a foreign key column</strong>
+                                </p>
+                                <p>In some cases, you may need to retrieve the value from a column that happens to be part of a foreign key relationship. The hibernate (HQL) syntax assumes you want to leverage the foreign key relationship using the underscore as exemplified in the above paragraph called "Reverse Foreign Keys". If you want the value in this column rather than the relationship, add "_column" Here is an example:</p>
+                                <p>Imagine you are creating an AdHoc query for the SDC DataSet. In this sdidata table is a column identified as keyid1. Normally, this column is populated with a sample ID. Under this circumstance, there can be a relationship to the s_sample table. Perhaps you need the product identifier (productid) in the s_sample table. This is one of many columns in the s_sample table that have foreign keys to other tables. We want the value of s_sample.productid. Since there is no direct way to get a product from a dataset, adding an extended column to get the productid value will look like this</p>
+                                <p>
+                                    <img src="../images/adhocquery/extendedcolumn.png" alt="AdHoc query searchable SDC extended column using _column syntax" />
+                                </p>
+                                <p>The full text of the Column Definition is</p>
+                                <p class="code0">(select s.productid_column from s_sample s where s.s_sampleid = sdidata.keyid1)</p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>•</b></span>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p><b>Operators</b>
+                                </p>
+                                <p>You can also use the built-in concatenation, date, and arithmetic 
+ operators supported by the DBMS. Here are some examples using Oracle:</p>
+                                <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                    <tr bgcolor="#DCDCDC" align="left" valign="top">
+                                        <td class="linesblk"><b>Data Type</b> </td>
+                                        <td class="linesblk"><b>Operation</b> </td>
+                                        <td class="linesblk"><b> Column Definition</b> </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td class="lines">String</td>
+                                        <td class="lines">Concatenate the Sample identifier and description.</td>
+                                        <td class="lines">s_sampleid||sampledesc</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td class="lines">Date</td>
+                                        <td class="lines"> Increment the Sample creation date by one day.</td>
+                                        <td class="lines">createdt+1</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td class="lines">Number</td>
+                                        <td class="lines">Divide the Sample concentration by 3.</td>
+                                        <td class="lines">concentration/3</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                            </td>
+                            <td>Remember to make a column searchable if you want it to appear in 
+ an Adhoc Query page. </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>c.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Choose the "Data Type" (String, Date, or Number). This determines 
+        the <a href="#CriteriaArguments">Criteria Arguments</a>.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>d.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>To test your Column Definition entry, "Save" all of your changes, 
+        then click "Test Extended Column Syntax".</p>
+                    <p>This checks the database to verify that the links exist, as well as checks 
+        syntax. It either returns the query results (below), or throws an error.</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/adhocquery_searchableextended02.jpg" width="292" height="57" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SupportedDetailTablesofSearchableSDCs">Supported Detail Tables of Searchable SDCs</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>For a supported detail table, you can add an Extended Column (with a "Column 
+  Definition" of the form detailtableid.columnid) to a Searchable SDC. For 
+  example, a Column Definition of sdidataitemspec.condition can be defined as 
+  an Extended Column for a Sample. The Spec Condition can then be added as a Searchable 
+  attribute when searching for Samples using the Adhoc Query page. These detail 
+  tables are supported for the specified <a href="maint/sdcs.htm#DefinitionOptions">SDC 
+  Definition Option</a>:</p>
+        <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>SDC Definition Option</b> </td>
+                <td class="linesblk"><b>Supported Detail Tables</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Aliases</td>
+                <td class="lines">SDIAlias</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Attachment</td>
+                <td class="lines">SDIAttachment (except Blob and Clob columns)</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Attributes</td>
+                <td class="lines">SDIAttribute</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Categories</td>
+                <td class="lines">CategoryItem</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Contacts</td>
+                <td class="lines">SDIAddress</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Data Entry</td>
+                <td class="lines">SDIData, SDIDataApproval, SDIDataRelation, SDIDataItem, 
+      SDIDataItemSpec, and SDIDataItemLimit</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Specification</td>
+                <td class="lines">SDISpec</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Allow Workitems</td>
+                <td class="lines">SDIWorkitem and SDIWorkItemItem</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Any Option</td>
+                <td class="lines"> SDIApproval, SDIApprovalStep, and SDIDocument 
+      <p>All D-type (detail) and M-type (many-to-many) detail tables are also 
+        supported if the parent SDC is Searchable.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddingandMaintainingQueries"></a>Adding and Maintaining Queries</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An Adhoc Query List page is provided for adding and deleting queries, as well 
+  as controlling access to them.</p>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddingQueries">Adding 
+  Queries</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p> To add new queries:</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>In System Admin, choose Reporting → Adhoc Queries. The Saved AdHoc 
+        Query List page loads.</p>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/AdhocQuery_AddQuery_001.png" width="1044" height="70" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Click "Add". The Adhoc Query page opens.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>c.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><a href="#BuildingaQuery">Build the query</a> in the Adhoc Query page.</p>
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MaintainingQueries">Maintaining Queries</a></span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>These buttons in the Saved Adhoc Query List page let you maintain queries:</p>
+        <table border="0" cellspacing="5" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td align="left" bgcolor="#DCDCDC" class="linesblk"><b>Button</b> </td>
+                <td height="18" bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Make Sharable </td>
+                <td height="18" class="lines"> Lets other users access the selected queries. 
+      These will be displayed in the Select a Saved Query list.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Make Not Sharable </td>
+                <td height="18" class="lines"> Prohibits other users from accessing the selected 
+      queries in the Select a Saved Query list.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines">Make Shareable and Lock</td>
+                <td height="18" class="lines"> Lets other users access the selected queries, 
+      but the query can be modified only through the System Admin menu by a user 
+      with the System Administrator Role. The locked query is displayed in the 
+      "Adhoc Search" panel for the relevant SDI List page. Below is 
+      an example of a locked Sample query on the Sample List page: 
+      <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/AdhocQuery_LockedQuery_001.png" width="1237" height="596" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Delete </td>
+                <td height="18" class="lines"> Deletes the selected queries.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines">Group By 
+      <select style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" name="select2"><option value="value01" />&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </select></td>
+                <td height="18" class="lines">
+                    <p style="margin-top: 0.3em;">Groups queries by SDC or user.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BuildingaQuery"></a>Building a Query</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BuildingaQueryDescription">Description</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Queries are built in the Adhoc Query page:</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_ExamplePage_001.png" width="1191" height="611" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="Tools"></a>Tools</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 2em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Tool</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFCCCC" class="linesblk"><b>1.</b> </td>
+                <td class="lines"><b>SDC Selector</b> </td>
+                <td class="lines"> This dropdown list contains all searchable SDCs. Choose 
+      the SDC you want to query. 
+      <p>The input field on the root node and the expandable non-root nodes let 
+        you enter a few characters to filter searchable attributes.</p><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/AdhocQuery_SearchField_001.png" width="253" height="186" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#99FFCC" class="linesblk"><b>2.</b> </td>
+                <td class="lines"><b>Searchable Columns</b> </td>
+                <td class="lines"> <a href="#MakingSDCsandColumnsSearchable">Searchable Columns</a> 
+      and <a href="#RelationshipDisplay">relationships</a> for the selected SDC.
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/AdhocQuery_ClickableIcons_001.png" width="131" height="49" /></td></tr></table><p style="margin-left: 1em">To add a column, you can drag and drop the label 
+        (1) to the desired Criteria Group, View Columns, or Sort By.</p><p style="margin-left: 1em">Alternatively, you can also click (2) to add 
+        to Criteria Group, (3) to add to View Columns, and (4) to add to Sort 
+        By Columns.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#99CCFF" class="linesblk"><b>3.</b> </td>
+                <td class="lines"><b>Criteria Group</b> </td>
+                <td class="lines"> Set of query conditions (described in <a href="#CriteriaGroups">Criteria 
+      Groups</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFCC99" class="linesblk"><b>4.</b> </td>
+                <td class="lines"><b>New Criteria Group button</b> </td>
+                <td class="lines"> Creates a new <a href="#CriteriaGroups">Criteria Group</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#CC99CC" class="linesblk"><b>5.</b> </td>
+                <td class="lines"><b>Returned Records</b> </td>
+                <td class="lines">Records returned by the query.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFFF00" class="linesblk"><b>6.</b> </td>
+                <td class="lines"><b>View Columns</b> </td>
+                <td class="lines">Additional columns you want to show in the Returned Records 
+      list.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#CCCCFF" class="linesblk"><b>7.</b> </td>
+                <td class="lines"><b>Max Results and Sort By Columns</b> </td>
+                <td class="lines">Lets you choose the maximum number of records to show in 
+      the Returned Records list, and the columns by which to sort.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#CCCCCC" class="linesblk"><b>8.</b> </td>
+                <td class="lines"><b>Select a Saved Query</b> </td>
+                <td class="lines">Lets you open and edit a previously saved query. Only Shared 
+      queries are visible to other users.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFFFFF" class="linesblk"><b>9.</b> </td>
+                <td class="lines"><b>Toolbar</b> </td>
+                <td class="lines">Page operations.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="RelationshipDisplay"></a>Relationship Display</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 2em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Relationship</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Display</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> <b>Foreign Keys</b><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/adhocquery_exampleforeignkey.jpg" width="159" height="181" /></td></tr></table></td>
+                <td class="lines">Foreign keys in the SysColumn table are expandable to show 
+      searchable columns in the table with the primary key.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> <b>Reverse Foreign Keys</b><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/adhocquery_examplereversefk.jpg" width="157" height="92" /></td></tr></table></td>
+                <td class="lines"> Must be added to the SysExtendedColumn table by adding 
+      an Extended Column. These display the single Extended Column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> <b>Data Sets and Data Items</b><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/adhocquery_exampledataitem.jpg" width="205" height="162" /></td></tr></table></td>
+                <td class="lines"> Partial identifier of Parameter List, Parameter, or Parameter 
+      Alias can be entered to display a list of matching Data Sets in the format 
+      specified by the AdHocQuery page configuration. The list is generated as 
+      you enter the identifier. Choose the Data Item to query. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><b><a name="AdhocSDIDocuments"></a>SDI Documents</b>
+                    <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../images/adhocquery/adhocquery_exampledocument.jpg" width="137" height="77" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="lines"> This shows SDI Documents (Documents associated with SDIs). 
+      For information about configuring Document Fields to show in an Adhoc Query 
+      page, see <a href="wpd04/AdHocQueryPageType.htm#AddingDocumentFields">Adding 
+      Document Fields</a> in the <a href="wpd04/AdHocQueryPageType.htm">AdhocQuery 
+      Page Type</a>. 
+      <p>The SDI Document Field is an expandable node with a search field. If 
+        the Fields are in Categories, expanding the node shows Categories; otherwise, 
+        only the Field is shown. All Fields must be predined (meaning you must 
+        create Field SDIs in the "Field Definitions" tramstop... not in a Form). 
+      </p><p>Entering search text into the search field gets all matching fields and 
+        displays them directly under the Document Field node. Drag or double-click 
+        Document Fields to criteria and view columns.</p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>&#160;</td><td>Search results may be in different Documents and Field instances. 
+            Therefore, a Field in the view column may return more than one column. 
+            In this case, the result column header is shown in the format documentid(ver 
+            1 ) fieldlabel( inst 1 ).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> <b>SDI Attributes</b><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/adhocquery_exampleattribute.jpg" width="223" height="146" /></td></tr></table></td>
+                <td class="lines">This shows SDI Attributes. For information about configuring 
+      Attributes to show in an Adhoc Query page, see <a href="wpd04/AdHocQueryPageType.htm#AddingAttributeFields">Adding 
+      Attribute Fields</a> in the <a href="wpd04/AdHocQueryPageType.htm">AdhocQuery 
+      Page Type</a>.</td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CriteriaGroups">Criteria Groups</a></span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>A Criteria Group defines a set of query criteria that can be joined to:</p>
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Meet ALL of the Criteria</b> </td>
+                <td class="lines">AND operator (returns a record only if data satisfy all 
+      criteria).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Meet ANY of the Criteria</b> </td>
+                <td class="lines">OR operator (returns a record if data satisfy any of the 
+      criteria).</td>
+            </tr>
+        </table>
+        <p>You can create multiple Criteria Groups with the New Criteria Group button:</p>
+        <table border="0" cellspacing="5" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td align="left" width="120" bgcolor="#DCDCDC" class="linesblk"><b>New Criteria 
+      Group</b> </td>
+                <td height="18" class="lines"> If you create multiple Criteria Groups, the 
+      results of each group are joined by the AND operator.<br />
+        This returns a record only if data satisfy the results of all groups.
+    </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CriteriaArguments">Criteria Arguments</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Arguments are provided for each Data Type (String, Date, Number), SDIs, and 
+ RefTypes:</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" colspan="3" class="linesblk">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td height="14">
+                                            <p style="margin-left: 2;margin-top: 0;margin-bottom: 0;"> <img src="../images/adhocquery/icon_column.jpg" width="11" height="13" /></p>
+                                        </td>
+                                        <td width="5" height="14">&#160;</td>
+                                        <td height="14"><b>String</b> </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Argument</b>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">contains 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text22" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Contains this string.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text6" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Matches this string.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text32" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Does not match this 
+              string.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">starts with 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text42" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Begins with this 
+              string.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">ends with 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text52" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Ends with this string.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is null.</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is not null.</td>
+                        </tr>
+                    </table>
+                </td>
+                <td align="left" valign="top" width="2" />
+                <td align="left" valign="top">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" colspan="3" class="linesblk">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 0;margin-bottom: 0;"> <img src="../images/adhocquery/icon_date.jpg" width="16" height="14" /></p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td><b>Date</b> </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Argument</b>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top"> after 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text22222" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">After this date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">before 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2232" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Before this date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">on or after 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2242" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">On or after this 
+              date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">on or before 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2252" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">On or before this 
+              date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top"> between 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2262" />
+            and 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2262" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Between these dates.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2274" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">On this date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2282" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Not on this date.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is null.</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is not null.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" colspan="3" class="linesblk">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 0;margin-bottom: 0;"> <img src="../images/adhocquery/icon_numeric.jpg" width="11" height="13" /></p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td><b>Number</b> </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Argument</b>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">&gt; 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text227229" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Greater than this 
+              value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">&lt; 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272222" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Less than this value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">&gt;= 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272232" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Greater than or equal 
+              to this value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">&lt;= 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272242" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Less than or equal 
+              to this value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">between 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272252" />
+            and 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272262" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Between these values.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272272" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is equal to this 
+              value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text2272282" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is not equal to this 
+              value.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is null.</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is not null.</td>
+                        </tr>
+                    </table>
+                </td>
+                <td align="left" valign="top" width="2" />
+                <td align="left" valign="top">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" colspan="3" class="linesblk">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 0;margin-bottom: 0;"> <img src="../images/adhocquery/icon_lookup.jpg" width="14" height="14" /></p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td><b>SDI</b> </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Argument</b>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text22723" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is this SDI.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not 
+            <input style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" type="text" size="5" readonly="" name="text22732" /></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is not this SDI.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top"> Is null. </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top"> Is not null. </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td align="left" valign="top">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" colspan="3" class="linesblk">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 0;margin-bottom: 0;"> <img src="../images/adhocquery/icon_reftype.jpg" width="15" height="15" /></p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td><b>RefType</b> </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Argument</b>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is 
+            <select style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" name="select3"><option value="value01" />&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+            </select></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is this RefType.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 8;margin-bottom: 0;">is 
+                    one of </p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td>
+                                            <table style="border-style: inset;" border="1" cellspacing="0" cellpadding="2">
+                                                <tr>
+                                                    <td>value 01<br />
+                        value 02<br />
+                        value 03</td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is one of these RefTypes<br />
+              (choose one or more).</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <p style="margin-left: 2;margin-top: 8;margin-bottom: 0;">is 
+                    not one of </p>
+                                        </td>
+                                        <td width="5">&#160;</td>
+                                        <td>
+                                            <table style="border-style: inset;" border="1" cellspacing="0" cellpadding="2">
+                                                <tr>
+                                                    <td>value 01<br />
+                        value 02<br />
+                        value 03</td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is not one of these 
+              RefTypes<br />
+              (choose one or more).</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not 
+            <select style="font-size: 8pt;margin-top: 0;margin-bottom: 0;" name="select3"><option value="value01" />&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+            </select></td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0em;">Is not this RefType.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is null.</td>
+                        </tr>
+                        <tr>
+                            <td align="right" valign="top">is not empty</td>
+                            <td align="right" valign="top">&#160;</td>
+                            <td align="left" valign="top">Is not null.</td>
+                        </tr>
+                    </table>
+                </td>
+                <td align="left" valign="top" width="2" />
+                <td align="left" valign="top">&#160; </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="QueryOperations">Query Operations</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td align="left" bgcolor="#DCDCDC" class="linesblk"><b>Button</b> </td>
+                <td height="18" bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Search Now </td>
+                <td height="18" class="lines"> Runs the query. Alternatively, press the "Enter" key (to run the query after changes are made).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Count Results </td>
+                <td height="18" class="lines"> Shows the number of records returned.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Save Query </td>
+                <td height="18" class="lines"> Saves the query.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Delete Query </td>
+                <td height="18" class="lines">Deletes the query.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Export to Excel </td>
+                <td height="18" class="lines">Exports the returned records to an MS Excel 
+      spreadsheet. For a large number of records, use "Search and Export 
+      All". </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines"> Export to PDF </td>
+                <td height="18" class="lines">Exports the returned records to an Adobe Acrobat 
+      PDF file.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td align="left" class="lines">Search and Export All</td>
+                <td height="18" class="lines"> Runs the query and exports the returned records 
+      to an MS Excel spreadsheet in a single operation. Use "Search and Export 
+      All" rather than "Export to Excel" when you must retrieve 
+      thousands of records (up to 100,000 in Excel format). "Export to Excel" 
+      actually renders the results in the Adhoc Query page. Such rendering can 
+      consume enough memory to be problematic. Using "Search and Export All" 
+      executes a direct export to file, so rendering is not an issue. 
+      <p>After clicking the button, a dialog offers the Excel export option (note 
+        the limits on the number of records) and shows the export status:</p><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/adhocquery/SearchandExportAll.png" width="328" height="192" /></td></tr></table></td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GroupedReturns">Grouped Returns</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>When returned results are grouped, the number of groups is shown along with 
+  the total number of returns in each group. Collapsing the groups continues to 
+  display the number of returns in each group.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_GroupedReturns_001.png" width="977" height="810" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="ListPageIntegration"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        List Page Integration</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ListPageGeneralOperations">General Operations</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>In List pages, you can:</p>
+        <table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Build New Adhoc Queries</b>
+                    <br />
+      Click "Create Adhoc Query" on the relevant List page as shown 
+      below.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Run Saved Adhoc Queries</b>
+                    <br />
+      Saved queries automatically appear as a link on the relevant List page. 
+      <s> <b> </b></s>Click the link to open the query and run it.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_ListPageIntegration_001.png" width="1237" height="671" />
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.7em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ListPageGrouping">Grouping</a></span> </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>When SDIs are displayed in groups, the total number of returns in each group 
+  is shown. Collapsing the groups continues to display the number of returns in 
+  each group.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_GroupedReturnsListPage_001.png" width="977" height="389" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="CreatingAdHocQueryPages"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Creating Adhoc Query Pages</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Use the <a href="wpd04/AdHocQueryPageType.htm">AdHocQuery Page Type</a> to 
+ create an Adhoc Query page (see <a href="wpd01.htm">Basic Principles</a> for 
+ information regarding page creation).</p>
+        <p>&#160;</p>
+        <p><a name="SystemSearchIntegration"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        System Search Integration</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The <a href="maint/systemsearch.htm">System Search</a> feature can be integrated 
+  into Adhoc Query pages. To do this:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Setup Indexing and Searching per the <a href="maint/systemsearch.htm#Prerequisites">Prerequisites 
+      for System Search</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Enable the "Show Text Search" property (and "Text Search 
+      title" if desired) in the <a href="wpd04/AdHocQueryPageType.htm">AdHocQuery 
+      Page Type</a> for the relevant Adhoc Query page.</td>
+            </tr>
+        </table>
+        <p> A "Text Search" field is inserted above the Adhoc criteria. This 
+  field can be used alone or in combination with other Adhoc Query criteria to 
+  narrow the search criteria. Values in this field are saved with the Adhoc Query.</p>
+        <p>In the example below, Sample is queried solely on the presence of "S-", 
+  which returns all Samples with an OOB automatically-generated key.&#160;</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_SystemSearchIntegration_001.png" width="1175" height="433" />
+                </td>
+            </tr>
+        </table>
+        <p>Text Search further narrows the search to all Samples containing S- and ending 
+  with the number 4 as shown below. Note the wildcard syntax (see <a href="maint/systemsearch.htm#SearchOptions">System 
+  Search Options</a>).&#160;</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_SystemSearchIntegration_002.png" width="1174" height="380" />
+                </td>
+            </tr>
+        </table>
+        <p>Text Search can also be used by itself, as in the example below.&#160;</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/adhocquery/AdhocQuery_SystemSearchIntegration_003.png" width="1173" height="384" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

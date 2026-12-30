@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|JavaScript Global API">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Guide</title>
+        <meta name="description" content="Reference guide for the JavaScript Global API that outlines standards for JavaScript authoring, details performance considerations, and lists LABVANTAGE JavaScript API functionality." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <style>
+        </style>
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+            LabVantage JavaScript Guide</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#introduction">Introduction</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#writing_javascript">Writing JavaScript</a>
+                                            </p>
+                                            <p class="index2"><a href="#general_guidlines">General Guidelines</a>
+                                            </p>
+                                            <p class="index2"><a href="#Script_Files">Script Files</a>
+                                            </p>
+                                            <p class="index2"><a href="#ApplicationResources">Application Resources</a>
+                                            </p>
+                                            <p class="index2"><a href="#The_API">The LabVantage API</a>
+                                            </p>
+                                            <p class="index2"><a href="#Objects_and_classes">Objects &amp; Classes</a>
+                                            </p>
+                                            <p class="index2"><a href="#example">Example</a>
+                                            </p>
+                                            <p class="index2"><a href="#Useful_API_Functions">Useful API Functions</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1"><a href="#performance">Performance</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1"><a href="#PreventingMemoryLeaks">Preventing Memory Leaks</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1">
+                                            <p class="index1"><a href="#Useful_Utilities">Useful Utilities</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="introduction"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.1em;"><span style="color: #FFFFFF;"> 
+          Introduction</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The <a href="javascript_global_api.htm">LabVantage JavaScript Global API</a> 
+  provides developers with enhanced client-side functionality. This document outlines 
+  standards for JavaScript authoring, details performance considerations, and 
+  describes LabVantage JavaScript Global API functionality. </p>
+        <p>&#160;</p>
+        <p><a name="writing_javascript"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.1em;"><span style="color: #FFFFFF;"> 
+          Writing JavaScript</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC">
+                    <h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="general_guidlines"></a>General 
+ Guidelines</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Follow these guidelines when writing JavaScript for LabVantage: </p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Script Files</b>
+                    </p>
+                    <p>Try to use script files rather than writing the script within the JSP 
+ or HTML. See <a href="#Script_Files">Script Files</a> for details.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Naming Conventions</b>
+                    </p>
+                    <p>Use these JavaScript naming conventions (refer to <a href="http://articles.techrepublic.com.com/5100-22-5109485.html">http://articles.techrepublic.com.com/5100-22-5109485.html</a>):</p>
+                    <table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> Function names should use Camel Notation, i.e., begin with a 
+ lowercase letter, and the first letter of each subsequent new word 
+ is upper case with all other letters lower case).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> Class names should begin with a capital letter, and the first 
+ letter of each subsequent new word should be capitalized with all 
+ other letters lower case.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Variable names should use Camel Notation.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Variable names should use Hungarian Notation and indicate their 
+            data type with a consistent prefix (l - boolean; n - floating point; 
+            i - integer; o - object; s - string).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Variable and Function names should demonstrate their purpose.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Use JavaScript Object Orientation</b>
+                    </p>
+                    <p>Write your new scripts within JavaScript objects. See <a href="#Objects_and_classes">Objects &amp; Classes</a> for details.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Keep Quotes</b> <b>Consistent</b></p>
+                    <p>Generally, JavaScript code is written using single quotes (in contrast 
+ with double quotes for HTML and Java). The benefit with using single 
+ quotes over double quotes is that you can type JavaScript into Java 
+ code and into HTML tags without having to escape every double quote. 
+ Whichever quote type you use, make sure it is consistent for your entire 
+ script file. This will minimize confusion and bugs.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Do Not Over Comment</b>
+                    </p>
+                    <p>It is good practice to comment areas of code to help other developers 
+ (and you) identify what the variable and algorithm is doing. However, 
+ you should limit your comments to an absolute minimum. It has been observed 
+ that developers often place JavaDoc-type descriptions at the beginning 
+ of methods, properties and JS files. The problem with this is it significantly 
+ increases the bandwidth required to download the script file, and slows 
+ the interpreter speed as it processes the larger file. If you have written 
+ a complicated file that requires detailed comments, consider writing 
+ a simple API document that describes the script, then pointing to this 
+ in your JS file.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Be Strict With Type</b>
+                    </p>
+                    <p>JavaScript is a type-less language, and variables can be converted 
+ from one type to the other without any casting. However, using one variable 
+ for multiple types can cause confusion and introduce bugs. Therefore, 
+ make sure you declare a variable that is used for just one type. If 
+ you then convert the type of the variable, create a new variable to 
+ hold this new type. You should use the Hungarian Notation naming convention 
+ outlined above to assist in the type management of your code.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Write For Performance</b>
+                    </p>
+                    <p>JavaScript is an interpreted language and unlike Java (which uses a 
+ complier), it is not forgiving of poorly written code. Therefore, you 
+ should obey the performance tips that are in the <a href="#performance">Performance</a> section of this document.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>8.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Parentheses</b>
+                    </p>
+                    <p> Take advantage of parentheses to ensure that a mathematical result 
+ is calculated as expected. For example, are x and y equal:</p>
+                    <p class="code1">var x = 2 * 3 + 2 / 2 + 2</p>
+                    <p class="code1">var y = (((2 * 3) + 2)/(2 + 2))</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>9.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Coding style</b>
+                    </p>
+                    <p>Use a consistent style when writing JavaScript. This makes it easier 
+ to understand from other developers. The coding style to use is the 
+ same as Java code, with curly brackets at the end of the line, and a 
+ space after the parentheses:</p>
+                    <p class="code1">function MyClass( ){</p>
+                    <p class="code1">this.myFunction = new function( sMyString, iMyInt ){</p>
+                    <p class="code3">for ( var iIndex = 0; iIndex &lt; 
+ 10; iIndex++ ){</p>
+                    <p class="code4">alert( iIndex );</p>
+                    <p class="code3">}</p>
+                    <p class="code2"> }</p>
+                    <p class="code1">}</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>10.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p><b>Semicolons</b>
+                    </p>
+                    <p>JavaScript can be written with or without semicolons at the end of 
+ a statement. To be consistent throughout LabVantage, all new JavaScript 
+ code should be written with a semicolon at the end of a line or statement.</p>
+                </td>
+            </tr>
+        </table>
+  &#160; 
+  <table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="Script_Files"></a>Script Files</h2></td></tr></table><p>JavaScript in LabVantage has evolved from a few lines of code that changes 
+ the color of a button, to thousands of lines of code that control all aspects 
+ of the application. JavaScript development habits must evolve with the language. 
+  </p><p>For example, placing code directly into a JSP or HTML page rather than into 
+ a separate script file causes a big performance drain, as this code has to be 
+ downloaded to the client every time the page loads.</p><p> Therefore, new code (or any code encountered during a JSP change) should be 
+ placed into a related JS file. This JS file should then be placed in the "scripts" 
+ folder for the context of your item. Or, create an <a href="#ApplicationResources">Application Resource</a>. For example, if you write a new Page Type 
+ called "SuperPageType" with a JS class of SuperPageType, all JavaScript code 
+ for this page type should be placed in a "superpagetype.js" (same 
+ name but in lower case) file in the "scripts" folder associated with this Page 
+ Type. Alternatively, if you write an Element called "MyElement", create a script 
+ file called "myelement.js", and place it in the scripts folder for 
+ this Element. Here are some examples:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="lines"><b>Item</b></td><td class="lines"><b>Item Name</b></td><td class="lines"><b>JS Class Name</b></td><td class="lines"><b>JS Object Name</b></td><td class="lines"><b>JS Filename</b></td><td class="lines"><b>JS File Location</b></td></tr><tr align="left" valign="top"><td class="lines">Element</td><td class="lines">ANewElement</td><td class="lines">ANewElement</td><td class="lines">aNewElement</td><td class="lines">anewelement.js</td><td class="lines">WEB-CORE/elements/scripts/</td></tr><tr align="left" valign="top"><td class="lines">Page Type</td><td class="lines">PowerList</td><td class="lines">PowerList</td><td class="lines">powerList</td><td class="lines">powerlist.js</td><td class="lines">WEB-CORE/pagetypes/scripts/</td></tr><tr align="left" valign="top"><td class="lines">Page</td><td class="lines">SampleList</td><td class="lines">SampleList</td><td class="lines">sampleList</td><td class="lines">samplelist.js</td><td class="lines">WEB-CORE/pagetypes/list/scripts/</td></tr><tr align="left" valign="top"><td class="lines">Utility
+      <p /> in Module
+    </td><td class="lines"> LV_BioBankList 
+      <p style="margin-bottom: 0em;">LV_AnotherBBList</p></td><td class="lines">N/A</td><td class="lines">N/A</td><td class="lines">N/A</td><td class="lines">Submit for approval as a new Module.</td></tr></table><p>&#160;</p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="ApplicationResources"></a>Application Resources</h2></td></tr></table><p>Beginning in LabVantage 8.5, you can store javascript and css resources in a dedicated register within LabVantage. This will be called an Application Resource.</p><p>Navigate to System Admin &gt; Web Page Designer &gt; Application Resources</p><p>From the list page you can add, edit, copy or delete a resource. Other tasks can be performed through the toolbar on the list page. Below is an example of adding a resource.</p><p>&#160;</p><img src="../images/javascript/appresource.png" alt="Application Resource" /><p>&#160;</p><p>The resource source can be either "url" or "attachment". If the source is defined as "url", the source can be set as a path within the labvantage.war file, i.e. "WEB-CORE/scripts/json.js". If the source is defined as "attachment" the resource needs to be provided as an attachment of the application resource. The first attachment of type "Application Resource" will be used. In the standard configuration only one attachment is allowed for per application resource.</p><p>Application resource javascripts are supported by:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Page Types</b></td><td class="linesblk"><b>Elements</b></td><td class="linesblk"><b>Gizmo Types</b></td><td class="linesblk"><b>Policies</b></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Maintenance Form</td><td class="lines">advancedtoolbar</td><td class="lines">Button</td><td class="lines">GUPolicy</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Maintenance List</td><td class="lines"></td><td class="lines">&#160;</td><td class="lines"><p></p></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">DataEntry</td><td class="lines"></td><td class="lines"></td><td class="lines"></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">DataEntryByQuery</td><td class="lines"></td><td class="lines">&#160;</td><td class="lines">&#160;</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">DataChartPage</td><td class="lines"></td><td class="lines"></td><td class="lines"></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Prompt</td><td class="lines"></td><td class="lines"></td><td class="lines"></td></tr></tbody></table><p>Application resource CSS are supported by the GUIPolicy</p><p>In the element/pagetype/policy configuration AppResource can now be selected as type for the include. That will enable the "Application Resource" input allowing the selection of an item from the LV_AppResource register. The lookup will filter resources to only list css or javascript depending on context.</p><img src="../images/javascript/appresourceincludes.png" alt="App Resource Includes" /><p>&#160;</p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="Minification" id="Minification"></a>Minification</h2></td></tr></table><p>Beginning in LabVantage 8.6, you can use LabVantage to minify your JavaScript or CSS. Minification refers to the process of removing unnecessary or redundant data without affecting how the resource is processed by the browser. Examples include code comments, formatting, unused code, shorter variable and function names, and so on. Minification dramatically improves site speed and accessibility, directly translating into a better user experience. LabVantage now includes the YUI Compressor as an option for you to minify JavaScript and CSS resources.</p><p>Minification of the attached resource is initiated manually on the maintenance page by clicking the Minify button. Minification of the attached file will be attempted.</p><p>Prior to Minification</p><img src="../images/javascript/appresource.png" alt="Application Resource" /><p>&#160;</p><p>After Minification (An Example)</p><img src="../images/javascript/minification.png" alt="Minify" /><p>&#160;</p><p>Minification will fail with a warning if no Application Resource attachment is found or if there are errors when running the minification. Errors are often due to incompatible javascript content.</p><p>Minification will succeed, but display a warning if warnings are issued during minification.</p><p>After successful minification, the minified JS or CSS will be stored as a second attachment to the application resource with class "Minified Application Resource". By default, the minified version of the file will be provided by configuration includes, when the minified attachment exists. This can be overridden by setting the <a href="../docs/policies/GUIPolicy.htm">GUIPolicy</a> property "Use Full Un-minified Includes" to Yes. <strong>This is an Advanced property</strong>. You can also choose to use the un-minified version of a specific application resource by setting the checkbox for the resource:</p><p>&#160;</p><img src="../images/javascript/useoriginalversion.png" alt="Use Original Version" /><p>&#160;</p><p>When uploading a new version of the original attachment file, you will first need to delete all previous attachments including original and minified versions.</p><p>&#160;</p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="The_API"></a>The LabVantage API</h2></td></tr></table><p>Begining with R4.7, LabVantage contains a comprehensive and documented <a href="javascript_global_api.htm">JavaScript 
+ Global API</a> for public use. Not only should your new functions and objects 
+ use this API wherever possible, but if you write a global feature in JavaScript, 
+ the feature should be placed into this API. &#160; </p><p>&#160; </p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="Objects_and_classes"></a>Objects &amp; Classes</h2></td></tr></table><p>When writing JavaScript, use object orientation. This means you create a JS 
+ file with several global functions such as "addAThing" and "removeAThing", then 
+ include this into your page. However, if another developer also creates a function 
+ called "addAThing" and includes it into the same page, the two objects will 
+ override each other. Imagine a LabVantage Maintenance page with two different 
+ Elements, each created by a different developer.</p><p>As you will see with the new API files, we now employ a package-like structure 
+ to our client-side script. This has the benefit of not only separating functionality, 
+ but also protects against such clashes.</p><p>Therefore, when you create a new script file for an Element, Page Type, or 
+ feature, you must first create a new class for this item using the same name. 
+ For example, if you create a new Element called "MyElement", you will have a 
+ JS file called "myelement" with a class called "MyElement" (see <a href="#Script_Files">Script Files</a> for examples).</p><p>To create a class in JavaScript, use the function syntax: &#160; </p><p class="code1">function MyElement(){</p><p class="code2">// this is a function as a class</p><p class="code1">}</p><p>Then, to instantiate the object, use this syntax: &#160; </p><p class="code1">var myelement = new MyElement();&#160; </p><p>In any script files you create you should make the object self instantiating 
+ by placing the initialization script at the end of the file: &#160; </p><p class="code1">function MyElement(){</p><p class="code2">// this is a function as a class</p><p class="code1">}</p><p class="code1">if (typeof(myelement) == 'undefined'){ </p><p class="code2">var myelement = new MyElement(); </p><p class="code1">} </p><p>Therefore, any class can be called as soon as the file is included into the 
+  HTML or JSP. The "typeof()" line makes sure that that object does not already 
+  exist in the current scope. &#160; To add a public property (accessible from 
+  outside the object using obectname.property) to the class, use the "this.propertyName" 
+  syntax: &#160; </p><p class="code1">function MyElement(){</p><p class="code2">this.myPublicProperty = 'Hello World';</p><p class="code1">}</p><p>To add a private property (accessible only from functions within the object) 
+  to the object, use the "var propertyName" syntax: &#160; &#160; </p><p class="code1">function MyElement(){</p><p class="code2">var myPrivateProperty = 'Hello World Again';</p><p class="code1">}</p><p>To declare a public function within the object, use the syntax: &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+</p><p class="code1">function MyElement(){</p><p class="code2">this.myPublicFunction = function(){</p><p class="code3">// function contents</p><p class="code2">}</p><p class="code1">}</p><p>To declare a private function within the object, use the syntax: &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+</p><p class="code1">function MyElement(){</p><p class="code2">function myPrivateFunction(){</p><p class="code3">// function contents</p><p class="code2">}</p><p class="code1">}</p><p>&#160;</p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="example"></a>Example</h2></td></tr></table><p>This is an example file called "MyElement.js". It is for a new Element called 
+ "MyElement". The file should be placed in "WEB-CORE/elements/scripts/".</p><p class="code1">function MyElement(){</p><p class="code2">this.sMyName = 'Steve';</p><p class="code2"> this.sMyEyeColor = 'blue';</p><p class="code2" /><p class="code2">var iMyAge = 28;</p><p style="margin-top: 0em;margin-bottom: 0em;">&#160;</p><p class="code2">this.setUser = function( sName, sEyeColor, iAge 
+ ){</p><p class="code3">this.sMyName = sName;</p><p class="code3">this.sMyEyeColor = 'blue';</p><p class="code3">iMyAge = iAge;</p><p class="code3">sayHello( );</p><p class="code2">}</p><p style="margin-top: 0em;margin-bottom: 0em;">&#160;</p><p class="code2">this.getAge = function( ){</p><p class="code3">return iMyAge;</p><p class="code2">}</p><p style="margin-top: 0em;margin-bottom: 0em;">&#160;</p><p class="code2">function sayHello( sName, iAge ){</p><p class="code3">alert(&#160; 'Hello ' + sName + '. You are ' 
+ + iAge + '.' );</p><p class="code2">}</p><p class="code1">}</p><p class="code1">if ( typeof(myelement) == 'undefined' ){</p><p class="code2"> var myelement = new MyElement( );</p><p class="code1">}</p><p>&#160;</p><p>The JSP that is part of my element can then call the functions from the file 
+ once it has been included. &#160; </p><p class="code1">&lt;script src="WEB-CORE/elements/scripts/MyElement.js"&gt;&lt;/script&gt;</p><p class="code1">&lt;script&gt;</p><p class="code2">myelement.setUser( 'Steve', 'Blue', 28 );</p><p class="code2">alert( myelement.sMyName ); </p><p class="code2">alert( myelement.sMyEyeColor ); </p><p class="code2">alert( myelement.getAge( ) );</p><p class="code1">&lt;/script&gt;</p><p>&#160;</p><table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><h2 style="margin-top: 0em;margin-bottom: 0em;"><a name="Useful_API_Functions"></a>Useful API Functions</h2></td></tr></table><p>As mentioned above, the JavaScript API provides you with a global set of objects 
+ and functions that can do anything from show a dialog to perform an Ajax request. 
+ The API is accessible from any page or iframe that uses one of the LabVantage 
+ Layouts. Although the LabVantage JavaScript Global API document details every 
+ object, property and method, here are some of the methods you should be using 
+ rather than coding them yourself:</p><table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;"><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td height="18"><p><b>Dialogs</b></p><p>The <b>sapphire.ui.dialog</b> object controls and shows new LabVantage 
+ dialogs and popups.</p><p>This shows an alert box... use it instead of "alert()":</p><p class="code1">sapphire.ui.dialog.alert( 'hello world' )</p><p>This shows a more detailed alert box... use it instead of "alert()", 
+        "showModlessDialog" or "showModalDialog":</p><p class="code1">sapphire.ui.dialog.show( 'My Message', 'Hello' )</p><p>This prompts for text entry... use it instead of "prompt()":</p><p class="code1">sapphire.ui.dialog.prompt( 'My Prompt', 'Please enter' )</p><p>This confirms a decision for you... use it instead of "confirm()":</p><p class="code1">sapphire.ui.dialog.confirm( 'My Confirm', 'Please confirm' 
+ )</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td height="18"><p><b>Ajax</b></p><p>The <b>sapphire.ajax</b> object controls the new Ajax API.</p><p>This calls a LabVantage Ajax class with the sent properties:</p><p class="code1">sapphire.ajax.callClass( 'com.labvantage.sapphire.myAjaxClass', myCallbackFunction, 
+ myProps )</p><p>This calls a LabVantage Ajax service with the sent properties:</p><p class="code1">sapphire.ajax.callService( 'com.labvantage.sapphire.myAjaxService', myCallbackFunction, 
+ myProps )</p><p>This calls a LabVantage Ajax command with the sent properties:</p><p class="code1">sapphire.ajax. callCommand( 'com.labvantage.sapphire.myAjaxCommand', 
+ myCallbackFunction, myProps )</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td height="18"><p><b>Connection Information</b></p><p>Using the <b>sapphire.connection</b> object and <b>sapphire.page</b> 
+        object, you can get connection details, user information, and page information.</p><p> To get the connection Id of the LabVantage connection:</p><p class="code1">sapphire.connection.connectionId</p><p> To get the database Id of the LabVantage connection:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p><p class="code1">sapphire.connection.databaseId&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p><p>To get the user Id of the current LabVantage user:</p><p class="code1">sapphire.connection.sysUserId</p><p>To get the current page name:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </p><p class="code1">sapphire.page.name</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td height="18"><p><b>Maintenance List and Maintenance Form</b></p><p>You can use the <b>sapphire.page.list</b> and <b>sapphire.page.maint</b> 
+        objects to perform public functionality on List pages and Maintenance 
+ pages, respectively. Here are a few examples:</p><p>To open the Add Maintenance page:</p><p class="code1">sapphire.page.list.add( sAPage, sTarget )</p><p>To get the selected items in the current page or all pages (and return 
+ all default columns or the specified columns):&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </p><p class="code1">sapphire.page.getSelected( '', true )</p><p>To open the Add Maintenance page:</p><p class="code1">sapphire.page.maint.add(sAPage, sTarget ) </p><p>To obtain keyid1 from the Maintenance page:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </p><p class="code1">sapphire.page.maint.getKeyId1 ( )&#160;&#160;&#160;&#160;&#160;&#160; </p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span></td></tr></table></td><td height="18"><p><b>Animations</b></p><p>R4.6 introduced graphical animations on the user interface. These animations 
+ can be switched on and off for each user, or globally for the application. 
+ You can use these animations to show and hide any HTML object.</p><p>To show an object using a fade in transition:</p><p class="code1">sapphire.ui.animation.fadeIn( 'myDiv', 10, 20, 0, 100 )</p><p>To hide an object using a fade out transition:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p><p class="code1">sapphire.ui.animation.fadeOut( 'myDiv', 10, 20, 0, 100 )</p><p>To show an object using a resize in vertical transition:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p><p class="code1">sapphire.ui.animation.showObjectVertical ( 'myDiv', 10, 20 )</p><p>To show an object using a resize in horizontal transition:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p><p class="code1">sapphire.ui.animation.showObjectHorizontal( 'myDiv', 10, 20 )</p><p>To hide an object using a resize out vertical transition:</p><p class="code1">sapphire.ui.animation.hideObjectVertical( 'myDiv', 10, 20 )</p><p>To hide an object using a resize out horizontal transition:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p><p class="code1">sapphire.ui.animation.hideObjectHorizontal ( 'myDiv', 10, 20 )&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span></td></tr></table></td><td height="18"><p><b>Drag &amp; Drop and Lines</b></p><p>The API also contains full management for drag &amp; drop, and drawing 
+ dynamic lines/links between HTML elements (such as flow charts). See the 
+ LabVantage JavaScript Global API document for more information on <b>sapphire.ui.dragdrop</b> 
+        and <b>sapphire.ui.link</b>.</p></td></tr></table><p>&#160; </p><p><a name="performance"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.1em;"><span style="color: #FFFFFF;"> 
+        Performance</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Performance is a major factor to consider as client-side functionality grows. 
+ JavaScript (unlike Java) is an interpreted language, and calls its methods and 
+ properties through a form of structured referencing. Therefore, code that would 
+ normally perform well in a compiled language can run very slowly in JavaScript. 
+ To write more efficient and faster code, these guidelines should be followed: 
+</p><table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;"><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td height="18"><p><b>Cache your scripts</b></p><p>As mentioned earlier, if you type code directly into an HTML page or 
+ JSP page then that script content is downloaded to the client every time 
+ the page loads or refreshes. For large script content this can be a huge 
+ performance overhead. Therefore, unless absolutely necessary, all script 
+ should be placed in an external JS file and not in the JSP itself. You 
+ should also try and restrict all your JavaScript for one page to one file 
+ rather than multiple files. This is due to the fact that when using multiple 
+ JS files a HTTP connection to the server is required for each file, which 
+ can reduce performance. </p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td height="18"><p><b>Cache your objects</b></p><p>The nature of JavaScript is to always lookup a reference to an object 
+ or property and therefore each time you call "document.all.length" the 
+ JavaScript engine will lookup the "document" object and then the "all" 
+ object before obtaining the "length" property. If this is called repeatedly 
+ in a loop or a number of times in a method then noticeable performance 
+ degradation can occur. Therefore by storing the object in a variable and 
+ then using the variable we get better performance:</p><p style="margin-left: 1em;"><b>Bad example:</b></p><p class="code1">span style='font-size:9.0pt; font-family:"Courier New"'&gt;alert('The 
+ length is: ' + document.all.length); </p><p class="code1">while ( true ){</p><p class="code2">if ( document.all ){</p><p class="code3">alert(document.all[0]);</p><p class="code2">}</p><p class="code1">}</p><p style="margin-left: 1em;"><b>Good example:</b></p><p class="code1">var oDocAll = document.all;</p><p class="code1">alert("The length is: " + oDocAll.length);</p><p class="code1">while ( true ){</p><p class="code2">if ( oDocAll ){</p><p class="code3">alert(oDocAll[0]);&#160;&#160;&#160;&#160; </p><p class="code2">}</p><p class="code1">}</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td height="18"><p><b>Cache your properties</b></p><p>As with objects, JavaScript will lookup a property using a reference 
+ mechanism every time it is accessed. Therefore, it is also important to 
+ cache your properties, especially when used successively in iterations 
+ (such as a for loop. </p><p style="margin-left: 1em;"><b>Bad example:</b></p><p class="code1">var sMyString = '';</p><p class="code1">for ( var iIndex = 0; iIndex &lt; saLongArray.length; iIndex 
+ ++ ){</p><p class="code2">sMyString += saLongArray[iIndex];</p><p class="code1">}</p><p style="margin-left: 1em;"><b>Good example:</b></p><p class="code1">var sMyString = '';</p><p class="code1">var iLength = saLongArray.length;</p><p class="code1">for ( var iIndex = 0; iIndex &lt; iLength; iIndex ++ ){</p><p class="code2">sMyString += saLongArray[iIndex]</p><p class="code1">}</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td height="18"><p><b>Use "var"</b></p><p>Always declare the function level variables with the "var" keyword. 
+        If you declare a new variable in JavaScript without the "var" keyword 
+        then the variable is given a global scope. This not only could lead to 
+        clashes in the code from other variables with the same name, but also 
+        will keep the variable or object active in memory until the page is disposed. 
+        Therefore you must always declare local function variables using the "var" 
+        keyword.</p><p style="margin-left: 1em;"><b>Bad example:</b></p><p class="code1">function myFunction( ){</p><p class="code2">sMyString = '';</p><p class="code2">sMyString += 'Hello';</p><p class="code2">alert( sMyString );</p><p class="code1">}</p><p style="margin-left: 1em;"><b>Good example:</b></p><p class="code1">function myFunction( ){</p><p class="code2">var sMyString = '';</p><p class="code2">sMyString += 'Hello';</p><p class="code2">alert( sMyString );</p><p class="code1">}</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span></td></tr></table></td><td height="18"><p><b>Fragment documents</b></p><p>Use document fragments (rather than using the document object directly) 
+        when updating the DOM. When you update the document structure using "createElement" 
+        and "appendChild", the document refreshes its structure at every 
+        update. This can be a large performance drain. To prevent this, you should 
+        use the "document.createDocumentFragment" method to return a workable 
+        fragment of the document that can then be appended to the parent document 
+        after you are done with it.</p><p style="margin-left: 1em;"><b>Bad example</b>:</p><p class="code1">var oEl1 = document.createElement('div');</p><p class="code1">oEl1.id = 'myDiv';</p><p class="code1">var oEl2 = document.createElement('span');</p><p class="code1">oEl2.id = 'mySpan';</p><p class="code1">var oEl3 = document.createElement('font');</p><p class="code1">oEl3.innerText = 'Hello';</p><p class="code1">document.body.appendChild(oEl1);</p><p class="code1">document.body.appendChild(oEl2);</p><p class="code1">document.body.appendChild(oEl3);</p><p style="margin-left: 1em;"><b>Good example</b>:</p><p class="code1">var oDoc = document;</p><p class="code1">var oEl1 = oDoc.createElement('div');</p><p class="code1">oEl1.id = 'myDiv';</p><p class="code1">var oEl2 = oDoc.createElement('span');</p><p class="code1">oEl2.id = 'mySpan';</p><p class="code1">var oEl3 = oDoc.createElement('font');</p><p class="code1">oEl3.innerText = 'Hello';</p><p class="code1">var oFrag = oDoc.createDocumentFragment();</p><p class="code1">oFrag.appendChild(oEl1);</p><p class="code1">oFrag.appendChild(oEl2);</p><p class="code1">oFrag.appendChild(oEl3);</p><p class="code1">oDoc.body.appendChild(oFrag);</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span></td></tr></table></td><td height="18"><p><b>Know the performance hits of methods and properties</b></p><p>A few of the fundamental core objects, properties and functions are quite 
+ expensive in terms of memory and processing power. Two of the largest 
+ performance drains are "document.getElementById" and "element.innerHTML". 
+      </p><p>When using "getElementById" it is important to cache the returned object 
+ otherwise the JavaScript engine will look up the document structure and 
+ locate the element each time it is called:</p><p style="margin-left: 1em;"><b>Bad example</b>:</p><p class="code1">if ( document.getElementById( 'myElement' ) != null ){</p><p class="code2">if (document.getElementById( 'myElement' ).value != 'Hello'){</p><p class="code3">alert(document.getElementById( 'myElement' ).value );</p><p class="code2">}</p><p class="code1">}</p><p style="margin-left: 1em;"><b>Good example</b>:</p><p class="code1">var oElement = document.getElementById( 'myElement' );</p><p class="code1">if ( oElement != null ){</p><p class="code2">var sValue = oElement.value;</p><p class="code2">if ( sValue != 'Hello' ){</p><p class="code3">alert( sValue );</p><p class="code2">}&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </p><p class="code1">}</p><p>When using "innerHTML" always buffer the HTML content before setting 
+ it back, otherwise the JavaScript engine will rebuild the document structure 
+ every time the HTML is updated:</p><p style="margin-left: 1em;"><b>Bad example</b>:</p><p class="code1">for ( var iIndex = 0; iIndex &lt; iANumber; iIndex++){</p><p class="code2">oMyElement.innerHTML += '&lt;br&gt;' + iIndex + '&lt;/br&gt;';</p><p class="code1">}</p><p style="margin-left: 1em;"><b>Good example</b>:</p><p class="code1">var sHtml = '';</p><p class="code1">for ( var iIndex = 0; iIndex &lt; iANumber; iIndex++){</p><p class="code2">sHtml += '&lt;br&gt;' + iIndex + '&lt;/br&gt;';&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; 
+      </p><p class="code1">}</p><p class="code1">oMyElement.innerHTML = sHtml;</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span></td></tr></table></td><td height="18"><p><b>Use Ajax to render large client side structures</b></p><p>If you are dynamically rendering a large amount of client-side HTML (such 
+ as loading a list of values depending of another value), use Ajax to render 
+ instead of the JavaScript engine. Even if you obey the performance improvements 
+ above, JavaScript is still slow at manipulating the DOM and creating large 
+ amounts of dynamic HTML. A simple Ajax method that creates an HTML string, 
+ followed by a JavaScript callback function that pushes the HTML into the 
+ innerHTML of a containing object, can be significantly faster.</p></td></tr></table><p /><p><a name="PreventingMemoryLeaks"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.1em;"><span style="color: #FFFFFF;"> 
+        Preventing Memory Leaks </span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>In JavaScript, these two types of memory leaks frequently occur:</p><table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;"><tr align="left" valign="top"><td><table class="squarebullet"><tr><td /></tr></table></td><td height="18"><b>Circular References</b><p>Circular references are caused by references between DOM objects and 
+ JavaScript objects. The IE framework is built on COM. As such, the DOM 
+ and JS engines (and any DOM element) are COM objects with their own garbage 
+ collector. Therefore, references between different COM objects cannot 
+ be collected by the memory management routines... even when the browser 
+ is refreshed. Apparently, this is not a bug with IE. Rather, it is a design 
+ feature to increase stability. However, what it means is that unless you 
+ clear references on DOM objects to JS objects or other DOM objects, memory 
+ will be wasted. Examples are event handlers on input fields, and properties 
+ added to one DIV that point to another DIV.</p><p>References:</p><p style="margin-left: 1em;"><a href="http://www.barelyfitz.com/screencast/javascript/memory-leak/">http://www.barelyfitz.com/screencast/javascript/memory-leak/</a><br /><a href="http://www.bazon.net/mishoo/articles.epl?art_id=824">http://www.bazon.net/mishoo/articles.epl?art_id=824</a><br /><a href="http://support.microsoft.com/kb/830555">http://support.microsoft.com/kb/830555</a></p></td></tr><tr align="left" valign="top"><td><table class="squarebullet"><tr><td /></tr></table></td><td height="18"><b>DOM Leaks</b><p>DOM leaks occur when a DOM object is removed from the DOM, but stays 
+ in memory. This memory is freed when the page is refreshed, but can lead 
+ to the page quickly becoming unresponsive. Two causes are:</p><table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> When you create a DOM object dynamically in a method and return 
+ it, the JS engine still maintains a link to that variable.</td></tr><tr align="left" valign="top"><td>•</td><td>When you use removeChild or removeChildNode, the methods remove 
+ the object from the DOM, but do not remove the object from memory.</td></tr></table><p>References:</p><p style="margin-left: 1em;"><a href="http://www.hedgerwow.com/360/dhtml/ie6_memory_leak_fix/">http://www.hedgerwow.com/360/dhtml/ie6_memory_leak_fix/</a><br /><a href="http://ajaxian.com/archives/is-finally-the-answer-to-all-ie6-memory-leak-issues">http://ajaxian.com/archives/is-finally-the-answer-to-all-ie6-memory-leak-issues</a></p></td></tr></table><p>To see if your application contains memory leaks, you can use the free Process 
+ Explorer tool from Microsoft. This tool shows you memory in use by an application. 
+ If you examine the JavaScript application, you will notice that when you use 
+ the web page, the memory will increase. Then, after a refresh, not all memory 
+ is released:</p><p><img src="../images/javascript/jsmemleak001.jpg" width="500" height="343" /></p><p /><p>To prevent such crippling memory leaks, follow these guidelines:</p><table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;"><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td height="18"><p><b>Use the sapphire garbage collector</b></p><p>The sapphire.garbage object can dispose of your DOM objects more effectively. 
+ When you want to dispose of a DOM object (or set of DOM objects) use the 
+ method:</p><p class="code1"> sapphire.garbage.add( oElement )</p><p>This will safely remove your Element from the page and place in a garbage 
+ bin object. Then, when the garbage bin meets its object limit (10 by default), 
+ it will call the collection routines to remove the objects from memory. 
+ If you are handling large objects (such as divs with a great deal of content), 
+ you can also force the garbage collector to run using:</p><p class="code1"> sapphire.garbage.collect()</p><p>This method will also activate the DOM and JS engine collection routines, 
+ thus freeing memory. All of our API functionality now makes use of this 
+ feature. Accordingly, use this if you add new functionality that creates 
+ dynamic content on a page. </p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td height="18"><p><b>Create DOM objects in a try-finally</b></p><p>When you have a method to create a DOM object and return it, surround 
+        the return statement with a try-finally. This stops the circular references 
+        from the DOM object link being kept in memory. Example:</p><p /><p /><p /><p class="code1">var o = document.createElement('div');</p><p class="code1">try {</p><p class="code2">return o;</p><p class="code1">}<br />
+        finally {</p><p class="code2">o = null</p><p class="code1">}</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td height="18"><p><b>Remove circular references</b></p><p>When you are finished with your DOM object, remove any attributes you 
+ have added that are references to other objects. An example is a DIV element 
+ with which you add a link to a JS object or another DIV. The best methodology 
+ is to have a dispose method that accompanies your functionality. The dispose 
+ method should create the DOM object, then call the algorithm to null out 
+ any object attributes, then send to the garbage bin. </p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td height="18"><p><b>Remove event handlers</b></p><p>As with circular references, any events you attach to a DOM object will 
+ keep the DOM object in memory. Therefore, in the dispose method, use a 
+ detachEvent call to remove any events that have been added. Events that 
+ are added using the anonymous technique will not suffer the memory leak 
+ issue and do not need to be removed.</p></td></tr><tr align="left" valign="top"><td width="20" height="18"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span></td></tr></table></td><td height="18"><p><b>Dispose any xml schema or extended class names</b></p><p>An XML schema or extended class name is a style class that uses advanced 
+ imported XML namespaces and functionality such as "time" or 
+ any classes that uses behaviors. These offer linked functionality to other 
+ COM objects. Therefore, when a DOM object is disposed with a class name, 
+ the COM object still references it. The best course of action is to add 
+ the removal of any complex class names from the object before you send 
+ it to the garbage bin in your disposal method.</p></td></tr></table><p>Once you are managing memory correctly and the garbage collector is in place, 
+ you should see patterns where the memory increases until the garbage bin is 
+ full... then, memory is fully released. Also, a refresh should not keep any 
+ memory (below).</p><p><img src="../images/javascript/jsmemleak002.jpg" width="500" height="244" /></p><p> Here are some examples that cause memory leaks, along with their solutions:</p><table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;"><tr align="left" valign="top"><td><table class="squarebullet"><tr><td /></tr></table></td><td height="18"><b>Creation of DOM objects</b><p>This will cause two memory leaks... a circular reference and a DOM leak:</p><p class="code1">function createDiv() {</p><p class="code2">var oDiv = document.createElement('div');</p><p class="code2">oDiv.id = 'mydiv';</p><p class="code2">return oDiv;</p><p class="code1"> }</p><p class="code1">var oDiv = createDiv();</p><p class="code1">oDiv.innerHTML = 'some content';</p><p class="code1">document.body.appendChild(oDiv);</p><p class="code1">oDiv.parentElement.removeChild(oDiv);</p><p> To repair this leak, place a try...finally around the return from the 
+ method, and pass the element to be removed to the garbage collector.</p><p class="code1">function createDiv() {</p><p class="code2">var oDiv = document.createElement('div');</p><p class="code2">oDiv.id = 'mydiv';</p><p class="code2">try {</p><p class="code3">return oDiv;</p><p class="code2">}</p><p class="code2">finally{</p><p class="code3">oDiv = null;</p><p class="code2">} </p><p class="code1">}</p><p class="code1">var oDiv = createDiv();</p><p class="code1">oDiv.innerHTML = 'some content';</p><p class="code1">document.body.appendChild(oDiv);</p><p class="code1">sapphire.garbage.add( oDiv );</p><p class="code1">oDiv = null;</p></td></tr><tr align="left" valign="top"><td><table class="squarebullet"><tr><td /></tr></table></td><td height="18"><b>Circular references</b><p>This relates two simple DOM objects so if something happens on one, it 
+ affects the other. Refreshing the page will leave all elements in memory:</p><p class="code1">&lt;div id=oPrimary style="display:block"&gt;title&lt;/div&gt;</p><p class="code1">&lt;div id=oSecondary style="display:none"&gt;A 
+ sub title&lt;/div&gt;</p><p class="code1">&lt;script&gt;</p><p class="code2">var oPri = document.getElementById( 'oPrimary' );</p><p class="code2">var oSec = document.getElementById( 'oSecondary' );</p><p class="code2"> if ( oPri != null &amp;&amp; oSec != null ) {</p><p class="code3">oPri.relatedElement = oSec;</p><p class="code3">oSec.relatedElement = oPri;</p><p class="code3">oPri.onclick = openClose();</p><p class="code3">oSec.onclick = openClose();</p><p class="code2">}</p><p class="code2">function openClose() {</p><p class="code3">var oEl = event.srcElement;</p><p class="code3">if ( oEl.style.display == 'block') {</p><p class="code4">oEl.style.display = 'none';</p><p class="code4">oEl.relatedElement.style.display = 'block';</p><p class="code3">} </p><p class="code2"> }</p><p class="code1">&lt;/script&gt;</p><p>What we must do is create a dispose function that is called when the 
+ page unloads. The dispose function must remove any circular references, 
+ free variables where required, and stop DOM objects being stored globally:</p><p class="code1">&lt;div id=oPrimary style="display:block"&gt;title&lt;/div&gt;</p><p class="code1">&lt;div id=oSecondary style="display:none"&gt;A 
+ sub title&lt;/div&gt;</p><p class="code1">&lt;script&gt;</p><p class="code2">function setup() {</p><p class="code3">var oPri = document.getElementById( 'oPrimary' );</p><p class="code3">var oSec = document.getElementById( 'oSecondary' );</p><p class="code3">if ( oPri != null &amp;&amp; oSec != null ){</p><p class="code4">oPri.relatedElement = oSec;</p><p class="code4">oSec.relatedElement = oPri;</p><p class="code4">oPri.onclick = openClose();</p><p class="code4">oSec.onclick = openClose();</p><p class="code4">oPri = null;</p><p class="code4">oSec = null;</p><p class="code3">}</p><p class="code2">}</p><p class="code2">function openClose() {</p><p class="code3">var oEl = event.srcElement;</p><p class="code3">if ( oEl.style.display == 'block') {</p><p class="code4">oEl.style.display = 'none';</p><p class="code4">oEl.relatedElement.style.display = 'block';</p><p class="code3">} </p><p class="code3">oEl = null;</p><p class="code2"> }</p><p class="code2">function dispose() {</p><p class="code3">var oPri = document.getElementById( 'oPrimary' );</p><p class="code3">var oSec = document.getElementById( 'oSecondary' );</p><p class="code3">if ( oPri != null &amp;&amp; oSec != null ){</p><p class="code4">oPri.relatedElement = null;</p><p class="code4">oSec.relatedElement = null;</p><p class="code4">oPri.onclick = null;</p><p class="code4">oSec.onclick = null;</p><p class="code4">oPri = null;</p><p class="code4">oSec = null;</p><p class="code3"> }</p><p class="code2"> }</p><p class="code2">window.addEventListener( 'load', setup );</p><p class="code2">window.addEventListener( 'unload', dispose );</p><p class="code1">&lt;/script&gt;</p><p /><p>For more examples, see:</p><p style="margin-left: 1em;"><a href="http://www.bazon.net/mishoo/articles.epl?art_id=824">http://www.bazon.net/mishoo/articles.epl?art_id=824</a></p><p style="margin-left: 1em;"><a href="http://www.hedgerwow.com/360/dhtml/ie6_memory_leak_fix/">http://www.hedgerwow.com/360/dhtml/ie6_memory_leak_fix/</a></p><p style="margin-left: 1em;"><a href="http://support.microsoft.com/kb/830555">http://support.microsoft.com/kb/830555</a></p><p style="margin-left: 1em;"><a href="http://www.javascriptkit.com/javatutors/closuresleak/index.shtml">http://www.javascriptkit.com/javatutors/closuresleak/index.shtml</a></p><p style="margin-left: 1em;"><a href="http://javascript.crockford.com/memory/leak.html">http://javascript.crockford.com/memory/leak.html</a></p></td></tr></table><p /><p><a name="Useful_Utilities"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.1em;"><span style="color: #FFFFFF;"> 
+        Useful Utilities</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>As described in <a href="javascript_utilities.htm">LabVantage JavaScript Utilities</a>, 
+ LabVantage provides the Code Completion Utility and JavaScript Interrogator.</p><p>&#160;</p></body>
+</html>

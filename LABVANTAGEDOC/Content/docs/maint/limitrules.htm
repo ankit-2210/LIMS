@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|Tests">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Limit Rule Maintenance</title>
+        <meta name="description" content="Describes using the Limit Rule Maintenance page to add and edit Limit Rules, which let you perform Extended Limit Checking by redefining one or more Limit Types in a Parameter List." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Limit Rules</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a> </p>
+                                                <p class="index2"><a href="#Purpose">Purpose</a> </p>
+                                                <p class="index2"><a href="#Concepts">Concepts</a> </p>
+                                                <p class="index2"><a href="#Example">Example</a> </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#LimitRuleandLimitDetails">Limit 
+                      Rule and Limit Details</a> </p>
+                                                <p class="index2"><a href="#LimitRule">Limit Rule</a> </p>
+                                                <p class="index2"><a href="#LimitDetails">Limit Details</a>
+                                                </p>
+                                                <p class="index3"><a href="#UsingNonNumericTags">Using 
+        Non-Numeric Tags</a>
+                                                </p>
+                                                <p class="index3"><a href="#HandlingAbsurdLimits">Handling Absurd Limits</a>
+                                                </p>
+                                                <p class="index3"><a href="#TransformRule">Transform Rule</a>
+                                                </p>
+                                                <p class="index3"><a href="#DisplayFormat">Display Format</a>
+                                                </p>
+                                                <p class="index3"><a href="#Qualifier">Qualifier</a>
+                                                </p>
+                                                <p class="index3"><a href="#Condition">Condition</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1">
+                                                <p class="index1"><a href="#Actions">Actions</a>
+                                                </p>
+                                                <p class="index2"><a href="#ActionandActionProperties">Action and Action Properties</a> </p>
+                                                <p class="index2"><a href="#BehaviorofActionProperties">Behavior of Action Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#FinalAction">Final Action</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Purpose"></a>Purpose</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Adds and edits Limit Rules, which let you perform Extended Limit Checking by 
+ redefining one or more Limit Types in a Parameter List.&#160; For example, each 
+ Limit Type can apply additional Transformations to data values defined by Standard 
+ Limit Checking (in the <a href="parameterlists.htm">Parameter List</a>), or 
+ execute Actions based on whether or not the Parameter Limit is met.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Concepts"></a>Concepts</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../../concepts/concepts_paramlists.htm">Concepts of Parameters 
+ and Parameter Lists</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../../concepts/concepts_sdcs.htm">Concepts of Parameter Limits</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../../concepts/concepts_specifications.htm">Concepts of Specifications</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../../concepts/concepts_transcalcs.htm">Concepts of Transformations 
+ and Calculations</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../../concepts/concepts_versions.htm">Concepts of Versioning</a>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Example"></a>Example</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/limitrule.png" width="1166" height="549" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160; </p>
+        <p><a name="LimitRuleandLimitDetails"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Limit Rule and Limit Details</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Functionality of the Limit Rule Maintenance page:</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LimitRule"></a>Limit Rule</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Fields of the Limit Rule element:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Field</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Limit Rule</td>
+                <td>Identifier of the Limit Rule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Version</td>
+                <td>Version number of the Limit Rule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Version Status</td>
+                <td>Version Status (Active, Current, Provisional, Expired) of the Limit Rule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Description</td>
+                <td>Description of the Limit Rule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0"><a name="ProcessingRule"></a>Processing Rule</td>
+                <td> Specifies how to apply the Parameter Limit Types in the Limit Details 
+      element: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0"><b>Rule</b></td><td bgcolor="#C0C0C0"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0">All</td><td>Applies all Parameter Limit Types in the order listed.</td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0">First Matching</td><td> Applies only the first Parameter Limit Type that meets criteria 
+ specified by <a href="#ApplyWhen">Apply When</a>.</td></tr></table></td>
+            </tr>
+        </table>
+        <div align="left">
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LimitDetails"></a>Limit Details</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Each Parameter Limit Type you add defines a unique set of "Limit Details", 
+  which define criteria for Extended Parameter Limit Checking. Click <strong>Add</strong> 
+  or <strong>Remove</strong> to insert or remove a Parameter Limit Type. If you 
+  want to apply the "First Matching" criteria (defined by the <a href="#ProcessingRule">Processing 
+  Rule</a>), use the arrows to rearrange as required. Fields of the Limit Details 
+  element:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Field</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Limit Type</td>
+                <td>Identifier of the Limit Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0"><a name="ApplyWhen"></a>Apply When</td>
+                <td>When to apply the Limit Details: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0"><b>Rule</b></td><td bgcolor="#C0C0C0"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0">Limit Met</td><td>When the Parameter Limit is met.</td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0">Limit Not Met</td><td> When the Parameter Limit is not met.</td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0">Either</td><td>Unconditionally.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Reject Value</td>
+                <td>Used to handle "Absurd Limits" (see <a href="#HandlingAbsurdLimits">Handling Absurd Limits</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Transform Rule</td>
+                <td>Transformation Rule applied during the Extended Limit Checking (see <a href="#TransformRule">Transform Rule</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Display Format</td>
+                <td>Display format of the value after it has been transformed (see <a href="#DisplayFormat">Display Format</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Condition</td>
+                <td> Data Item Condition (see <a href="#Condition">Condition</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Qualifier</td>
+                <td>Limit Qualifier (see <a href="#Qualifier">Qualifier</a>).</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b><a name="UsingNonNumericTags">Using 
+        Non-Numeric Tags</a></b> </h2>
+                </td>
+            </tr>
+        </table>
+        <p>During Data Entry, some configurations may require entering/returning text 
+  that either describes numeric data or explains why it could not be entered. 
+  Such text is referred to as a "non-numeric tag" (or "NNT"). 
+  For example, assume that a value &lt;5 is considered to be BDL (below detection 
+  limit). If the numeric data value is 4, you may want to make BDL a non-numeric 
+  tag in order to do things such as enter BDL rather than 4 or enter 4 and return 
+  BDL.</p>
+        <p>See <a href="nonnumerictags.htm">Using Non-Numeric Tags</a> for an example 
+  of how to do this.</p>
+        <div align="left">
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><b><a name="HandlingAbsurdLimits">Handling Absurd Limits</a></b> </h2>
+                    </td>
+                </tr>
+            </table>
+            <p>When defining a Limit Rule, you can specify an "Absurd Limit" to reject a 
+    value if that Limit is met. Examples of Absurd Limits would be 0 &gt; pH &gt; 
+    14, or Weight &lt; 0. To do this:</p>
+            <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Create a <a href="limittypes.htm">Limit Type</a> (we named the example 
+          below "AbsurdRule").</p>
+                        <p>
+                            <img src="../../images/maint/limitrule_absurdlimit_001.png" width="641" height="349" />
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>An "Absurd" <a href="limittypes.htm">Limit Type</a> is provided 
+          OOB. Add this "Absurd" Limit Type into the Limit Details, 
+          moving it to the top of the list to ensure it is checked first (as shown 
+          above). </p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Check the "Reject Value" check box as shown above.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>In the Parameter List, specify the Limit Rule and add the Limit Type. 
+          Set the Limit values to define the range that defines the "absurd" value. 
+          In the example below, the "Absurd" 
+          Limit Type defines a pH value of 0 &gt; pH &gt; 14, and the "Detection" 
+          Limit Types defines pH = 7.</p>
+                        <p>
+                            <img src="../../images/maint/limitrule_absurdlimit_002.png" width="1223" height="751" />
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Data Entry pages (and Data Entry Actions) will reject any values that 
+          fall within the 
+          range defined by the Absurd Limit Type. This is checked in 
+          the same manner as text entered into a numeric field. The entered value 
+          is stored in the Audit tables for SDIDataItem (a_sdidataitem.enteredtext).</p>
+                        <p>Rejected Data Items have a status of Value_Rejected. The "Error 
+          Status Option" property of the <a href="../wpd05/gwtdataentrygridElement.htm">gwtdataentrygrid 
+          Element</a> can be used to determine the operations allowed on a Data 
+          Item when the Data Item has an error status of Value_Rejected.</p>
+                        <p>If a value is rejected, Transform Rules, Display Values, Conditions 
+          and Qualifiers are ignored.</p>
+                        <p>
+                            <img src="../../images/maint/limitrule_absurdlimit_003.png" width="334" height="113" />
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;"><b><a name="TransformRule">Transform Rule</a></b> </h2>
+                    </td>
+                </tr>
+            </table>
+            <p>This lets you define rules used to transform data 
+    during Extended Limit Checking. For example, a Transformation Rule could round 
+    a number to a specified number of decimal places, or add a number to the entered 
+    value. &#160; Clicking the lookup icon lets you create the expression by opening 
+    the Expression Editor.</p>
+        </div>
+        <p>Recall that when you specify Standard Limit Checking in the Parameter List 
+ Maintenance Page, you define each Parameter Limit Value using an <strong>Operator</strong>, 
+ a <strong>Value1</strong>, and possibly (if an Inclusive or Exclusive Limit) 
+ a <strong>Value2</strong>.<b><strong>&#160;&#160;</strong></b> By enclosing 
+  <b>Operator</b>, <b>Value1</b>, or <b>Value2</b> in square brackets, you can 
+ use these as variables in the Transform Rule during Extended Parameter Limit 
+ Checking defined by the Limit Rule.&#160; For example, suppose your Standard 
+ Parameter Limit Checking (in the Parameter List Maintenance Page) defines the 
+ Parameter Limit <b>&lt;20</b>.&#160; The <b>Operator</b> (&lt;) and the <b>Value1</b> 
+  (20) define the Parameter Limit.&#160; After Standard Parameter Limit Checking, 
+ you want to round the entered data value if it is less then 20.&#160; You could 
+ do so by entering the Transform Rule</p>
+        <p style="margin-left: 1em;"><b>If [this]&lt;[value1], round ([this], 1)</b>
+        </p>
+        <p style="margin-left: 1em;">where [this] is the entered data value and [value1] 
+  is the value defined by Standard Parameter Limit Checking.&#160; This expression 
+  states "If the entered data value is less than 20, round the entered data value 
+  to one decimal place".</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b><a name="DisplayFormat">Display Format</a></b> </h2>
+                </td>
+            </tr>
+        </table>
+        <p>This is the display format of the Parameter value after it has been transformed 
+according to the <strong>Transform Rule</strong> (see above). Choose from the 
+drop-list, or enter your own.</p>
+        <p>You can also use <b>Operator</b>, <b>Value1</b>, and <b>Value2</b> (defined 
+  in Standard Parameter Limit Checking) as variables in the same way as with the 
+  Transform Rule above.&#160; For example, your Standard Parameter Limit Checking 
+  (in the Parameter List Maintenance Page) defines the Limit &lt;5, and you want 
+  the to display the text <b>&lt;5</b> if the entered data value is indeed less 
+  than 5, you could apply Extended Parameter Limit Checking when the limit &lt;5 
+  is met.&#160; Then, specify a <b>Display Format</b> of <b>'&lt;[value1]'</b>.&#160; 
+  The Data Entry Page would then display the text <b>&lt;5</b>.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/limitrule_displayformat_001.png" width="1166" height="618" />
+                </td>
+            </tr>
+        </table>
+        <p>Entering 4 returns &lt;5 (defined by the Limit Rule).</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td> <img src="../../images/maint/limitrule_displayformat_002.png" width="845" height="69" /></td>
+            </tr>
+        </table>
+        <p>Entering 0.7 returns &lt;1 (defined by the Limit Rule).</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td> <img src="../../images/maint/limitrule_displayformat_003.png" width="845" height="69" /></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b><a name="Qualifier">Qualifier</a></b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>This is the Limit Qualifier that defines a classification 
+  of data (such as MDL for Method Detection Limit).</p>
+        <p>You can also use <b>Operator</b>, <b>Value1</b>, and <b>Value2</b> (defined 
+  in Standard Parameter Limit Checking) as variables in the same way as with the 
+  Transform Rule and Display Format (see <b>Using Variables</b> examples above).&#160; 
+  For example, your Standard Parameter Limit Checking (in the Parameter List Maintenance 
+  Page) defines the Limit &lt;20, and you want to display the text &lt;MDL if 
+  the entered data value is less than 20.&#160; You could apply Extended Parameter 
+  Limit Checking when the limit &lt;20 is met.&#160; Then, specify a <b>Display 
+  Format</b> of <b>[qualifier]MDL</b>.&#160; The Data Entry Page would then display 
+  the text <b>&lt;MDL</b>.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b><a name="Condition">Condition</a></b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>This is the Data Item Condition Reference Type that 
+  you have previously added to define the condition of a Data Item.</p>
+        <p>&#160;</p>
+        <p><a name="Actions"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Actions</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ActionandActionProperties"></a>Action</span> 
+        and Action Properties</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In the "Action" tab, you can specify an Action to execute depending 
+  on the value of <a href="#ApplyWhen">Apply When</a>. For example, if you chose 
+  "Apply when = Limit Met", the Action executes only if the Parameter 
+  Limit was met.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Field</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Limit Type</td>
+                <td>Identifier of the Limit Type selected in <a href="#LimitDetails">Limit 
+ Details</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Apply When</td>
+                <td>This is the same value selected in <a href="#LimitDetails">Limit Details</a>. 
+    </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Action</td>
+                <td>Action to execute.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Action Version</td>
+                <td>Version number of the Action.</td>
+            </tr>
+        </table>
+        <p>Specify properties ("Property Id") and values ("Value") 
+  for the Action in the "Action Properties" tab.&#160;Note that you 
+  must select the "Limit Type" for each (which is defined in the "Action" 
+  tab). </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BehaviorofActionProperties"></a>Behavior 
+        of Action Properties</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When an Action executes as a result of a Parameter Limit being met (or not 
+  met), a set of implicit properties is passed into the Action. This mechanism 
+  can result in unexpected behavior. For example, suppose you execute an AddDataSet 
+  Action when a Limit is met. The primary keys of the SDI and the Parameter List 
+  are implicitly passed into the Action, along with the Data Set, Parameter Type, 
+  and Replicate Id. In the case of AddDataSet, the problem reveals itself in the 
+  way the Parameter Id is passed into the Action. If a value is explicitly passed 
+  in through the Limit Rule, those will be the only Parameters that will be added 
+  to the newly created Data Set. The remainding Parameters in the Parameter List 
+  will not be added. When the Action executes, the second instance of the same 
+  Data Set may not contain the correct set of Parameters. In order to add a different 
+  Parameter List instance, you must explicitly override the Parameter Id and Parameter 
+  Type with blank values. If a matching Parameter is not found in the Parameter 
+  List with only the implicit properties, the Action will not add the Parameter. 
+  If the Parameter is not passed into the Action as a property, or a blank or 
+  null value is passed into the Action, all Parameters will be added.</p>
+        <p> The following example shows what happens when an AddDataSet Action is defined 
+  in a Limit Rule to execute when a Parameter Limit is met. Without overriding 
+  the Parameter Id and Parameter Type, it will not create records in the SDIDataItem 
+  table:</p>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>For this example, we use the OOB "Detection" Limit Type:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/maint/limitrule_actionbehavior001.png" width="859" height="165" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p> Create 2 Parameter Lists (such as PL1 andPL2). Add a unique numeric 
+        parameter to each (such as Boron for PL1 and Calcium for PL2):</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/maint/limitrule_actionbehavior002.png" width="1035" height="758" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p> Create a Limit Rule named "Detection". Under the "Limit 
+        Details" tab, add the "Detection" Limit Type. For "Apply 
+        When", choose "Limit Met". In the "Action" tab, 
+        add the AddDataSet Action (version 1). This will be executed when the 
+        Limit is met.</p>
+                    <p>In the "Action Properties" tab, your instinct is to add only 
+        add 3 properties, i.e., only those necessary to identify the Parameter 
+        List instance you want to create when the Limit is met. Following your 
+        instinct:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td> For the Action properties, specify the Parameter List primary keys: 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>paramlistid = PL2</td></tr><tr align="left" valign="top"><td>•</td><td>paramlistversionid = 1</td></tr><tr align="left" valign="top"><td>•</td><td>variantid = 1</td></tr></table></td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>For each, specify "Detection - Limit Met" as the "Limit 
+            Type".</td>
+                        </tr>
+                    </table>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/maint/limitrule_actionbehavior003.png" width="1107" height="638" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>However, if you add only the properties required to identify the Parameter 
+        List, only PL1 will be shown during Data Entry. Additionally, if you check 
+        the database, there will be a record in the SDIData table for PL1 &amp; 
+        PL2, but the SDIDataItem table will contain a record for only PL1. The 
+        next step shows how to work-around this problem.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Here is how to work-around this problem. When you setup the Action properties 
+        in the Detection Limit Rule Maintenance page, include 2 more Action Properties: 
+        the Parameter Id ("paramid") and Parameter Type ("paramtype"). 
+        However, leave the Values for these two Parameter-specific columns blank:</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/maint/limitrule_actionbehavior004.png" width="1107" height="223" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p> Edit Parameter List PL1 and assign the "Detection" Limit Rule. 
+        Under the "Limits" tab, add the "Boron" Parameter. 
+        Set the "Limit Type Id" to "Detection". Set the "Operator" 
+        and "Value 1" to &lt;5.</p>
+                    <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/maint/limitrule_actionbehavior005.png" width="1104" height="503" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="2" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The Action should now behave correctly. To test this:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>1.</td>
+                            <td>Create a Sample, then add the Data Set "PL1" to the Sample.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>2.</td>
+                            <td>Open the Data Entry page for that Sample, enter a value of 3, then 
+            Save. The "Limits" tab in the Detail Panel should 
+            indicate that the Detection Limit has been "Met".</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>3.</td>
+                            <td>The Sample Maintenance page should indicate that a Data Set has 
+            been added for PL2. The Sample should now have 2 Data Sets (P1 and 
+            P2).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>4.</td>
+                            <td>After re-entering the Data Entry page, 
+            both PL1 and PL2 should be shown in Data Entry.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>5.</td>
+                            <td>The database show now show that the SDIData and SDIDataItem tables 
+            have records for PL1 &amp; PL2.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="FinalAction"></a>Final Action</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>For each Limit Type, the "Final Action" is the very last Action to 
+  execute. The Final Action executes following execution of the <a href="#ActionandActionProperties">Action</a>.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

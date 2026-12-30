@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Data Source">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Column Value Counter Stellar Data Source</title>
+        <meta name="description" content="Describes the properties of a ColumnValueCounterStellarDataSource." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal ColumnValueCounterStellarDataSource</h1>
+        <p>Stellar Portal pages retrieve data from the database using the properties of a data source. The ColumnValueCounterStellarDataSource is used by the <a href="meter-stellar-gizmo.htm">MeterStellarGizmo</a> and the <a href="chart-stellar-gizmo.htm">ChartStellarGizmo</a> when these are placed on a <a href="dashboard-stellar-pages.htm" title="Open the Setllar Dashboard creation help topic">Stellar Dashboard</a> page.</p><a name="StellarMaintElement"></a>
+        <h1>Data Source Properties</h1>
+        <p> The property tree for this element can be viewed by navigating to System Admin &gt; Web Page Designer &gt; Stellar. From here, you can edit the ColumnValueCounterStellarDataSource. The properties of this element are described here. </p>
+        <br />
+        <img src="../../images/portal/columnvaluecounterstellardatasource.png" alt="Example of properties set for this data source." />
+        <p>These same properties will be inherited by any element you add to a dashboard using this datasource according to the property tree node selected when the page is created.<br /></p>
+        <table border="1" cellspacing="2" cellpadding="2" summary="This table describes the property groups that can be configured for Stellar Maint pages.">
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Mode</p>
+                    </td>
+                    <td>
+                        <p>Choose SDI Request or Direct SQL
+        </p>
+                        <ul>
+                            <li value="1"><strong>SDI Request</strong> - Using the LabVantage data definition toolkit, you will choose an SDC and a column from the primary table of that SDC. Optionally, enter an extended where clause for the query.</li>
+                            <li value="2"><strong>Direct SQL</strong> - Using SQL standards, you will type a table identifier and a column identifier. Optionally, enter an extended where clause for the query.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>SDC Id</p>
+                    </td>
+                    <td>
+                        <p>Applies when the mode is SDI Request. Use the droplist to select an SDC. This SDC's primary table will contain the rows of data that will be counted.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Table Id</p>
+                    </td>
+                    <td>
+                        <p>Applies when the mode is Direct SQL. Type the identifier of the table that contains the rows of data that will be counted.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Extended Where Clause</p>
+                    </td>
+                    <td>
+                        <p>Enter qualifying criteria using SQL syntax.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Column Id</p>
+                    </td>
+                    <td>
+                        <p>Enter the column identifier that exists in the table identifed in Table Id or SDC Id above. This will act as a 'where' qualifier to which your meter gizmo will pass a value. When a meter gizmo is included on a dashboard, a "Column Value" property will be populated. The value of this "Column Value" will be applied to this Column Id.</p>
+                        <p>Example</p>
+                        <p>If the columnid is set to <span class="code0">samplestatus</span></p>
+                        <p>And the columnvalue is set to <span class="code0">Received</span></p>
+                        <p>This results in a 'where' clause for this query that includes</p>
+                        <p class="code1">where samplestatus = 'Received'</p>
+                        <br />
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="Example"></a>
+        <br />
+        <h2>Example</h2>
+        <p>This diagram provides an example of using the ColumnValueCounterStellarDataSource. When the datasource is added to a dashboard page, it is given an identifier. In this example, the datasource identifer is 'countsamplestatus'. A meter gizmo is also being configured on the same dashboard page. Through this configuration, the meter gizmo is able to display the number of Samples that have the status of Received.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/columnvaluecounterstellardatasource-example.png" width="754" height="405" alt="Relationship between a data source, an SDC, and a dashboard gizmo" />
+        </p>
+    </body>
+</html>

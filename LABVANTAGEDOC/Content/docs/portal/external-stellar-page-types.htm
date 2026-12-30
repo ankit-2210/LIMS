@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Page Type">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal External Stellar Page Type</title>
+        <meta name="description" content="Describes the properties of a Stellar External Page Type for creating Portal pages." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal ExternalStellarPageType</h1>
+        <p>This page type allows you to create a 'page' which is really a set of properties for accessing a website that is outside the LabVantage Portal.</p>
+        <p>Adding a link to a site that is external to the client portal can introduce a security risk. This page type automatically applies standard security features and allows you to configure other security options. The browser window that opens will be the result of clicking a link similar to the one displayed here.</p>
+        <p>
+            <img src="../../images/portal/external-stellar-page-link.png" width="320" height="271" alt="Client portal page with an operation that links to an external page type." />
+        </p>
+        <p>This link is configured as an Operation that will launch a page. The target page will be a page you have created using LabVantage's Web Page Designer suite. The target page will have been created using this ExternalStellarPageType. This will result in opening a website's URL that is external to the LabVantage system.</p><a name="StellarExternalPageType"></a>
+        <h1>Stellar External Page Type</h1>
+        <p>Creating a page using the ExternalStellarPageType will primarily consist of identifying the URL.</p>
+        <p>This is an example of the URL that can be generated.</p>
+        <p>
+            <img src="../../images/portal/external-stellar-page.png" width="500" height="184" alt="Example of a website that is external to LabVantage." />
+        </p>
+        <p>Columns or buttons on portal pages can be configured to allow users to click an operation as a hyperlink which will open a target URL that is not a LabVantage page. 
+
+</p>
+        <br />
+        <h1>Properties of a Stellar External Page Type</h1>
+        <p>These properties control the behavior of an external page. In this example, you can see that two pages are currently using this page type.</p>
+        <br />
+        <img src="../../images/portal/external-stellar-page-type.png" width="874" height="443" alt="Screen capture of the page type settings." />
+        <br />
+        <br />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <tr>
+                <th scope="col">
+                    <p>Properties</p>
+                </th>
+                <th scope="col">
+                    <p>Description</p>
+                </th>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Title</p>
+                </td>
+                <td>
+                    <p>Page Title. This will only show if this external page is opened in the same window as the Portal or if it is accessible through side bar navigation.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Icon</p>
+                </td>
+                <td>
+                    <p>Page Icon. This will only show if this external page is opened in the same window as the Portal or if it is accessible through side bar navigation.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>URL</p>
+                </td>
+                <td>
+                    <p>The full universal resource locater that will be opened by the browser. This can include tokens such as [params.trackingnumber] where trackingnumber is a parameter passed when the operation button is clicked to launch this page.</p>
+                </td>
+            </tr>
+            <tr id="root_0_newwindow_ROW" title="Default No. If yes will open in a new window.">
+                <td nowrap="">
+                    <p>New Window or Tab</p>
+                </td>
+                <td>
+                    <p>Default is No. No will open a frame in the page and thus apply security layers to protect the application. The Frame Security options below are presented. If Yes, the hyperlink will open in a new window.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Window Open Security</p>
+                </td>
+                <td>
+                    <p>These properties only apply if the URL will open a new window or tab.</p>
+                    <table border="1" cellspacing="2" cellpadding="2">
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Opener</p>
+                            </td>
+                            <td>
+                                <p>Default is No for security. If Yes, this allows the new window to open as normal with access back to the original window.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Referrer</p>
+                            </td>
+                            <td>
+                                <p>Default is No for security. Yes allows the request to pass the URL of the page that initiated the request to the server where the request is sent.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Frame Security</p>
+                </td>
+                <td>
+                    <p>These properties only apply if the URL will open in the same frame as the portal page. By default, the content will be loaded in the secure restricted frame. Only set these properties to 'Yes' if you trust the external site.</p>
+                    <table border="1" cellspacing="2" cellpadding="2">
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Same Origin</p>
+                            </td>
+                            <td>
+                                <p>Default is No for security. If Yes, this allows the iframe content to be treated as being from the same origin.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Modals</p>
+                            </td>
+                            <td>
+                                <p>Default is No for security. Yes allows to open modal windows.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Orientation lock</p>
+                            </td>
+                            <td>
+                                <p>Default is No. Yes allows the browser to lock the screen orientation.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Pointer lock</p>
+                            </td>
+                            <td>
+                                <p>Default is No. Yes allows the browser to use the Pointer Lock API. Pointer lock lets you access mouse events even when the cursor goes past the boundary of the browser or screen.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Popups</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. If Yes, pop-ups will be allowed.</p>
+                            </td>
+                        </tr>
+                        <tr id="root_0_framesecurity_0_allowpopupstoescapesandbox_ROW" title="Default No. Allows popups to open new windows without inheriting the sandboxing.">
+                            <td nowrap="">
+                                <p>Allow Popups To Escape Sandbox</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. Yes allows pop-ups to open new windows without inheriting the sandboxing.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Presentation</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. Yes allows to start a presentation session.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Scripts</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. Yes allows scripts to run.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Top Navigation</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. Yes allows the iframe content to navigate its toplevel browsing context.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Allow Top Navigation By User Activation</p>
+                            </td>
+                            <td>
+                                <p>Defaults to No. Yes allows the iframe content to navigate its toplevel browsing context, but only if initiated by the user.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+    </body>
+</html>

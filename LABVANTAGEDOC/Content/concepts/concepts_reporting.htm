@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Concepts: Reporting</title>
+        <meta name="description" content="High-level description of how third-party reporting applications are integrated with LabVantage." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of Reporting</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SupportedApplications">Supported 
+ Applications</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#JasperReports">Jasper Reports</a>
+                                            </p>
+                                            <p class="index2"><a href="#UIIntegration">UI Integration</a>
+                                            </p>
+                                            <p class="index2"><a href="#APIs">APIs</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">&#160;</td>
+                                        <td>&#160;</td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#BusinessObjects">Business 
+ Objects</a>
+                                            </p>
+                                            <p class="index2"><a href="#BOOverview">Overview</a>
+                                            </p>
+                                            <p class="index2"><a href="#Authentication">Authentication</a>
+                                            </p>
+                                            <p class="index2"><a href="#RegisteringReports">Registering 
+ Reports</a>
+                                            </p>
+                                            <p class="index2"><a href="#ViewingReports">Viewing Reports</a>
+                                            </p>
+                                            <p class="index2"><a href="#SchedulingReportstoEmailPrinterorFile">Scheduling 
+ Reports to Email Printer or File</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ControlledReports">Controlled Reports</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p />
+        <p><a name="SupportedApplications"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Supported Applications</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>LabVantage supports Jaspersoft Jasper Reports and SAP Business Objects. See 
+  the LabVantage Installation Documentation for currently supported versions.</p>
+        <p>&#160; 
+</p>
+        <p />
+        <p><a name="JasperReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Jasper Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UIIntegration"></a>UI Integration</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>LabVantage's Jasper Report integration provides the following reporting capabilities: 
+</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Generate Reports from List Pages</b>
+                    <br />
+      LabVantage uses Jasper technology to convert the contents of a List page 
+      into a PDF or Excel report. See <a href="../docs/maint/reports.htm">Reports 
+      and Execute Reports</a> for more information. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Create New Reports</b>
+                    <br />
+      To create Jasper Reports and use them within LabVantage, you must build 
+      the report, then register it with LabVantage (as shown in <a href="../docs/maint/reports.htm">Reports 
+      and Execute Reports</a>). Registering a report makes it a Report SDI. This 
+      means that reports are covered by LabVantage security, and can be configured 
+      from within LabVantage. To build the report, you can use a Jasper authoring 
+      tool such as Jaspersoft Studio. See <a href="../docs/maint/reports_studio.htm">Using 
+      Jaspersoft Studio with LabVantage</a> for details.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Use OOB Reports</b>
+                    <br />
+      LabVantage also provides preconfigured OOB (out-of-the-box) reports. See 
+      <a href="../docs/maint/reports.htm">Reports and Execute Reports</a> for 
+      more information.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="APIs"></a>APIs</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>M18N Support</b>
+                </td>
+            </tr>
+        </table>
+        <p>LabVantage provides default M18N support for all Reports. If additional support 
+  is required to be in locale/timesone/language compliance, LabVantage provides 
+  the <a href="../javadoc/sapphire/report/JasperReportScriptlet.html" target="_blank">sapphire.report.JasperReportScriplet</a> 
+  class in the <a href="../javadoc/index.html" target="_blank">LabVantage Java Public API</a>. 
+  Methods in this class can format dates/numbers, adjust for timezone offsets, 
+  and translate language. </p>
+        <p>If creating a Report using a client application, you must include sapphire.jar 
+  in the client CLASSPATH of the local machine. </p>
+        <p> Note that the Report will not be M18N-compliant until executed from within 
+  LabVantage. </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Templates</b>
+                </td>
+            </tr>
+        </table>
+        <p>To assist in creating Jasper Reports, LabVantage provides templates in the 
+  options\Jasper\templates folder of the LabVantage distribution: </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#C0C0C0">
+                <td><b>Template</b>
+                </td>
+                <td><b>Used in:</b> </td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">LabVantageC.jrxml</td>
+                <td>Form mode.</td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">LabVantageT.jrxml</td>
+                <td>Table mode.</td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">LabVantageLandscapeT.jrxml</td>
+                <td>Landscape table mode.</td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">LabVantageSubreportC.jrxml</td>
+                <td>Form mode subreports.</td>
+            </tr>
+            <tr>
+                <td bgcolor="#EBEBEB">LabVantageSubreportT.jrxml</td>
+                <td>Table mode subreports.</td>
+            </tr>
+        </table>
+        <p>These templates automatically define: </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Report property for the Scriplet class.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Report footer containing M18N-compliant generation information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Report header (including graphic and title).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>System parameters.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Common field-by-field properties (removing the need to do so after report 
+ generation).</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines"> If <a href="../docs/maint/translations.htm">Translations</a> 
+      are setup for static text in a Report that calls a Subreport, the static 
+      text is translated in both the Report and the Subreport.
+      <p>A set of translated Reports and Subreports are generated for each language 
+        (such as SampleDetail-Spanish.jasper and SpecificationSubReport-Spanish.jasper 
+        for a User with Spanish translations, and SampleDetail-French.jasper and 
+        SpecificationSubReport-French.jasper for a User with French translations).</p></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Actions</b>
+                </td>
+            </tr>
+        </table>
+        <p>The <a href="../actions/sapphire/action/GenerateReport.html">GenerateReport 
+ Action</a> can: 
+</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Send reports directly as email.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Print directly to a BO printer.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Export reports to a file destination.</td>
+            </tr>
+        </table>
+        <p>&#160;
+</p>
+        <p><a name="BusinessObjects"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Business Objects</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BOOverview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Supported Report Types</b>
+                </td>
+            </tr>
+        </table>
+        <p>See the LabVantage Installation Documentation to determine the Business Objects 
+  versions currently supported.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>LabVantage Functionality</b>
+                </td>
+            </tr>
+        </table>
+        <p>To work with BO reports, LabVantage provides: 
+</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#C0C0C0">
+                <td><b>Functionality</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Registration</td>
+                <td>Registering a report creates a Report SDI. The report therefore has all 
+ of the advantages associated with an SDC. See <a href="#RegisteringReports">Registering Reports</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Online Viewing</td>
+                <td>LabVantage can display reports in PDF, XLS, 
+      and HTML formats.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Background Printing</td>
+                <td>Request made to a printer accessible to the BO Server (not supported by 
+      Web Intelligence Report documents).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Email</td>
+                <td>Email report output.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Export to Disk</td>
+                <td>Export formats are defined by BO report document types (not supported 
+      by Web Intelligence Report documents).</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>BO 
+      Web Services</b> </td>
+            </tr>
+        </table>
+        <p>LabVantage uses these BO Web Services: 
+</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#C0C0C0">
+                <td><b>Web Service</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Session</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Controls all session/login/user information, and resource/dictionary 
+ information on BO Servers.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Includes a login method. </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">BIPlatform</td>
+                <td>Allows you to administer and manage the BO platform. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">ReportEngine</td>
+                <td>Controls document manipulation (prompts, passwords, opening/viewing/drilling 
+ documents served from BO Servers).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Authentication"></a>Authentication</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Profile Properties</b>
+                </td>
+            </tr>
+        </table>
+        <p>LabVantage provides administrators with global (system-wide) and user (user-specific) 
+ profile properties to authenticate a user accessing BO: 
+</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#C0C0C0">
+                <td><b>Property Type</b>
+                </td>
+                <td><b>See...</b>
+                </td>
+                <td><b>Comments</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Global</td>
+                <td><a href="../docs/sysconfig.htm#UserOptions">Reporting Options</a> in <a href="../docs/sysconfig.htm">System 
+ Configuration</a></td>
+                <td>Describes all properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">User</td>
+                <td><a href="../docs/maint/usersroles.htm#UserProfile">User Profile</a> in 
+      <a href="../docs/maint/usersroles.htm">Users and Roles</a></td>
+                <td>Shows where to override global properties.</td>
+            </tr>
+        </table>
+        <p>Typically, the BO Administrator sets the BO Authentication Type on the BO 
+ Server. The LabVantage Administrator then sets the BO Username, BO Password and 
+ BO Authentication Type in the <a href="../docs/maint/usersroles.htm#UserProfile">User 
+ Profile</a> for each user, and the BO Authentication Type as a global property 
+ (<a href="../docs/sysconfig.htm#UserOptions">Reporting Options</a> in <a href="../docs/sysconfig.htm">System 
+ Configuration</a>). 
+</p>
+        <p>LabVantage passes each user's properties to BO Web Services to authenticate and 
+ establish a connection. Following connection, the Web Service Login function 
+ also performs authentication. This lets you use row restriction, table mapping, 
+ and report filtering for all users accessing reports or the report list. A successful 
+ connection creates a session object. <br /></p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Internal Authentication Process Using the BO Web Services Consumer API</b>
+                </td>
+            </tr>
+        </table>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>LabVantage passes the BO Username, Password and Authentication Type to 
+ the EnterpriseCredential class.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>LabVantage uses the EnterpriseCredential object to create a session object.</p>
+                </td>
+            </tr>
+        </table>
+        <p>After authenticating the user, the following steps are executed to locate and 
+ execute a report.</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>LabVantage uses the session object to create a BiPlatform object and retrieve 
+ the Response Holder object.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>LabVantage uses the session information to create the ReportEngine service 
+ for retrieving report prompts information.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>LabVantage uses the BiPlatform information to create a Response Holder 
+ object for retrieving InfoObjects from the BO Sever.</p>
+                    <p>Through InfoObjects, LabVantage retrieves the report in Binary format from 
+ the server (for viewing).</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>The Response Holder object creates the InfoObjects object for retrieving 
+ reports from the server and scheduling to printer, email or file destination.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">The BO Scheduling Mechanism sendsthe report to printer, email, 
+ and file destination. The report is not accessed from the BO Server... LabVantage 
+      passes information to BO to send the report to a destination.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>8.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>After each process is complete, the session is logged out from the BO 
+ server.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RegisteringReports"></a>Registering Reports</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <p>LabVantage recognizes a report only if you register it. Registering a report 
+  makes it a Report SDI. This means that Reports are covered by LabVantage security, 
+  and can be configured from within LabVantage. For example, you can specify how 
+  the argument is obtained from LabVantage and the user.</p>
+        <p>You can register a report only after it has been published to the BO Repository.</p>
+        <p>For details concerning the registration interface, see <a href="../docs/maint/reports.htm">Reports 
+ and Execute Reports</a>. </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Internal Registration Processes</b>
+                </td>
+            </tr>
+        </table>
+        <p>To find the reports in the Repository, LabVantage uses the BiPlatform service 
+ and ResponseHolder objects to get a report list from a root directory.</p>
+        <p>After saving the Report SDI, LabVantage determines prompts using the BO ReportEngine 
+  service. LabVantage then saves reports and their parameters (arguments) in the 
+  database.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewingReports"></a>Viewing 
+ Reports</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <p>Any registered report can be executed and viewed. For details, see <a href="../docs/maint/reports.htm">Reports 
+ and Execute Reports</a>.</p>
+        <p />
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Internal Viewing Processes</b>
+                </td>
+            </tr>
+        </table>
+        <p>LabVantage processes the ReportId, corresponding BO repository path location, 
+ and prompt values in the database. When executing a report, LabVantage accesses 
+ report information from the Registered Report SDI as follows:</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>The user is authenticated and session object created.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Using the BIPlatform service, various BO objects (including the InfoObject) 
+ are used to execute the report, passing:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Path to the report and identifier for the report.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Report parameters-name value pairs.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Display format (PDF, XLS, HTML).</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>After this information is passed to the BO Server, the server process 
+ it and returns DocumentInformation objects through the Report Engine.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulingReportstoEmailPrinterorFile"></a>Scheduling Reports to Email, Printer or File</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <p>The <a href="../actions/sapphire/action/GenerateReport.html">GenerateReport 
+ Action</a> can:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Send reports directly as email.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Print directly to a BO printer.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Export reports to a file destination.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Internal Report Scheduling Processes</b>
+                </td>
+            </tr>
+        </table>
+        <p>The GenerateReport Action identifies the report. The ReportId and corresponding 
+ BO repository path location and prompt values for the registered report are 
+ then processed as follows:</p>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;">
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>The user is authenticated and session object created.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>Using the BIPlatform service, various BO objects (including the InfoObject) 
+ are used to execute the report, passing:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Path to the report and identifier for the report.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Report parameters-name value pairs.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>Display format (PDF, XLS, HTML).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>
+            Report destination:
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Printer</td></tr><tr align="left" valign="top"><td>•</td><td>Email</td></tr><tr align="left" valign="top"><td>•</td><td>File</td></tr></table></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="20" height="18">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td height="18">
+                    <p>After this information is passed to the BO Server, the server process 
+ it and schedules to destination using BO InfoObjects.</p>
+                </td>
+            </tr>
+        </table>
+        <p />
+        <p />
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConnectionTest"></a>ConnectionTest</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>A Connection Test is provided in the <a href="../docs/sysconfig.htm#UserOptions">System 
+ Configuration User Options</a>. These properties are replicated in the User 
+ Maintenance "User Profile" detail.</p>
+        <p>&#160;</p>
+        <p />
+        <p><a name="ControlledReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Controlled Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>"Controlled Reports" is a process that generates a unique event when 
+ certain operations are performed on the report. For more information, see 
+  <a href="../docs/maint/reports.htm#ControlledReports">Controlled 
+ Reports</a>.<br /></p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

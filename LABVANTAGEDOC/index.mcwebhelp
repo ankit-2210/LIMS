@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebHelpSystem DefaultUrl="Content/base/hlpbuild.htm" Toc="Data/Tocs/LabVantageDoc.js" Index="Data/Index.js" Concepts="Data/Concepts.js" SearchDatabase="Data/Search.js" Alias="Data/Alias.xml" Synonyms="Data/Synonyms.xml" PathToScriptsFolder="Resources/Scripts/" SkinName="LV71ProdSkin" SkinID="LV71ProdSkin" Multilingual="false" Skins="LV71ProdSkin" BuildTime="1/21/2022 8:34:18 AM" BuildVersion="15.0.7081.30245" TargetType="WebHelp2" SkinTemplateFolder="Skin/" InPreviewMode="false" TopNavTocPath="true" MoveOutputContentToRoot="false" ReplaceReservedCharacters="false" MakeFileLowerCase="false" UseCustomTopicFileExtension="false" PreventExternalUrls="false" EnableResponsiveOutput="false" IncludeGlossarySearchResults="true" ResultsPerPage="20" xml:lang="en-us" LanguageName="English" SearchEngine="MadCapSearch" IncludeCSHRuntime="true" DebugMode="false" ShowMadCapBacklink="false">
+    <CatapultSkin Version="3" SkinType="WebHelp2" Comment="HTML5 skin" Anchors="Left,Top,Width,Height" Width="1200px" Height="1000px" Top="0" Left="0" Bottom="0" Right="0" Tabs="TOC" DefaultTab="TOC" UseBrowserDefaultSize="false" UseDefaultBrowserSetup="true" Title="LabVantage Product Documentation" AutoSyncTOC="true" BrowserSetup="" Name="LV71ProdSkin" SkinID="LV71ProdSkin" SkinClass="_Skins_LV71ProdSkin" HideNavOnStartup="True" LogoUrl="">
+        <Toolbar EnableCustomLayout="true" Buttons="ShowHideNavigation|Filler|Print">
+            <Script>function addText() {
+    pText = document.getElementsByTagName("p");
+
+    // STUFF HERE
+
+    var newText;
+	var newElem;
+	var newText2;
+	var newElem2;
+
+	newText = document.createTextNode("LabVantage Product Documentation");
+	newElem = document.createElement("P");
+	newElem.style.fontFamily="Verdana";
+	newElem.style.fontSize="12pt";
+	newElem.style.fontWeight="bold";
+	newElem.style.color="#FFFFFF";
+	newElem.style.marginLeft="45px";
+	newElem.style.marginTop="11px";
+	newElem.style.marginBottom="0px";
+	newElem.appendChild(newText);
+	document.body.appendChild(newElem);
+
+	newText2 = document.createTextNode("Revision 220121-87 \u2022 LabVantage 8.7.x");
+	newElem2 = document.createElement("P");
+	newElem2.style.fontFamily="Verdana";
+	newElem2.style.fontSize="10pt";
+	newElem2.style.fontWeight="normal";
+	newElem2.style.color="#FFFFFF";
+	newElem2.style.marginLeft="45px";
+	newElem2.style.marginTop="2px";
+	newElem2.appendChild(newText2);
+	document.body.appendChild(newElem2);
+
+    // Find the logo image, and insert the text snippets after it.
+
+    h1Headings = document.getElementsByTagName("h1");
+    for (h = 0; h &lt; h1Headings.length; h++) {
+        h1Heading = h1Headings[h];
+        if (h1Heading.getAttribute("class") == "logo") {
+            h1Heading.style.marginLeft="7px";
+	    //h1Heading.style.marginTop="0px";
+        }
+    }
+
+    for (p = 0; p &lt; pText.length; p++) {
+        p0Text = pText[p];
+        if (p0Text.getAttribute("class") == "logo") {
+            sib = p0Text.parentNode.nextSibling;            // Parent node is &lt;a&gt;, and its next sibling is a &lt;div&gt;.
+            sib.parentNode.insertBefore(newElem, sib);     // Insert the new snippet before the &lt;div&gt;
+            sib.parentNode.insertBefore(newElem2, sib);     // Insert the new snippet before the &lt;div&gt;
+        }
+    }
+}
+
+window.onload = addText;
+
+function showHideNavigation(){
+    $("#show-hide-navigation").click();
+}
+
+
+
+
+</Script>
+        </Toolbar>
+        <WebHelpOptions NavigationPaneWidth="230" HideNavigationOnStartup="true" />
+    </CatapultSkin>
+</WebHelpSystem>

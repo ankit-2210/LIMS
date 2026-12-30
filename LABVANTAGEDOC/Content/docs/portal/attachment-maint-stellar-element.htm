@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Element">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>AttachmentMaintStellarElement</title>
+        <meta name="description" content="Describes how to configure the attachment maint element for Stellar Portal maintenance pages using the AttachmentMaintStellarElement properties." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Introduction to AttachmentMaintStellarElement</h1>
+        <p>Many records in LabVantage support the association of a file with that record in the database. This is called an attachment. These can be in the form of a document, image, or any other kind of binary file or plain text. The AttachmentMaintStellarElement is normally linked to a <a href="portal-concepts.htm">Portal</a> maintenance page but can also be linked to a view page in read-only mode.</p>
+        <h1>Example of an Attachment Maint Stellar Element on a Page</h1>
+        <p>This screen capture is an example of a maintenance page with a file that has been uploaded as an attachment. The remainder of this document explains the configuration options that you have allowing you to decide which features are included when this element is added to a page.</p>
+        <p>
+            <img src="../../images/portal/attachmentmaintstellarelement01.png" width="854" height="400" alt="Attachmen main element as seen by a portal user." />
+        </p>
+        <h1>AttachmentMaintStellarElement Properties</h1>
+        <p>These are the primary properties that determine the display options for the attachment element. </p>
+        <p />
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+    Properties of the AttachmentMaint element for Stellar pages
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                    <th scope="col">
+                        <p>User Experience</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Read Only</p>
+                    </td>
+                    <td>
+                        <p>Yes or No. Default is No. If Yes, the option to upload or edit the attachment is removed.</p>
+                    </td>
+                    <td>
+                        <p>No</p>
+                    </td>
+                    <td rowspan="3">
+                        <p>
+                            <img src="../../images/portal/attachment-example.png" width="504" height="221" alt="Columns and operations in the attachment maint element user experience." />
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Columns</p>
+                    </td>
+                    <td>
+                        <p>The columns to display in the attachment element. Each column can be configured for: 
+        </p>
+                        <ul>
+                            <li value="1">Column Id - the attachment column identifier holding data about the attachment     </li>
+                            <li value="2">Title - optional override of the column title          </li>
+                            <li value="3">Show - Yes or No. Default is Yes</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>sourcefilename</p>
+                        <p>attachmentdesc</p>
+                        <p>attachmentclass</p>
+                        <p>attachmentsize</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Operations</p>
+                    </td>
+                    <td>
+                        <p>Include one or more functions</p>
+                        <ul>
+                            <li value="1">Add - provides an FAB button for selection of a file to upload as an attachment</li>
+                            <li value="2">Edit - provides a pencil looking icon (configurable) that users can click to modify the existing attachment</li>
+                            <li value="3">Delete - provides a trash can button that users can employ to remove an existing attachment</li>
+                            <li value="4">View - opens a new browser window for display of the attachment assuming the browser is capable of displaying the contents of the file</li>
+                            <li value="5">Download - allows a copy of the attachment to be stored locally on the user's computer</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>Add</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="AdditionalProperties"></a>
+        <h1>Additional Properties</h1>
+        <p>Five additional properties/property groups provide optional configurations. The file repository options are advanced properties that are hidden until the link is clicked to show these advanced properties.</p>
+        <table border="1" cellspacing="0" cellpadding="0">
+            <tbody>
+                <tr valign="top" title="">
+                    <td>
+                        <p>Additional Action Properties</p>
+                    </td>
+                    <td>
+                        <p>Click add to supply a property and a value that can be passed into the action being used to add attachments.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="">
+                    <td>
+                        <p>No Rows Text</p>
+                    </td>
+                    <td>
+                        <p>Supply a textual string that will appear when the attachment element is viewed when there are no attached files.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="">
+                    <td>
+                        <p>Attachment Excludes</p>
+                    </td>
+                    <td>
+                        <p>Two properties allow you to identify a semicolon-delimited list of file extensions that will not be allowed or will be allowed (to the exclusion of others). For example, files of the type *.bat are usually not allowed.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="Set to Dynamic (default) to auto resize columns based on resolution and manual overrides. Set to fixed to use fixed column sizes.">
+                    <td>
+                        <p>Filter Attachment Classes</p>
+                    </td>
+                    <td>
+                        <p>By adding one or more attachment classes here, you are limiting the selectable list of attachment classes to those that are specified. If there are no items added, then all classes are allowed. Attachment Classes are sometimes used in the Attachment Policy to determine where the attachments are stored.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="Set to Dynamic (default) to auto resize columns based on resolution and manual overrides. Set to fixed to use fixed column sizes.">
+                    <td>
+                        <p>Default Attachment Class</p>
+                    </td>
+                    <td>
+                        <p>This property can be used to apply a default class to all new attachments. If the filterclass collection has just one entry then this property is not required as the filterclass will default to that provided class. However, if there is more than one filter class then this property can be used to specify the default. If the class does not exist in the filter classes then it will be pushed in. If there are no filter classes provided then it will simply default the drop down and show all classes (no filtering).</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="Set to Dynamic (default) to auto resize columns based on resolution and manual overrides. Set to fixed to use fixed column sizes.">
+                    <td>
+                        <p>File Repository Id</p>
+                    </td>
+                    <td>
+                        <p>Use to override the <a href="../policies/AttachmentPolicy.htm">AttachmentPolicy</a> rules that can automatically direct attachments to a repository.</p>
+                    </td>
+                </tr>
+                <tr valign="top" title="Set to Dynamic (default) to auto resize columns based on resolution and manual overrides. Set to fixed to use fixed column sizes.">
+                    <td>
+                        <p>File Repository Node</p>
+                    </td>
+                    <td>
+                        <p>If a <a href="../maint/attachments.htm#ConfigureanAttachmentRepository">File Repository Id</a> is identified,
+ specify a node within this repository that will determine where the attachment file is stored.
+      </p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+    </body>
+</html>

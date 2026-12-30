@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Date Format Policy</title>
+        <meta name="description" content="Describes the Date Format Policy, which lets you define specific date and time formats." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Date Format Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Date Format Policy lets you define specific date and time formats.</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b>
+                    </td>
+                    <td>&#160;</td>
+                    <td class="lines">After making changes to the Date Format Policy, the Application 
+      Server must be restarted in order for the changes take effect.</td>
+                </tr>
+            </tbody>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Default Date Format</td>
+                <td class="lines"> Specifies the format of datetime fields that are displayed to users. The default format is "Short". This format can be over-ridden at the page, element, or column level. You may either:
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Choose a default format from the list. The formatting styles are 
+            S = Short (completely numeric, such as 1/12/52 or 3:30pm), M = Medium 
+            (a little longer, such as Jan 12, 1952 3:30pm), and L = Long (even longer, such as 
+            January 12, 1952 or 3:30:32pm). Choosing "M S" would indicate 
+            a <strong>M</strong>edium Date and a <strong>S</strong>hort Time.</td></tr><tr align="left" valign="top"><td>•</td><td> <p>Specify a format pattern  using these date 
+            format characters: d, M, y, h, H, m, s, a, z (day, month, year, 12h, 
+            24h, minutes, seconds, AM/PM, timezone). </p><p>Example: dd-MMM-yyyy hh:mm:ss a</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Default Date Only Format</td>
+                <td class="lines">
+                    <p>Specifies the format of displayed dates when the "Date Only" 
+      data type is used. This uses the same syntax as Default Date Format.</p>
+                    <p>Example: dd-MMM-yyyy</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Translate Format To User Locale</td>
+                <td class="lines">Determines whether or not to adapt the displayed Date format to the 
+      User's Locale. This defaults to Yes. You can use the "Apply And Show Test Formats" button to preview how a date would be presented to different users according to their Locale setting. This does not translate to a different time zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" colspan="2">The next two properties allow a LabVantage database 
+      to assume a fixed format pattern in <a href="../maint/queries.htm">LabVantage 
+      Queries</a> (meaning Query SDIs) and Gizmos.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Sapphire Query Date Format</td>
+                <td class="lines"> Specifies the date format used when LabVantage passes a date for use in a query. This also considers the "Sapphire Query Date Format Locale" you specify below.  LabVantage recommends that all systems retain the default even when a different date format is used for other activities. Only change this format if you are prepared to evaluate all the queries used in your system and adjust those that expect the default format. For example, the default Local is "English (United States)" and the Format is "M" for medium. The date value will be sent from the user interface to the query in the format of MMM d, yyyy, hh:mm:ss a. This is irrespective of the format used for display.
+      <p>If any query includes a date conversion function, these will  need to take into account the incoming date format. Example functions include  (but are not limited to)</p><ul type="disc"><li value="1">Oracle: to_date('[startdate]', 'mm/dd/yy hh:mi:ss am')</li><li value="2">MSS: CONVERT(DATETIME, '[startdate]'), 102)</li></ul><p>If you decide to make changes to the Sapphire Query Date  Format, you will need to examine the queries used by your system (including any  used by the Gizmos) and determine if the date conversions in your SQL statements  will continue to work with your new format. In some cases, the database management system may be intelligent enough to be able to fit a value of Jan 4, 2021 into a format of 'mm/dd/yy'.</p><p>You may use the same  options as in Default Date Format.</p> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Sapphire Query Date Format Locale</td>
+                <td class="lines">
+                    <p>Specifies the Locale to use for the Date format in LabVantage 
+      Queries. This defaults to English (United States). Any query or gizmo that does not expect this date format will need to be adjusted. Changes here could require changes to your queries.</p>
+                    <p>Example:</p>
+                    <p>Any query (including gizmos) that uses to_date('[startdate]','mm/dd/yy hh:mi:ss am') is assuming the date is passed in as the English (United States) locale.</p>
+                    <p>If you were to alter this Locale to English (United Kingdom), all queries and gizmos using this function will need to be converted to</p>
+                    <p> trunc(to_date('[startdate]', 'dd/mm/yyyy hh24:mi:ss')</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Calendar Lookup First Day of Week</td>
+                <td class="lines"> Specifies the first day of the week in the Calendar Lookup. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b> Property Name</b></td><td bgcolor="#dcdcdc" class="linesblk"><b> First Day of Week</b></td></tr><tr align="left" valign="top"><td class="lines">User Locale</td><td class="lines">Set based on the User's Locale.</td></tr><tr align="left" valign="top"><td class="lines">Sunday</td><td class="lines">Sunday</td></tr><tr align="left" valign="top"><td class="lines">Monday</td><td class="lines">Monday</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Calendar Lookup</td>
+                <td class="lines">
+      Configures the Calendar Lookup.
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td rowspan="9"><img src="../../images/maint/calendarlookup_001.png" width="248" height="261" /></td><td bgcolor="#dcdcdc" class="linesblk"><b> Property Name</b></td><td bgcolor="#dcdcdc" class="linesblk"><b> First Day of Week</b></td></tr><tr align="left" valign="top"><td class="lines">Default Date</td><td class="lines"> Current date shown by the Calendar Lookup by default. 
+            "Always Current Date" defaults to the current system date. 
+            "Field Date Value" defaults to the date value in the field 
+            from which the lookup is opened (if a value already exists).
+<p>The Calendar Lookup defaults to the current time (if the field 
+              is empty) or the time in the field (if the field is populated with 
+              date and time) or to midnight (if the field has no time). Time can 
+              be edited in the field or using the Calendar Lookup. Adhoc Queries 
+              compare time specified in the criteria value to the minutes, but 
+              ignore seconds (if any).</p></td></tr><tr align="left" valign="top"><td class="lines">Show Time Selector</td><td class="lines">Determines if the time editor is displayed.</td></tr><tr align="left" valign="top"><td class="lines">Time Interval in Minutes for Time Selector</td><td class="lines">Time interval to present the "Select Time of 
+            Day First" choices.</td></tr><tr align="left" valign="top"><td class="lines">title for Select Time</td><td class="lines">Text displayed to prompt for a time selection when 
+            the date editor is not displayed.</td></tr><tr align="left" valign="top"><td class="lines">Text for Select Today</td><td class="lines">Text displayed for the "Select Today" hyperlink 
+            ("Select Today" is the default).</td></tr><tr align="left" valign="top"><td class="lines">Show Date Editor</td><td class="lines">If the time editor is shown, this determines if the 
+            date editor is also shown. This disables the "click on date to 
+            select the time" feature.</td></tr><tr align="left" valign="top"><td class="lines">Time Format for Time Selector</td><td class="lines">If a custom "Default Date" format is specified, 
+            you must specify the time format portion here. For example, if you 
+            have a Default Date format of "yyyy-MMM-dd H:mm a", you 
+            would enter "H:mm a" here.</td></tr><tr align="left" valign="top"><td class="lines">Date Format for Date Editor</td><td class="lines">If a custom "Default Date" format is specified, 
+            you must specify the date format portion here. For example, if you 
+            have Default Date format of "yyyy-MMM-dd H:mm a", you would 
+            enter "yyyy-MMM-dd" here.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Relative Date Format</td>
+                <td class="lines">Specifies a more  friendly date format for past and future dates such as "2 days ago".
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b> Property Name</b></td><td bgcolor="#dcdcdc" class="linesblk"><b> Description</b></td></tr><tr align="left" valign="top"><td class="lines">Past Date Format</td><td class="lines">Define a Relative Date Format for dates in the past.
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b> Property Name</b></td><td bgcolor="#dcdcdc" class="linesblk"><b> Description</b></td></tr><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Identifier for this Date Format. </td></tr><tr align="left" valign="top"><td class="lines">When Less Than</td><td class="lines">Specify an amount of time between the event, and the current date and time that encompasses the time period you want to represent. This, combined with the Unit (below) determines which relative date format to display.</td></tr><tr align="left" valign="top"><td class="lines">Unit</td><td class="lines">Unit of time. Used with When Less Than (above) to determine the Relative Date Format to display.</td></tr><tr align="left" valign="top"><td class="lines">Format</td><td class="lines">Format to use when configuring the relative date.
+                          <p>For example: </p><p>[days] (days) ago</p></td></tr></tbody></table><p>For example:</p><img src="../../images/policies/relativedateformatex.PNG" width="555" height="233" /></td></tr><tr align="left" valign="top"><td class="lines">Future Date Format</td><td class="lines">Define relative Date Formats for dates in the future.
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b> Property Name</b></td><td bgcolor="#dcdcdc" class="linesblk"><b> Description</b></td></tr><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Identifier for this Date Format. </td></tr><tr align="left" valign="top"><td class="lines">When Less Than</td><td class="lines">Specify an amount of time between the event, and the current date and time that encompasses the time period you want to represent. This, combined with the Unit (below) determines which relative date format to display.</td></tr><tr align="left" valign="top"><td class="lines">Unit</td><td class="lines">Unit of time. Used with When Less Than (above) to determine the Relative Date Format to display.</td></tr><tr align="left" valign="top"><td class="lines">Format</td><td class="lines"><p>Format to use when configuring the relative date. </p><p>For example, </p><p>in [minutes] (minutes)</p></td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>The Date Format Policy affects these areas of LabVantage functionality:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Date Lookups use the Date Format Policy's default formats.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../../javadoc/sapphire/util/DataSet.html">sapphire.util.DataSet.getValue</a> 
+      method defaults to formats defined in the Policy. If none are defined, the 
+      method defaults to S (Short) and S (Short).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A Date Lookup accessed in a Query argument returns Date or Date Only format 
+ according to the argument's definition. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> The [defaultdateformat] and [defaultdateonlyformat] Data Types apply 
+ the "Default Date Format" and "Default Date Only Format" 
+ in these areas: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Web Page Designer Elements<br />
+            If the Date Format for a column is not specified, the Date format 
+            defaults the format defined in the Policy (meaning any custom formats 
+            in addition to existing LabVantage Date format support). However, 
+            if the Date Format is specified, it overrides the Policy. </td></tr><tr align="left" valign="top"><td>•</td><td>Data Entry pages<br />
+            If the Display Format is not specified for a Parameter, the Date Format 
+ defaults to the Date Format Policy. However, if the Display Format 
+ is specified, it overrides the Policy.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Client-side Date validation recognizes the Date Format Policy's default 
+ formats.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Class sapphire.util.M18NUtil <b></b> provides convenient methods for parsing 
+ and date formatting, such as defining "Default Date Only Format" 
+ and determining whether or not to translate to User's Locale. </td>
+            </tr>
+        </table>
+        <p>Click any of the nodes under the root to display the "Apply and Show Test Formats" button, this lets you view the date formats 
+ for each Locale:</p>
+        <p style="margin-left: 1em;">
+            <img src="../../images/policies/datefomatapplyandshowbutton.png" width="600" height="157" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

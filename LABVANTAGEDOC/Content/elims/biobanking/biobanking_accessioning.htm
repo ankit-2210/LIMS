@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Biobanking|Sample Management|BioBanking Sample Operations|Accessioning Operations|Accessioning Data Entry">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Biobanking Sample Accessioning and Data Entry</title>
+        <meta name="description" content="Specific to Biobanking Module. Describes options for Sample Accessioning, including examples of Form processing followed by Sample Receipt, Sample Receipt followed by Form processing, Sample Receipt only, etc." />
+        <link type="text/css" href="../../css/sphsty.css" rel="stylesheet" />
+        <style type="text/css">.style1
+{
+	color: #ffffff;
+}
+
+.style2
+{
+	color: #FF0000;
+}
+
+.style3
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body style="background-color: white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: rgb(255, 255, 255);">Accession Samples
+</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p class="style2">&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellpadding="0" cellspacing="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellpadding="0" cellspacing="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ReceiveandAccessionSampleTask">Receive and Accession Samples Task</a>
+                                                </p>
+                                                <p class="index2"><a href="#EventSelector">Event Selector</a>
+                                                </p>
+                                                <p class="index2"><a href="#SearchSubject">Search Subject</a>
+                                                </p>
+                                                <p class="index2"><a href="#ReceiveSamples">Receive Samples</a>
+                                                </p>
+                                                <p class="index2"><a href="#AccessionSamples">Accession Samples</a>
+                                                </p>
+                                                <p class="index2"><a href="#CompletingtheTask">Completing the Task</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Forms">Forms</a>
+                                                </p>
+                                                <p class="index2"><a href="#UseCase1">Use Case 1 Form processing followed by
+Sample receipt</a>
+                                                </p>
+                                                <p class="index2"><span style="color: #000000;"><a href="#UseCase2">Use 
+        Case 2: Sample receipt followed by Form processing</a></span>
+                                                </p>
+                                                <p class="index2"><span style="color: #000000;"><a href="#UseCase3">Use 
+        Case 3: Sample receipt only (no Form processing)</a></span>
+                                                </p>
+                                                <p class="index2"><span style="color: #000000;"><a href="#UseCase4">Use 
+                      Case 4: Using Biobanking Data Entry pages (no Form processing</a></span>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#SampleCollectionForm">Sample Collection Forms</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <br />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+        </div>
+        <p><a name="Overview"></a>
+        </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;"> Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Accessioning is the process of annotating Samples with phenotypic information such as the type of Sample, the age and the disease state of the donor of the Sample, etc.  LabVantage supports 3 means of accessioning an Allocated Sample.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>After Allocating, and Receiving a sample, use of the Accession Samples 
+      page to supply the required demographics and ancillary information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Using the TISM page, while unpacking a package, the demographics and ancillary 
+      information can be provided while creating new samples directly in the TISM 
+      page.</td>
+            </tr>
+            <tr>
+                <td>•</td>
+                <td>Using Sample collection forms before or after actual receipt of the samples</td>
+            </tr>
+        </table>
+        <p>The Accessioning Task automates many of these processes all in one cohesive step by step task.  The processes include:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Sample Allocation</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Subject creation and Enrollment</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Unpacking </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Recording Volume and other Sample information</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Recording Demographics and other ancillary information</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Printing of labels</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Assigning of additional Services</td>
+            </tr>
+        </table>
+        <p class="sectionrow2">&#160;</p>
+        <p class="sectionrow2"><span style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span class="style1"><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReceiveandAccessionSampleTask" id="Biobanking2"></a></span></span></span></span>
+        </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span class="style1">Receive and Accession Samples Task</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The Receive and Accession Samples Task is a Workflow driven set of steps. The task is a sequence of steps to complete the full accessioning of new samples.  This task may be run standalone, or included with a LabVantage Workflow.</p>
+        <p>Following is a summary of the steps involved in Receiving and Accessioning Samples.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Step</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Identify Study</td>
+                <td class="lines">Choose a Study then identify the specific Events within the Study for which you are receiving Samples.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Search for the Subject</td>
+                <td class="lines">Using information provided with the incoming Sample(s) search for the Subject within LabVantage. Once identified, enroll the Subject into the Study if necessary.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">View Expected Samples</td>
+                <td class="lines">View expected Samples for the Study and its Events (Protocol and Non Protocol).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Identify Samples that have arrived</td>
+                <td class="lines">From the list of expected Samples, determine which  Samples have come into the lab.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Accession  Samples</td>
+                <td class="lines">During Accessioning, the selected Samples are received into LabVantage, any <a href="biobanking_services.htm">Services</a> are applied to the Samples and any necessary Child Samples are created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">View and Manage Services <br />
+Annotate Samples</td>
+                <td class="lines">Once the Samples are Received you can view and manage the associated Services and annotate the Samples with any additional information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Print Labels</td>
+                <td class="lines">Choose to print Labels for the newly received Samples.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Move Samples to InCirculation</td>
+                <td class="lines">Depending on <a href="biobanking_studies.htm#ApprovalRules">Approval Rules</a> Samples would be automatically approved and move to InCirculation.</td>
+            </tr>
+        </table>
+        <p>Note: Each step of the workflow can be configured to suit your needs. See <a href="../../docs/workflows/WorkflowTaskStepDefinitions.htm">Workflow Task Step Definitions</a>, the Accession steps, for information about configuring these pages.</p>
+        <p>Optionally choose to configure the Workflow in "Existing Participant Mode". Doing so allows you to identify the Participant first, which then allows LabVantage to find the Study. In Existing Participant Mode the Subject Selector page displays first, then the Event Selector page. See <a href="../../docs/workflows/tasks/AccessionSamples_Task.htm">Workflow Task Definition: Accession Samples</a> for details about configuring the Workflow for Existing Particpant Mode.</p>
+        <p>To use the Receive and Accession Samples Task navigate to LIMS → Sample Management → Receive and Accession Samples. The Event Selector page displays.</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="EventSelector"></a>Event Selector</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p> Use the Event Selector pane to identify the Study and Event for the scope of this accessioning session.</p>
+        <p><span class="lines"><img src="../../images/elims/biobanking/bb_accessioningeventselector.png" width="509" height="226" /></span>
+        </p>
+        <p>For Non Protocol Studies only the Site is selected.</p>
+        <p>Following is a description of the Operations you can perform from the Event Selector Task.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Operation</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Next</td>
+                <td class="lines">Move to the next step in the task.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Cancel</td>
+                <td class="lines">Cancels the Task.</td>
+            </tr>
+        </table>
+        <p>Depending on the Study and Site selected, additional fields display. </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bordercolor="#FFFFFF" class="lines"><strong>Protocol Study</strong>
+                    </td>
+                    <td class="lines"><strong>Non Protocol Study</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bordercolor="#FFFFFF" class="lines">
+                        <img src="../../images/elims/biobanking/bb_accessioningeventselector2.png" width="498" height="256" />
+                    </td>
+                    <td class="lines">
+                        <img src="../../images/elims/biobanking/bb_accessioningeventselectorNP.PNG" width="538" height="260" />
+                        <br />
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Study</td>
+                    <td class="lines">Search and select the Study for which you want to Accession Samples. If a non Protocl Study is chosen, only the Site field displays.<br /></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Site</td>
+                    <td class="lines">The site from which Samples were collected.  This is the Collection Site, will be used as the Enrollment Site if and when the Participant is enrolled in the Study.<br /></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Cohort</td>
+                    <td class="lines">The Cohort for which Samples were collected (Protocol Studies only).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Choose Events</td>
+                    <td class="lines">Based on the Study chosen the associated Events display. Choose the Events for which the Samples were collected. 
+                <p>Optionally add a Duplicate Visit (Protocol Studies only). The Duplicate Visit is an optional Visit  (when the visit is defined to be a repeating visit).  Repeating visits are common and represent an adhoc or sick visit. </p><p>When repeating, this checkbox allows you to assession into the first occurrence of that visit rather than adding a new visit and accessioning into that.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Additional Attributes</td>
+                    <td class="lines">These attributes are configurable. Any column from the Sample, Sample Family, or Participant Event may be specified and will be used for all Samples accessioned during this session. </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Click "Next" to provide Subject information. </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="SearchSubject"></a>Search Subjects</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Clicking "Next" displays the Subject Selector pane. The purpose of this pane is to identify the Study Participant, whose Samples you will receive during this Accessioning session, using their Subject information.  Subjects may or may not be enrolled as Participants in the Study, if not, you have the option to Enroll the Subject during Accessioning. If the Subject is not found you can add a new Subject as necessary.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningsearchsubject.png" width="575" height="445" />
+        </p>
+        <h3>Validation Data</h3>
+        <p>The Validation portion of the page is where you enter additional information about the Participant  to confirm that the selected Subject/Particpant is correct. Ensuring that, if the Participant Id is entered incorrectly, and verification can not be confirmed, the wrong Particpant will not be chosen. Depending on the configuration, this validation data may be mandatory. 
+  OOB validation is configured to match on the Subjects birth date.</p>
+        <h3>Search Data</h3>
+        <p>The Search Data portion of the page  is where you specify details  about the Subject, 
+    or Participant, to help locate the Participant within LabVantage. 
+    This may include the Participant or Subject Id, or either the Subject or Participant Aliases.  </p>
+        <p>Configuration of this page can determine whether or not  partial values may be entered, or if values are case sensitive.  Depending on the configuration, simply tabbing out 
+    of a field may also auto execute the search.</p>
+        <h3>Search Results</h3>
+        <p>Enter any information provided with the Sample to identify the Subject. OOB, and in this example, the Birth Date of the donor is required to verify the Subject. </p>
+        <p>In this example we searched for Males whose birth date is July 1, 1950. Click "Search Subject", Subjects  matching some or all of the criteria are displayed. Basic information about the Subject is displayed as well as the Studies in which the Subject is enrolled. </p>
+        <p>Shown here are the results of the Search. Subjects/Participants not matching  the validation data are shown with a red background.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningchoosesubject.png" width="913" height="157" />
+        </p>
+        <p>Select the Subject you want to associate with the Sample(s) and click "Next". Upon clicking Next you may be presented with any of the following scenarios:</p>
+        <h3>Validation Failure</h3>
+        <p>Should you choose a Subject that does not exactly match the criteria entered you will receive a Validation Failure message. You need to supply a reason for continuing with the error, Stop the Accessioning Process or Cancel to Search again.</p>
+        <p>Note: There may be cases where the Validation Data and Participant may not align, you will still be able to accession the sample, rather than letting it melt on your desk.  In this case the data can be corrected outside of this task.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningvalidationerror.png" width="387" height="259" />&#160;</p>
+        <h3> No Subjects Found</h3>
+        <p>If no Subjects are found ou can choose to add a new Subject.  Click the "Add New Subject button", the Subject Maintenance page opens where you can add the new Subject.  All data used for searching is copied into this popup page. </p>
+        <p>Note: Depending on your customization of the system, the "Search External System" button may be available. This enables LabVantage to locate the subject from an external 3rd party system, which may have the subject details, as the new subject is copied into LabVantage. </p>
+        <p>Save the new Subject and close the popup. A new Subject is created and now appears in the list. Select the new Subject to associate with the Sample(s).</p>
+        <h3>Skip Subject</h3>
+        <p>Optionally choose to "Skip Subject", receiving the Sample(s) without associating Subject information. A confirmation message  displays.</p>
+        <h3 class="style3">Study Enrollment</h3>
+        <p class="style3">If the matching Subject has not yet been enrolled in the Study you are presented with the Confirm Enrollment dialog where you can enroll the Subject during Accessioning. </p>
+        <p class="style3">
+            <img src="../../images/elims/biobanking/bb_enrollmentdialog.png" width="388" height="259" />
+        </p>
+        <p>Chose one of the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Enroll</td>
+                    <td class="lines">Enrolls the selected Subject as a Participant in the Study.
+          <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td bgcolor="#dcdcdc"><b>NOTE:</b> </td><td>&#160;</td><td> Only one Participant record is created when multiple Samples are received with the same Study, Site and Subject combination.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Stop</td>
+                    <td class="lines">Stops the Accessioning process, a confirmation message appears.<br /></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Skip Subject</td>
+                    <td class="lines">Allows you to Accession without identifying a Subject. A warning message is displayed on the Expected Samples pane.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Cancel</td>
+                    <td class="lines">Cancels the Enrollment and returns you to the Subject Selector pane.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Note: </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ReceiveSamples"></a>Receive Samples</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Upon clicking "Next" a list of expected Samples (based on Events defined in the Study) displays. Use this pane to indicate which specific samples are actually received and being recorded into LabVantage.  Record specific Sample attributes typically scribed from the sample tube such as volume, Kit identifier, etc.  Shown may be the expected volume, but this can be changed to reflect the actual sample volume. The volume units will only allow the selection of a <a href="../../docs/maint/units.htm">unit</a> that has been categorized as VolumeUnits or MassUnits.</p>
+        <p>Expected Samples are displayed with a Status of either "Not Received", or "Received" (the Sample was Received in a prior Accessioning session), along with all the information defined in the Study Event such as Sample Type, Container, and Amount to expect. </p>
+        <p>If an associated Service includes a Child Sample Plan (and was marked to be included in Accessioning)  those Child Samples also appear.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningreceivesample.png" width="1024" height="270" />
+        </p>
+        <p>&#160;</p>
+        <p>Select the expected Samples you want to Receive and Accession, fill in any additional information and click "Next". Samples are created, any Services are applied (including the creation of any additional child Samples needed to perform the Service). </p>
+        <p>Note: You can choose to Receive just Child Samples, just Parent Samples or both. For example, if you are receiving a Tissue Block from which 3 Slides are taken (children of the Tissue Block) you may choose to Receive and Accession only one of the Slides, 1 Slide and the Block itself (Parent) or all. When a Child Sample is Received, without receiving the Parent, a virtual Parent is defined in order to identify the Sample Family. </p>
+        <h3>External Participant ID</h3>
+        <p>If this is the first enrollment of the Subject, the  External Participant ID must be provided as the subject will be enrolled upon leaving this page.</p>
+        <h3>Receiving Additional Samples</h3>
+        <p>On the right side of the page are various icons used to duplicate the row.  The icon at the top on the Visit line, is used to add a blank row.  This permits you to accession any Sample Type regardless of what Sample Types and Container Types the protocol is expecting.</p>
+        <h3>Non Protocol studies</h3>
+        <p>When selecting Samples for Non Protocol Studies  any Clinical Events defined in the Study display. Select the Event for which you are receiving Samples and define the Sample.</p>
+        <p class="style2">
+            <img src="../../images/elims/biobanking/bb_accessioningreceivesampleNP.PNG" width="758" height="199" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="AccessionSamples"></a>Accession Samples</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>On the Accessioning pane further annotate the Samples by including any additional information. Choose to  Print Labels that include information from the Samples or View and Manage any associated  Services. </p>
+        <p>See <a href="biobanking_dataentry.htm">Biobanking Accessioning Data Entry</a> for details about the tabs and fields on the Accessioning Data Entry page.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningaccessionSNP.PNG" width="1153" height="118" />
+        </p>
+        <h2>Print Labels</h2>
+        <p>Choose to print Labels containing the Accessioned information. Click the "Print Labels" button, the Print Labels dialog appears. Select a Printer and click "Print". The <a href="../labels/labels.htm">Label Method</a> defined in the Clinical Protocol, or the Service's Child Sample Plan is used to generate the Labels. </p>
+        <p>Only samples of a common Label Method may be labeled together.  Otherwise, separate Samples must be labeled independently.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningprintlabel.png" width="510" height="242" />
+        </p>
+        <h2>Manage Services</h2>
+        <p>Services are the processes, Tests or procedures done to a Biobanking Sample. Services are initially included within a Study  Event. Here you can add and remove Services for each Sample as necessary. See <a href="biobanking_services.htm">Services</a> in Master Data Setup for more information about defining Services.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningmanagesercvices.png" width="508" height="238" />
+        </p>
+        <p>Use the Manage Services page to include Services for each of the selected Samples. Use the lookup to find additional Services. "Save" your changes.</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CompletingtheTask"></a>Completing the Task</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Click "Next" to finish the Task. The Accessioning Summary pane shows a summary of what was just accessioned, and the followup instructions for each sample.  </p>
+        <p>Note: These follow up instructions can be printed on Sample labels.</p>
+        <p>The Status of the sample would likely be either "InCirculation", if all required information is provided for the sample or "Received", when additional information is lacking.  Hit the "<em>I</em>" icon to see what additional information is needed so that these samples can be moved to InCirculation.  </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_accessioningcomplete.png" width="700" height="221" />
+        </p>
+        <p>If, according to the <a href="biobanking_studies.htm#ApprovalRules">Approval Rules</a>, a Sample is Approved, selected Samples automatically go into circulation (status of InCirculation). </p>
+        <p>Upon completion of the Accessioning task you have the following options:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Button</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Back</td>
+                    <td class="lines">Go back to the previous step.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Accession More</td>
+                    <td class="lines">Remembers the Study you are working with and brings you back to the Event Selector Page to Accession more Samples for that Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Reset and Accession More</td>
+                    <td class="lines">Resets the task and brings you back to the Event Selector pane to begin Accessioning Samples for a different Study.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Complete</td>
+                    <td class="lines">Completes and exits the Task and returns you to the main menu page.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p class="sectionrow2"><span style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span class="style1"><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Forms" id="Biobanking3"></a></span></span></span></span> </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span class="style1">Forms</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The following Use Cases describe the different Sample accessioning and data entry options supported by LabVantage when using Forms to collect and enter Accessioning information.</p>
+        <p>Use Cases 1 and 2 show&#160;that&#160;with the use of
+            online Form
+            completion and processing, it is possible to
+            associate various data fields with a Sample. This can occur before or
+            after the actual physical Sample is received. Part of the Form
+            processing can also perform the necessary data Approvals on a Sample as
+            designated by the Study. Therefore Forms provide an alternate data path
+            to the Biobanking <a href="biobanking_dataentry.htm">Data
+              Entry</a> pages shown in Use Case 4. Use Case 3 shows how all the necessary data
+            entry may be completed during Sample receipt on the&#160;<a href="../storage/tismpage.htm#AddNewSDI">TISM page</a>.</p>
+        <p>The Use Case diagrams show data collected (for the SDC Ids displayed) from 
+            online Forms, the TISM page, or the Biobanking Data Entry pages. The diagram 
+            numbers refer to the numbered Use Case step described in the associated table 
+  below:</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UseCase1"></a>Use
+Case 1: Form processing followed by
+Sample receipt</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="4" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>&#160; </td>
+                <td class="linesblk" colspan="1">
+                    <p>
+                        <img style="width: 491px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase1a.jpg" />
+                        <br /><big><span style="color: red;"><span style="font-weight: bold;"></span></span></big>
+                    </p>
+                </td>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="linesblk">
+                    <img style="width: 361px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase1b.jpg" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p><span style="font-weight: bold;">Optional
+Step:</span> User allocates new Sample SDI(s) from the <a href="biobanking_samples_operations.htm#AllocateSamples">Allocated
+Sample List</a> page or the <a href="../storage/tismpage.htm#LVPackExpPackage">Pack
+Expected Package</a> page. If an External Id is provided this is
+saved as an alias for the specified Sample SDI.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>User selects and completes an appropriate Sample
+Collection Form and submits it for processing:</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>System searches for the&#160;Sample SDI(s)
+specified on the Form. For this search to be successful, the Form must
+use the LabVantage Sample Id assigned to the Sample in Step 1, or the
+External Id provided in Step 1. When the External Id is used for the
+search, the External Id Type specified in Step 1 must be "External" and
+the Study Site must also be provided in Step 1. A found Sample SDI is
+updated with the values provided on the Form.</p>
+                    <p>If a Sample cannot be found then the system creates the
+specified new
+Sample SDI(s). The Sample
+identifiers provided on the Form are saved as aliases for the
+Sample
+SDIs.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Any necessary associated
+SDIs, as specified on the Form, are created or updated and linked to
+the created or found Sample SDIs. This includes LV_Participant,
+LV_Subject, or LV_ParticipantEvent SDIs. Existing LV_SampleFamily SDIs
+are also updated with data from the Form. These were created as part of
+Step 1 or Step 2.a when the Sample SDIs were created.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>Physical Sample is received and processed via the TISM
+page. As each Sample identifier is scanned or entered, additional
+information for the Sample can be entered by the user:</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>When data from the TISM page is saved, each scanned or
+entered Sample identifier is matched against the
+previously&#160;created
+Sample Ids or
+Sample aliases to find the appropriate Sample SDIs. The Sample SDIs and
+any associated SDIs are updated based on information provided on the
+TISM page.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Sample storage status is updated to "Received".</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UseCase2"></a>Use 
+    Case 2: Sample receipt followed by Form processing</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="4" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>&#160; </td>
+                <td class="linesblk" colspan="1">
+                    <p>
+                        <img style="width: 491px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase2a.jpg" />
+                        <br /><big><span style="color: red;"><span style="font-weight: bold;"></span></span></big>
+                    </p>
+                </td>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="linesblk">
+                    <img style="width: 479px;height: 309px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase2b.jpg" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p><span style="font-weight: bold;">Optional
+Step:</span> User allocates new Sample SDI(s) from the <a href="biobanking_samples_operations.htm#AllocateSamples">Allocated
+Sample List</a> page or the <a href="../storage/tismpage.htm#LVPackExpPackage">Pack
+Expected Package</a> page. If an External Id is provided this is
+saved as an alias for the specified Sample SDI.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>Physical Sample is received and processed via
+the TISM page. As each Sample identifier is scanned or
+entered,&#160;information for the Sample can be entered by the user:</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>System searches for the&#160;Sample SDI(s)
+specified in the TISM page. For this search to be successful, the data
+from the TISM page must
+use the LabVantage Sample Id assigned to the Sample in Step 1, or the
+External Id provided in Step 1. When the External Id is used for the
+search, the External Id Type specified in Step 1 must be "External" and
+the Study Site must also be provided in Step 1. A found Sample SDI is
+updated with the values provided in the TISM page.</p>
+                    <p>If a Sample cannot be found then the system creates the
+specified new
+Sample SDI(s). The Sample
+identifiers provided in the TISM page are saved as aliases for the
+Sample
+SDIs.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Any necessary associated
+SDIs, as specified in the TISM page, are created or updated and linked
+to
+the created or found Sample SDIs. This includes LV_Participant,
+LV_Subject, or LV_ParticipantEvent SDIs. Existing LV_SampleFamily SDIs
+are also updated with data from the TISM page. These were created as
+part of
+Step 1 or Step 2.a when the Sample SDIs were created.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">c.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Sample storage status is updated to "Received".</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>User selects and completes an appropriate Sample
+Collection Form and submits it for processing:</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>When the Form is processed, each entered Sample
+identifier is matched against the previously&#160;created Sample
+Ids or
+Sample aliases to
+find the appropriate Sample SDIs. The Sample SDIs and any associated
+SDIs are updated based on information provided in the completed Form.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Sample is submitted for approval.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UseCase3"></a>Use 
+        Case 3: Sample receipt only (no Form processing)</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="4" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>&#160; </td>
+                <td class="linesblk" colspan="1">
+                    <p>
+                        <img style="width: 491px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase2a.jpg" />
+                        <br /><big><span style="color: red;"><span style="font-weight: bold;"></span></span></big>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p><span style="font-weight: bold;">Optional
+Step:</span> User allocates new Sample SDI(s) from the <a href="biobanking_samples_operations.htm#AllocateSamples">Allocated
+Sample List</a> page or the <a href="../storage/tismpage.htm#LVPackExpPackage">Pack
+Expected Package</a> page. If an External Id is provided this is
+saved as an alias for the specified Sample SDI.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>Physical Sample is received and processed via
+the TISM page. As each Sample identifier is scanned or
+entered,&#160;information for the Sample can be entered by the user:</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>System searches for the&#160;Sample SDI(s)
+specified in the TISM page. For this search to be successful, the data
+from the TISM page must
+use the LabVantage Sample Id assigned to the Sample in Step 1, or the
+External Id provided in Step 1. When the External Id is used for the
+search, the External Id Type specified in Step 1 must be "External" and
+the Study Site must also be provided in Step 1. A found Sample SDI is
+updated with the values provided in the TISM page.</p>
+                    <p>If a Sample cannot be found then the system creates the
+specified new
+Sample SDI(s). The Sample
+identifiers provided in the TISM page are saved as aliases for the
+Sample
+SDIs.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Any necessary associated
+SDIs, as specified in the TISM page, are created or updated and linked
+to
+the created or found Sample SDIs. This includes LV_SampleFamily,
+LV_Participant,
+LV_Subject, or LV_ParticipantEvent SDIs.&#160;Existing
+LV_SampleFamily SDIs
+are also updated with data from the TISM page. These were created as
+part of
+Step 1 when the Sample SDIs were created.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">c.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Sample storage status is updated to "Received".</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UseCase4"></a>Use 
+        Case 4: Using Biobanking Data Entry pages (no Form processing)</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="4" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>&#160; </td>
+                <td class="linesblk" colspan="1">
+                    <p>
+                        <img style="width: 491px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase2a.jpg" />
+                        <br /><big><span style="color: red;"><span style="font-weight: bold;"></span></span></big>
+                    </p>
+                </td>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="linesblk">
+                    <img style="width: 388px;height: 310px;" alt="" src="../../images/elims/biobanking/biobanking_dataentryusecase4a.jpg" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p><span style="font-weight: bold;">Optional
+Step:</span> User allocates new Sample SDI(s) from the <a href="biobanking_samples_operations.htm#AllocateSamples">Allocated
+Sample List</a> page or the <a href="../storage/tismpage.htm#LVPackExpPackage">Pack
+Expected Package</a> page. If an External Id is provided this is
+saved as an alias for the specified Sample SDI.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>Physical Sample is received and processed via
+the TISM page. As each Sample identifier is scanned or
+entered,&#160;information for the Sample can be entered by the user:</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>System searches for the&#160;Sample SDI(s)
+specified in the TISM page. For this search to be successful, the data
+from the TISM page must
+use the LabVantage Sample Id assigned to the Sample in Step 1, or the
+External Id provided in Step 1. When the External Id is used for the
+search, the External Id Type specified in Step 1 must be "External" and
+the Study Site must also be provided in Step 1. A found Sample SDI is
+updated with the values provided in the TISM page.</p>
+                    <p>If a Sample cannot be found then the system creates the
+specified new
+Sample SDI(s). The Sample
+identifiers provided in the TISM page are saved as aliases for the
+Sample
+SDIs.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Any necessary associated
+SDIs, as specified in the TISM page, are created or updated and linked
+to
+the created or found Sample SDIs. This includes LV_SampleFamily,
+LV_Participant,
+LV_Subject, or LV_ParticipantEvent SDIs.&#160;Existing
+LV_SampleFamily SDIs
+are also updated with data from the TISM page. These were created as
+part of
+Step 1 when the Sample SDIs were created.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">c.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Sample storage status is updated to "Received".</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td colspan="2">
+                    <p>Open Biobanking <a href="biobanking_dataentry.htm">Data
+Entry</a> page for selected Samples:</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Enter or update necessary Sample attributes. Save data.</p>
+                </td>
+            </tr>
+            <tr>
+                <td />
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Submit selected Samples for approval.</p>
+                </td>
+            </tr>
+        </table>
+        <p><a name="SampleCollectionForm"></a>
+        </p>
+        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0pt;margin-bottom: 0pt;margin-left: 0.2em;"><span style="color: #ffffff;">Sample Collection Forms</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: rgb(204, 0, 0);">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="../../images/arwup.gif (846 bytes)" border="0" height="11" width="11" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Online Forms to be used for Sample collection can be accessed from the <a href="../../docs/forms/eFormManager.htm">eForm Manager</a> at Lab Admin → 
+    eForms → eForm Manager.   From here a Sample Collection Form can be selected:</p>
+        <p style="margin-left: 1em;"> <img src="../../images/elims/biobanking/bb_sampleformselection.png" width="914" height="458" /></p>
+        <p>Various types of Sample Collection Forms can be defined for
+            different
+            circumstances or they can be specifically designed for particular
+            Studies and/or Protocols. Some examples are,
+            single Sample collection -
+  "Sample Collection v(1)", multiple Sample collection - "Multiple Sample
+            Collection v(1)", multiple Sample collection for multiple Participants
+            - "Multiple Participant Sample Collection Form v(1)", or multiple
+            Sample collection for multiple Timepoints - "Multiple Timepoint Sample
+            Collection v(1)".</p>
+        <p>When a new Form is loaded it can be completed and upon
+            submission a new Document is created and processed. The defined
+            processing for the Sample Collection Form is according to the
+            appropriate Use Case described above:</p>
+        <p>&#160;</p>
+        <p style="margin-left: 1em;">
+            <img src="../../images/elims/biobanking/bb_samplecollectionform.png" width="828" height="751" />
+        </p>
+        <p>&#160;Depending on the Form definition it may require review and approval before 
+            it is processed. See&#160;<a href="../../docs/forms/eFormManager.htm">Documents</a> 
+            management page.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

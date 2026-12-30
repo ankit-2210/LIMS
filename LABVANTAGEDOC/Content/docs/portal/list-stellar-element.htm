@@ -1,0 +1,574 @@
+<html>
+    <head><title>Stellar Portal List Element</title>
+	<meta name="description" content="Describes how to configure the list element for Stellar Portal list pages using the ListStellarElement properties." />
+        <style type="text/css">
+			<!--.style2 {color: #FF0000}-->
+        </style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css">
+    </head>
+ <body>
+<a name="Introduction" id="Introduction"></a>
+<h1>Portal ListStellarElement</h1>	
+ <p>Designing a client portal will likely include building a page that will list the results of a query and present the information in columns and rows. These pages may provide options to alter, add, or view more information about the data being displayed. List pages and list elements on those pages can be configured to provide visual display options. This article describes how to configure the properties of a ListStellarElement as a system administrator.</p>
+	 <p>If you edit the ListStellarElement, you will have the option to change the properties for multiple pages in a cascading fashion. If you edit a page, you are making localized settings for that one page.</p>
+     <p>To edit the element, navigate to System Admin &gt; Web Page Designer &gt; Stellar... and edit the ListStellarElement. Example:</p>
+     <img src="../../images/portal/stellarlistelement.png" alt="Example of the property tree display for the ListStellarElement"/>
+ <p>To edit a singular page, navigate to System Admin &gt; Web Page Designer &gt; Pages... and edit the page. Example:</p>
+ <img src="../../images/portal/stellarlistelement-listpage.png" alt="List element configurable properties within a page"/>
+
+<h1>Example of a Stellar List Element in a Page</h1>
+ <p>This article is designed to help you relate the properties you see in the property tree, to the interface that your end-users will experience. The picture below shows an example of what an end-user might see when a list element has been configured to be rendered on a list page. See <a href="list-stellar-page-types.htm">Stellar List Page Types</a> for additional information about other elements on a list page.</p>
+ <img src="../../images/portal/list-element-01.png" alt="Example ListStellarElement presented in the Stellar Portal user interface." width="800" height="281" title="ListStellarElement example"/>
+<p>Editing the element or editing a page that contains this element will allow you to change the values for properties that are grouped as described in the table below.</p>
+<table border="1" cellspacing="2" cellpadding="2" summary="This table describes the property groups that can be configured for Stellar List pages.">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Group</p></th>
+      <th scope="col"><p>Description</p></th>
+      <th scope="col">Example</th>
+    </tr>
+    <tr>
+      <td><p>No Group</p></td>
+      <td><p>General settings like the data collection, page title, style, and text to display when no data is found.</p></td>
+      <td rowspan="9"><img src="../../images/portal/liststellarelement.png" alt="When viewing the properties, some will be grouped"/></td>
+    </tr>
+    <tr>
+      <td><p>Columns</p></td>
+      <td><p>The columns from the database that will be displayed in this element.</p></td>
+    </tr>
+    <tr>
+      <td><p>Column Control</p></td>
+      <td><p>Options that the user might want to leverage when the columns are displayed.</p></td>
+    </tr>
+    <tr>
+      <td><p>Search and Filter</p></td>
+      <td><p>Options for searching.</p></td>
+    </tr>
+    <tr>
+      <td><p>Sorting</p></td>
+      <td><p>Options for sorting</p></td>
+    </tr>
+    <tr>
+      <td><p>Paging</p></td>
+      <td><p>How many rows to display on a page and how many pages.</p></td>
+    </tr>
+    <tr>
+      <td><p>Grouping</p></td>
+      <td><p>Option to allow the user to make grouping choices and default group by columns.</p></td>
+    </tr>
+    <tr>
+      <td><p>Detail Panel</p></td>
+      <td><p>What to display as additional detail should the user desire to expand that display.</p></td>
+    </tr>
+    <tr>
+      <td><p>No Rows Text</p></td>
+      <td><p>Phrase that will be displayed when the query on the list page returns no results.</p></td>
+      
+    </tr>
+  </tbody>
+</table>
+<a name="GeneralSettings"></a>
+<p>&#160;</p>
+<h1>ListStellarElement General Properties</h1>	 
+<p>Five properties are not grouped. These are described here.</p>
+ <table border="1" cellpadding="4" cellspacing="1">
+  <caption>
+    General Properties of the List element for Stellar pages
+  </caption>
+  <tbody>
+    <tr>
+      <th scope="col">Property</th>
+      <th scope="col">Description</th>
+	  <th scope="col">Example</th>
+	  <th scope="col">User Experience</th>	
+    </tr>
+    <tr>
+      <td>SDC</td>
+      <td>System Data Collection that contains the tables which hold the data for this list. Each SDC has a primary table. All data in this list must have some relationship to a row in the primary table.</td>
+	  <td>Request</td>
+		<td rowspan="4"><img src="../../images/portal/list-element-02.png" alt="User interface display when example settings are appliied."/></td>
+    </tr>
+    <tr>
+      <td>Grid Style</td>
+      <td>Comfortable or Compact. This is the default viewing mode for the element. Users can be given the choice to toggle this as a page option. Compact mode increases the density of the data display and reduces wrapping.</td>
+		<td>Comfortable</td>
+    </tr>
+    <tr>
+      <td>Selection Mode</td>
+      <td>Choose between None, Single, or Multiple.
+      <ul>
+		  <li>None - Does not allow a row to be selected. Consequently, operations in the toolbar cannot be applied to a row. Only row operations can be used to act upon existing rows.</li>
+		  <li>Single - Provides a radio button selection for each row. Only one row can be selected for a toolbar operation.</li>
+		  <li>Multiple - Provides a checkbox selection for each row and a 'select all' checkbox in the column header. Multiple rows can be selected for the execution of an operation on all selected row. An example of Multiple is shown to the right.</li></ul></td>
+		<td>Multiple</td>
+    </tr>
+    <tr>
+      <td>No Rows Text</td>
+      <td><p>The message that will appear when a query results in no records being returned from the database..</p></td>
+		<td>No rows found</td>
+    </tr>
+   </tbody>
+</table>
+<a name="ColumnProperties"></a>
+<h1>Column Properties</h1>
+	 <p>These properties allow you to control what data is displayed, the user's ability to group on this data, the option to quick search or filter, and the rendering style for the data in each column.</p>
+	 <table border="1" cellspacing="0" cellpadding="0">
+	   <tbody>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Column Source Type</p></td>
+	       <td><p>Select an option: <ul>
+			   <li>Primary Column - A primary column will exist in the primary table of the SDC for this element. By choosing this option, you will be able to select a column from the droplist for 'Primary Column Id' (the next property).</li>
+			   <li>Foreign Key Column -  A foreign key column will exist in a table that has a column with a foreign key relationship established back to the primary table of the SDC for this element. When adding a column, you should choose a column that shows this 'dot' syntax relationship. For example, when configuring a column for a User, you could use basedepartment.departmentdesc to display the Department Description for the user's base department.</li>
+			   <li>Nested SQL - Nested structured query language. A SQL statement that retrieves a value, which could be an aggregate value, from any table provided that there can be a relationship established back to one of the columns in the primary table.</li>
+	         </ul></p></td>
+         </tr>
+	    <tr valign="top" title="Only appears when Column Source Type is <b>Primary or FK Column</b>">
+		   <td nowrap="" bgcolor="wheat"><p>Primary Column Id</p></td>
+	       <td><p>Applies when the Column Source Type is <b>Primary.</b> Offers a lookup of different columns that can be used to show data from the database.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>FK Column Id (dot syntax)</p></td>
+	       <td><p>Foreign Key Column identifier preceded with a column in this SDC that has a foreign key relationship.</p>
+           <p>For example, users have a foreign key relationship to departments. Users can be assigned a base department. Therefore, when working with user accounts, a value from the departments table can be shown through the relationship that the defaultdepartment column in the users table has to the departments. Choose a column with this syntax when adding such a column.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Nested SQL (Must include primary table)</p></td>
+	       <td><p>Applies when the Column Source is Nested SQL. This query must include a column from the primary table of the SDC for this element. Enter a SQL statement that returns a single value from the database.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Id / Alias (Do Not Change)</p></td>
+	       <td><p>Displays when the Primary Column ID is chosen or is automatically assigned when the Nested SQL is entered. If no value appears, you can assign one. An alias value must be unique across all columns on a given page.</p></td>
+         </tr>
+	     <tr valign="top" title="Defaults to yes. Set to No to stop rendering the column.">
+	       <td nowrap="" bgcolor="wheat"><p>Retrieve</p></td>
+	       <td><p>Yes or No. Default is yes. When set to No, this column is excluded from the query issued against the database. If Show is set to Yes and Retrieve is set to No, this column will be blank even if there are values in the database for this column.</p></td>
+         </tr>
+	     <tr valign="top" title="Defaults to Yes. Set to No to hide column by default, but allow it to be shown when available.">
+	       <td nowrap="" bgcolor="wheat"><p>Show</p></td>
+	       <td><p>Yes or No. If set to No, this column can still be viewed if the detail panel allows it or if the user elects to have it shown in the page options.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Title</p></td>
+	       <td><p>Text to display as the column header. Translation Context: See <a href="../maint/translations.htm#ContextTranslation">Context Translations</a>.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Title Icon</p></td>
+	       <td><p>In some cases, you might be displaying icons in place of the textual data that is otherwise stored in the SDC sourced by this element. To save horizontal space on a page, an icon can be displayed as the column header.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Hide Title in Grid</p></td>
+	       <td><p>Yes or No. Hiding the title allows the column header to have a title but that title will not be shown in the grid. Hiding helps to conserve the amount of horizontal space occupied by a column.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Column Tooltip</p></td>
+	       <td><p>When a user hovers their mouse pointer over a value in the column, this text will appear. If empty, this will default to the column's value.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Sortable</p></td>
+	       <td><p>Yes or No. Yes allows the user to click the column header and have the data sorted by the data in this column.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Groupable (not dates)</p></td>
+	       <td><p>Yes or No. Yes allows the user to group by this column. Dates cannot be grouped.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Fixed Width</p></td>
+	       <td><p>Will always show a column at a specified pixel width. Leave blank to use Minimum Width.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Minimum Width</p></td>
+	       <td><p>A number in pixels that will be used as the initial or minimum pixel width. When the page auto-resizes each column, this number of pixels will be reserved for this column unless the user has manually made it smaller. This can be overridden by the title width and can grow to fill available screen width.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Locked (Requires Fixed Widths)</p></td>
+	       <td><p>Yes or No. Yes will cause the column to be continually visible as the user scrolls to the right or to the left when a scroll bar is present.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Quick Search Type</p></td>
+	       <td><p>Select Default or Exists Checkbox. <strong>Default</strong> will allow the user to type some text in the column header as a quick search filter. <strong>Exists Checkbox</strong> presents a checkbox that, when ticked, will exclude records from the display if that row does not have a value in this column.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Column Filter Type</p></td>
+	       <td><p>Select None or Checkbox Filter. <strong>Checkbox Filter</strong> will present a list of data that is found within this column. The user can select which rows they want to see in the page by selecting values. Values that do not match the selections will not be displayed.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><a name="RefTypeId"></a><p>Ref Type Id</p></td>
+	       <td><p>Presents a drop-list of <a href="../maint/referencetypes.htm" title="Reference Type help topic">Reference Types</a> that have been defined in the system. </p>
+           <p>If a Reference Type has icons defined for a set value, that icon can be displayed in place of the value if the Render Mode is set to Icon (below). </p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Display Values</p></td>
+	       <td><p>Retrieved values can be replaced with a display value. Separate each with a semicolon. For example, if the column contains the value "Pending Acceptance", you might want that shortened to "Pending". In such a case, you would enter: Pending Acceptance=Pending. This must be an exact match. Partial strings and wildcards cannot be used.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Render Properties</p></td>
+			 <td><p>Because this is an extensive topic, it has a separate section in this article. See <a href="#RenderProperties">Render Properties</a>.</p></td></tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Translate Value</p></td>
+	       <td><p>Select Yes or No. Yes will use the translation table to display the value in the user's language preference such as French, German, or others. See <a href="../maint/translations.htm">Translations</a>.</p></td>
+         </tr>
+	     <tr valign="top" title="">
+	       <td nowrap="" bgcolor="wheat"><p>Date Format</p></td>
+	       <td><p>If this column displays dates or clock times, choose one of six options. This will be a one or two letter code. For date only, choose a one letter code. For date and time, choose a two letter code. Use "S" for short or "M" for medium. The first letter formats the date. The second letter formats the time. The droplist shows examples of the syntax that will be used according to the chosen code.</p></td>
+         </tr>
+	     <tr valign="top" title="Enter the operation id for the row operation to assign to this cell click. These can only be Row operations and once selected will remove the operation from the operation cell.">
+	       <td nowrap="" bgcolor="wheat"><p>Row Operation</p></td><td><p>Enter the operation identifier for the row operation to assign to this cell click. These can only be Row operations. Once entered, this will remove the operation from the <a href="list-stellar-page-operations.htm">row operation buttons</a>. For example, if the cell shows a request ID, clicking the request ID will carry out this &quot;Row Operation&quot; (such as view).</p></td>
+         </tr>
+       </tbody>
+ </table>
+<a name="RenderProperties"></a>
+<p>&#160;</p>
+<h1>Render Properties</h1>
+<p>To increase readability and user acceptance, you may choose to render column values on a list using something other than plain text. Your choice of Render Mode can give you additional options.</p>
+  <table border="1" cellspacing="0" cellpadding="0">
+	  <tbody>
+		  <tr valign="top" title="">
+			  <td nowrap="" bgcolor=""><p>Mode</p></td>
+			  <td><p>Select one of seven options. Your selection may reveal additional properties that relate to the mode.<ul>
+			    <li>Regular – Nothing special (default). All other rendering properties are hidden. The values in this column are displayed as plain text.</li>
+				  <li><a href="#Avatar">Avatar</a> – Usually a person's profile picture.Could be a product's image. Reveals three other properties including Show As, Shape, and Text Color.</li>
+				  <li><a href="#DualColumn">Dual Column</a> – Concatenated values. Reveals Secondary Text and Inverted properties.</li>
+				  <li><a href="#ProgressBar">ProgressBar</a> – A line with a portion coloredshowing a number amount out of a target. Reveals seven other properties.</li>
+				  <li><a href="#StyledText">Styled Text</a> – Control size, bolding or italics when a condition is met. Allows you to set Display Rules.</li>
+				  <li><a href="#Icon">Icon</a> – Reveals a Show As property that controls additional options.</li>
+				  <li><a href="#Chip">Chip</a> – Textual values highlighted with a color and fill</li></ul></p>			  
+			  </td>
+		  </tr>
+    </tbody>
+</table>
+<a name="Avatar"></a><br />
+<h2>Render Mode: Avatar</h2>
+<p>In Avatar mode, the column will display images or up to two letters of text on a colored background in place of a value. Most frequently, this is used to represent a user. User accounts can have a profile picture attached to their account. This mode allows you to specify which columns should be used to identify the record that has an attachment image to be shown.</p>
+<p>Examples</p>
+<table border="1" cellspacing="2" cellpadding="2">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Show As Text</p></th>
+      <th scope="col"><p>Show As Attachment</p></th>
+    </tr>
+    <tr>
+      <td><p><img src="../../images/portal/avatar-text.png" alt="Example of Avatar Render Mode using Show As Text with a two letter text value." width="60" height="58" title="Example of Avatar Render Mode using Show As Text with a two letter text value."/></p></td>
+      <td><p><img src="../../images/portal/avatar-pic.png" width="60" height="60" alt="Example Avatar showing an image from an attachment"/></p></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show as Text</p></td>
+      <td><p>This column should have a one or two letter textual value. If the column value is one word, the first 2 letters of that word are shown (Mark=MA). If the column value is multiple words, the first letter of the first two words are shown (Leonard McCoy = LM)This text will be displayed on a Text Color Background.</p>
+      <p>Choose also the shape of the background color. This can be circular, square or rounded. Shown above is 'Rounded'</p>
+      <p>Choose the Text Color which is the background color. The foreground color will be either black or white. The application will maximize the color contrast automatically.</p>
+      <p>Show Value can be Yes or No. This will show the text of the column value next to the avatar.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show as Attachment</p></td>
+      <td><p>As exemplified above, this will render an image that is attached as a file to either the current record in this table or to a record in a different table.</p>
+        <table border="1" cellspacing="0" cellpadding="0">
+          <tbody>
+            <tr valign="top" title="">
+              <td><p>Attachment on this SDI</p></td>
+              <td><p>Looks for a file attached to this record
+                <ul>
+                  <li>Attachment Class - The attachment to be used as the avatar image must have this class.</li>
+                  <li>Shape - Choose circular, square or rounded (rounded corners on the square)</li>
+                  <li>Text Color - Color of the text when no image is found.</li>
+                  <li>Show Value -  Yes will display both the avatar and the value in this column</li>
+                </ul>
+                </p></td>
+            </tr>
+            <tr valign="top" title="">
+              <td><p>Attachment on different SDI</p></td>
+              <td><p>Looks for a file attached to a record in a foreign key related table.
+                <ul>
+                  <li>SDC ID - Identifier of the SDC which is the collection for the table that has the desired image file.</li>
+                  <li>Key Id1, 2, 3 - Columns in the current table that can be linked to the primary table in the referenced foreign SDC. For example, if the current page is listing the createby column, this will be populated with a sysuserid from the User SDC. In this case the Key Id1 will be createby. In other cases, a singular value is not sufficient to uniquely identify a row in the foreign SDC. Multiple columns may be required for this.</li>
+                  <li>Attachment Class - The attachment to be used as the avatar image must have this class.</li>
+                  <li>Shape - Choose circular, square or rounded (rounded corners on the square)</li>
+                  <li>Text Color - Color of the text when no image is found.</li>
+                  <li>Show Value -  Yes will display both the avatar and the value in this column</li>
+                </ul></p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<a name="DualColumn"></a> <br />
+<h2>Render Mode: Dual Column</h2>
+<p>Text from one or more secondary columns (or static text) will be displayed in addition to the primary text. Secondary text will appear below the primary unless the inverted option is set to Yes. In this example, the primary text is in bold:</p>
+<p><img src="../../images/portal/dual-column.png" alt="Example highlighting secondary text in a dual column."/></p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Secondary Text</p></td>
+      <td><p>The secondary text will be displayed below the main column's value. In Compact mode it displays as a single line. In Comfortable mode it can wrap to two lines. Use [columnid] syntax to insert a value from another column in this table. Example: 'Ver: [paramlistversionid]' or '[quantity] [quantityunits]'
+</p>
+      <p>Column  sorting and filtering is always based on the primary column</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Inverted</p></td>
+      <td><p>Select Yes or No. If Yes, the position and formatting of text begins with the secondary value.</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="ProgressBar"></a><br />
+<h2>Render Mode: Progress Bar</h2>
+<p>Displays a numeric value as a graphic line. You can use this to represent a value that is approaching a target number. For example, you might count the number of complete samples out of the total number of samples in a request. You would use a nested SQL statement to compute that number for this column.</p>
+<p><img src="../../images/portal/progress-bar.png" width="375" height="250" alt="Example of a column configured to render as a progress bar"/></p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" class="graycolumnheading" title="">
+      <td nowrap="" bgcolor=""><p>Property</p></td>
+      <td><p>Description</p></td>
+      <td><p>Example</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Max Value (Fixed)</p></td>
+      <td><p>A number that represents 100% of the target. This number is not calculated when the column is rendered nor can it be variable per row.</p></td>
+      <td><p>30</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Max Value (Column)</p></td>
+      <td><p>A column value (must be a number) that represents 100% of the target. This maximum value is calculated when the column is rendered and therefore can be a different number for each row.</p></td>
+      <td><p>countrequestsamples</p>
+      <p>'Countrequestsamples' may be the alias for a column that uses a nested select to count the total number of samples in a request, for example.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show Empty as Zero</p></td>
+      <td><p>When Yes, if this column is empty for this row, this is considered zero.</p></td>
+      <td><p>Yes</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Hide if Zero</p></td>
+      <td><p>When Yes, do not show the progress bar if this column  has the numeric value of 0.</p></td>
+      <td><p>No</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Color</p></td>
+      <td><p>Choose the color of the bar. Background and text colors adjust if the user changes to dark mode. </p></td>
+      <td><p>pallette.success.light</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show Value</p></td>
+      <td><p>Yes, As Percentage, or No. If No, only the bar is shown with no superimposed number or percentage. The value can still be seen as a tooltip. Percentage is computed automatically as a number out of a total of 100%.</p></td>
+      <td><p>As Percentage</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Max Width</p></td>
+      <td><p>Progress bars expand to fill the  available space in the column (or detail panel), up to a maximum width in pixels.</p></td>
+      <td><p>120</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="StyledText"></a><br />
+<h2>Render Mode: Styled Text</h2>
+<p>Allows the format of the text to be altered. Strings, numbers and dates can be conditionally formatted to make these values standout. Numeric values can be compared to a set number using operators such as 'less than'.</p>
+<p><img src="../../images/portal/styled-text.png" alt="Example of using the Styled Text mode to set the format of different values."/></p>
+<table border="1">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Value (*=Default)</p></td>
+      <td><p>Enter a textual value. When a render mode supports a display rule, the first thing to decide is what values will trigger the render color, size, or other style properties to apply. The rules will be processed until the first matching value is found. If no match is found, no formatting is applied. You might consider placing the asterisk (*) wildcard at the end of the list as a catch-all.</p>
+        <p>Any value that matches this values will have this formatting applied. Ad as many items as needed to cover all values.</p>
+      <p>If this is a numeric column, operators such as &lt;, &lt;=, =, &gt;=, and &gt; can be used.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Color</p></td>
+      <td><p>Offers a lookup for specifying a hexadecimal HTML color code or or making a theme color classification choice.</p></td>
+    </tr>
+    <tr>
+      <td nowrap="" bgcolor=""><p>Text Size</p></td>
+      <td><p>Choose a value that will either make this text smaller or larger than the other text on this page.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Bold</p></td>
+      <td><p>Default is No. Choose Yes to show in bold font.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Italics</p></td>
+      <td><p>Default is No. Choose Yes to show in italicized font.</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="Icon"></a><br />
+<h2>Render Mode: Icon</h2>
+<p>In this mode, images are used instead of or along side of the value in this column.</p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show As</p></td>
+      <td><p>When Icon is chosen, select one of three options.
+        <ul>
+          <li>Ref Type - Choosing this option requires that you have identified a <a href="#RefTypeId">Ref Type Id</a>. <a href="../maint/referencetypes.htm">Reference Types</a> can link a value to an image. The icon will be pulled from the linked Ref Type when the value in this column matches a value in the Ref Type.</li>
+          <li>Exists - This option is normally chosen when you want to conditionally show an icon based on the existence of any value in this column. Optionally, you can display the value and the icon.</li>
+          <li>Rules - Choose this option when you want to show different icons based on an evaluation of the data in this column. See below.</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Show Value</p></td>
+      <td><p>Yes or No. Yes will display both the icon and the value next to it.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Icon Show As</p>
+        <p>Display Rules</p></td>
+      <td><table border="1">
+        <tbody>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Value (*=Default)</p></td>
+            <td><p>Enter a textual value. When a render mode supports a display rule, the first thing to decide is what values will trigger the render color, fill, or other style properties to apply. The rules will be processed until the first matching value is found. If no match is found, no formatting is applied. You might consider placing the asterisk (*) wildcard at the end of the list as a catch-all.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Icon</p></td>
+            <td><p>The iconic image to display,</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Color</p></td>
+            <td><p>Offers a lookup for specifying a hexadecimal HTML color code or or making a theme color classification choice. This will be the background of the overlaid text if an image is not found.</p></td>
+          </tr>
+          </tbody>
+      </table></td>
+    </tr>
+  </tbody>
+</table>
+<a name="Chip"></a><br />
+<h2>Render Mode: Chip</h2>
+<p>In this mode, the text is shown within an oval shape. Example:</p>
+<p><img src="../../images/portal/chip.png" width="225" height="136" alt="Example of a column rendered as a Chip"/></p>
+<p>If the page is displaying in Compact Mode, these chips are reduced to round dots honoring the same color and fill properties. To the right of this dot will be the column value.</p>
+<table border="1">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Value (*=Default)</p></td>
+      <td><p>Enter a textual value. When a render mode supports a display rule, the first thing to decide is what values will trigger the render color, fill, or other style properties to apply. The rules will be processed until the first matching value is found. If no match is found, no formatting is applied. You might consider placing the asterisk (*) wildcard at the end of the list as a catch-all.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Color</p></td>
+      <td><p>Offers a lookup for specifying a hexadecimal HTML color code or or making a theme color classification choice.</p></td>
+    </tr>
+    <tr>
+      <td nowrap="" bgcolor=""><p>Fill</p></td>
+      <td><p>Select Yes or No. Yes applies the color as a background color fill. No applies the color to the border of the oval only.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Width</p></td>
+      <td><p>Sets the minimum width in pixels. If no width is set, each chip is sized according to the text width.</p></td>
+    </tr>
+  </tbody>
+</table>
+<br />
+<h1>Column Control</h1>
+<p>Enabling these options gives the user more flexibility in how the columns are displayed.
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable Column Resizing</p></td>
+      <td><p>Select Yes or No. No will prevent users from being able to change the column width for their own display.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable Column Reordering</p></td>
+      <td><p>Select Yes or No. No will prevent users from being able to move columns left and right for their own display.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable Column Hiding</p></td>
+      <td><p>Select Yes or No. No will prevent users from being able to hide the column from their own display.</p></td>
+    </tr>
+    <tr valign="top" title="Set to Dynamic (default) to auto resize columns based on resolution and manual overrides. Set to fixed to use fixed column sizes.">
+      <td nowrap="" bgcolor=""><p>Width Mode</p></td>
+      <td><p>Select Dynamic or Fixed Widths. 
+		  <ul><li>Dynamic Mode - Column widths resize automatically based on the current screen resolution, the data in each column, and the optimal space for each column in an attempt to show as much data as possible without a scroll bar. Some columns may disappear at lower resolutions.</li>
+			  <li>Fixed Mode - You need to define a fixed width for all columns. If a fixed width isn't provided, a default will be allocated. If the page isn't wide enough to accommodate the columns then a scrollbar is shown along the bottom.</li>		  
+	  </ul></p></td>
+    </tr>
+  </tbody>
+</table></p>
+<h1>Search and Filter</h1>
+<p>Enabling these options gives the user more choices on how they want to the data to be sorted or filtered.
+<p><img src="../../images/portal/list-element-quick-search.png" width="599" height="203" alt="Example of portal user quick search and filtering options"/></p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable Quick Search</p></td>
+      <td><p>Select one of five options:<ul>
+        <li>Never - Disable Quick Search as a page option</li>
+        <li>Always On - Show Quick Search always with no option to hide it</li>
+        <li>Initially On - Show Quick Search when the page loads with the option to hide it through page options</li>
+        <li>Initially Off - Hide Quick Search when the page loads with the option to show it</li>
+        <li>Remember Last Setting - Store the user's display choice when they leave the page and use their preference for their next session when they access this page.</li>
+      </ul></p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable Column Filtering</p></td>
+		<td><p>Select Yes or No. Choosing No will prevent users from being able to filter data using any column in the list.</p></td>
+    </tr>
+  </tbody>
+</table></p>
+<h1>Sorting</h1>
+<p>Similar to searching and filtering, allowing sorting will give the user more options for how the data is displayed.
+<p><img src="../../images/portal/list-element-sorting.png" width="648" height="109" alt="Sorting a list of data by column"/></p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable User Sorting</p></td>
+      <td><p>Select Single Column or Multiple Columns. Default is Single.<ul>
+        <li>None - Sorting on this column is not allowed.</li>
+        <li>Single Column - Users can click a column header to sort data by the values in that column. Subsequent clicks on other columns will clear the prior sort and sort the list using the next column.</li>
+        <li>Multiple Columns - Like Single Column except subsequent clicks on other columns will sort by the first column clicked first then the second column clicked second.</li>
+      </ul></p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Default Sort Order</p></td>
+	  <td><p>Column ID - Offers a lookup of columns that can be used for the default sort. Users have the option to clear this sort or use a different column for sorting.</p>
+          <p>Direction - Choose Ascending or Descending. Ascending will sort numbers in the order of 1, 2, 3, ... Descending will sort numbers in the order 3, 2, 1, ...</p>
+      </td>
+    </tr>
+  </tbody>
+</table></p>
+<h1>Paging</h1>
+<p>These settings determine what happens when there are more rows returned by a query than can reasonably be shown on a web page.
+<table cellpadding="0" border="1" cellspacing="0">
+  <tbody>
+    <tr id="root_0_paging_0_enablepaging_ROW" title="">
+      <td valign="top"><p>Enable Paging</p></td>
+      <td valign="top"><p>Select Yes or No. If No, the remaining properties in this section are disabled and hidden.</p></td>
+    </tr>
+    <tr id="root_0_paging_0_pagesizes_ROW" title="Comma separated list of page sizes to decide the number of visible rows on screen. First value is used for initial loading. Defaults to 100.">
+      <td valign="top"><p>Page Sizes</p></td>
+      <td valign="top"><p>Enter a comma delimited set of numbers. The user will be allowed to select one of these numbers to show that number of rows on a page. Example: 50, 100. The first number will be the default. If no value is entered here, the default is 100.</p></td>
+    </tr>
+    <tr id="root_0_paging_0_showpreviousnext_ROW" title="">
+      <td valign="top"><p>Show Previous Next Buttons</p></td>
+      <td valign="top"><p>Select Yes or No. If No, this will hide these buttons from the paging area.</p></td>
+    </tr>
+    <tr id="root_0_paging_0_buttoncount_ROW" title="">
+      <td valign="top"><p>Number of Pages Visible</p></td>
+      <td valign="top"><p>Enter a number. This will be the maximum number of clickable page numbers in the paging area.</p></td>
+    </tr>
+  </tbody>
+</table></p>
+<h1>Grouping</h1>
+<p>Grouping is another way that users can decide how they would like the data presented. If enabled, users can apply their own grouping by dragging a column header into the group-by area. This example shows a list of requests grouped by status:
+<p><img src="../../images/portal/grouping.png" width="610" height="341" alt="Example of grouping a list as a portal user."/></p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tr valign="top" title="">
+    <td nowrap="" bgcolor=""><p>Enable User Grouping</p></td>
+    <td><p>Select one of these three options<ul>
+      <li>No - Disables grouping by columns in the list</li>
+      <li>Yes, Initially Shown - Shows the grouping bar above the column header when the page loads</li>
+      <li>Yes, Initially Hidden - Hides the grouping bar in the column header when the page loads</li>
+		</ul></p></td>
+  </tr>
+  <tr valign="top" title="">
+    <td nowrap="" bgcolor=""><p>Default Grouping</p></td>
+    <td><p>Offers a lookup of columns that will serve as the default group for a list</p></td>
+  </tr>
+</table></p>
+<h1>Detail Panel</h1>
+<p>This option allows the user to expand a row and see any columns that are currently hidden revealing these details for this row. If set to 'None' this disables the detail panel. Set to Hidden Columns (default) to enable and display hidden columns when the details are expanded.</p>
+<p><img src="../../images/portal/detail-panel.png" width="464" height="246" alt="Example of expanding to show the hidden detail columns as a portal user"/></p>
+</body>
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Gizmo">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>MeterStellarGizmo</title>
+        <meta name="description" content="Describes how to configure the meter gizmo for Stellar Portal dashboard pages using the MeterStellarGizmo properties." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal MeterStellarGizmo</h1>
+        <p>One of the page types available for inclusion in a client portal is the <a href="dashboard-stellar-page-type.htm">DashboardStellarPageType</a>. When a dashboard page is configured, you can include meters on the dashboard that can show counts of records. When clicked, page parameters can be set to filter other gizmos the dashboard page and show the data represented in the meter. The MeterStellarGizmo is used to configure the properties for these dashboard gizmos.</p>
+        <h1>Example of a Meter Stellar Gizmo on a Dashboard</h1>
+        <p>This screen capture is an example of a dashboard with four meter gizmos. The All Draft meter gizmo has been clicked. Notice the option to toggle this to 'My Draft'.</p>
+        <p>
+            <img src="../../images/portal/meter-gizmo-dashboard.png" alt="Example of four meter gizmos on a dashboard page" />
+        </p>
+        <p>The list gizmo can respond to which meter gizmo has been clicked and refresh to show the data that makes up the count for the selected meter. Meters can also be configured so that a click will open a different page or even set a page property value that can be read dynamically by other gizmos to alter the visibility of this and other gizmos.</p>
+        <h1>MeterStellarGizmo Properties</h1>
+        <p>Navigate to System Admin &gt; Web Page Designer &gt; Stellar... and edit the MeterStellarGizmo.</p>
+        <p>The below properties are available for configuration. It is advisable to add a custom node underneath the root node rather than editing the root node which could affect all dashboard pages that have meters. Otherwise, you can add a meter directly to a dashboard page without setting these defaults in this object. Meters that have been added to different dashboards can be reconfigured here.</p>
+        <p>The example values in the table below reflect what was used to configure the Draft meter shown as an example in the previous section.
+ </p>
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+    Properties of the Meter Gizmo for Stellar pages
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Datasource</p>
+                    </td>
+                    <td>
+                        <p>Identifier of the datasource that will also be added to the dashboard. This must be a <a href="columnvaluecounterstellardatasource.htm">column value count</a> datasource.</p>
+                    </td>
+                    <td>
+                        <p>mystatuscountdatasource</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Title</p>
+                    </td>
+                    <td>
+                        <p>Text that will appear on the button face. Leave empty to display just the icon.</p>
+                    </td>
+                    <td>
+                        <p>All Draft</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Mode</p>
+                    </td>
+                    <td>
+                        <p>Choose Icon, Gauge, or Card</p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <th scope="col">
+                                        <p>Mode</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>User Experience</p>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Icon</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-icon.png" width="150" height="90" alt="Meter gizmo in icon mode" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><a href="#Gauge">Gauge</a>
+                                        </p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge.png" width="150" height="92" alt="Meter gizmo in gauge mode" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Card</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-card_154x111.png" alt="Meter gizmo in card mode" style="width: 154;height: 111;" />
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>icon</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Column Value</p>
+                    </td>
+                    <td>
+                        <p>Criteria that limits the count to rows in the datasource column that have this value. If multiple values are to be used, separate these with a semicolon ( ; )</p>
+                    </td>
+                    <td>
+                        <p>Draft</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>LV Icon</p>
+                    </td>
+                    <td>
+                        <p>Image that will appear on the meter face. Does not apply to gauge mode.</p>
+                    </td>
+                    <td>
+                        <p>MDIFileDocumentEditOutline</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Primary Color</p>
+                    </td>
+                    <td>
+                        <p>Background color of the gizmo</p>
+                    </td>
+                    <td>
+                        <p>palette.warning.light</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Icon Background Color</p>
+                    </td>
+                    <td>
+                        <p>In icon mode, the background color for the icon can be different than the background color for the text area.</p>
+                    </td>
+                    <td>
+                        <p>palette.warning.dark</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Secondary Color</p>
+                    </td>
+                    <td>
+                        <p>Foreground color for the title and other text.</p>
+                    </td>
+                    <td>
+                        <p>#ffffff</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Icon Padding</p>
+                    </td>
+                    <td>
+                        <p>Additional pixel spacing between the icon and its container.</p>
+                    </td>
+                    <td>
+                        <p>0</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Click Operation</p>
+                    </td>
+                    <td>
+                        <ul>
+                            <li value="1">
+                                <p>Set Parameter - Sets a dashboard page parameter to a value when the meter gizmo is clicked. Supply the dashboard parameter and value. This parameter's value will often be used by other datasources on the page. An example is a datasource that is used by a list gizmo on the dashboard. Another example is that other gizmos can read this value and become visible or not visible in response to this parameter's value.</p>
+                            </li>
+                            <li value="2">
+                                <p>Launch Page - Navigates the user to a page when the meter gizmo is clicked. Set the destination page ID and any page parameters.</p>
+                            </li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>Set Parameter</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Dashboard Parameters</p>
+                    </td>
+                    <td>
+                        <p>This applies when the Click Operation is Set Parameter. These are the parameters that are populated when the meter gizmo is loaded.
+ Typically, these page parameters are used as tokens in a datasource or in other gizmos on this page.</p>
+                        <ul>
+                            <li value="1">
+                                <p>Id - Identifier of the parameter</p>
+                            </li>
+                            <li value="2">
+                                <p>Value - Value for the parameter</p>
+                            </li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>ID = requeststatus</p>
+                        <p>Value = 'Draft'</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Toggle</p>
+                    </td>
+                    <td>
+                        <p>Show Toggle: Choose Open, Closed or No. If No, the other toggle properties are hidden and the toggle switch is not visible to users.</p>
+                        <p>
+                            <img src="../../images/portal/toggle.png" width="399" height="193" alt="Meter gizmo with a toggle" />
+                        </p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <p>Toggle Label</p>
+                                    </td>
+                                    <td>
+                                        <p>Text that will appear as shown in the above example screen capture.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Parameters</p>
+                                    </td>
+                                    <td>
+                                        <p>Page parameters that will be set when the user clicks this toggle switch.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Tool tip</p>
+                                    </td>
+                                    <td>
+                                        <p>Text that will appear when the user hovers their mouse pointer over this toggle switch.</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Page ID</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Click Operation is Launch Page. Target page to open when the button is clicked.</p>
+                    </td>
+                    <td>
+                        <p>LV_DraftSubRequestList</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Tooltip</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Click Operation is Launch Page. Text that will appear when the user hovers their mouse pointer over the meter gizmo.</p>
+                    </td>
+                    <td>
+                        <p>Click to view the Submission Requests list.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="Gauge"></a>
+        <h1>Gauge Mode</h1>
+        <p>When the mode has been set to gauge, additional properties can be set that do not apply to Card or Icon mode. Those properties are described here. Data Source, Title and Column Value are described above.</p>
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+	    Properties of the Meter Gizmo for Gauge mode
+	  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Maximum Value</p>
+                    </td>
+                    <td>
+                        <p>The value that represents the top end of the scale. If you leave this empty or set it to zero, the total count from the datasource will be used excluding the qualifier "Column Value" above. This value cannot exceed 100 for linear and radial Gauge Types.</p>
+                        <p>For Arc gauge types, the semi-circle will calculate a percentage of the maximum. For example, if the count is 9 and the maximum is 10, this will be shown as 90.</p>
+                    </td>
+                    <td>
+                        <p>10</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Current Value Text</p>
+                    </td>
+                    <td>
+                        <p>This will default to the count of values that match the Column Value. Use [value] to concatenate the count with any other text.</p>
+                    </td>
+                    <td>
+                        <p>[value] Requests</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Gauge Type</p>
+                    </td>
+                    <td>
+                        <p>Choose Arc, Linear, or Radial</p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <th scope="col">
+                                        <p>Mode</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>User Experience</p>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Arc</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-arc.png" width="150" height="90" alt="Example of a arc gauge" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Linear</p>
+                                    </td>
+                                    <td>
+                                        <p>In this example, the maximum value is set to 70. The dark blue line is the current value (9) and the light blue line is the max.</p>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-linear.png" width="150" height="82" alt="Example of a linear gauge" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Radial</p>
+                                    </td>
+                                    <td>
+                                        <p>In this example, ranges have been set to color code parts of the dial. Minor and Major Gauge Units can be set to identify where tick marks and mark labels will appear in the meter.</p>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-radial.png" width="150" alt="Example of a radial gauge" />
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Arc</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Ranges</p>
+                    </td>
+                    <td>
+                        <p>When the value of the count falls within the ranges supplied, the color will change accordingly.</p>
+                    </td>
+                    <td>
+                        <p>1 to 5 is palette.success.dark</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Arc Display Mode</p>
+                    </td>
+                    <td>
+                        <p>Applies only when the Gauge Type is Arc</p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <th scope="col">
+                                        <p>Mode</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>User Experience</p>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Horizontal</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-arc-horizontal.png" alt="Arc mode horizontal" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Vertical</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-arc-vertical.png" alt="Example meter gauge arc vertical" />
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Circular</p>
+                                    </td>
+                                    <td>
+                                        <p>
+                                            <img src="../../images/portal/meter-gauge-arc-circular.png" alt="Example meter gauge arc circular" />
+                                        </p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Horizontal</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Minor Gauge Unit</p>
+                    </td>
+                    <td>
+                        <p>Does not apply to Arc types. A tick mark will appear on the graph without a label for each multiple of this number.</p>
+                    </td>
+                    <td>
+                        <p>10</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Major Gauge Unit</p>
+                    </td>
+                    <td>
+                        <p>Does not apply to Arc types. A tick mark with a label will appear on the graph for each multiple of this number.</p>
+                    </td>
+                    <td>
+                        <p>20</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <p>For an example of setting up a dashboard page, please see <a href="dashboard-stellar-pages.htm">Stellar Dashboard Pages</a>.</p>
+        <br />
+        <br />
+        <br />
+    </body>
+</html>

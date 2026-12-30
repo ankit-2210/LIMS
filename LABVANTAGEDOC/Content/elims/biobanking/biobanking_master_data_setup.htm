@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Biobanking Master Data Setup</title>
+        <meta name="description" content="Specific to Biobanking Module. Describes setting up Biobaking Master Data." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #000000;
+}
+
+.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Biobanking Master Data Setup</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Services">Services</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#MicroscopicandClinicalDiagnosis">Diagnosis</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#TissueTypes">Anatomic Sites</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Metastasis">Metastasis</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CollectionMethods">Collection Methods</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td width="55"><a href="#PreparationTypes">Preparation Types</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Treatments">Treatments</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Species">Species</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AssayTypes">Assay Types</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ChildSamplePlan">Child Sample Plan</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+        </div>
+        <p><a name="Services" id="Services"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Services</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Biobanking Services represent any action, process or testing to be performed on a biospecimen. See <a href="biobanking_services.htm">Services</a> for detailed information.</p>
+        <p>&#160;</p>
+        <p><span style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="MicroscopicandClinicalDiagnosis" id="MicroscopicandClinicalDiagnosis"></a></span></span></span>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Diagnosis</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define the different types of Diagnoses used by your organization. Pathological, 
+  Gross and QC Diagnoses can be recorded during Accessioning Data Entry, diagnoses 
+  defined here are available in the lookup during Accessioning. Navigate to Lab 
+  Admin→ Biobanking → Diagnosis. The Microscopic Diagnosis Tree displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDmicrdiagnosis.png" width="1175" height="203" />
+        </p>
+        <p>Choose to "Add" a new Diagnosis, or select an existing Diagnosis and click "Edit" to make changes. </p>
+        <p>Click "Add", Diagnosis are defined with Parent and Child relationships. These relationships are displayed in a Tree form allowing you to view them in a hierarchy. </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDmicrdiagnosisadd.png" width="593" height="212" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b> </td>
+                <td width="1060" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Disease ID</td>
+                <td class="lines"> Automatically generated Id for the Diagnosis.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Name</td>
+                <td class="lines">The name that displays in a Lookup when selecting a Diagnosis.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Parent</td>
+                <td class="lines">Choose a previously defined Diagnosis as a Parent.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Notes</td>
+                <td class="lines">Further describe the Diagnosis.</td>
+            </tr>
+        </table>
+        <p>The following example illustrates the hierarchy that can be created for Diagnoses.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MSdiagnosistree.png" width="589" height="236" />
+        </p>
+        <p>&#160;</p>
+        <p><span style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="TissueTypes"></a></span></span></span>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Anatomic Sites</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define the different Anatomical Sites referenced by your organization. Anatomic 
+  Sites are defined with Parent and Child relationships (such as body, Lower body, 
+  Abdomen). These relationships are displayed in Tree form allowing you to view 
+  them within a hierarchy. Once defined, Anatomic Sites are referenced during 
+  Accessioning Data Entry.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines"> During Accessioning Data Entry you will have the opportunity to define Laterality, and a Tissue Class (such as "Normal", "Abnormal").</td>
+            </tr>
+        </table>
+        <p> Navigate to Lab Admin→ Biobanking → Anatomic Sites. </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDtissuetypelist.png" width="1221" height="233" />
+        </p>
+        <p>You can  "Add" a new Anatomic Site (or choose "Edit" to make changes). </p>
+        <p>Clicking "Add" opens the Add Tissue Type page.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDtissuetypeadd.png" width="638" height="382" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b> </td>
+                <td width="1060" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Tissue ID</td>
+                <td class="lines"> Automatically generated Id for the Tissue Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Name</td>
+                <td class="lines">The name that displays in a Lookup when selecting a Tissue Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Parent</td>
+                <td class="lines">Choose a previously defined Tissue Type as a Parent.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Notes</td>
+                <td class="lines">Further describe the Tissue Type.</td>
+            </tr>
+        </table>
+        <p>Defining a Parent begins to identify the hierarchy. Clicking the Parent Lookup opens the Tissue Tree dialog where you can select the Parent Anatomical Site.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDanatomicsiteaddchild.PNG" width="894" height="386" />
+        </p>
+        <p>Upon Saving, note that the Parent's Tissue Id is used to identify the Parent/Child relationship.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDanatomicsiteaddchild1.PNG" width="637" height="175" />
+        </p>
+        <p>&#160;</p>
+        <p>In the Anatomic Site Tree list page the Name is displayed.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDanatomicsiteaddchild2.PNG" width="1242" height="261" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Metastasis" id="AddingaNewChildSamplePlan3"></a>Metastasis</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define the different types Metastasis references used by your organization. Metastasis defined here are available in the lookup during Accessioning Data Entry.  Navigate to Lab Admin→ Biobanking →Metastasis. </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDmetastasislist.png" width="749" height="162" />
+        </p>
+        <p>Choose to "Add" a new Metastasis, or "Edit" to make changes. Click "Add", a Metastasis Id is automatically generated, include a Name to identify the Metastasis in the lookup during Accessioning.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDmetastasisadd.png" width="260" height="145" />
+        </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CollectionMethods" id="AddingaNewChildSamplePlan2"></a>Collection Methods</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define common Collection Methods for reference during Accessioning. Collection Methods defined here are available in the Lookup on the Accessioning Data Entry page.  </p>
+        <p>Navigate to Lab Admin→ Biobanking →Collection Methods. The Collection Method List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDservicescollectionmethod.png" width="545" height="254" />
+        </p>
+        <p>&#160;</p>
+        <p>Choose to "Add" a new Collection Method, or "Edit" to make changes. Click "Add", define a unique identifier for the Collection Method and a  Name.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDservicescollectionmethodadd.png" width="458" height="270" />
+        </p>
+        <p>Collection Methods are associated with Samples Types. When Accessioning, Collection Methods associated with the Type of Sample being Accessioned are displayed. Associate the Collection Method with as many Sample Types as needed. Clicking "Add" opens the Sample Type List. Select one or more Sample Types and click "Select and Return". </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDservicescollectionmethodadd2.png" width="458" height="141" />
+        </p>
+        <p>Enter a Description for the Collection Method. Uncheck the Active box to temporarily exclude a Sample Type during Accessioning. Use the Remove button to remove the association.</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="PreparationTypes" id="AddingaNewChildSamplePlan4"></a>Preparation Types</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define the different preparation types used by your organization. </p>
+        <p>Navigate to Lab Admin→ Biobanking →Preparation Types. The Preparation Types List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDpreptype.png" width="559" height="204" />
+        </p>
+        <p>Choose to "Add" a new Preparation Type, or "Edit" to make changes. Click "Add", define a unique identifier for the Preparation Type and a Name.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDpreptypeadd.png" width="624" height="269" />
+        </p>
+        <h2>Preparation Sample Type Mapping</h2>
+        <p>If during Preparation you create a type of Sample that is different from the original Sample Type you can create a map between the Sample Types. Click "Add".</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDpreptypeadd2.png" width="622" height="143" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b> </td>
+                <td width="1060" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Source Sample Type</td>
+                <td class="lines"> The Sample Type of the source Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Destination Sample Type</td>
+                <td class="lines">The Type of Sample to be created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Description</td>
+                <td class="lines">Describe the process.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Active</td>
+                <td class="lines">Uncheck to make the Sample Map inactive.</td>
+            </tr>
+        </table>
+        <h2>Preparation Treatments</h2>
+        <p>Specify any Treatments associated with Preparation. Clicking "Add" opens the Treatments list where you can select the Treatment you want to include. Describe any additional details in the Description field. Optionally make a Treatment inactive by unchecking the Active box. Use the Remove button to delete the Treatment from the Preparation Type.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDpreptypeadd3.png" width="622" height="123" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Treatments" id="AddingaNewChildSamplePlan5"></a>Treatments</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define common Treatments applied to Samples, reference these Treatments during Accessioning. Treatments defined here are available in the Treatment Lookup on the Accessioning Data Entry page. </p>
+        <p>Navigate to Lab Admin→ Biobanking →Treatments. The Treatment List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDtreatments.png" width="537" height="204" />
+        </p>
+        <p>&#160;</p>
+        <p>Choose to "Add" a new Treatment, or "Edit" to make changes. Click "Add", define a unique identifier for the Treatment and a  Name.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDtreatmentsadd.png" width="616" height="270" />
+        </p>
+        <h2>Sample Types for Treatment</h2>
+        <p>Treatments are associated with Samples Types. When Accessioning, Treatments associated with the Type of Sample being Accessioned, are displayed. Associate the Treatment with as many Sample Types as needed. Clicking "Add" opens the Sample Type List. Select one or more Sample Types and click "Select and Return". </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDtreatmentsadd2.png" width="617" height="141" />
+        </p>
+        <p>Enter a Description for the Treatment. Uncheck the Active box to temporarily exclude a Sample Type during Accessioning. Use the Remove button to remove the association.</p>
+        <h3>Categories</h3>
+        <p>A Category allows you to group Treatments into Categories you define.  See <a href="../../docs/maint/categories.htm">Categories</a> for more details. </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Species" id="AddingaNewChildSamplePlan6"></a>Species</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Define the Species of Sample donors. Species defined here are available in the Species Lookup on the Accessioning Data Entry page. </p>
+        <p>Navigate to Lab Admin→ Biobanking →Species. The Species List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDspecies.png" width="542" height="186" />
+        </p>
+        <p>Choose to "Add" a new Species, or "Edit" to make changes. Click "Add", define a unique identifier for the Species and a  Description.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDspeciesadd.png" width="338" height="258" />
+        </p>
+        <h2>Strains</h2>
+        <p>Click the "Add" button to include different Strains of each Species to further identify the source of the Sample.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="AssayTypes" id="AddingaNewChildSamplePlan7"></a>Assay Types</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Assay Types are a definition of the various Test Methods that can be applied to Samples of the appropriate Sample Type. <br /></p>
+        <p>Navigate to Lab Admin → Biobanking → Assay Types. The Assay Types 
+  List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDassaytype.png" width="585" height="146" />
+        </p>
+        <p>Choose to "Add" new Assay types, or "Edit" to make changes. Click "Add", define a unique identifier for the Assay Types and a  Description. </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDassaytypeadd.png" width="601" height="312" />
+        </p>
+        <h2>Sample Types</h2>
+        <p>Associate the Assay Type with one or more Sample Types. When defining a Protocol Default Collection Plan the association of Sample Type with Assay Type here determines whether or not Test Methods are available for the Assay Type, Sample Type combination. See <a href="biobanking_protocols.htm#DefaultCollectionPlan">Default Collection Plan</a> for more information.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDassaytypeadd2.png" width="598" height="125" />
+        </p>
+        <p>Click "Add" then use the dropdown list to select a Sample Type.</p>
+        <p>&#160;</p>
+        <h2>Workitems</h2>
+        <p>Clicking "Add" opens the Test Method lookup page. Select the Test Method(s) to associate with this Assay Type.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_MDassaytypeadd3.png" width="641" height="122" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ChildSamplePlan" id="ChildSamplePlan"></a>Child Sample Plan</span></span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Consider defining a Child Sample Plan when you need to create multiple Aliquots and Derivatives from new or existing Samples. Define a plan that determines how many child Samples, Aliquots or Derivatives, to create and in what quantities. Then, from the Laboratory Operations Samples List, apply the Child Sample Plan to one or more Samples, the Aliquots and Derivatives (Child Samples) are created according to the plan. Optionally define Grand Child Samples within the plan. </p>
+        <p>The Child Sample Plan can be applied to samples you select in the Lab Operations Sample List. </p>
+        <p>To cerate a Child Sample Plan navigate to:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="37">Lab Admin</td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="48">Biobanking </td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="233">Child Sample Plans</td>
+            </tr>
+        </table>
+        <p>The Child Sample Plan List page displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_childsampleplanlist.png" width="1017" height="215" />
+        </p>
+        <p>Click "Add" to add a new Plan or select an existing plan and click "Edit" to make changes. You can also Copy, View or Delete an existing plan as well as create a New Version.</p>
+        <p>
+        </p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><span style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><a name="AddingaNewChildSamplePlan" id="AddingaNewChildSamplePlan"></a><span class="style1">Adding a New Child Sample Plan</span></span></span></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Clicking Add on the Child Sample Plan List page displays the Add Child Sample Plan page.
+        </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_childsampleplanadd.png" width="698" height="322" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b>
+                </td>
+                <td width="1060" bgcolor="#DCDCDC" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Child Sample Plan</td>
+                <td class="lines">The name of this Child Sample Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Sample Type</td>
+                <td class="lines"> Choose a Sample Type, Child and Parent Sample Types must be the same therefore when choosing a Child Sample Plan, only plans with the same Sample Type as the Parent Sample will be displayed in the lookup.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Version<br />
+                Version Status</td>
+                <td class="lines">Version of the Child Sample Plan.<br />
+              Status of this Version.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Description</td>
+                <td class="lines">Description of the Child Sample Plan.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Status for Child Samples</td>
+                <td class="lines">Choose the Storage Status for the newly created Child Samples. Available Statuses are defined as <a href="../../docs/maint/referencetypes.htm">Reference Types</a>.<br /><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td width="126" class="lines">Inherit<br /></td><td width="804" class="lines">Inherits the Status from the Parent.</td></tr><tr align="left" valign="top"><td class="lines">Allocated</td><td class="lines">Allocated but may not yet physically exist.</td></tr><tr align="left" valign="top"><td class="lines">Received</td><td class="lines">Sample is Received.</td></tr><tr align="left" valign="top"><td class="lines">In Circulation</td><td class="lines"> It is considered In 
+ Circulation.</td></tr><tr align="left" valign="top"><td class="lines">In Prep</td><td class="lines">Samples are in Prep.</td></tr></table><p></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Mark Parent Consumed</td>
+                <td class="lines">When checked, the Parent will be consumed when Child Samples are created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Validate Parent Sample Quantity</td>
+                <td class="lines">When checked perform quantity validations while adding aliquots. If checked, quantity will be deprecated from parent sample.</td>
+            </tr>
+        </table>
+        <p>When you have defined the basic Plan information <strong>Save</strong> the Plan.</p>
+        <p>The Child Sample Plan Items tab displays.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_childsampleplanadd2.png" width="699" height="430" />
+        </p>
+        <h2><a name="ChildSamplePlanItems"></a>Child Sample Plan Items tab</h2>
+        <p>Add Aliquots and Derivatives to the Plan by clicking the Add Child button. Choose Aliquot or Derivative from the Child Type dropdown.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_childsampleplanitemstab.png" width="1202" height="315" />
+        </p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">Using the <a href="../../docs/wpd05/childsampleplanElement.htm">ChildSamplePlan Element</a> configure additional columns to display in the Child Sample Plan Items tab.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <h3>Adding Aliquots</h3>
+        <p>Aliquots are taken from the Parent Sample directly, nothing additional is done to change the Sample. </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b> </td>
+                <td width="1060" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Count</td>
+                <td class="lines"> How many Aliquots to create.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Quantity<br />
+      Unit</td>
+                <td class="lines">The amount and unit of Parent Sample used to create the Aliquot.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Container Type</td>
+                <td class="lines">Type of Container for the Aliquot.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Process</td>
+                <td class="lines">What to do with the Sample, choose Ship or Store.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Services</td>
+                <td class="lines">Add Services to the Child Samples. Clicking "Add" opens the Services dialog where you can choose the Service you want to include.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Instructions</td>
+                <td class="lines">Include detailed instructions for the Child Samples.</td>
+            </tr>
+        </table>
+        <h3>Adding Derivatives</h3>
+        <p>Derivatives are the result of performing some type of action on the Sample, creating a different type of Sample. Choosing Derivative in the Child Type field displays the the Derivative Options fields. You will need to define the following:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="118" class="linesblk"><b>Field</b> </td>
+                <td width="1060" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Sample Type</td>
+                <td class="lines"> Choose the Sample Type for the newly created derivative 
+      Samples. The drop down list is based on the allowed child sample types that 
+      can be created for parent sample's sample type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Preparation Type</td>
+                <td class="lines">The Preparation Type for the Derivative Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Treatment</td>
+                <td class="lines">The Treatment to be applied to the  Derivative Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Decrement Parent Quantity by:</td>
+                <td class="lines">Define the amount and Unit to be decremented from the Parent Sample.</td>
+            </tr>
+        </table>
+        <h3>Adding a Grand Child</h3>
+        <p>Optionally add a Grand Child to Aliquots or Derivatives. Select the Child to which you want to add the Grand Child and click "Add Grand Child". </p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_childsampleplangrandchild.png" width="1004" height="242" />
+        </p>
+        <p>A new level is created below the Child level. Define the Grand Child Sample as either an Aliquot or Derivative, see adding an Aliquot or adding a Derivative above for detailed information.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellpadding="2" cellspacing="0" width="100%">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><span style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><a name="ApplyingaChildSamplePlan" id="ApplyingaChildSamplePlan"></a><span class="style1">Applying 
+        a Child Sample Plan</span></span></span></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Once defined you can apply the Child Sample Plan to Samples on the  Lab Operations Sample List page. </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="37">LIMS</td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="48">Sample Management</td>
+                <td width="24">&#160;→&#160;</td>
+                <td width="233">Lab Operations Samples</td>
+            </tr>
+        </table>
+        <p>Select one or more Samples and click "Apply Child Sample Plan" from the menu (More, Other Tasks). A Lookup page opens  displaying all current Child Sample Plans for the Sample Type of the selected Samples(s). Note: If multiple Samples are selected they must all have the same Sample Type.</p>
+        <p>
+            <img src="../../images/elims/biobanking/bb_applychildsampleplan.png" width="558" height="131" />
+        </p>
+        <p>Select the Sample or Samples to which you want to add the plan and click Select and Return. You will receive a message stating that the Plan has been successfully Applied.</p>
+        <p>&#160;</p>
+        <p>
+        </p>
+        <p>
+        </p>
+        <p>
+        </p>
+    </body>
+</html>

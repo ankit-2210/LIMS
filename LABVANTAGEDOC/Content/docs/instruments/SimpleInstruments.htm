@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|Instruments">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Simple Instruments</title>
+        <meta name="description" content="Describes how to use the Simple Instruments feature to transfer data to LabVantage Data Entry (includes Instrument models/types, adding/maintaining Instruments, Parameter List configuration, and Data Entry)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Simple Instruments</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a>
+                                            </p>
+                                            <p class="index2"><a href="#IntroductiontoSimpleInstrument">Introduction 
+ to Simple Instruments</a>
+                                            </p>
+                                            <p class="index2"><a href="#SimpleInstrumentConfiguration">Simple 
+ Instrument Configuration</a>
+                                            </p>
+                                            <p class="index2"><a href="#ConfigurableComponentsofSimpleInstrument">Configurable 
+ Components of Simple Instrument</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#InstrumentTypes">Instrument Types 
+                    </a>
+                                            </p>
+                                            <p class="index2"><a href="#InstrumentTypesListPage">Instrument 
+ Types List Page</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddInstrumentTypes">Add Instrument 
+ Types </a>
+                                            </p>
+                                            <p align="left" class="index2"><a href="#AddInstrumentFields"> 
+                    Add Instrument Fields</a>
+                                            </p>
+                                            <p align="left" class="index2"><a href="#AddAttachments">Add Attachments</a>
+                                            </p>
+                                            <p align="left" class="index2"><a href="#AddLESText">Add LES Text</a>
+                                            </p>
+                                            <p align="left" class="index2"><a href="#AddWorksheetTemplates">Add Worksheet Templates</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#InstrumentModels">Instrument Models 
+                    </a>
+                                            </p>
+                                            <p class="index2"><a href="#AddInstrumentModels">Add Instrument 
+ Models</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddModelCommands">Add Model Commands</a>
+                                            </p>
+                                            <p class="index2"><a href="#InstrumentResponseParsing">Instrument 
+ Response Parsing</a>
+                                            </p>
+                                            <p class="index2"><a href="#ResponseParsingExample">Response 
+ Parsing Example</a>
+                                            </p>
+                                            <p class="index2"><a href="#InputTemplateText">Input Template 
+ Text</a>
+                                            </p>
+                                            <p class="index2"><a href="#LoadInstrumentResponse">Load Instrument 
+ Response</a>
+                                            </p>
+                                            <p class="index2"><a href="#ValueExtractionRule">Value Extraction 
+ Rule</a>
+                                            </p>
+                                            <p class="index2"><a href="#LESText">LES Text</a>
+                                            </p>
+                                            <p class="index2"><a href="#WorksheetTemplates">Worksheet Templates</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddInstrumentProtocolProvider">Add 
+ Instrument Protocol Provider</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Instruments">Instruments</a>
+                                            </p>
+                                            <p class="index2"><a href="#InstrumentsListPage">Instruments 
+ List Page</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddInstruments">Add Instruments</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td><a href="#UnmanagedInstruments">Unmanaged Instruments</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ParameterListConfigurationandDataEntry">Parameter 
+ List Configuration and Data Entry</a>
+                                            </p>
+                                            <p class="index2"><a href="#ParameterListConfiguration">Parameter 
+                    List Configuration</a> </p>
+                                            <p class="index2"><a href="#DataEntryInterface">Data Entry Interface</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#AssociatingInstrumentswithTestMethods">Associating Instruments with Test Methods</a> </p>
+                                            <p class="index2"><a href="#TestMethodConfiguration">Test Method Configuration</a> </p>
+                                            <p class="index2"><a href="#ChoosingtheEquipmentDuringDataEntry">Choosing the Equipment During Data Entry</a>
+                                            </p>
+                                            <p class="index2"><a href="#ConfiguringtheInstrumentChooserDialog">Configuring the Instrument Chooser Dialog</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IntroductiontoSimpleInstrument"></a>Introduction to Simple Instruments</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>The Simple Instruments feature allows data to be transferred from a "simple" 
+  laboratory instrument to <a name="PRODUCT_NAME"></a>LabVantage Data Entry. A 
+  "simple" instrument is defined as one that uses a protocol such as 
+  RS-232, generates raw test results <span style="color: #000000;">without knowing 
+  sample IDs</span>, synchronously receives commands, and optionally sends back 
+  responses. Examples include weight balances and pH meters.</p>
+        <table width="100%" border="0" cellpadding="2" cellspacing="0" style="margin-top: 1em;">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SimpleInstrumentConfiguration"></a>Simple Instrument Configuration</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-bottom: 0.5em;">Configure a Simple Instrument data transfer in 
+ the following order:</p>
+        <table border="0" cellpadding="2" cellspacing="0" style="margin-top: 0em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>Add an Instrument Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>Add an Instrument Model.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Add an Instrument.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4.</td>
+                <td>Add the Instrument Type to a Parameter List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>5.</td>
+                <td>View the data collected from the instrument in the Data Entry page.</td>
+            </tr>
+        </table>
+        <table width="100%" border="0" cellpadding="2" cellspacing="0" style="margin-top: 1em;">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfigurableComponentsofSimpleInstrument"></a>Configurable Components of Simple Instrument</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Component</b> </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b> </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Menu for Configuration</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Type</td>
+                    <td class="lines"> Functional classification of the instrument (such as "WeightBalance"or 
+      "pHMeter").</td>
+                    <td class="lines">Lab Admin → Certifications &amp; Resources → 
+      Instrument Types</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Model</td>
+                    <td class="lines"> Identifier of a model of a specific Instrument Type. For 
+      example, the Instrument Type "WeightBalance" can be manufactured 
+      in two Models: "WB-200" and "WB-500".</td>
+                    <td class="lines">Lab Admin → Certifications &amp; Resources → 
+      Instrument Models</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument</td>
+                    <td class="lines">Identifier you want to assign to a specific Instrument in 
+      the lab (such as "SolidsLabWeightBalance").</td>
+                    <td class="lines">Lab Admin → Certifications &amp; Resources → 
+      Instruments</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p><a name="InstrumentTypes"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Instrument Types</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table width="100%" border="0" cellpadding="2" cellspacing="0" style="margin-top: 1em;">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="InstrumentTypesListPage"></a>Instrument Types List Page</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Navigate to Lab Admin → Certifications &amp; Resources → Instrument 
+  Types. The Instrument Type List page is displayed.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_InstrumentTypesListPage.png" width="1224" height="254" />
+                </td>
+            </tr>
+        </table>
+        <p>Add an Instrument Type by clicking "Add".</p>
+        <table width="100%" border="0" cellpadding="2" cellspacing="0" style="margin-top: 1em;">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddInstrumentTypes"></a>Add Instrument Types</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddInstrumentType.png" width="663" height="306" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Type</td>
+                    <td class="lines"> Identifier of the Instrument <span style="color: #000000;">Type</span>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines"> Textual description.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Unmanaged Instrument</td>
+                    <td class="lines">When checked this Instrument's use is not managed (<a href="../../elims/instrumcert/instrumentcertification.htm">Instrument Certification</a>). You might define a "Beaker" or "Flask" as an Unmanaged Instrument (or equipment).
+<p>If checked at the Instrument Type level, all new Models of that Type will default with "Unmanaged Instrument" checked. You can then uncheck it at the Instrument Model level. </p><p>See <a href="#UnmanagedInstruments">Unmanaged Instruments</a> for more information. </p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Notes</td>
+                    <td class="lines">Additional information regarding the Instrument Type.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Upon saving, the detail tabs display.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddInstrumentFields"></a>Add Instrument Fields</b>
+                </td>
+            </tr>
+        </table>
+        <p>An Instrument Field is a measurement parameter that is sent from the Instrument. 
+  <span style="color: #000000;">The Field ID, which may or may not appear in an 
+  instrument response, is the name or alias given to the parameter. </span>Add 
+  Instrument Fields by clicking "Add" and entering the Field ID.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddInstrumentField.png" width="581" height="173" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddAttachments" id="LESText3"></a>Add Attachments</b> </td>
+            </tr>
+        </table>
+        <p>Adds <a href="../maint/attachments.htm">Attachments</a> to the Instrument 
+  Type. </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddLESText" id="AddLESText"></a>Add LES Text</b> </td>
+            </tr>
+        </table>
+        <p> LES Text is essentially a collection of <a href="../attributes/Attributes.htm">Attributes</a>, 
+  each Attribute defining <a href="../attributes/Attributes.htm#InstructionsandInformation">Instructions 
+  and Information</a> that will be rendered by each <a href="../eln/ELNControls/Attributes_Control.htm">Attributes 
+  Control</a> in a Worksheet. See <a href="../eln/LESWorksheetGeneration.htm#LESText">LES 
+  Worksheet Generation → LES Text</a> for more information. </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddWorksheetTemplates" id="LESText2"></a>Add Worksheet Templates</b> </td>
+            </tr>
+        </table>
+        <p>Lets you associate a Worksheet Template with this Instrument Type. See <a href="../eln/LESWorksheetGeneration.htm#LESWorksheetTemplateDetail">LES Worksheet Generation → LES Worksheet Template Detail</a> for more information. </p>
+        <p>&#160;<img src="../../images/instruments/SI_AddWorksheetTemplate.PNG" width="1190" height="152" /></p>
+        <p>This Template  will guide you through the steps necessary to complete a Workorder that might be used for regular instrument calibration  or to schedule routine maintenance. See <a href="../../elims/instrumcert/instrumentcertification.htm">Instrument Certification</a> for information about defining certification and scheduling.</p>
+        <p> See <a href="../eln/LESWorksheetGeneration.htm#LESWorksheetTemplateDetail">LES 
+  Worksheets → LES Worksheet Template Detail</a> for more information about 
+  defining a Worksheet Template.</p>
+        <p>&#160;</p>
+        <p><a name="InstrumentModels"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Instrument Models</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Navigate to Lab Admin → Certifications &amp; Resources → Instrument 
+  Models. The Instrument Model List page is displayed.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_InstrumentModelListPage.png" />
+                </td>
+            </tr>
+        </table>
+        <p>Add an Instrument Model by clicking "Add".</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddInstrumentModels"></a>Add Instrument Models</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddInstrumentModels.png" width="697" height="329" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b> </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b> </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Model Id</td>
+                    <td class="lines"> Identifier of the Instrument Model.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Type</td>
+                    <td class="lines"> Identifier of the Instrument <span style="color: #000000;">Type</span>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines"> Textual description.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Instrument 
+      Protocol Provider</span> </td>
+                    <td class="lines"> Class file that implements sapphire.ext.BaseInstrumentProvider 
+      to replace the OOB implementation (see <span style="color: #FF0000;"><a href="#AddInstrumentProtocolProvider">Add 
+      Instrument Protocol Provider</a><span style="color: #000000;">).</span></span></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Connection Time Out(ms)</td>
+                    <td class="lines">The <span style="color: #000000;">Instruments under the 
+      instrument model</span> should respond within this time period. If it does 
+      not, the system will automatically timeout.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Unmanaged Instrument Model</td>
+                    <td class="lines">When checked, Instruments of this Model are not managed 
+      (see <a href="../../elims/instrumcert/instrumentcertification.htm">Instrument 
+      Certification</a>). A Beaker or Flask are examples of an Unmanaged Instrument 
+      (or Equipment).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Notes</td>
+                    <td class="lines">Additional information regarding the Instrument Model.</td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddModelCommands"></a>Add Model Commands</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Model Commands map the Instrument response to LabVantage data.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddModelCommands.png" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Command</span>
+                    </td>
+                    <td class="lines"> Name of the command (you can specify any arbitrary name). 
+    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Label</td>
+                    <td class="lines">Label Name to be displayed on the Instrument popup.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">ASCII Code</td>
+                    <td class="lines">ASCII code based on the command specified by the instrument 
+ manual.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Response Type</span>
+                    </td>
+                    <td class="lines"> Choose the Response Type when a response is expected containing 
+      results from the instrument. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0" width="100"><b>Option</b></td><td bgcolor="#C0C0C0" width="504"><strong>Description</strong></td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0" width="100">Respond to Command</td><td width="504">Population of results is triggered by clicking a button on the instrument. </td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0" width="100">No Response</td><td width="504">No Response is expected.</td></tr><tr align="left" valign="top"><td bgcolor="#E0E0E0" width="100">Pushed from Instrument</td><td width="504"><span style="color: #000000;">In this mode, a field with focus is populated with results pushed from the instrument. Focus then automatically moves to the next field so that you can repeat push results using the same instrument for multiple samples or dataitem replicates, or datasets. <br /><br />
+Push mode can increase productivity when you frequently need to measure many replicates or measure the same parameters for multiple samples by eliminating the need to click a button every time a measurement is ready.</span></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Is Default</td>
+                    <td class="lines">Displays the Label Name as the default label in the instrument 
+ pop up <span style="color: #000000;">and the keyboard shortcut (alt-ctrl-space) 
+ sends this command.</span></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Parsing Rule</td>
+                    <td class="lines">Defines the parsing rule with fields and field values.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Example Response</td>
+                    <td class="lines">Displays the entire string for parsed rule as an example.</td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>NOTE</b>
+                </td>
+                <td width="2" />
+                <td><span style="color: #000000;">The Instrument response parsing rule is 
+      used by <a name="PRODUCT_NAME"></a>LabVantage to parse the raw response 
+      from an instrument to fields and field values in Data Entry or eForm pages. 
+      <a name="PRODUCT_NAME"></a>LabVantage can simulate an instrument using the 
+      example response when running an instrument in "simulation mode". 
+      When running in simulation mode, all configurations related to an instrument 
+      are tested except for actual connectivity to the instrument</span>. </td>
+            </tr>
+        </table>
+        <p> To define the Instrument Response Parsing Rule, click the lookup icon. The 
+  Edit Response Parsing Rule text box is displayed.</p>
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="InstrumentResponseParsing"></a>Instrument 
+Response Parsing</span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p>Following are the steps for Instrument Response Parsing:</p>
+        <table border="0" cellpadding="2" cellspacing="0" style="margin-top: 0em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>Specify a global rule such as "Split text 
+      by" a character, "Remote parse each token", and a character 
+      for the "Decimal Separator".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>Click the "Add a Field" button, then <span style="color: #000000;"> 
+      select a Field Name from the dropdown (or enter one)</span>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Specify the Value Extraction Rule by selecting a value from the dropdown<span style="color: #000000;"> 
+      (modify if necessary)</span>. <span style="color: #000000;">If using Groovy, 
+      provide a global variable "s" to reference the response text.</span></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4.</td>
+                <td>Specify Start and End positions <span style="color: #000000;">if needed</span>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>5.</td>
+                <td>Click the "Test Now" button to generate and view Parsing Results. 
+      Hovering over a result highlights the corresponding parsed token in the 
+      example data text area <span style="color: #000000;">except when the extraction 
+      rule is a custom groovy expression.</span></td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_EditResponseParsingRuleTextBox.png" width="639" height="381" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Input Template 
+ Text</span>
+                    </td>
+                    <td class="lines"><span style="color: #000000;">Text area where the example response 
+ for parsing rule is entered. </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Load Instrument 
+ Response</span>
+                    </td>
+                    <td class="lines"><span style="color: #000000;">Loads the real instrument 
+      response after connecting with a real instrument. See Load Instrument Response.</span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Try a Parsing 
+ Example</span>
+                    </td>
+                    <td class="lines"><span style="color: #000000;">Provide few examples to practice 
+      writing parsing rules</span><span style="color: #000000;">. Options are 
+      available in the "Select An Example" dropdown. </span> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Select An Example</td>
+                    <td class="lines"><span style="color: #000000;"> Options for parsing text. 
+      (see</span><span style="color: #FF0000;"><a href="#ResponseParsingExample"> 
+      Response Parsing Example</a><span style="color: #000000;">).</span></span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Split text by</td>
+                    <td class="lines">Delimiter used to split text and extract values.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Repeat parse each token</td>
+                    <td class="lines"><span style="color: #000000;">Performs repetitive parsing for 
+ each token after splitting.</span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Decimal Separator</td>
+                    <td class="lines"><span style="color: #000000;">Decimal separator symbol when using 
+ extract number rule. </span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Field Name</td>
+                    <td class="lines">Displays the field name to be used while parsing the text.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Value Extraction Rule</td>
+                    <td class="lines"><span style="color: #000000;">Defines the rule used to extract 
+      values (see </span><span style="color: #FF0000;"><a href="#ValueExtractionRule">Value 
+      Extraction Rule</a><span style="color: #000000;">).</span></span> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Start (optional)</td>
+                    <td class="lines">Defines the line and column number, <span style="color: #000000;">or 
+ a marker where the text starts for the extraction rule</span>. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">End (optional)</td>
+                    <td class="lines">Defines the line and column number, <span style="color: #000000;">or 
+ a marker where the text ends for the extraction rule</span>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Add a Field</td>
+                    <td class="lines">Adds a Field.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Test Now</td>
+                    <td class="lines">Generates a table showing parsed results as name-value 
+ pairs.</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="InputTemplateText"></a>Input Template Text</span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Response parsing through the Input Template Text:</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_InputTemplateText.png" width="817" height="379" />
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LoadInstrumentResponse"></a>Load Instrument Response</span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p> Connect with a real instrument and select the option "Load Instrument 
+  Response". Input "from host" and "port" to send the 
+  command code.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_LoadInstrumentResponse.png" width="721" height="331" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">from host</td>
+                    <td class="lines">Input the host address.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">port</td>
+                    <td class="lines">Input the port ID.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Send Now</td>
+                    <td class="lines">Sends the command code.</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ResponseParsingExample"></a>Response Parsing Example</span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>The following response parsing examples are provided:</p>
+        <table width="457" height="118" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="13">1.</td>
+                <td width="436">Single Line Values Only: 
+      <p><img src="../../images/instruments/SI_SingleLineValue.png" width="777" height="408" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td>Single Line With Label and Value: 
+      <p><img src="../../images/instruments/SI_SingleLineWithLabelValue.png" width="777" height="384" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Delimited Text: 
+      <p><img src="../../images/instruments/SI_DelimiterText.png" width="777" height="433" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4.</td>
+                <td>Delimited Text With Embedded Labels: 
+      <p><img src="../../images/instruments/SI_DelimiterTextWithEmbeddedLabels.png" width="777" height="337" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>5.</td>
+                <td>Multiple Lines: 
+      <p><img src="../../images/instruments/SI_MultipleLines.png" width="769" height="384" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>6.</td>
+                <td>Regex and Rule Chaining: 
+      <p><img src="../../images/instruments/SI_RegexandRuleChaining.png" width="777" height="385" /></p></td>
+            </tr>
+        </table>
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ValueExtractionRule"></a>Value Extraction Rule</span>
+        </h2>
+        <table style="margin-top: 0.3em; margin-bottom: 0em" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>The following Value Extraction Rules are provided:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Value Extraction Rule </b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract all</td>
+                    <td class="lines">Extract all the values.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract n</td>
+                    <td class="lines">Extract "n" number of characters.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract last n</td>
+                    <td class="lines">Extract the last "n" number of characters.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract number</td>
+                    <td class="lines">Extract the <span style="color: #000000;">first </span>number.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract number '(fmt)' </td>
+                    <td class="lines">Extract number in the specified format, e.g., "00.0".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract last number</td>
+                    <td class="lines">Extract the last number.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract date '(fmt)'</td>
+                    <td class="lines">Extract date in the specified format, e.g., "yyyy-MM-dd".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract/regex/</td>
+                    <td class="lines">Extract value through the use of regular expressions. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">token n</td>
+                    <td class="lines"><span style="color: #000000;">Extract the nth token when a split 
+ by is defined</span>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">token n extract</td>
+                    <td class="lines">Extract the "n" (variable) text.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">extract..extract..</td>
+                    <td class="lines"><span style="color: #000000;">Chaining the extraction rule so 
+ that a later extract is based on the result of previous extract</span>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">$G: (groovy)</td>
+                    <td class="lines">Extract value using Groovy expressions <span style="color: #000000;">using 
+      a global variable "s" that represents the example response String</span>.</td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LESText" id="LESText"></a>LES Text</span> </h2>
+                </td>
+            </tr>
+        </table>
+        <p>LES Text is essentially a collection of <a href="../attributes/Attributes.htm">Attributes</a>, 
+  each Attribute defining <a href="../attributes/Attributes.htm#InstructionsandInformation">Instructions 
+  and Information</a> that will be rendered by each <a href="../eln/ELNControls/Attributes_Control.htm">Attributes 
+  Control</a> in the Worksheet. See <a href="../eln/LESWorksheetGeneration.htm#LESText">LES 
+  Worksheet Generation → LES Text</a> for more information.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="WorksheetTemplates" id="AssociateLESText2"></a>Worksheet Templates</span> </h2>
+                </td>
+            </tr>
+        </table>
+        <p class="style2">Lets you associate a Worksheet Template with this Instrument Model. Clicking "Add" opens the Select Template dialog. Select the Template you want to add and click "Select &amp; Return".</p>
+        <p>
+            <img src="../../images/instruments/SI_WorksheetTemplateModel.PNG" width="1372" height="132" />
+        </p>
+        <p>This Template  will guide you through the steps necessary to complete a Workorder that might be used for regular instrument calibration  or to schedule routine maintenance. See <a href="../../elims/instrumcert/instrumentcertification.htm">Instrument Certification</a> for information about defining certification and scheduling.</p>
+        <p> See <a href="../eln/LESWorksheetGeneration.htm#LESWorksheetTemplateDetail">LES 
+  Worksheets → LES Worksheet Template Detail</a> for more information about 
+  defining a Worksheet Template.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddInstrumentProtocolProvider"></a>Add Instrument Protocol Provider</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p><span style="color: #000000;">The Instrument Protocol Provider field must be populated 
+ only if a custom implementation of the sapphire.ext.BaseInstrumentProvider is 
+ needed.</span>
+        </p>
+        <p>Click the lookup icon associated with the Instrument Protocol Provider field 
+  on the Add Instrument Model page. The "Instr prot provider" page is 
+  displayed. Add an Instrument Protocol Provider by clicking "Add".</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddInstrProtProvider.png" width="726" height="291" />
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b>
+                </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b>
+                </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Protocol Provider ID</td>
+                    <td class="lines">Identifier of the Protocol Provider.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines">Textual description.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><span style="color: #000000;">Protocol Provider 
+ Class Name</span>
+                    </td>
+                    <td class="lines">
+                        Fully qualified name of the 
+ class extending sapphire.ext.BaseInstrumentProvider.
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td height="22" bgcolor="#EBEBEB" class="lines">Notes</td>
+                    <td class="lines">Additional information regarding the Protocol Provider.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Instruments"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Instruments</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="InstrumentsListPage"></a>Instruments List Page</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Navigate to Lab Admin<span style="font-family: Windings;"> </span>→ Certifications 
+  &amp; Resources → Instruments. The Instrument List page is displayed.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_InstrumentsListPage.png" width="1360" height="303" />
+                </td>
+            </tr>
+        </table>
+        <p>Add an Instrument Model by clicking "Add".</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddInstruments"></a>Add Instruments</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_AddInstruments.png" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#dcdcdc" class="linesblk"><b>Field</b> </td>
+                <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b> </td>
+            </tr>
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument</td>
+                    <td class="lines">Identify the Instrument.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines">Describe the Instrument.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Status</td>
+                    <td class="lines">The Instrument's Status. When first entered, Instruments 
+      have a status of Initial. Once an Instrument is made Available either by 
+      using a Certification process or manually, the Status changes to Available. 
+      See <a href="../../elims/instrumcert/instrumentcertification.htm#InstrumentAvailability">Instrument 
+      Availability</a> for more information.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Part?</td>
+                    <td class="lines">Check this box if this Instrument is "Part" of another 
+      Instrument. <br />
+      If you check the box, the Part tab (where you can associate Parts with Instruments) 
+      will not display.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Model ID</td>
+                    <td class="lines">Lookup and Select the Instrument Model.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Instrument Type</td>
+                    <td class="lines">The Type of Instrument. Each Model is defined as an Instrument 
+      Type, the defined Type will fill in here.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Host Name</td>
+                    <td class="lines">IP Address of the device.<span style="color: #000000;"> 
+      Leave blank to run instrument in Simulation mode</span>. See <a href="#" class="selected">Simple 
+      Instruments</a> for detailed information about defining Host and Port.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Host Port</td>
+                    <td class="lines">Port on which the instrument listens.<span style="color: #000000;"> 
+      Leave blank to run instrument in Simulation mode.</span></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Model(Deprecated)</td>
+                    <td class="lines">Manually enter a Model number if you are not defining Instrument 
+      Models.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">In Service?</td>
+                    <td class="lines">Determines whether or not the Instrument is currently In 
+      Service.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Certification Required?</td>
+                    <td class="lines"> Specifies whether or not Instrument Certification is required. 
+      <br /><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Field</b> </td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b> </td></tr><tbody><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Yes</td><td class="lines">Manual Certification. Specify a specific date and 
+            time by which a Certification should be complete.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">No</td><td class="lines"> No Certification required.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Scheduled</td><td class="lines">Regular Certification and Maintenance is scheduled. 
+            Workorders will automatically generate based on use or date and time.</td></tr></tbody></table><br />
+      The option you choose here determines which tabs display upon saving. See 
+      <a href="../../elims/instrumcert/instrumentcertification.htm#AddingaCertificationSchedule">Certification 
+      Process</a> for more detailed information about adding a Certification Schedule.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Certification Overrides Permitted</td>
+                    <td class="lines">Specifies whether or not Instrument Certification can be 
+      overridden.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#E0E0E0">Testing Lab</td>
+                    <td>Testing Lab associated with this Instrument (see <a href="../maint/departments.htm">Departments</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#E0E0E0">Work Area</td>
+                    <td>
+                        <p>Work Area associated with this Instrument (see <a href="../maint/departments.htm">Departments</a>).</p>
+                        <p> If you choose a Testing Lab, the Work Area lookup shows only Work Areas 
+        in that Testing Lab. If you choose a Work Area, the "Testing Lab" 
+        is automatically populated with the Parent Testing Lab for the Work Area.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>For information about the Certification options, Usage and Information tabs see <a href="../../elims/instrumcert/instrumentcertification.htm#UsageTab">Instrument Certification</a>.</p>
+        <p>&#160;</p>
+        <p><a name="ParameterListConfigurationandDataEntry"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Parameter List Configuration and Data Entry</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ParameterListConfiguration"></a>Parameter List Configuration</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>You must specify the "Instrument Type" and "Instrument Model" 
+  in the relevant <a href="../maint/parameterlists.htm">Parameter List</a> as 
+  shown below. The Data Set must also be added to the relevant Sample.</p>
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/instruments/SI_ParameterList.png" width="796" height="337" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow3">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataEntryInterface"></a>Data Entry Interface</span>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        
+In the <a href="../../elims/tests/gwtdataentrypages.htm">Data Entry 
+  page</a>, select the Sample to which the Data Set has been added, then click 
+  the <img src="../../images/instruments/SI_OpenInstrumentPopUp.png" width="28" height="20" /> 
+icon to read data from the instrument. The Instrument Connection popup is displayed.
+<table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE</b></td><td width="2" /><td>Alternatively, press Ctrl-Alt-Space to display the Instrument Connection 
+ popup.</td></tr></table><p><img src="../../images/instruments/SI_InstrumentConnection.png" width="843" height="414" /></p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Field</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Instrument ID</td><td class="lines">Displays the identifier of the Instrument that collected 
+ the data. </td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Get Result</td><td class="lines">Shows the result after parsing.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Field Name</td><td class="lines">Name of the Field for which results have been parsed.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Value</td><td class="lines">Parsed value.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Fill Status</td><td class="lines">Displays the data reading status.</td></tr></tbody></table><p><b>Scanning of Instrument Id</b></p><p>The Instrument popup in the Data Entry page supports scanning in an InstrumentId. 
+  The InstrumentId field is a dropdown list. When the popup opens, focus defaults 
+  to the InstrumentId field, thus allowing entry or scanning in an InstrumentId. 
+  On enter, the InstrumentId is validated against the list of valid Instruments 
+  for the Data Item. If valid, the behavior is the same as if choosing a valid 
+  instrument from the dropdown list. If the InstrumentId is not valid, an error 
+  message is displayed.</p><p>&#160;</p><p>&#160;<a name="UnmanagedInstruments" id="TestMethodConfigurationandDataEntry2"></a> </p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Unmanaged Instruments</span> </h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Unmanaged Instruments are instruments (or individual pieces of equipment) that do not need to be individually identified in LabVantage (such as Beakers or Flasks). These pieces of equipment may be necessary when performing a test and can be specified with a <a href="../maint/testmethods.htm">Test Method</a>. Unmanaged Instruments are defined in the same way as managed Instruments. Define an Instrument Type (Beaker), then an Instrument Model (50 ml Beaker). At each level, you can identify the Instrument as an "Unmanaged Instrument". Doing so simply means that the individual Instrument used for this sample, need not be specified when performing a test.</p><p> During Data Entry, define the actual amount of equipment used. </p><p><img src="../../images/instruments/SI_equipmentcount.PNG" width="526" height="210" /></p><p>&#160;</p><p>&#160;<a name="AssociatingInstrumentswithTestMethods" id="AssociatingInstrumentswithTestMethods"></a> </p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Associating Instruments with Test Methods</span> </h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Define Instruments (or equipment) at the Test Method level to more specifically detail which equipment or Instruments are required for a test. Specify whether the Instrument is for the entire Test Method (available for all Parameter Lists), or link the Instrument to a specific Parameter List. When performing Data Entry for a specific Parameter List only those defined specifically for that Parameter List (or the entire Workitem) display (unless configured otherwise, see <a href="#ConfiguringtheInstrumentChooserDialog">Configuring the Instrument Chooser Dialog</a>).</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow3"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TestMethodConfiguration" id="TestMethodConfiguration"></a>Test Method Configuration</span> </h2></td></tr></table><p>Use the Equipment  detail to specify the equipment (Managed or Unmanaged Instruments) needed to perform the test. </p><p><img src="../../images/instruments/SI_TMconfig.PNG" /></p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Option</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Equipment Class</td><td class="lines">The type of Equipment (Instrument Type) to use. These values are defined as <a href="#" class="selected">Instrument Types</a>.<br /></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Model</td><td class="lines">The Equipment (Instrument Model) Model. These values are defined as <a href="#" class="selected">Instrument Models</a>. If you choose the Equipment Class first, Model lookup is restricted to Equipment within that Class, otherwise the Class is filled when you choose an Equipment Model.<br /></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Equipment Id</td><td class="lines">The specific piece of Equipment to use.
+                <p></p><p>Typically, the specific Equipment ID is chosen later during processing when the Equipment Type and Class is provided.  However,  if you know the specific piece of equipment to use, it may be specified here.</p></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Count</td><td class="lines">The number of Instruments or pieces of equipment needed.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Mandatory</td><td class="lines">Indicates that use of the specified Equipment is mandatory. When "Mandatory" is checked, the specified Equipment must be selected during Data Entry. If not, the status of the Sample and Workitem will not transition to Complete.
+<p>The "Mandatory" checkbox is not available for Unmanaged Instruments.</p></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Linked To</td><td class="lines">The Parameter List with which the Equipment is associated. Each piece of equipment or Instrument can be associated with a specific Parameter List  (defined in the Parameter List detail tab). These Parameter Lists are available in the dropdown list.
+                <p>If not defined, the equipment is associated with  the overall workitem.</p><p>During Data Entry, only Equipment specifically associated with the Parameter List and/or the overall Workitem are available. See Configuring the Instrument Chooser dialog below for more information.</p></td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE</b> </td><td width="2" /><td><span class="style2">If you add an Instrument, already listed on a Parameter List associated with the Test Method, a  warning message is generated indicating that the Instrument is already defined for the Parameter List.</span></td></tr></table><p>Results Producing (managed) Instruments defined here are  available in the <a href="#DataEntryInterface">Instrument Connection</a> dialog during Data Entry.</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow3"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ChoosingtheEquipmentDuringDataEntry" id="TestMethodConfiguration2"></a>Choosing the Equipment During Data Entry</span> </h2></td></tr></table><p>During Data Entry use the Data Entry → Choose Equipment menu item to select the piece of equipment or Instrument you want to use. With the Test Method defined as above the Instrument dialog displays as follows:</p><p><img src="../../images/instruments/SI_TMconfig2.PNG" /></p><p>Note that the specifid Balance and Titrator(defined for the whole Workitem), 
+  and the pH Meter (defined specifically for the pH Parameter List) are available. 
+  The Unmanaged Instruments (Pipette and Flask) display the count specified in 
+  the Test Method as well as a field in which you can input the actual count. 
+  The Managed Instruments provide a lookup where you can select the specific Instrument 
+  used (only Instruments that are Certified and Available will be shown). Multiple 
+  lookup boxes will display when the count is more than 1. In the lookup, select 
+multiple Instruments, the lookup boxes are filled with the selected Instruments.&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow3"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfiguringtheInstrumentChooserDialog" id="TestMethodConfiguration3"></a>Configuring the Instrument Chooser Dialog</span> </h2></td></tr></table><p>When an Instrument is associated with a Parameter List, an SDIDataRelation is created from the SDIData to the Instrument. When an Instrument is "Linked To" a specific Parameter List on the Test Method an SDIWorkitemRelation is created from the SDIWorkItem to the associated Instrument. You can configure the Instrument Chooser to display information from only the SDIWorkitemRelation table or the SDIDataRelation table, or both. OOB information from both tables is shown as above. &#160;</p><p>In the <a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar Element</a> under DataEntry, for the "AddInstrument" button, the Second Validation Javascript property determines what displays in the dialog. </p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Option</b> </td><td class="linesblk"><b>Enter this Javascript Function</b>...</td><td class="linesblk"><strong>To Show...</strong></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Both
+      <p>(OOB)</p></td><td class="lines"> advanceToolbarReagentDataentry.addInstrument(1000,600)<br /></td><td class="lines">Both, Instruments defined on the Test Method and those defined on the Parameter List.
+      <p>When Both, Instruments defined on the Parameter List are identified with an "*" as seen above for the pH Meter.</p></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">sdidatarelation</td><td class="lines">advanceToolbarReagentDataentry.addInstrument(1000,600,'','sdidatarelation');<br /></td><td class="lines">Only Instruments defined on the Parameter List.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">sdiworkitemrelation</td><td class="lines">advanceToolbarReagentDataentry.addInstrument(1000,600,'','sdiwirelation');</td><td class="lines">Only Instruments defined on the Test Method.</td></tr></tbody></table><p>The <a href="../wpd04/UseInstrumentPageType.htm">UseInstrument Page Type</a> lets you further configure fields on the Instrument dialog.</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></body>
+</html>

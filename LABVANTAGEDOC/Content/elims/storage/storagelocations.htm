@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Biobanking|Sample Storage and Tracking|Advanced Storage and Logistics|ASL Components">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Storage Explorer</title>
+        <meta name="description" content="Specific to Storage functionality. Describes defining Storage Locations (containers for Trackable Items or other Storage Locations)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Storage Locations</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p class="style1">&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#BuildingaStorageLocationHierarchy">Building 
+ a Storage Location Hierarchy</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#UsingStorageExplorer" class="index1">Using Storage Explorer</a>
+                                                <p class="index2"><a href="#Explore">Explore</a>
+                                                </p>
+                                                <p class="index2"><a href="#RefreshCountsDeterminingStorageUnitCapacity">Refresh Counts Determining Storage Unit Capacity</a>
+                                                </p>
+                                                <p class="index2"><a href="#ViewContent">View Content</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EditinggaStorageLocation">Editing 
+ a Storage Location</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#AddingaChildStorageLocation">Adding a Child Storage Location</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#MovingaStorageLocation">Moving a Storage Location</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#BaseStorageRulesandValidations">Base Storage Rules and Validations</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <div align="left">
+                <p><a name="Overview"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Overview</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StorageLocations"></a>Storage Locations and Storage Units</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+        </div>
+        <p>The storage system is a hierarchical structure of different storage components.  These can be a combination of freezers, tanks, shelves, racks, slots, boxes, and box positions.  Each of these items are represented as a Storage Unit, within the StorageUnitSDC.</p>
+        <p>Some Storage Units have sister SDIs that add additional information about the storage unit. OOB, this includes Physical Stores (such as Freezers, Tanks), or Storage Containers (such as Boxes, or Packages).  A storage container holds Trackable items.</p>
+        <p>Trackable items permit LIMS objects like Samples, Arrays, and Boxes to be stored in those positions of the storage hierarchy.</p>
+        <p>The storage location will often be a concatenated path using the labels of the parent levels and this path. This is where a trackitem item is stored.</p>
+        <p>The example shown here presents a common storage hierarchy where a freezer contains shelves, and moveable racks, which have slots that take a  storage box.</p>
+        <p>Configuring the behavior of the different items in the storage hierarchy is the StorageUnitTypes.  There is a separate definition for each class of storage unit.</p>
+        <table width="130" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="10">&#160;</td>
+                <td width="120" style="border-style: solid;border-width: thin;border-color: #026AA2;" align="center">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td colspan="5" style="padding-top: 3;padding-right: 0;padding-bottom: 5;padding-left: 0;">Freezer 
+ A </td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <img src="../../images/base/menutee.jpg" width="18" height="18" />
+                            </td>
+                            <td colspan="4" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" align="left" height="18">Shelf 
+ 1 </td>
+                        </tr>
+                        <tr height="18">
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td colspan="3" style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" height="18">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">Rack</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" />
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">Slot</td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">&#160;</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menuvert.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" />
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 1;" />
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 1;">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;">Box</td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                    <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                </p>
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="4">Shelf 
+ 2 </td>
+                        </tr>
+                        <tr>
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" />
+                            <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;">
+                                <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                            </td>
+                            <td style="padding-top: 2;padding-right: 0;padding-bottom: 0;padding-left: 1;" colspan="3">Box</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>Each Storage Unit is based on the StorageUnitSDC. The <a name="PRODUCT_NAME"></a>LabVantage interface interchanges 
+ the terms Storage Location and Storage Unit. This document 
+ therefore follows suit.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StorageUnitTypes"></a>Storage Unit Types</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Each Storage Unit has attributes such as its number of child units,  the 
+ maximum number of Trackable Items it can hold and a graphical display representing available space. These attributes are defined 
+ by a Storage Unit Type. A Storage Unit Type must be defined for 
+ each Storage Unit.</p>
+        <p><a href="#UsingStorageExplorer">Storage Explorer</a> lets you view a Storage Unit graphically. Attributes defined in the Storage Unit Type determine how Storage Explorer displays.</p>
+        <p>Storage Unit Types are preconfigured OOB and require no adjustment. However, 
+  they are configurable. For all properties and behaviors, see <a href="../../docs/wpd05/StorageUnitTypes.htm">Storage 
+  Unit Types </a><b></b>and the <a href="../../docs/wpd05/storageunitrendererElement.htm">storageunitrenderer 
+  Element</a>.&#160;</p>
+        <p><a name="BuildingaStorageLocationHierarchy"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Building a Storage Location Hierarchy</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Here is an example of how to build a simple Storage Location hierarchy. Create 
+  a Storage Location from LIMS → Storage → Storage Explorer. The Storage 
+  Explorer page opens. Click "Add".</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <p>
+                        <img src="../../images/elims/storage/storage_01_storagelist.png" width="1220" height="238" />
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <p>This opens the Storage Units Creation wizard. In the Create Storage Units page, 
+ add the top-level Storage Unit by clicking Add. Here, we add a Freezer:</p>
+        <p style="margin-left: 1em;">
+            <img src="../../images/elims/storage/storage_02_createtree01.jpg" width="304" height="70" />
+        </p>
+        <p>A new row appears below the Freezer. This is for adding a child Storage Unit 
+ to the Freezer. Add a child by clicking Add. Here, we add a Shelf:</p>
+        <p style="margin-left: 1em;">
+            <img src="../../images/elims/storage/storage_03_createtree02.jpg" width="306" height="83" />
+        </p>
+        <p>For each added Storage Unit, a new row appears to let you add a child. In some cases the Storage Unit may be configured to automatically add a child storage unit (such as slots below racks and box positions below boxes). These Child storage units can be required. See <a href="../../docs/wpd05/StorageUnitTypes.htm#AllowedChildren">Storage Unit Types →  Allowed Children</a> for more information.</p>
+        <p>Here, 
+          we have added a child to each Storage Unit to build the following hierarchy:</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td><strong>Manually added Children</strong>
+                </td>
+                <td>&#160;</td>
+                <td><strong>Automatically added with mandatory Child (Slot)</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <p style="margin-left: 1em;">
+                                    <img src="../../images/elims/storage/storage_04_createtree03.jpg" width="308" height="159" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="20">&#160;</td>
+                <td>
+                    <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td>
+                                <img src="../../images/elims/storage/storage_04_createtree03b.PNG" width="314" height="200" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>Now that we have chosen the Storage Units in the hierarchy, click "Next". In 
+the next page, we specify details about each Storage Unit:</p>
+        <p>
+            <img src="../../images/elims/storage/storage_05_createtree04.PNG" width="755" height="172" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="StorageUnitDescriptions"></a>Storage Unit Descriptions</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td width="103" class="linesblk"><b>Item</b>
+                </td>
+                <td width="1163" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Type</td>
+                <td class="lines">Storage Unit Type such as Freezer Shelf or Rack.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Count</td>
+                <td class="lines"> Number of instances in this level of the hierarchy. 
+                  <p>In the example shown above, the count indicates that 2 shelves will be created within this Freezer.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">
+                    <img src="../../images/elims/storage/storage_expandtree.jpg" width="14" height="13" />
+                </td>
+                <td class="lines"> Expands the hierarchy for Storage Units having a Count 
+ greater than 1. For example, expanding Freezer shows all 2 locations under 
+ the Freezer: 
+              <p><img src="../../images/elims/storage/storage_expandedtree.PNG" width="756" height="243" /></p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Environment</td>
+                <td class="lines"><a href="environments.htm">Environment</a> associated with 
+ the Storage Unit. 
+      <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>&#160;</td><td>To enable the <a href="trackitems.htm#FreezeThawTracking">Freeze 
+ Thaw Tracking</a> feature for Trackable Items, this <a href="environments.htm">Environment</a> 
+            must be marked as a "Freeze-Thaw Candidate". Trackable Items 
+ in any Storage Location having this Environment will then count their 
+ number of freeze-thaw cycles.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Label</td>
+                <td class="lines">Text that identifies the Storage Unit.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Description</td>
+                <td class="lines">Brief description of the Storage Unit.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Max TI Allowed</td>
+                <td class="lines">Maximum number of Trackable Items the Storage Unit can hold. 
+              This is defined by the Storage Unit Type. Storage Units defined with -1 indicates an unlimited storage capacity. 
+              <p>If not pre-defined in the Storage Unit you can do so during Editing. See <a href="#EditMaxTIAllowed">Editing a Storage Location, Max Trackable Items Allowed</a>.</p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>&#160;</td><td>If defined as "0", Trackable Items Allowed will be considered No, you will not be able to assign Trackable Items (such as Samples) to this Storage Unit.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Moveable Flag</td>
+                <td class="lines">Whether or not the Trackable Items in the Storage Unit are 
+ moveable. For example, a Rack on a shelf is moveable, or a storage Box can be taken out of a slot and moved (or  the shelf can not be moved from the freezer).</td>
+            </tr>
+        </table>
+        <p>Save the hierarchy by clicking Next:</p>
+        <p style="margin-left: 1em;">
+            <img src="../../images/elims/storage/storage_06_createtree05.jpg" width="382" height="95" />
+        </p>
+        <p>Click Finish. The Storage Location shows in the in the Storage Explorer list page.</p>
+        <p style="margin-left: 1em;">&#160;</p>
+        <p><a name="UsingStorageExplorer" id="UsingStorageExplorer"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Using Storage Explorer</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Storage Explorer provides a sense of the current overall inventory in a given Storage Unit. The Storage Explorer List page lists the top-level Storage Location (such as Freezer, Tank). The "Explore" button opens a graphical view of the lower (child) level Storage Units (Shelf, Slot, Box). For each level, a progress bar indicates utilization according to capacity. </p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">The information displayed in Storage Explorer is configured for each <a href="../../docs/wpd05/StorageUnitTypes.htm">Storage Unit Type</a>  under "Storage Explorer Properties". OOB LabVantage provides pre-configured Storage Unit Type Explorer properties that can be changed as needed. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/elims/storage/storage_01_storagelist.png" width="1220" height="238" />
+        </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Column</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Label Path</td>
+                <td class="lines">Identifies the location of the Storage Unit within the hierarchy.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Description</td>
+                <td class="lines">Text description.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Environment</td>
+                <td class="lines">The <a href="environments.htm">Environment</a> of the Storage Location.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Type</td>
+                <td class="lines">The Type of Storage Location (such as Freezer or Tank).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Department</td>
+                <td class="lines">The Department defined for the Physical Store.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Restrictions</td>
+                <td class="lines">Any <a href="managerestrictions.htm">Storage Restrictions</a> defined.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Utilization</td>
+                <td class="lines">The Progress bar provides a visual cue as to the amount of available space within the Storage Location.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Empty Slots</td>
+                <td class="lines">Identifies the number of Empty Slots within the Storage Location.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Total Slots</td>
+                <td class="lines">Identifies the Total number of Slots defined within the Storage Location.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>From the Storage Explorer list page, you can "Add" new Storage Locations or "Edit" existing. See <a href="#EditinggaStorageLocation">Editing a Storage Location</a> for more information. The following additional options are available.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Option</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines"><a href="#AddingaChildStorageLocation">Add Child</a>
+                </td>
+                <td class="lines">Adds a child Storage Unit to the selected Storage Location. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines"><a href="#Explore">Explore</a>
+                </td>
+                <td class="lines">Opens a graphical view of a Storage Location and all Child Storage Locations (same as clicking the <img src="../../images/elims/storage/storage_exploreicon.PNG" width="19" height="16" />Explore icon).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines"><a href="#RefreshCountsDeterminingStorageUnitCapacity">Refresh Counts</a>
+                </td>
+                <td class="lines">Manually refreshes the counts provided for each Storage Location. 
+              <p>Configure the <a href="../../docs/wpd05/StorageUnitTypes.htm">Storage Unit Type</a>  to always refresh the statistics before the Storage Unit is expanded.  </p><table border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">Counts are only accurate to the last execution of the StorageStatsCollection action. See <a href="#RefreshCountsDeterminingStorageUnitCapacity">Refresh Counts, Determining Storage Unit Capacity</a> for more information.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines"><a href="#ViewContent">View Content</a>
+                </td>
+                <td class="lines">Displays a list of the <a href="trackitems.htm">Trackable Items</a> filed into the selected Storage Location and below.</td>
+            </tr>
+        </table>
+        <p>Storage Explorer is available whenever a lookup is used to find storage space (File Samples, Assign Storage, Check In, etc.).</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Explore" id="Explore"></a>Explore</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        To explore available space in a Storage Location, select the Storage Location and click "Explore" (or click the <img src="../../images/elims/storage/storage_exploreicon.PNG" width="19" height="16" />Explore icon). The lower (child) levels of the Storage Location display in the right pane.
+        Any <a href="managerestrictions.htm">Restrictions</a> are detailed as well as other general information about the Storage Location.
+        <p><img src="../../images/elims/storage/storage_01_storagelistb.png" width="1227" height="509" /></p><table border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">You can configure a <a href="../../docs/wpd05/StorageUnitTypes.htm">Storage Unit Type</a> so that child levels are expanded by default, or collapsed until the user clicks the expand icon. OOB, the Storage Unit Type Shelf is expanded by default.  When viewing a Freezer, all shelves are expanded showing the Racks within each Shelf.</td></tr></table><h3>Storage Location Details</h3><p>Information shown about the Restrictions, number of Shelves, Department, GLP, etc. is all configurable in the <a href="../../docs/wpd05/StorageUnitTypes.htm">StorageUnitType</a> on a storage unit type basis. </p><p>When Samples (Trackitems) are placed directly in a Storage Location (Freezer, Shelf, Rack or Slot as opposed to in a Box) a count displays with a link to the Trackitem details.</p><p><img src="../../images/elims/storage/storage_topleveldetails.png" width="429" height="261" /></p><p>&#160;</p><table border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">OOB, these "loose" Samples are not considered when calculating available space.  However the  "loose" Samples count is stored and can be included.
+      <p>These counts are stored in the storageunitstats table in the following columns:</p><p><strong>extraspecimencount</strong>, the specimen count of "extra" specimens placed explicitly at the given storateunitid. This applies <strong>only</strong> to storageunits "above" the lastnode (storageunits for which stats are collected where lastnode is not "Y").<br /><strong>extraspecimentotal</strong>, the sum of "extra" (and only extra) specimens at and/or below the given storageunit, yet above the lastnode.</p><p>A sysconfig property, "SUSGetExtra" must be set to "Y" to have this extra data collected. The default will be "N". In Oracle this data will be cached in the database session, if the sysconfig setting is changed, restarting the app server (to clear existing database sessions) may be necessary.<br />
+        The collection mechanism will (if so directed) after initialing collecting storageunits in the storageunitstats table, get specimen counts for all storageunits in the hierarchy above the lastnodes (those with lastnodeflag="Y").<br />
+        Subsequently, these extra specimen count values are added into the totals column for all storageunits at and/or below each in the hierarchy above the lastnodes. If the extra specimen counts are not collected, the total will be 0 (or null).</p><p>By including these counts, the capacity value could become less meaningful since these random specimens will be taking up "space" that would have been identified by calculated quantities.</p></td></tr></table><h3>Expanding  Child Levels</h3><p>Expanding a Rack displays any child Storage Units including Slots with Boxes. Click the box to open the Box view.</p><p><img src="../../images/elims/storage/storage_explore_box.PNG" width="1042" height="483" /></p><p>Boxes display the content of the Storage Unit.  Unsorted Boxes with a defined capacity list the number of specimen filed, and the capacity of the box (see <a href="#RefreshCountsDeterminingStorageUnitCapacity">Refresh Counts, Determining Storage Unit Capacity</a> for more information about capacity). </p><p>The progress bar provides a visual cue that lets you quickly find a slot with available space. Clicking the box opens the View Box dialog where you can see more details. Boxes defined with unlimited storage capacity (-1) are shown with a dotted line around the box and no progress bar. </p><p>See <a href="boxes.htm">Boxes</a> for detailed information about configuring the Box dialog.</p><p>Once a Box is added to a Slot, the Slot itself can no longer be selected.</p><h3>Operations</h3><p>Perform any of the following operations for the selected Storage Unit(s).</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Option</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Edit</td><td class="lines">Displays the Storage Unit maintenance page where you can make changes to the Storage Unit. See <a href="#EditinggaStorageLocation">Editing a Storage Location</a> for more information.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">View</td><td class="lines">Displays a non-editable  view of the Storage Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Delete</td><td class="lines">Deletes the selected Storage Unit. You cannot delete a Storage Unit containing specimen.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Move</td><td class="lines">Lets you  move a selected Storage Location, click "Move", then choose the 
+ new location from the lookup. Choose the Storage Explorer to browse for available space.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Add Child</td><td class="lines">Lets you add a child Storage Unit to the selected Storage Location. See <a href="#AddingaChildStorageLocation">Adding a Child Storage Location</a> for more information.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Take Custody</td><td class="lines">Lets you Take Custody of the Storage Box (including the Samples within a Storage Location or Unit). See <a href="../biobanking/biobanking_movesamples.htm#TakeCustody">Move Biobanking Samples → Take Custody</a> for more information.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Manage Contents</td><td class="lines">Opens the <a href="tismpage.htm">File Track Item(s)</a> page where you can move Samples to and from the selected Storage Box.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Consolidate</td><td class="lines">Opens the <a href="boxes.htm#ConsolidateBoxes">Consolidation Page</a> where you can easily consolidate, or condense the contents of multiple Storage Boxes to one or more Storage Box. Select multiple Storage Boxes then click "Consolidate".</td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RefreshCountsDeterminingStorageUnitCapacity" id="RefreshCountsDeterminingStorageUnitCapacity"></a>Refresh Counts</span>, <span style="color: #000000;">Determining Storage Unit Capacity </span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Storage Explorer reports the storage capacity of the various levels within a storage hierarchy.  How many slots are filled versus empty, and the overall specimen capacity and specimen count. The Storage Unit count is cache information normally refreshed by a recurring task.  These statistics (counts) can be refreshed in a number of ways.</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>A nightly task calls the StorageStatsCollection action, which calls a stored procedure that calculates these statistics.  The statistics are stored in a parallel storageStats table, keyed by the StorageUnit ID.</td></tr><tr align="left" valign="top"><td>•</td><td>Manually on the Storage Explorer list page, or the Storage Unit maintenance page using the "Refresh Counts" button.</td></tr><tr align="left" valign="top"><td>•</td><td>Configure Storage Unit Types to refresh the counts automatically before expanding. OOB, the Storage Unit Type "Rack" is configured to refresh the statistics automatically and show real time data. </td></tr></table><h2><a name="DeterminingStorageUnitCapacity"></a>Determining Storage Unit Capacity</h2><p>The Storage Stats collection stored procedure checks all active Physical Store Storage Units and calculates the statistics down through all levels of the hierarchy until reaching the Lowest level (Last Node) Storage Unit.</p><h4><a name="LastNode"></a>Lowest Level (last node) Storage Unit</h4><p>The lowest level (last node) is the Last Storage unit in a Storage Unit hierarchy and generally contains the Storage containers. Any Storage Unit that defines a Specimen Capacity is also considered to be the lowest level (last node).<br /><br />
+           The lowest level Storage Unit is used to calculate storage unit statistics, calculations are only performed until the lowest level. The statistics calculation sums up the capacity of lowest level storage units.<br /><br />
+           Storage Units in the Storage Unit hierarchy are marked as the lowest level (last node) when:
+           <br /></p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>A new Storage Unit is added</td></tr><tr align="left" valign="top"><td>•</td><td>Anything defined in the Storage Unit Type is changed that could affect the existing lowest level.</td></tr><tr align="left" valign="top"><td>•</td><td>Specimen Capacity is set on a Storage Unit</td></tr></table><h4>           Calculating Capacity</h4><p>Using the size of the container in the Last Node (it is either a fixed size container, or an unsorted container which has a maximum size) the system can calculate the LastNodeCapacity which is then set in the Last Node Storage Unit.</p><p>           If the Last Node is empty, the system looks at the child Storage Units as defined in the Storage Unit Type. When there are multiple, the capacity is assumed to be the maximum sized container. The LastNodeCapacity is then set for all empty slots. </p><p>           When the hierarchy does not include a Last Node ("Specimen Capacity" is defined) the user supplies the maximum number of specimen the Storage Unit may hold.  When this user supplied max capacity is specified, it will be used in lieu of any calculated capacity.</p><p>The Last Node Capacity is set whenever a container Checkin or Checkout occurs. </p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewContent" id="ViewContent"></a>View Content</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>View Content lets you view the Track Items filed within the selected Storage Location. </p><p><img src="../../images/elims/storage/storage_explore_viewcontent.PNG" width="1155" height="451" /></p><p>See <a href="trackitems.htm">Trackable Items</a> for more information about fields and operations available on the Track Item list.</p><p>&#160;</p><p><a name="EditinggaStorageLocation"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Editing a Storage Location</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>From the Storage Explorer select a  Storage Location and click "Edit". Here you can more specifically define the Storage Unit. </p><p><img src="../../images/elims/storage/storage_09_editSU.png" width="959" height="717" /></p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Field</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td colspan="2" bgcolor="#F5F5F5" class="lines">Storage Unit</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Storage Unit</td><td class="lines">Shows the automatically generated identifier of the Storage 
+ Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Type</td><td class="lines">Storage Unit Type.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Description</td><td class="lines">Text description.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Label</td><td class="lines">Text used to identify the Storage Unit in the Storage Explorer.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Label Path</td><td class="lines">Identifies Parent levels of this Storage Location or Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><a name="StorageLocationTrackableItemsAllowed"></a>Trackable 
+ Items Allowed</td><td class="lines">This identifies whether or not <a href="trackitems.htm">Trackable Items</a> can be associated with this Storage Unit. The value in the "Max Trackable Items Allowed" field (see below) determines the value for this field.
+                <p>If  "Max Trackable Items Allowed"  is defined with  a positive integer (such as 10), or -1 (unlimited), "Trackable Items Allowed" is "Yes". </p><p>If "0", "Trackable Items Allowed" is "No" (you will not be allowed to assign Trackable Items (such as Samples) to this Storage Unit). </p><p>If not pre-defined in the Storage Unit Type, or you need to change this value,  change the "Max Trackable Items Allowed" field accordingly. </p></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines"><a name="EditMaxTIAllowed"></a>Max Trackable Items Allowed</td><td class="lines">The maximum number of Trackable Items allowed in the Storage Unit.
+                
+                Storage Units defined with -1 indicates an unlimited storage capacity.  
+                This may be pre-defined by the Storage Unit Type and default here. 
+                See <a href="../../docs/wpd05/StorageUnitTypes.htm#MaximumNumberofTrackItems">Storage Unit Types, Maximum Number of Trackitems</a> for details about pre-defining this value.
+                <table border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">If the "Max Trackable Items Allowed" is "0" (and therefore "Trackable Items Allowed" is "No") you will not be allowed to assign Trackable Items (such as Samples) to this Storage Unit.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Space Available</td><td class="lines">When enabled, this Storage Unit will be identified as having 
+ "Space Available" in the Storage Explorer.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Moveable</td><td class="lines">When enabled, this Storage Unit will be identified as "Moveable" 
+ on the Storage Units Tree page.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Specimen Capacity</td><td class="lines">The total number of specimen this Storage Unit can hold. Defined for Storage Units that do not include a  <a href="#LastNode">Last Node</a>. In this case  the user must supply the maximum number of specimen this freezer can hold.  When the Specimen Capacity is specified, it is used in lieu of a calculated capacity for this Storage Unit. See <a href="#DeterminingStorageUnitCapacity">Determining Storage Unit Capacity</a> for more information.</td></tr><tr align="left" valign="top"><td colspan="2" bgcolor="#F5F5F5" class="lines"><strong>Parent</strong></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Parent</td><td class="lines">If this Storage Unit has a parent, the Parent field shows 
+ the automatically generated identifier of the parent. The Parent Label shows 
+ the name you chose when you created the parent.</td></tr><tr align="left" valign="top"><td colspan="2" bgcolor="#F5F5F5" class="lines"><strong>Environment</strong></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Environment</td><td class="lines">The Environment of the Storage unit such as Hot or Cold.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Freeze Thaw Candidate</td><td class="lines">Indicates whether or not <a href="trackitems.htm">Freeze Thaw Tracking</a> is enabled.</td></tr><tr align="left" valign="top"><td colspan="2" bgcolor="#F5F5F5" class="lines"><strong>Linked To</strong></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Link SDC<br />
+      KeyID1, KeyID2, KeyID3</td><td class="lines"> This lets you link an SDI to a Storage Unit. Using our 
+ example, the following would associate Sample S-041116-00001 with Storage 
+ Unit SU-00425: 
+      <table style="margin-left: 1em;" width="500" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#F5F5F5" class="lines">Storage Unit, Label, Type</td><td class="lines">SU-001, Chamber01, Freezer</td></tr><tr><td bgcolor="#F5F5F5" class="lines">Link SDC</td><td class="lines">Sample</td></tr><tr><td bgcolor="#F5F5F5" class="lines">KeyID1</td><td class="lines">S-041116-00001</td></tr></table><p>The most common use for this is if the Storage Unit defines a Physical 
+ Store. In this case, the Physical Store is associated with the Storage 
+ Unit, e.g.,</p><table style="margin-left: 1em;" width="500" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#F5F5F5" class="lines">Storage Unit, Label, Type</td><td class="lines">SU-001, Unit-001, Freezer</td></tr><tr><td bgcolor="#F5F5F5" class="lines">Link SDC</td><td class="lines">Physical Store</td></tr><tr><td bgcolor="#F5F5F5" class="lines">KeyID1</td><td class="lines">PS-000007</td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Child Storage Units Tab</b></td></tr></table><p style="margin-left: 1em;">Displays information about each child of the 
+ parent  Storage Unit above. 
+ To add children, see <a href="#AddingaChildStorageLocation">Adding a Child Storage 
+ Location</a> below.</p><p style="margin-left: 1em;"><img src="../../images/elims/storage/storage_childSU.PNG" width="853" height="208" /></p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Restrictions Tab</b> </td></tr></table><p style="margin-left: 1em;">Any Restrictions associated with this Storage Location are displayed in the Restrictions tab. Restrictions are hierarchical, Restrictions defined at a parent level will be inherited by child levels and displayed here. </p><p style="margin-left: 1em;"><img src="../../images/elims/asl/Restrictionstab.png" width="709" height="110" /></p><p style="margin-left: 1em;">To add Restrictions for this Storage Location, click the "Manage Restrictions" button. See <a href="managerestrictions.htm">Manage Storage Restrictions</a> for detailed information about defining Storage Restrictions.</p><p><a name="AddingaChildStorageLocation"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Adding a Child Storage Location</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>To add a child Storage Location, select a single parent Storage Location from 
+ the Storage Explorer  and click "Add Child". In the Add Child wizard, the Storage Unit Type (as defined by the Parent) is automatically selected 
+ and the row is disabled as shown below.</p><p>A second is automatically added from which you can select children that are 
+ allowed in the selected parent. Click + to extend the 
+ hierarchy. </p><p><img src="../../images/elims/storage/addchild001.png" width="390" height="190" /></p><p>The same details page as the parent Storage Location is provided.</p><p><img src="../../images/elims/storage/addchild002.png" width="592" height="166" /></p><p>When the wizard completes, the new child structure is added as a child to the 
+ parent.&#160;</p><p>&#160;</p><p><a name="MovingaStorageLocation"></a> </p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Moving a Storage Location</span> </h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>To move a selected Storage Location, click "Move", then choose the 
+          new location from the lookup. Choose Storage Explorer to browse for available space.</p><p>&#160;</p><p><a name="BaseStorageRulesandValidations"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><b>Base Storage Rules and Validations</b></span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Rules</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Rule</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">AncestorChangeRule</td><td class="lines">Synchronizes the ancestor and labelpath of a Storage Unit 
+ whenever it is moved.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">SizeChangeRule</td><td class="lines">Synchronizes the size of a Storage Unit whenever any of 
+ its children are moved.</td></tr></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Validations</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Validation</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Custody Validation</td><td class="lines">If a Trackable Item is associated with Samples, Boxes or Plates, 
+ the current User must have custody of the Trackable Item before moving it.</td></tr><tr align="left" valign="top"><td bgcolor="#F5F5F5" class="lines">Space Available Validation</td><td class="lines">Trackable Items not can be placed in a Storage Unit if no space 
+ is available.</td></tr></table><p>&#160;</p><p><a name="BaseStorageRulesandValidations"></a> </p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><b>Assign Trackable Items to Storage</b></span> </h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>The "<a href="../samples/assignstorage.htm">Assign Storage</a>" operation is available on these pages:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Samples Pending Receiving (<a href="../samples/receive.htm">Samples → 
+              Receive</a>), where it is "Receive and Assign Storage" to Receive 
+              the Sample prior to storing it.</td></tr><tr align="left" valign="top"><td>•</td><td>Sample List (<a href="../samples/manage.htm">Samples → 
+              Manage</a>).</td></tr><tr align="left" valign="top"><td>•</td><td>Samples for Review (<a href="../samples/review.htm">Samples → 
+              Review</a>).</td></tr></table><p>&#160;</p><p>&#160;</p><p>&#160;</p><h2>&#160;</h2><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p>
+    →</body>
+</html>

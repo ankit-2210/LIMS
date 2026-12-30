@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>SDIStellarGizmo</title>
+        <meta name="description" content="Describes how to configure the SDI gizmo for Stellar Portal dashboard pages using the SDIStellarGizmo properties." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Introduction to SDIStellarGizmo</h1>
+        <p>One of the page types available for inclusion in a client portal is the <a href="dashboard-stellar-page-type.htm">DashboardStellarPageType</a>. When a dashboard page is configured, you can include a list gizmo on the dashboard that can show SDIs (system data items). This gizmo allows you to show additional details about an SDI that has been seleected (clicked) in the list gizmo.</p>
+        <h1>Example of an SDI Stellar Gizmo on a Dashboard</h1>
+        <p>This screen capture is an example of a dashboard with an SDI gizmo. The row selected in the list gizmo passes the keyid into the SDI gizmo for display of additional information.</p>
+        <p>
+            <img src="../../images/portal/sdi-gizmo.png" alt="Example an SDI gizmo on a dashboard page" />
+        </p>
+        <p>The SDI gizmo can respond to which SDI has been clicked in the list and refresh to show the data that makes up the row. You will configure which columns will be displayed in the SDI gizmo.</p>
+        <h1>SDIStellarGizmo Properties</h1>
+        <p>Navigate to System Admin &gt; Web Page Designer &gt; Stellar... and edit the SDIStellarGizmo.</p>
+        <p>The below properties are available for configuration. It is advisable to add a custom node underneath the root node rather than editing the root node which could affect all dashboard pages that have this gizmo. Otherwise, you can add a gizmo directly to a dashboard page without setting these defaults in this object. Gizmos that have been added to different dashboards can be reconfigured here.</p>
+        <p>The example values in the table below reflect what was used to configure the gizmo shown as an example in the previous section.
+ </p>
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+    Properties of the SDI Gizmo for Stellar pages
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Data Source ID</p>
+                    </td>
+                    <td>
+                        <p>Identifier of the datasource that will also be added to the dashboard. This must be a SDIDataStellar datasource.</p>
+                    </td>
+                    <td>
+                        <p>selectedrequestid</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>No Data Text</p>
+                    </td>
+                    <td>
+                        <p>Phrase that will appear if no data is available for display in the gizmo.</p>
+                    </td>
+                    <td>
+                        <p>Click a row in the request list to see additional details displayed here.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Operations</p>
+                    </td>
+                    <td>
+                        <p>The gizmo can display hyperlinks at the bottom. These links can take the user to a page in the app. Add one or more operations to see these links.</p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <th scope="col">
+                                        <p>Property</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>Description</p>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Id</p>
+                                    </td>
+                                    <td>
+                                        <p>Gizmo identifier for this operation. Users will not see this value.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Title</p>
+                                    </td>
+                                    <td>
+                                        <p>Text that will appear for the hyperlink.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>LV Icon</p>
+                                    </td>
+                                    <td>
+                                        <p>Image that will appear to the right of the title.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Page Id</p>
+                                    </td>
+                                    <td>
+                                        <p>Target page that will open when the hyperlink is clicked.</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Page Parameters</p>
+                                    </td>
+                                    <td>
+                                        <p>Parameters that will be passed when the destination page is opened.</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/sdi-operation.png" alt="Example of an operation configured in the SDIStellarGizmo" />
+                        </p>
+                        <ul>
+                            <li value="1">Id = viewrequest</li>
+                            <li value="2">Title = View Request</li>
+                            <li value="3">LV_icon = tag_label</li>
+                            <li value="4">Page Id = LV_SubRequestView</li>
+                            <li value="5">Page Parameters</li>
+                            <ul>
+                                <li value="1">Id = keyid1</li>
+                                <li value="2">value = [keyid1]</li>
+                            </ul>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Columns</p>
+                    </td>
+                    <td>
+                        <p>This gizmo is preconfigured to automatically place three types of information. These three will have a special mode in this gizmo.
+ They will not have a field label. The title property is ignored.</p>
+                        <ol>
+                            <li value="1">keyid1 = One of three values that construct the unique identifier for a record. Most tables in LabVantage have a single column that stores this information. Some tables utilize more than one column for this. LabVantge SDCs identify these as keyid1, keyid2, and keyid3. Alternatively, you can use the column names.</li>
+                            <li value="2">status = Most tables in LabVantage have a column that stores the current status of a record. These values help users understand what has transpired to date. Identify the table column that holds this status value. This status will be displayed as an icon. These icons are stored in a Reference Type.</li>
+                            <li value="3">description = A column that holds descriptive information</li>
+                        </ol>
+                        <p>Other columns you would like to display will be given the mode "default". In this case, the value you provide for the title property will be used as the field label in the gizmo.</p>
+                        <p>Here is an example using requests:</p>
+                        <p>
+                            <img src="../../images/portal/sdi-column-properties.png" width="386" height="459" alt="Column properties configuration" />
+                        </p>
+                    </td>
+                    <td>
+                        <p>
+                            <img src="../../images/portal/sdi-columns.png" width="204" height="178" alt="User experience" />
+                        </p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

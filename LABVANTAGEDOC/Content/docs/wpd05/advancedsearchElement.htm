@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Elements">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: advancedsearch Element</title>
+        <meta name="description" content="Properties and options available when creating or modifying advancedsearch Elements, which execute queries that populate a List page." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">advancedsearch 
+ Element</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="220">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><b><span style="color: #0000FF;">advancedsearch Element</span></b>
+                    </p>
+                    <p class="index2"><a href="#AdvancedSearchElementDescription">Description</a>
+                    </p>
+                    <p class="index2"><a href="#AdvancedSearchElementOptions">Options</a>
+                    </p>
+                    <p class="index2"><a href="#AdvancedSearchElementExample">Example</a>
+                    </p>
+                    <p class="index2"><a href="#AdvancedSearchElementProperties">Properties</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AdvancedSearchElementDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p><b><span style="color: #FF0000;"> </span></b>The advancedsearch Element executes queries 
+ to populate a List page. This Element also organizes the presentation of retrieved 
+ SDIs.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AdvancedSearchElementOptions"></a>Options</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Properties provide the capability to search by:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Text string</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>Scanned identifier</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>SQL query</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>User-defined folders</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Categories</td>
+                <td>&#160;</td>
+                <td>•&#160;</td>
+                <td>Adhoc Queries</td>
+            </tr>
+        </table>
+        <p> You can also write your own JavaScript function to accept values passed to 
+ it by the "Basic", "Query", and "Category" search 
+ options (set by the "Search Callback JavaScript" property), and the 
+ "GroupBy" option (set by the "GroupBy Callback JavaScript" 
+ property).</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AdvancedSearchElementExample"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Sidebar</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" width="500" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td> <img src="../../images/screens/advancedsearchElement_Example_001.png" width="200" height="501" /></td>
+                <td>
+                    <p>&#160;</p>
+                    <p>&#160;</p>
+                </td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#FFCCCC"><b>1.</b> </td>
+                            <td><b>Search </b> retrieves SDIs by SDI Id.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#99FFCC"><b>2.</b> </td>
+                            <td><b>Search by a Query</b> retrieves SDIs by predefined SQL queries.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#99CCFF"><b>3.</b> </td>
+                            <td><b>Barcode Scanning</b> retrieves SDIs by scanned information.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#FFCC99">4.</td>
+                            <td><b>Search By Category</b> retrieves SDIs by Category.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#CC99FF"><b>5.</b> </td>
+                            <td><b>Search by Folder</b> lets you create user-specific Folders in 
+            which to store SDIs (see <a href="#AboutSearchbyFolder">About Search 
+            by Folder</a> below). </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#FFFF00"><b>6.</b> </td>
+                            <td><b>Adhoc Query</b> is a special feature automatically integrated 
+            into the Search Bar (see <a href="../adhocquery.htm">Adhoc Queries</a>). 
+          </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>&#160;</td>
+                            <td>&#160;</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Top 
+      Search </b> </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" width="500" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td> <img src="../../images/screens/advancedsearchElement_DisplayOption_001.png" width="599" height="32" /></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AboutSearchbyFolder"></a>About Search by Folder...</b>
+                </td>
+            </tr>
+        </table>
+        <p>This has two display styles: Toolbar (shown above) or Dropdown (displays options 
+ in a dropdown list).</p>
+        <p>When used with an SDI List Page:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Add</b> adds selected SDIs to the chosen Folder. The quantity is displayed 
+ in parentheses. 
+      <p><b>...to a new Folder</b> creates a new Folder when you click <b>Add</b>, 
+ then adds the selected SDIs to it.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Remove</b> removes selected SDIs from the chosen Folder.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Clicking a Folder hyperlink loads the Folder's SDIs into the List Page. 
+    </td>
+            </tr>
+        </table>
+        <p>The Toolbar style provides operational buttons (the Dropdown style offers these 
+ choices in the dropdown):</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#C0C0C0">
+                <td><b>Button</b>
+                </td>
+                <td><b>Function</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">plus</td>
+                <td>Adds a new Folder.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">circle</td>
+                <td>Shows contents of the selected Folder (loads contents into the SDI List 
+ Page).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">ellipsis</td>
+                <td>Renames the selected Folder (prompts for the new name).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">cross</td>
+                <td>Deletes the selected Folder.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">up-arrow</td>
+                <td>Moves the selected Folder to the top of the Folder list.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">down-arrow</td>
+                <td>Moves the selected Folder to the bottom of the Folder List.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AdvancedSearchElementProperties"></a>advancedsearch 
+ Element Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <p>See the Example for a representative depiction of the advancedsearch Element 
+ within a List Page.</p>
+        <table border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"> SDC</td>
+                <td>Identifier of the SDC for the SDIs retrieved by query.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Enable and Show Search Bar</td>
+                <td>"Yes" (default) shows the Element in the List Page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Show Search Bar Initially</td>
+                <td>"Yes" (default) shows the Element the first time the List Page 
+ renders.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="SearchType">Search Types</a>
+                </td>
+                <td> Specifies the search options to install on the Searchbar. Click Add Search 
+ Type to install one or more of the following: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td> Content Name</td><td>Specifies the search option: Groupby, Basic Search, Queries, Categories, 
+            Scan List, Folders, Adhoc Search, or Version Filter. Properties for 
+            the first 7 options are described below. See Version Filter for a 
+            description of that option.</td></tr><tr align="left" valign="top"><td> title</td><td>Text displayed above the option.</td></tr><tr align="left" valign="top"><td>Show</td><td>Determines whether or not to show this Search Type.</td></tr><tr align="left" valign="top"><td> Initially Expanded</td><td>Each options can be expanded (to show it) or collapsed (to hide 
+            it). "Yes" expands the option when the page loads.</td></tr><tr align="left" valign="top"><td>Maximum Height</td><td>Maximum height the area can expand before scrollbars appear.</td></tr></table><p>A <a href="#SearchType">Search Type</a> of "Version Filter" renders 
+        an additional panel in the Search Bar that lets users choose the specific 
+        Version Statuses to be listed in the List page. Access to this panel can 
+        be controlled by assigning Roles to the collection item.</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td> <img src="../../images/screens/advancedsearchElement_VersionFilter_001.png" width="175" height="62" /></td></tr></table><p>The initial state of the checkboxes is derived from the default values 
+        defined for the Page Type. Subsequent visits to the page will persist 
+        settings made by the last user to access the page. If all checkboxes are 
+        unchecked, all statuses are displayed. This panel displays only Versioned 
+        SDCs.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Search Type Collapse/Expand</td>
+                <td>"Yes" expands the Search Type to make it visible when the page 
+ loads.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Default Select</td>
+                <td> Search Type that executes when an SDI List Page opens: Default Query, 
+ Default Category, First Folder, Last Search, or None. 
+      <p>Note the "Last Search" option. If you choose this, the advancedsearch 
+ Element remembers the last executed search. Upon returning to the List 
+ Page, the last executed search is repeated.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">GroupBy Options</td>
+                <td> The <a href="#GroupByCallbackJavaScript">GroupBy Callback JavaScript</a> 
+      property executes grouping of retrieved SDIs. The GroupBy Options determine 
+ when they are grouped: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> Initially Grouped</td><td>"Yes" groups SDIs when the page loads.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"> Basic Search Options</td>
+                <td> Generates a basic search engine consisting of an input field accepting 
+ a search string: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Query Where</td><td> SQL "where" clause with a set of square brackets as a variable 
+            that represents user input. Using the Sample SDC as an example, consider 
+            the following Query Where value: 
+            <p class="indbig1">sampledesc like '%[]%'</p><p>If the user enters a search string of butyl, the submitted query 
+              is:</p><p class="indbig1">sampledesc like '%butyl%'</p><p>This returns all Samples with a Sample Description containing the 
+              string butyl (such as butyl, bromobutyl, and chlorobutyl).</p></td></tr><tr align="left" valign="top"><td><s>Show</s></td><td>Determines whether or not to show the Search Options.</td></tr><tr align="left" valign="top"><td><s>title</s></td><td>title displayed on the Search Options.</td></tr><tr align="left" valign="top"><td><s>Position</s></td><td>Position of the Search Options.</td></tr><tr align="left" valign="top"><td>Text Search</td><td>Determines when text search is available: Never, Optional, or Always. 
+          </td></tr><tr align="left" valign="top"><td>Dynamic Lookup</td><td> Determines if a <a href="lookupdynamic.htm">Dynamic Lookup</a> 
+            is enabled on Basic Search input fields in Top Search Bar and (if 
+            one exists) Side Search Bar (see "Display Option" below).
+<p>Dynamic Lookup on a Basic Search includes texts in all KeyId columns 
+              and Description columns except the VersionId column. The suggestions 
+              will display all key columns including the VersionId and Description 
+              column but return only the KeyId1 column on selection and trigger 
+              searching. If you do not select from the suggestion list, you can 
+              click the search icon to trigger basic search with text in the field.</p><p>Page restrictive where clauses are observed when retrieving suggestions. 
+              For example, on the Sample Template List page, suggestions include 
+              only Sample Templates (not Samples).</p><p>The default is set to "Yes" on the Sapphire node to enable 
+              Dynamic Lookup in Basic Searches on all List and Lookup pages.</p></td></tr><tr align="left" valign="top"><td>Display Option</td><td> Determines where the Basic Search Options are placed within the 
+            Layout: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Location</b></td></tr><tr align="left" valign="top"><td> Top Search Bar</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_001.png" width="599" height="32" /></td></tr><tr align="left" valign="top"><td>Side Search Bar</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_002.png" width="558" height="85" /></td></tr><tr align="left" valign="top"><td> Both Top and Side<br />
+                  Search Bars</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_003.png" width="766" height="85" /></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"> Query Search Options</td>
+                <td> Generates a search engine consisting of a list of Query SDIs. Choosing 
+ one executes the query. 
+      <p>When constructing your Query SDIs, you can use either Collective or Cascaded 
+ Arguments. However, do not use the "Auto Quote Arguments" feature 
+ (it will corrupt the query).</p><p> The following properties configure this search engine: </p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>style</td><td> Determines how the Query SDIs are displayed for selection: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Displays Query SDIs as...</b></td></tr><tr align="left" valign="top"><td width="120">Hyperlink</td><td>Hyperlinks (default). Cliking one executes the Query. </td></tr><tr align="left" valign="top"><td width="120">Dropdownlist</td><td> Items in an HTML select list. Choosing an item executes the 
+                  Query. </td></tr></table></td></tr><tr align="left" valign="top"><td> Query Category</td><td> If you want to display only Query SDIs in a specific Category, 
+            choose the Category. </td></tr><tr align="left" valign="top"><td> Filter</td><td>If you want to search using one or more Query SDIs, enter the Query 
+            SDI Ids, separating each with a semicolon.</td></tr><tr align="left" valign="top"><td> Default Query</td><td> Query SDI to execute when page loads.</td></tr><tr align="left" valign="top"><td>Use Description</td><td>"Yes" shows the query description rather than the query id</td></tr><tr align="left" valign="top"><td>Use Query Label</td><td>Show the Query Label specified in the <a href="../maint/queries.htm">Query 
+            Maintenance page</a> (if it exists). "No" is provided for 
+            backward-compatibility.&#160;</td></tr><tr align="left" valign="top"><td><s>Show</s></td><td>Determines whether or not to show the Search Options.</td></tr><tr align="left" valign="top"><td><s>title</s></td><td>title displayed on the Search Options.</td></tr><tr align="left" valign="top"><td>Use Query OrderBy If Provided</td><td>"Yes" overrides the default page sort order by using the 
+            sort order specified in the Query.</td></tr><tr align="left" valign="top"><td>Display Option</td><td>Determines where the Query Search Options are placed within the 
+            Layout: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Location</b></td></tr><tr align="left" valign="top"><td> Top Search Bar</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_004.png" width="599" height="33" /></td></tr><tr align="left" valign="top"><td>Side Search Bar</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_005.png" width="534" height="86" /></td></tr><tr align="left" valign="top"><td> Both Top and Side<br />
+                  Search Bars</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_006.png" width="770" height="85" /></td></tr></table></td></tr><tr align="left" valign="top"><td>Top Search Option</td><td> Determines how to show Queries in the Top Search Bar: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Location</b></td></tr><tr align="left" valign="top"><td> Show Query List</td><td><img src="../../images/screens/advancedsearchElement_DisplayOption_007.png" width="384" height="83" /></td></tr><tr align="left" valign="top"><td>Show Default Query Only</td><td>
+                  If the Query has arguments, the arguments are shown:
+                  <p><img src="../../images/screens/advancedsearchElement_DisplayOption_008.png" width="1071" height="32" /></p><p>If the Query has no arguments, only the "Default Query" 
+                    is shown:</p><p><img src="../../images/screens/advancedsearchElement_DisplayOption_009.png" width="597" height="31" /></p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"> Category Search Options</td>
+                <td> Generates a search engine consisting of a list of Categories (clicking 
+ one shows all SDIs in that Category): 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>style</td><td>Determines how the Categories are displayed for selection: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Displays Query SDIs as...</b></td></tr><tr align="left" valign="top"><td width="120">Hyperlink</td><td>Hyperlinks (default). Cliking one executes the Query. </td></tr><tr align="left" valign="top"><td width="120">Dropdownlist</td><td> Items in an HTML select list. Choosing an item executes the 
+ Query. </td></tr></table></td></tr><tr align="left" valign="top"><td> Filter</td><td>If you want to search using one or more Category SDIs, enter the 
+ Category SDI Ids, separating each with a semicolon.</td></tr><tr align="left" valign="top"><td> Default Category</td><td>All SDIs in this Category are shown when the page loads.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Scan in Ids</td>
+                <td>Properties for the bar code scan input box inside the search bar are: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> Match Column</td><td>Specify a column identifier in the SDC (specified by the SDC property), 
+            and the column identifier will be matched with the text entered into 
+            the Scan input field of this Element. If you do not specify a value 
+            here, it will default to the KeyId1 column.</td></tr><tr align="left" valign="top"><td> Show Add Button</td><td>"Yes" (default) shows the Add button (equivalent to the "Enter" 
+            key), which adds all scanned identifiers to the list.</td></tr><tr align="left" valign="top"><td> Show Clear Button</td><td>"Yes" (default) shows the Clear button (equivalent to the "Enter" 
+            key), which removes all scanned identifiers from the list.</td></tr><tr align="left" valign="top"><td>Preserve Scan Order</td><td>"Yes" overrides the page sort order by using the scanner 
+            sort order. </td></tr></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"> <b>NOTE:</b></td><td width="2"></td><td class="lines"> In general, KeyId1 and alternate columns of the primary 
+            can be scanned in SDI List pages. When scanning in the <a href="../../elims/tests/managedatasetsandtests.htm#ManageTests">SDIWorkitem 
+            List</a> and <a href="../../elims/tests/managedatasetsandtests.htm#ManageDataSets">Dataset 
+            List</a> pages, you can scan on the alternate column KeyId1, which 
+            (for these pages) is actually the Sample Id. However, scanning on 
+            alternate columns of the Sample table is not possible in the SDIWorkitemList 
+            and Dataset List pages.
+<p>Note that when scanning in the Sample List page, the scan typically 
+              returns a single row. When scanning in the SDIWorkitem List and 
+              Dataset List pages, multiple Data Sets (or Tests) are typically 
+              returned and presented in order of the UserSequence.</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Folder Search</td>
+                <td> Folder Search options: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> Operations style</td><td>Choices: toolbar or dropdown.</td></tr><tr align="left" valign="top"><td> New Folder Format</td><td>Format for new folder, based on Java SimpleDateFormat options. The 
+ default is MMM dd HH:mm.</td></tr></table><p>For more information, see <a href="#AboutSearchbyFolder">About Search 
+ by Folder</a> above.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Adhoc Search</td>
+                <td>AdHoc Query page to use for an Adhoc search: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> AdhocQuery Page</td><td>Choices: AdhocQueryPopup (default), AdhocQuery, AdHocSample1, AdhocQBiobanking, 
+            and AdhocQTraditional.</td></tr><tr align="left" valign="top"><td>Filter Where Clause</td><td>Query where clause to restrict the list of Adhoc Queries shown in 
+            the advancedsearch Element. </td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="GroupByCallbackJavaScript"></a>GroupBy Callback 
+      JavaScript</td>
+                <td>A JavaScript function executes the GroupBy search option. We supply a 
+ default function. If you want to use it, leave this property blank. 
+      <p>As with the Search Callback JavaScript property below, you can use the 
+ GroupBy Callback JavaScript property to specify your own function that 
+ will execute the grouping. Your function will then use the parameters 
+ passed to it by the Group By property.</p><p> The default function is groupBy, which uses a fixed list of parameters.</p><p>If you want to use your own function, enter only the function name (such 
+ as <b>groupBy</b>).</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Search Callback JavaScript</td>
+                <td>A single JavaScript function executes the "Basic", "Query", 
+ and "Category" search options above. We supply a default function. 
+ If you want to use it, leave this property blank. 
+      <p>Alternatively, you can use this property to specify your own JavaScript 
+ function that will execute the searches. Your function will then use the 
+ parameters passed to it by the relevant search engine (Basic, Query, or 
+ Category).</p><p> The default function is:</p><p class="indbig1">showResult( searchtype, searchid, sdcid, queryfrom, querywhere, 
+ argarray )</p><p>This function is located in WEB-CORE/pagetypes/list/list.jsp, and called 
+ by the search JSP rendered in the browser.</p><p>If you want to use your own function, enter only the function name (such 
+ as <b>showResult</b>). To assist in writing your function, use showResult() 
+ as an example. Note the parameter values passed to it by each search engine 
+ (see the function for explicit guidance):</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Parameter</b></td><td bgcolor="#DCDCDC"><b>Description of Value</b></td></tr><tr align="left" valign="top"><td> searchtype</td><td>Search option being executed.</td></tr><tr align="left" valign="top"><td> searchid</td><td>Identifier of the Query SDI (if a Query SDI executes the Query).</td></tr><tr align="left" valign="top"><td> sdcid</td><td>SDC for the SDI(s) retrieved by the search.</td></tr><tr align="left" valign="top"><td> queryfrom</td><td>Table(s) queried by the search.</td></tr><tr align="left" valign="top"><td> querywhere</td><td>Where clause (if any).</td></tr><tr align="left" valign="top"><td> argarray</td><td>Array position of the parameter (if you need to find it by array 
+ number). </td></tr></table><p>Make certain your function is in list.jsp or the file you specify using 
+ the Include property of the List Page Type. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Width</td>
+                <td>Width of the Element in pixels. If you do not specify a value, the Element 
+ will be as wide as its content.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Height</td>
+                <td>Height of the Element in pixels. If you do not specify a value, the Element 
+ will be as high as its content.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Left</td>
+                <td>Distance between the left edge of the Element and the left edge of the 
+ screen. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Top</td>
+                <td>Distance between the top edge of the Element and the top of the screen.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Reference Element for Search Bar Position</td>
+                <td>The height and top edge of the AdvancesSearch Element will be aligned 
+ with the identifier (ID attribute) of the HTML element you specify here. 
+ The default is contentdiv.<br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Search Bar Container HTML Element</td>
+                <td> The identifier (ID attribute) of the HTML element you specify here will 
+ enclose the advancedsearch Element. The default is searchtd. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

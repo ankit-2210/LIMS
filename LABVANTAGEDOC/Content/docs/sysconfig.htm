@@ -1,0 +1,2061 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>System Configuration Tools</title>
+        <meta name="description" content="Describes System Configuration options such as Security, Automation, User, Logging/Stats, Configuration Transfer, API, etc." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        
+</head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          System Configuration</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SecurityOptions">Security Options</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#AutomationOptions">Automation Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#PollandSchedulingOptions">Poll and Scheduling Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#ServerPingOptions">Server Ping Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#HousekeepingSettings">Housekeeping Settings</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#UserOptions">User Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#LogonOptions">Logon Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#BusinessObjectsOptions">Business 
+                    Objects Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#AnimationOptions">Animation Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#NotificationOptions">Notification Options</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#LoggingandStatsOptions">Logging and Stats Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#LoggingOverview">Logging Overview</a>
+                                            </p>
+                                            <p class="index2"><a href="#LogOptions">Log Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#AdditionalLoggingInformation">Additional Logging Information</a>
+                                            </p>
+                                            <p class="index2"><a href="#LabVantageLoggingAPI">LabVantage Logging API</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ConfigurationTransferOptions">Configuration 
+                    Transfer Options</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#APIOptions">API Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#CustomBusinessRulesSDCRules">Custom 
+                    Business Rules (SDC Rules)</a>
+                                            </p>
+                                            <p class="index2"><a href="#CustomSQLRegister">Custom 
+        SQL Register</a>
+                                            </p>
+                                            <p class="index2"><a href="#ExecSQLAction">ExecSQL Action</a>
+                                            </p>
+                                            <p class="index2"><a href="#ActionLockingOptions">Action Locking Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#DynamicClassLoading">Dynamic Class Loading</a></p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#MiscellaneousOptions">Miscellaneous Options</a>
+                                            </p>
+                                            <p class="index2"><a href="#ApplicationSettings">Application 
+                    Settings</a>
+                                            </p>
+                                            <p class="index2"><a href="#MailSettings">Mail Settings</a>
+                                            </p>
+                                            <p class="index2"><a href="#RSetandSQLControl">RSet and SQL 
+                    Control</a>
+                                            </p>
+                                            <p class="index2"><a href="#StabilityDataDefinitions">Stability Data Definitions</a>
+                                            </p>
+                                            <p class="index2"><a href="#Translations">Translations</a>
+                                            </p>
+                                            <p class="index2"><a href="#FileManagement">File Management</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SecurityOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Security Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="lines"><b>Option</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Max Logon Attempts</td>
+                <td class="lines"><p>Default is 3. Indicates the number of times a user can incorrectly enter a password before the account enters a cooldown period or is disabled. If additional cooldown attempts are allowed (next setting), the account will be disabled after all attempts have been exhausted. Disabled accounts can only be re-enabled manually from the list page by an administrator.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines">Additional cooldown attempts</td>
+              <td class="lines"><p>Default is zero (disabled). Indicates the number of times a user can continue to enter an incorrect password. This is in addition to the number of &quot;Max Logon Attempts&quot;. After the Max Logon Attempts have been used, each subsequent additional failed attempt will require a longer wait time before another attempt is allowed. Each failed attempt extends the wait time up to the &quot;Max cooldown time&quot; or until the &quot;Max Logon Attempts&quot; plus &quot;Additional cooldown attempts&quot; is reached. The cooldown time gets reset if the 'forgot password' option is used on the logon page. Also, the cooldown time is reset if a system administrator uses 'Enable User' on the user list page. </p>
+              <p>Example of a user account that has entered the cooldown period as seen from the User List page:</p>
+              <p><img src="../images/security/cooldown.jpg" width="941" height="158" alt=""/></p></td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines">Max cooldown interval</td>
+              <td class="lines">Default is 3600 seconds or one hour. Using this value and the number of &quot;Additional cooldown attempts&quot;, LabVantage calculates an increasingly higher percentage of this time as a delay until the next logon attempt is allowed. During this cooldown interval, the user will see the message &quot;Too many invalid logins, try again later&quot;</td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines">MFA Option<br />MFA Provider<br />Portal MFA Option<br />Portal MFA Provider<br /></td>
+              <td class="lines">See <a href="security/mfa.htm">Multi-Factor Authentication</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Log Successful Logons</td>
+                <td class="lines">Determines if a log entry is generated each time a user successfully 
+      logs in. Log entries are generated in the Tracelog table.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Log Logon Failures</td>
+                <td class="lines">Determines if a log is generated each time a user fails 
+      a login attempt. Log entries are generated in the Tracelog table.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Disable Legacy Session Tracking</td>
+                <td class="lines">Determines if an audit record is generated for every successful 
+      logon attempt. This is disabled by default.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Password Expiry Warning</td>
+                <td class="lines">Determines the number of days before a password expires 
+      that a user is notified of the pending password expiry.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Password Expiry Days</td>
+                <td class="lines">Used to determine the new expiry date of a password after 
+      is has been reset by the system. An absolute expiry date for a password 
+      can be set in user maintenance.</td>
+            </tr>
+            <tr align="left" valign="top">
+              <td class="lines">Reset Password link expiry:</td>
+              <td class="lines">When a user clicks the Forgot Password link on the <a href="gui/GUI.htm#LogonPage">logon page</a>, they will be sent an email allowing them to reset their password. The link in this email will expire after the time period specified (in minutes). Defaults to 30 minutes.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Disable User on Password Expiry</td>
+                <td class="lines">Determines if the user is disabled when the password expires. If 'No', the user may acess the system after the password is expired if they change their password during the next logon attempt.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Case Sensitive Passwords</td>
+                <td class="lines">This setting was removed from LabVantage in version 8.6. All users must now enter a password that matches the upper and lower-case characters  of their password.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Default Password</td>
+                <td class="lines">Determines the default password when a new user is created 
+      by copying another or when using a template. If this value is not populated, LabVantage will assign a random password for the administrator to alter after the new account has been saved. The value you enter here is not checked against your password validation rules. Make sure any value you enter for this default will conform to your password complexity rules or new accounts created by a template or through a copy will generate an error thus blocking the creation of such accounts.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Disable Electronic Signature</td>
+                <td class="lines"> Determines if all ESig dialogs configured and called from 
+      buttons on the advancedtoolbar Element are globally disabled. This overrides 
+      all button configurations, i.e., ESig dialogs will not be shown even if 
+      a button is configured with ESig required. In the OOB configuration, the 
+      default is set to "No" (meaning "do not disable").
+<p>The following ESig configurations are not affected by this property:</p><table style="margin-top: 0.5em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> ESig configured for <a href="ctt/ctt.htm#ImportingItems">CTT Imports</a> are not 
+            affected, as ESig during import is determined at time of export.</td></tr><tr align="left" valign="top"><td>•</td><td><a href="workflows/WorkflowTaskStepDefinitions.htm#ESigStep">ESigStep</a> 
+            Workflow Task Step Definitions are not affected, as they are defined 
+            within a Workflow. However, an ESig dialog opened from a Workflow 
+            Step button observes this property setting.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="AutomationOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Automation Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>All nodes of a cluster participate in Automation or background process unless otherwise configured to be excluded from such activity. See <a href="../concepts/concepts_actions.htm#ActionProcessing">Concepts of Actions</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PollandSchedulingOptions"></a>Poll and Scheduling Options</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These options configure the pollers that are created on the LAM to poll the 
+  ToDo List. For an overview of the automation system, see <a href="../concepts/concepts_actions.htm">Concepts 
+  of Actions</a>.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">ToDoList Poll Interval</td>
+                <td valign="TOP" class="lines">Time interval (in seconds) that an automation engine will poll the ToDo List to process awaiting Event Triggers (Actions or other events awaiting execution). This setting defines the maximum delay after adding a todolist entry and a dormant automation server waking up. This should be on the order of 1-10s, depending on the responsiveness of the automation engine required.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">ToDoList Processors</td>
+                <td valign="TOP" class="lines"> Number of threads per server that can simultaneously process Actions from the ToDo List. For example, a LabVantage installation with a load balancer in front of two LIMS serves will run a total of 20 threads when this number is set to 10. Setting this value too low may result in poor performance and scalability. The default is 10. Entries on the ToDoList are NOT guaranteed to get executed (i.e. complete) in the order in which they were added in a multi-threaded or multi-server environment. To address this, "ToDoList Groups" are available.</td>
+            </tr>
+            <tr>
+              <td valign="TOP" class="lines">ToDoList Buffer</td>
+              <td valign="TOP" class="lines">Time interval in milli-seconds. When processing a backlog of todolist entries, this slight delay allows for threads to get synchronized before grabbing more entries to process. Setting this value &gt;0 reduces the number of singleton 'next entry' requests. If set to zero, the perpetual poller will fetch the next todolist immediately after the last one completes. This may lead to a spike in todolist selects. Setting this to non-zero introduces a dampening affect to allow multiple threads to complete before fetching the next number of waiting items.</td>
+            </tr>
+            <tr>
+              <td valign="TOP" class="lines">ToDoList Logging</td>
+              <td valign="TOP" class="lines">Yes or No. Yes enables database-level logging in the todolistlog table. Note that log entries here are only retained for 14 days. These logs can only be viewed using a query (or report) against the database.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Task Poll Interval</td>
+                <td valign="TOP" class="lines"> Time interval (in seconds) that the Task table (in the database) is polled. At poll time, the Task is transferred from the Task table to the ToDo List. The default is 60 seconds. If you are not using scheduled Tasks, you should set this interval to zero. 
+                    <p>Tasks are pre-scheduled up to the next Task Poll Interval. For example, if you schedule a Task to occur every minute, you can set the Task Poll Interval to poll every 5 minutes. At poll time, 5 Tasks are transferred to the ToDoList. One Task will be due immediately, while the remaining four Tasks will be due one minute apart. In this case, you would set the ToDoList Poll Interval to 60 seconds.</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Schedule Poll Interval</td>
+                <td valign="TOP" class="lines">Time interval (in seconds) that the Event Scheduler 
+      and the Task Executor poll (query) the SchedulePlanItem table to determine 
+      if any Events must be generated or any Tasks are scheduled to be run (see 
+      <a href="scheduler/scheduler_principles.htm#SchedulerMechanicsInternalMechanismsPolling">Polling</a> 
+      in the <a href="scheduler/scheduler_principles.htm">Scheduler</a>). Set 
+      this to zero if you are not using the Scheduler.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Timeout Poll Interval</td>
+                <td valign="TOP" class="lines"> Time interval (in seconds) that LabVantage 
+      checks to see if the current user should be logged off. The default is 60 
+      seconds. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#ebebeb"><td class="lines"><b>Item</b></td><td class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Remove connections that have not been used for more 
+            than:</td><td class="lines">Time period (in seconds) after which the current LabVantage 
+            user will be logged off if the user has not accessed the Applications 
+            Server. The default is 3600 seconds.</td></tr><tr align="left" valign="top"><td class="lines">Remove locks that have not been used for more than:</td><td class="lines">Time period (in seconds) after which locked data that 
+            has not been modified will be unlocked.</td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Default Scheduler Execute Ahead</td>
+                <td valign="TOP" class="lines">Default period ahead of the Schedule Date that 
+      Scheduled Tasks are executed. In general, this is explicitly defined in 
+      a Schedule Plan (see <a href="scheduler/scheduler_principles.htm">Scheduler 
+      Principles</a>).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ServerPingOptions"></a>Server Ping Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These options determine how long an active LabVantage 
+  server is registered in the Admin database based on monitoring conducted by 
+  the LabVantage Automation Manager <a href="../concepts/concepts_actions.htm#ActionProcessing"></a>.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Sever Ping Interval</td>
+                <td valign="TOP" class="lines"> Each LabVantage server will update the Admin 
+      database to indicate that it is still alive once during each "Server 
+      Ping Interval" (specified in seconds).</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Server Latency</td>
+                <td valign="TOP" class="lines">Any LabVantage server that has not pinged the 
+      Admin database during the "Server Latency" period (in seconds) 
+      will be removed from the Admin database. This should be set to approximately 
+      three times the "Server Ping Interval".</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Poll Server Commands</td>
+                <td valign="TOP" class="lines"> Frequency with which servers in a cluster 
+      check to see if there are any notifications or cache reset commands sent 
+      from other servers.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="HousekeepingSettings"></a>Housekeeping 
+        Settings </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These options determine when unwanted or unnecessary 
+  data are removed.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">WebPage History Retention Time</td>
+                <td valign="TOP" class="lines"> Time period (in days) LabVantage retains the 
+      history of Web pages accessed by a user. Set to zero to disable.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Bulletin Retention Time</td>
+                <td valign="TOP" class="lines">Time perios (in days) LabVantage retains a 
+      copy of Bulletins stored in the database. Set to zero to disable. Reducing 
+      this may improve system performance. </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Connection Log Retention Time</td>
+                <td valign="TOP" class="lines">Time period (in days) LabVantage retains the 
+      Connection Log of all connections made to the LabVantage server. Set to 
+      zero to disable. </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Department Assignment History Retention Time</td>
+                <td valign="TOP" class="lines"> <font color="#FF0000"></font> Time period 
+      (in days) LabVantage retains the Department Assignment History. Set to zero 
+      to disable.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="UserOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        User Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LogonOptions"></a>Logon 
+        Options </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td class="lines"><b>Option</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Default Language</td>
+                <td class="lines">The default language for all users of the system. This option 
+      can be overridden at the user level.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BusinessObjectsOptions"></a>Business 
+        Objects Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These are global (system-wide) defaults for connecting to Business Objects 
+  (BO). User (user-specific) overrides can be defined at the user level (see <a href="maint/usersroles.htm#UserProfile">User 
+  Profile</a> in <a href="maint/usersroles.htm">Users and Roles</a>).</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="112" class="lines"><b>Option</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO URL</td>
+                <td class="lines"> URL for accessing BO Web Services.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO CMS Name</td>
+                <td class="lines">Name of the CMS process.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Username</td>
+                <td class="lines"> Current user's username to access the Business Objects 
+      server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Password</td>
+                <td class="lines">Current user's password to access the Business Objects server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Authentication Type</td>
+                <td class="lines">Defines how the BO CMC server authenticates a user. Possible 
+      values:<br /><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Enterprise</td></tr><tr align="left" valign="top"><td>•</td><td>LDAP</td></tr><tr align="left" valign="top"><td>•</td><td>Windows AD</td></tr><tr align="left" valign="top"><td>•</td><td>Windows NT</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Root Folder Name</td>
+                <td class="lines">Name of the Business Objects root folder.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Connection Timeout (Seconds)</td>
+                <td class="lines"> Connection timeout (in seconds) for closing idle connections 
+      to the Report Server.
+<table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"> <b>NOTE:</b></td><td>&#160;</td><td class="lines">Timeout is expressed in seconds in LabVantage 8.4.1 
+            and higher LabVantage 8.4.x Maintenance Releases.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Crystal Date Format</td>
+                <td class="lines">Date format to use for BO Crystal Reports (defaults to MM/dd/yyyy 
+      H:m:ss a).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Desktop Date Format</td>
+                <td class="lines">Date format to use for BO Desktop Reports (defaults to MM-dd-yyyy 
+      H:m:s).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">BO Webi Date Format</td>
+                <td class="lines">Date format to use for BO WebI Reports. The required format is yyyy-MM-dd'T'HH:mm:ss.SSS'Z'.</td>
+          </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" width="112" class="lines">Test Connection</td>
+                <td class="lines"> Establishes a connection to the BO server and tests the 
+      BO-LabVantage connection and configuration. If successful, displays a message 
+      such as: 
+      <table style="margin-left: 1em;" class="lines" border="0" cellspacing="0" cellpadding="2"><tr><td>BO Connection Success.<br />
+            The Server http://&lt;hostname:port&gt; is responding.<br />
+            Webservice BiPlatform is responding.<br />
+            WebService Report Engine is responding.</td></tr></table><p>Here is an example of what an unsuccessful test might yield:</p><table style="margin-left: 1em;" class="lines" border="0" cellspacing="0" cellpadding="2"><tr><td>The Connection Failed.<br />
+            1. Check the profile properties (BOURL, BOUsername, BOPassword, BOAuthentication 
+            Type).<br />
+            2. Check BO URL is correct.<br />
+            3. Check Central Management Server Service is up on BO Server.</td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AnimationOptions"></a>Animation 
+        Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These enable/disable the user interface animations:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td bgcolor="#DCDCDC" class="lines"><b>Property</b>
+                </td>
+                <td bgcolor="#DCDCDC" class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Enable Menu Animations</td>
+                <td rowspan="3" class="lines">Yes/No enables/disables the specified animations.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Enable Fade-in &amp; Fade-out Animations</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Enable Resize-in &amp; Resize-out Animations</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="NotificationOptions"></a>Notification 
+        Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These specify default notification formats:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td bgcolor="#DCDCDC" class="lines"><b>Property</b>
+                </td>
+                <td bgcolor="#DCDCDC" class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Notifications Format</td>
+                <td class="lines">Default format (Email or Bulletin) used by the <a href="../actions/sapphire/action/SendBulletin.html">SendBulletin</a> 
+      Action to send notifications.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="LoggingandStatsOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Logging and Stats Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LoggingOverview"></a>Logging Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table class="linesblk" width="560" border="0" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table width="550" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;"> <img src="../images/base/Log4J.jpg" width="150" height="34" alt="" /></p>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <p style="margin-top: 0.5em;">LabVantage uses Apache log4j for all 
+              logging operations.</p>
+                                <p>For more information, visit <a href="http://logging.apache.org/log4j" target="_blank">http://logging.apache.org/log4j</a>.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table class="linesblk" width="500" border="0" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 0em;margin-bottom: 0.3em;"> <img src="../images/base/warnicon.jpg" width="40" height="35" alt="" /></p>
+                            </td>
+                            <td width="430">
+                                <p style="margin-top: 0.3em;margin-bottom: 0em;">If developing code, 
+              you must use the public <a href="#LabVantageLoggingAPI">LabVantage 
+              Logging API</a>.</p>
+                                <p style="margin-top: 0.3em;margin-bottom: 0em;"> You cannot use private 
+              classes to log anything.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p><a href="#LogOptions">Log Generation Options</a> are defined in the 
+  LABVANTAGE_HOME\applications\APPLICATION_HOME\labvantagelogging.props file. 
+  LabVantage provides a Log Generation Interface that lets you choose these options 
+  and thereby determine how this file is populated. LabVantage outputs messages 
+  to these logs according to the chosen options:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#DCDCDC"><b>Log</b> </td>
+                <td class="lines" bgcolor="#DCDCDC"><b>Contents</b> </td>
+                <td class="lines" bgcolor="#DCDCDC"><b>Location</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">LabVantage Log</td>
+                <td class="lines">All messages (can be filtered to log only specific types 
+      of messages).</td>
+                <td class="lines">LABVANTAGE_HOME\applications\APPLICATION_HOME\logs\labvantage.log</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Error Log</td>
+                <td class="lines">Errors (also logged in the LabVantage Log).</td>
+                <td class="lines">LABVANTAGE_HOME\applications\APPLICATION_HOME\labvantage_errors.log</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Startup Log</td>
+                <td class="lines">LabVantage Startup information (also logged in the LabVantage 
+      Log).</td>
+                <td class="lines">LABVANTAGE_HOME\applications\APPLICATION_HOME\labvantage_startup.log</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Security Violations Log</td>
+                <td class="lines">All security violations generated by the RejectRequest filter 
+      (also logged in the LabVantage Log).</td>
+                <td class="lines">LABVANTAGE_HOME\applications\APPLICATION_HOME\labvantage_securityviolations.log</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Statistics/Thread Log</td>
+                <td class="lines">Statistical information concerning various LabVantage operations.</td>
+                <td class="lines">There is no log file for this. Statistics are displayed 
+      in System Admin → Monitoring → Performance Statistics.</td>
+            </tr>
+        </table>
+        <p>Access the Log Generation Interface interface through System Admin → 
+  Configuration → System Configuration → Logging and Stats Options. 
+  The options below are provided for generating logs. Each can be enabled/disabled.</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="6"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Choose a Logging Type</span> </h2></td>
+          </tr>
+          <tr>
+            <td height="4" bgcolor="#B5CEDE"></td>
+          </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#DCDCDC"><b>Option</b> </td>
+                <td class="lines" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Custom Logging Configuration</td>
+                <td class="lines">If you are familiar with log4j, choosing "Custom" lets you 
+      write your own logging file by editing the labvantagelogging.props file 
+      and managing it yourself.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Managed Logging Configuration</td>
+                <td class="lines">If you are not familiar with log4j, choosing "Managed" provides 
+      an interface to define logging options. Your choices are used to automatically 
+      populate the labvantagelogging.props file. If you choose this option, make 
+      certain you backup any custom logging files that have been created.</td>
+            </tr>
+            <tr align="left" valign="top">
+              <td bgcolor="#EBEBEB" class="lines">Separate these databases into their own logs</td>
+              <td class="lines">When enabled, logging is directed to a log for a specific database. Provide a Comma-separated list of databases. Each listed database  will have its own logs. 
+                <table border="0" cellspacing="0" cellpadding="2">
+                  <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                    <td>&#160;</td>
+                    <td class="lines"> Some processing does not have database context, these logs remain in labvantage.log. </td>
+                  </tr>
+                </table>
+                <p>Log files are labelled Labvantage.[databaseid].log.  
+                STARTUP log entries will be duplicated into these database-specific logs.</p>
+              </td>
+          </tr>
+        </table>
+    <p>LabVantage uses the following log file format:</p>
+        <p style="margin-left: 1em">%-23d %-5p [#%X{threadid}] %-30X{logcontext} : %m%n</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="lines"><b>NOTE:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines"> The <a href="logfileviewer/LogFileViewer.htm">Log File 
+      Viewer</a> provides a convenient method of downloading LabVantage log files, 
+      as well as a set of tools to parse and analyze the logs.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="lines"><b>NOTE:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines"> The <a href="logfileviewer/LogFileViewer.htm">Log File 
+      Viewer</a> relies on the log file format shown above. If custom logging 
+      changes this format, the Log File Viewer may not work (including Snapshotting).</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td height="6"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Diagnostic Logging</span></h2></td>
+          </tr>
+          <tr>
+            <td height="4" bgcolor="#B5CEDE"></td>
+          </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5" style="margin-left: 1em;">
+          <tr align="left" valign="top">
+            <td class="lines" bgcolor="#DCDCDC"><b>Option</b> </td>
+            <td class="lines" bgcolor="#DCDCDC"><b>Description</b> </td>
+          </tr>
+          <tr align="left" valign="top">
+            <td bgcolor="#EBEBEB" class="lines">Create Diagnostic Log for:</td>
+            <td class="lines"><p>Create a Log file for a specific class of entry-point. Choose the entry-point class in the dropdown. This creates the log file labvantage.diag.log (or labvantage.[databaseid].diag.log). This logs entire thread durations, but filters by specified classes of entry-points (according to the selection in the dropdown). For example, if you are working on an enhancement to RESTful WebServices, you can enable a diagnostic log that specifically logs threads that are initiated by a RESTful web-service call (and everything down-steam).</p>
+              <p>&#160;</p>
+              <p>Selecting &quot;For User&quot; allows logging for a specific User. When selected a dropdown is provided where you can select a User.<br />
+              This logs entire threads (for all entry-points) initiated by a given User (based on the connectionid).<br />
+              If a User logs into the browser, but also has &quot;process-as&quot; ToDoList entries, the diagnostic log will contain both ToDoList and Browser requests for that User.</p>
+            <p>&#160;</p>
+            <p>To help read a diagnostic log a physical break is added when switching between diagnostic modes.<br />
+            </p></td>
+          </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LogOptions"></a>Log 
+        Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table class="linesblk" width="430" border="0" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 0em;margin-bottom: 0.3em;"> <img src="../images/base/warnicon.jpg" width="40" height="35" alt="" /></p>
+                            </td>
+                            <td width="350">
+                                <p>Unless otherwise noted, changes made to these logging options affect 
+              all databases.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>LabVantage 
+      Log </b> </td>
+            </tr>
+        </table>
+        <p>Filter levels for the LabVantage Log:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Level</b> </td>
+                <td class="lines"><b>Items Logged</b> </td>
+                <td class="lines"><b>Comments</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Error</td>
+                <td class="lines"> Error messages only.</td>
+                <td class="lines">Minimizes logging when LabVantage is idle.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Info</td>
+                <td class="lines"> Information messages only.</td>
+                <td class="lines">Minimizes logging when LabVantage is idle.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Debug</td>
+                <td class="lines"> Debug messages only.</td>
+                <td class="lines">Causes log file to rapidly increase in size.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">All</td>
+                <td class="lines">All of the above.</td>
+                <td>&#160;</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1.5em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="lines"><b>NOTE:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines">
+                    <p style="margin-top: 0em; margin-bottom: 0.5em">Action properties are truncated 
+        at 2000 characters in the property block of the Labvantage Log (below) 
+        unless the level is set to "Debug". </p>
+                    <p class="code1"><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">++++++++++</font> Processing Action AddSDI for [database|(system)123456]<br /><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">++</font> allow=<font color="#FF0000">Y</font><br /><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">++</font> actionid=<font color="#FF0000">AddSDI</font><br /><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">++</font> sdcid=<font color="#FF0000">Sample</font><br /><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">++</font> timestamp=<font color="#FF0000">1546532222508</font><br /><font color="#006600">INFO [#325]</font> <font color="#0000FF">ACTIONSERVICE:</font><font color="#0000FF">+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++</font></p>
+                </td>
+            </tr>
+        </table>
+        <p>Log file generation methods:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Method</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Rolling</td>
+                <td class="lines">Grows to the specified Maximum Size ("Max Size"), then rolls 
+      over into the specified number of Backup files ("Backups").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Daily (or date-based)</td>
+                <td class="lines">Rolls over into backup files based on the specified "Date 
+      Pattern".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Continuous</td>
+                <td class="lines">Grows unchecked... unless "Reset file on startup" is set, 
+      and a restart occurs.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Error 
+      Log </b> </td>
+            </tr>
+        </table>
+        <p>Log file generation methods:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Method</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Rolling</td>
+                <td class="lines">Grows to the specified Maximum Size ("Max Size"), then rolls 
+      over into the specified number of Backup files ("Backups").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Daily (or date-based)</td>
+                <td class="lines">Rolls over into backup files based on the specified "Date 
+      Pattern".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Continuous</td>
+                <td class="lines">Grows unchecked... unless "Reset file on startup" is set, 
+      and a restart occurs.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Startup 
+      Log </b> </td>
+            </tr>
+        </table>
+        <p>Startup files are recreated each time LabVantage is started. You can retain 
+  the specified number of "Backups" (each is dated).</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Method</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Enable</td>
+                <td class="lines">Generates the startup log, which contains all startup messages 
+      output by LABVANTAGE. See <a href="#LoggingOverview">Logging Overview</a> 
+      for file locations.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Backups</td>
+                <td class="lines">Number of dated backup files to be retained.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Security 
+      Violations Log </b> </td>
+            </tr>
+        </table>
+        <p>These options are available for logging security violations.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Method</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Enable</td>
+                <td class="lines">Generates the security violations log, which contains all 
+      violations generated by the RejectRequest filter. See <a href="#LoggingOverview">Logging 
+      Overview</a> for file locations.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Log SQL Snippets</td>
+                <td class="lines">Enabling this allows the RejectRequest filter to log potential 
+      SQL snippets found in requests. This is helpful for finding embedded SQL 
+      or SQL snippets that may require obfuscation or special handling.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Statistics/Thread 
+      Log </b> </td>
+            </tr>
+        </table>
+        <p>This offers options to enable gathering of statistics and thread logs at the 
+  respective debug level.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Option</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Enable</td>
+                <td class="lines"> Enabling this displays statistics System Admin → 
+      Monitoring → Performance Statistics. 
+      <p>After changing this setting, you must restart the Application Server 
+        in order for the change to take effect.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Log Trace</td>
+                <td class="lines">Enabling this provides additional entries at the trace level.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Snapshot 
+      Folder </b> </td>
+            </tr>
+        </table>
+        <p>You must set this before using the <a href="logfileviewer/LogFileViewer.htm">Log 
+  File Viewer</a>.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="lines"><b>Option</b> </td>
+                <td class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Snapshot Folder</td>
+                <td class="lines"> Specify a snapshot folder if you wish to use the <a href="logfileviewer/LogFileViewer.htm">Log 
+      File Viewer</a>. In a clustered environment, ALL nodes in the cluster should 
+      point to the same folder. In a non-clustered environment, consider setting 
+      this value to APPLICATION_HOME/snapshots.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AdditionalLoggingInformation"></a>Additional 
+        Logging Information</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Log files contain the ConnectionId against most messages at the Info and 
+      Error level (and where possible for other logging levels). This is truncated 
+      to show only the last 13 (unique) digits to facilitate tracing a user request.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The logger name display reflects where the logging originated.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Web component logging (servlets and tags) is in the LabVantage Log to 
+      facilitate tracing a user request.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LabVantageLoggingAPI"></a>LabVantage 
+        Logging API</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The <a href="../javadoc/sapphire/util/Logger.html" target="_blank">sapphire.util.Logger</a> 
+  class is the standard (public) Java API for LabVantage Logging.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" width="129" bgcolor="#DCDCDC"><b>When working in...</b>
+                </td>
+                <td class="lines" bgcolor="#DCDCDC"><b>This is available...</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines" width="129">Java classes</td>
+                <td class="lines">
+                    <p style="margin-top: 0em;margin-bottom: 0.5em;"> In Java code, the "logger" 
+        variable in sapphire.util.Logger is available and exposed throughout the 
+        LabVantage APIs as a variable in the code. For example, in BaseAction, 
+        there is a database object available to provide database access the database. 
+        Similarly, there is also a logger object available, e.g.,</p>
+                    <p class="code1">logger.info( "some information" ); // Logs some information</p>
+                    <p class="code1">or</p>
+                    <p class="code1">logger.error( "found an error", e ); // Prints the error 
+        stack trace in the LabVantage Log</p>
+                    <p>Note that if you pass an exception into logger.stackTrace, it will go 
+        to the LabVantage Log rather than system.out.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines" width="129">JSPs</td>
+                <td class="lines">In Java scriptlets within the &lt;sapphire:page&gt; tag 
+      (JSPs), the logger variable is explicitly exposed within the tag.</td>
+            </tr>
+        </table>
+        <p>In addition to these implicit (available and exposed) logger objects, sapphire.util.Logger 
+  also contains static methods. In cases where the implicit logger object is not 
+  exposed, you can use these (or create your own instance of the Logger class).</p>
+        <table class="linesblk" border="0" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 0.5em;margin-bottom: 0.3em;"> <img src="../images/base/warnicon.jpg" width="40" height="35" alt="" /></p>
+                            </td>
+                            <td>
+                                <p style="margin-top: 0.3em;margin-bottom: 0em;">Use only sapphire.util.Logger. 
+              Do not use private classes to log anything. Follow these requirements:</p>
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>•</td>
+                                        <td>Do not use system.out and printStackTrace (which goes to system.out) 
+                  to log anything. No private trace classes are to be used. The 
+                  (private) Opal Logger class has been deprecated. </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>•</td>
+                                        <td>Do not log SQL statements as debug messages. The sapphire.util.DBUtil 
+                  class logs the SQL it is executing at the Debug level.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>•</td>
+                                        <td>Manage error conditions with consistency and care. If you 
+                  catch an error, do something appropriate with it... such as 
+                  this:</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>1.</td>
+                                        <td>Log it with the Logger API:</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 2.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>a.</td>
+                                        <td>If your class is extending one of the base classes, chances 
+                  are that there is a logger object exposed. This has numerous 
+                  methods to log an error including logger.stackTrace( e ).</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 2.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2" alt="" >
+                                    <tr align="left" valign="top">
+                                        <td>b.</td>
+                                        <td>If the logger variable is not exposed then you may have logError 
+                  methods exposed. Most of these take a message and a Throwable 
+                  as arguments - make sure you pass the Exception so it gets logged 
+                  automatically.</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 2.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>c.</td>
+                                        <td>As a last resort, use the Logger.logError() methods or the 
+                  Logger.logStackTrace() method.</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>2.</td>
+                                        <td>Pass it to the class error method. As with "b" above, many 
+                  of the classes have methods to log errors. These have generally 
+                  been extended to accept a throwable and will log it automatically.</td>
+                                    </tr>
+                                </table>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>3.</td>
+                                        <td> Pass it into the new exception that you are re-throwing. 
+                  <p>For example, when you trap an IOException or SQLException, 
+                    throw a new sapphireexception with a meaningful message. Make 
+                    sure you pass the exception into the sapphireexception as 
+                    the root cause. It will be properly logged.</p></td>
+                                    </tr>
+                                </table>
+                                <p> To reiterate... please do not add printStackTrace statements.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <p><a name="ConfigurationTransferOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Configuration Transfer Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>These apply to the <a href="ctt/ctt.htm">Configuration Transfer Tools</a>: 
+</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td bgcolor="#DCDCDC" class="lines"><b>Property</b>
+                </td>
+                <td bgcolor="#DCDCDC" class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Checksum processing</td>
+                <td class="lines">Controls how checksum information in files is handled:<br /><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Ignore ignores checksum errors and allows modified export files 
+ or files without checksum information to be imported.</td></tr><tr align="left" valign="top"><td>•</td><td>Warn displays a warning that the export file has been modified or 
+ does not have checksum information.</td></tr><tr align="left" valign="top"><td>•</td><td>Block does not allow modified files or files without checksum information 
+ to be imported. </td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Import processing</td>
+                <td class="lines"> Controls how the import of files is logged: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>File uses the settings in the import file to determine logging options.</td></tr><tr align="left" valign="top"><td>•</td><td>Log forces a log of the import.</td></tr><tr align="left" valign="top"><td>•</td><td>Esig prompts for a password and logs the import.</td></tr><tr align="left" valign="top"><td>•</td><td>Esig with with reason prompts for a password and reason and logs 
+ the import. </td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Default export directory</td>
+                <td class="lines">Deprecated as of LV 8.4. A configuration transfer will now export to the browser's download folder. Customized or legacy systems could have used this as the server-side directory to which a configuration transfer would write the export by default.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Default import directory</td>
+                <td class="lines">Deprecated as of LV 8.4. A configuration transfer will now import by allowing the user to choose a local file for upload. Customized or legacy systems could have used this as the server-side directory from which a configuration transfer would read the import by default.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="APIOptions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        API Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CustomBusinessRulesSDCRules"></a>Custom Business Rules (SDC Rules)</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This specifies the package that contains custom <a href="sdcrules.htm">SDC 
+  Rules</a>. See <a href="sdcrules.htm#CreatingSDCRules">CreatingSDCRules</a> 
+  for details regarding package registration.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CustomSQLRegister"></a>Custom 
+        SQL Register</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>SQLRegister is a security measure to help prevent execution of SQL passed from 
+  the client. If you have implemented a custom SQL register class, you must specify 
+  the full Java class name here (including the package). </p>
+        <p>To register the SQL, write a custom SQL register class that extends <a href="../javadoc/sapphire/ext/BaseSQLRegister.html">sapphire.ext.BaseSQLRegister</a>. 
+  An example is shown below.</p>
+        <table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+                <td align="left" valign="top">
+                    <p class="code0">/**</p>
+                    <p class="code0">*Example custom SQLRegister</p>
+                    <p class="code0">*/</p>
+                    <p class="code0">public class MySQLRegister extends BaseSQLRegister {</p>
+                    <p class="code1"> public String getSQLStatement( int sqlCode ) {</p>
+                    <p class="code2"> switch ( sqlCode ) {</p>
+                    <p class="code3"> case 30000:</p>
+                    <p class="code4"> return "select sampletypeid from s_product where 
+        producttype=?";</p>
+                    <p class="code3"> case 30001:</p>
+                    <p class="code4"> return "some other sqls";</p>
+                    <p class="code2"> }</p>
+                    <p class="code2"> return "";</p>
+                    <p class="code1"> }</p>
+                    <p class="code0">}</p>
+                </td>
+            </tr>
+        </table>
+        <p>After the SQL has been registered, you can write a class such as in the example 
+  below, which is an Ajax class that handles any Ajax request that passes sqlcode 
+  as a request parameter:</p>
+        <table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+                <td align="left" valign="top">
+                    <p class="code0">/**</p>
+                    <p class="code0"> * Example Ajax Request class to retrieve dataset by sqlcode</p>
+                    <p class="code0"> */</p>
+                    <p class="code0"> public class MyAjaxDataSetBySqlCode extends BaseAjaxRequest 
+        {</p>
+                    <p class="code1"> @Override</p>
+                    <p class="code1"> public void processRequest( HttpServletRequest request, 
+        HttpServletResponse response, ServletContext servletContext ) throws ServletException 
+        {</p>
+                    <p class="code2"> String sqlcode = request.getParameter( "sqlcode" 
+        );</p>
+                    <p class="code2"> AjaxResponse ajaxResponse = new AjaxResponse( request, 
+        response );</p>
+                    <p class="code2"> try {</p>
+                    <p class="code3">QueryProcessor queryProcessor = getQueryProcessor();</p>
+                    <p class="code3"> DataSet ds = queryProcessor.getSqlDataSet( sqlcode ); 
+        //call overloaded method with bind variables if needed</p>
+                    <p class="code3"> ajaxResponse.addCallbackArgument( "dataset", 
+        ds );</p>
+                    <p class="code3"> ajaxResponse.print();</p>
+                    <p class="code2"> }</p>
+                    <p class="code2"> catch ( Exception e ){</p>
+                    <p class="code3"> ajaxResponse.setError( e.getMessage() );</p>
+                    <p class="code3"> logError( e.getMessage(), e );</p>
+                    <p class="code2"> }</p>
+                    <p class="code1"> }</p>
+                    <p class="code0"> }</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExecSQLAction"></a>ExecSQL Action</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If you choose to use this, check <b>Make the ExecSQL action available in my 
+  configuration</b>.</p>
+        <table class="linesblk" style="margin-top: 0.5em;margin-left: 0.5em;" width="500" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <table width="490" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="middle">
+                                <img style="margin-top: 2em;margin-bottom: 0em;" src="../images/base/warning_w.jpg" width="47" height="42" alt="" />
+                            </td>
+                            <td width="423"><b>WARNING </b>
+                                <p>The ExecSQL Action is intended solely for low-level development 
+ under special circumstances. We do not document this Action because 
+ we strongly recommend you do not use it. ExecSQL provides low level 
+ access to the <a name="PRODUCT_NAME"></a>LabVantage database. Use of this Action may prevent 
+ you from upgrading your <a name="PRODUCT_NAME"></a>LabVantage Databases in the future. If you 
+ use it, you do so at your own risk.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ActionLockingOptions"></a>Action 
+        Locking Options</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Do you want Actions to automatically lock data?</td>
+                <td valign="TOP" class="lines"> Determines data locking behavior of Actions 
+      using RSets.</td>
+            </tr>
+        </table>
+        <p>Server-Side Actions that modify SDIs and/or Data 
+  Sets have the "applylock" property, which can lock the data in an RSet record 
+  while the Action is processing:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="lines"><b>Do you want Actions to automatically lock data?</b> </td>
+                <td class="lines"><b>Data Locking Behavior During Processing</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">Yes</td>
+                <td class="lines">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="lines"><b>Value of "applylock" in relevant Action</b> </td>
+                            <td class="lines"><b>Locking Behavior</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#F5F5F5" class="lines">Yes</td>
+                            <td class="lines">Locks data.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#F5F5F5" class="lines">No (default) </td>
+                            <td class="lines">Locks data.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" class="lines">No<br />
+      (default) </td>
+                <td class="lines">
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="lines"><b>Value of "applylock" in relevant Action</b> </td>
+                            <td class="lines"><b>Locking Behavior</b> </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#F5F5F5" class="lines">Yes</td>
+                            <td class="lines">Locks data.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#F5F5F5" class="lines">No (default)</td>
+                            <td class="lines">Does not lock data.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>The table below identifies Server-Side Actions that 
+  modify SDIs and/or Data Sets and support locking while the Action is processing. 
+  "Primary" indicates that the Action locks the SDIs, i.e., the Action returns 
+  data in the "primary" result set. If you require more information concerning 
+  the "primary" result set, see the <a href="tags.htm#sdi">sdi tag</a> 
+  descriptions and examples. </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5" width="600">
+            <tr bgcolor="#EBEBEB" align="left" valign="top">
+                <td width="150" class="lines"><b>Server-Side Action</b> </td>
+                <td width="150" class="lines"><b>Data Locked</b> </td>
+                <td width="150" class="lines"><b>Server-Side Action</b> </td>
+                <td width="150" class="lines"><b>Data Locked</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddChargeListItem.html" target="_top">AddChargeListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Charge List)</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditDataItem.html" target="_top">EditDataItem</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddDataItem.html" target="_top">AddDataItem</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditDataSet.html" target="_top">EditDataSet 
+      </a> </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddDataSet.html" target="_top">AddDataSet</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditPriceListItem.html" target="_top">EditPriceListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Price List)</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines">&#160;</td>
+                <td width="150" class="lines">&#160;</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditSDI.html" target="_top">EditSDI</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddPriceListItem.html" target="_top">AddPriceListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Price List)</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditSDIAddress.html" target="_top">EditSDIAddress</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddSDIAddress.html" target="_top">AddSDIAddress</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../act/edsdidt.htm" target="_top">EditSDIDetail 
+      </a> </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddSDIAttachment.html" target="_top">AddSDIAttachment</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EnterDataItem.html" target="_top">EnterDataItem</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddSDIDetail.html" target="_top">AddSDIDetail</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EnterDataSet.html" target="_top">EnterDataSet</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddSDISpec.html" target="_top">AddSDISpec</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/ReleaseDataItem.html" target="_top">ReleaseDataItem</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines">&#160; </td>
+                <td width="150" class="lines">&#160;</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/ReleaseDataSet.html" target="_top">ReleaseDataSet</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/AddSDIWorkItem.html" target="_top">AddSDIWorkitem</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/RemoveSDISpec.html" target="_top">RemoveSDISpec</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/ApplyDataItemLimits.html" target="_top">ApplyDataItemLimits</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/ResetDataSet.html" target="_top">ResetDataSet</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/ApplyDataSetLimits.html" target="_top">ApplyDataSetLimits</a>
+                </td>
+                <td width="150" class="lines"> all Data Sets</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataItemDate.html" target="_top">SetDataItemDate</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/CopyDataSet.html" target="_top">CopyDataSet</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataItemNumber.html" target="_top">SetDataItemNumber</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteChargeListItem.html" target="_top">DeleteChargeListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Charge List)</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataItemString.html" target="_top">SetDataItemString</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteDataItem.html" target="_top">DeleteDataItem 
+      </a> </td>
+                <td width="150" class="lines"> all Data Sets</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataSetDate.html" target="_top">SetDataSetDate</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteDataItemLimit.html" target="_top">DeleteDataItemLimit 
+      </a> </td>
+                <td width="150" class="lines">all Data Sets</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataSetNumber.html" target="_top">SetDataSetNumber</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteDataSet.html" target="_top">DeleteDataSet</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetDataSetString.html" target="_top">SetDataSetString</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeletePriceListItem.html" target="_top">DeletePriceListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Price List)</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetSDIDate.html" target="_top">SetSDIDate</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteSDI.html" target="_top">DeleteSDI</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetSDINumber.html" target="_top">SetSDINumber</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/DeleteSDIAddress.html" target="_top">DeleteSDIAddress</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetSDIString.html" target="_top">SetSDIString</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../act/delsdidt.htm" target="_top">DeleteSDIDetail 
+      </a> </td>
+                <td width="150" class="lines">primary</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/SetSDIWIIComplete.html" target="_top">SetSDIWIIComplete</a>
+                </td>
+                <td width="150" class="lines">primary</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditChargeListItem.html" target="_top">EditChargeListItem</a>
+                </td>
+                <td width="150" class="lines">primary (Charge List)</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/UnReleaseDataItem.html" target="_top">UnReleaseDataItem</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="150" class="lines"><a href="../actions/sapphire/action/EditDataApproval.html" target="_top">EditDataApproval</a>
+                </td>
+                <td width="150" class="lines">Data Set</td>
+                <td width="150" class="lines"><a href="../actions/sapphire/action/UnReleaseDataSet.html" target="_top">UnReleaseDataSet</a>
+                </td>
+                <td width="150" class="lines">all Data Sets</td>
+            </tr>
+        </table>
+        <a id="DynamicClassLoading"></a>
+        <p>&#160;</p>
+    <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+          <tr height="27">
+            <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Dynamic Class Loading</span></h2></td>
+            <td class="subsectionrow2">&#160; </td>
+          </tr>
+        </table>
+        <p>Dynamic class loading only effects <a href="attachments/attachment-handlers.htm">Attachment Handlers</a> and <a href="maint/reports.htm">Reports</a> that use Java or Talend jobs. This does not have any impact on the rest of the application. The <a href="policies/SecurityPolicy.htm">Security Policy</a> can be modified to enable and disable this feature. By default, this is disabled. To enable it you can turn on Java Based Attachments for Reports and for Attachment Handlers in the policy. There is also  a role that can be provided for those users who are allowed to manage JAR-based attachments.</p>
+        <p>Advantages of this approach include improved efficiency for  shared libraries and avoidance of clashes with the LabVantage-provided  libraries which are usually different than those used for other purposes.</p>
+<p>The Dynamic Class Loading library path is a directory  relative to the application server. This might be a shared network location for  developers to upload to and for clustered nodes to read from. When an  Attachment Handler or a Report is executed, the class loader uses a top down  approach and will only load JAR files it finds (not class files). It first  looks at the Dynamic Class Library folder and loads the custom classes and then  the product classes. It then goes through any additional files on the attached  SDI (Report or Attachment Handler) and loads those. Then it finally loads any  additional classes required from the System class loader (the LabVantage  Default).</p>
+<p>The default Library Path will be [applicationhome]/dynamicclasslibraries/. You can use this location for your JAR files, or you can edit this path. LabVantage will not validate your entry or create a folder for you in this path. Inside the default path you will find two folders: Product and Custom. Product contains any libraries LabVantage provides including routines.jar for support of Talend 7.2 Jobs.. Upgrades may change the contents of this folder. If you choose to relocate this library, be sure to copy these folders and their contents to the new location.
+Custom is where you provide any additional libraries. This is more efficient than just attaching them all to each Attachment Handler or Report and means you can centrally place all Talend-based libraries to cover your full driver development. The libraries are loaded once per clustered node. Use this location for the Job file as well and place any Jar files for the main job in the custom sub folder. If you do not point all nodes in a cluster to a common network share, then each node will need an identical path and a copy of all files you place here.
+</p>
+<a name="MiscellaneousOptions"></a>
+<p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Miscellaneous Options</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ApplicationSettings"></a>Application 
+        Settings </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td bgcolor="#DCDCDC" class="lines"><b>Property</b> </td>
+                <td bgcolor="#DCDCDC" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Web Application Base URL</td>
+                <td class="lines">URI of LabVantage Web application in use, in the format 
+      http://HOSTNAME:PORT/WEBAPP.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MailSettings"></a>Mail 
+        Settings </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#EBEBEB">
+                <td bgcolor="#DCDCDC" class="lines"><b>Property</b> </td>
+                <td bgcolor="#DCDCDC" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Mail Server (SMTP Host Name)</td>
+                <td class="lines">Name of your SMTP (mail) server. You need this in order 
+      to use the <a name="PRODUCT_NAME"></a>LabVantage "SendMail" Action and other 
+      email-related features.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Email 'From' Address</td>
+                <td class="lines">When mailing notifications of security violations, this 
+      is the source address specified on the email.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Security Email Address</td>
+                <td class="lines">Destination address when mailing notifications of security 
+      violations.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Additional Mail Server Connection Properties</td>
+                <td class="lines"> This can be used to interface with SMTP servers that require 
+      more properties such as a portid or TLS-encrypted connections.
+<p> Here are some examples:</p><p style="margin-left: 1em">mail.smtp.port=465</p><p style="margin-left: 1em">mail.smtp.starttls.enable=true</p><p style="margin-left: 1em">mail.smtp.ssl.enable=true</p><p style="margin-left: 1em">mail.smtp.socketFactory.class=javax.net.ssl.SSLSocketFactory</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Mail Server User Name</td>
+                <td class="lines">Username for your SMTP server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Mail Server Password</td>
+                <td class="lines">Password for your SMTP server.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RSetandSQLControl"></a>RSet 
+        and SQL Control </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These options let you choose how LabVantage uses RSets (locked <a href="tags.htm#SDIResultSetTypes">Result 
+  Sets</a>) to query for SDIs and apply the appropriate security privileges. </p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td valign="TOP" bgcolor="#EBEBEB" class="lines"><b>Option</b> </td>
+                <td valign="TOP" bgcolor="#EBEBEB" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Max rows per RSET query</td>
+                <td valign="TOP" class="lines"> Sets global (system-wide) limits on retrieved 
+      SDIs. This sets the maximum number of rows (records) that can be retrieved 
+      as the result of a single query. The default is unlimited. If the maximum 
+      is exceeded, a LabVantage Exception is generated. 
+      <p>This affects the number of rows only in an RSet, and does not apply to 
+        queries in general.</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Allow quotes in parameters</td>
+                <td valign="TOP" class="lines">
+                    <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Global 
+            Setting </b> </td>
+                        </tr>
+                    </table>
+      Users upgrading from LabVantage V3.x have problems using single quotes as 
+      part of data in a LabVantage Query. For example, a LabVantage Query with 
+      col in arg ('[arg]') has resulted in the necessity to enter arguments as 
+      A', 'B. 
+      <p>To deal with this, LabVantage provides a global, system-wide setting 
+        to allow or prevent using single quotes as part of data.</p><p>This setting works only with an Oracle DBMS. MS SQL Server does not support 
+        global setting because it does not support the session-specific variables 
+        that exist in Oracle packages.</p><p> The default is to prevent use of single quotes, which is the behavior 
+        of LabVantage DM0206 (V3.4) and onward. You can allow single quotes by 
+        adding a row to the SysConfig table, which is activated by the startup 
+        routine and active for the session:</p><table style="margin-left: 2em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines"><b>Value</b></td><td /><td bgcolor="#EBEBEB" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td /><td class="lines">No single quotes allowed.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td /><td class="lines">Single quotes allowed.</td></tr></table><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Argument-Level 
+            Setting </b></td></tr></table><p>In the Query Maintenance page, there is also an argument-level setting. 
+        This works with both Oracle and MS SQL Server DBMS, but it applies only 
+        to arguments in Query SDIs. This changes the allowquotes flag in the table 
+        containing the argument (reportparam.allowquotesflag).</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">RSET logging level</td>
+                <td valign="TOP" class="lines"> Determines how the RSetLog table logs all 
+      activity regarding RSets: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>PropertyValue</b></td><td /><td bgcolor="#DCDCDC" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Off (default)</td><td /><td class="lines">Off (no logging).</td></tr><tr align="left" valign="top"><td class="lines">Basic</td><td /><td class="lines">Logs statistics, start/stop time, and size.</td></tr><tr align="left" valign="top"><td class="lines">Query Info</td><td /><td class="lines">Adds query text and arguments for query-generated 
+            RSets.</td></tr><tr align="left" valign="top"><td class="lines">Full</td><td /><td class="lines">Adds everything else for all other create RSet types.</td></tr></table><p>In the RSetLogLevel column, a row is inserted at the beginning of RSet 
+        activity, then updated at the end. This happens in an autonomous transaction 
+        (Oracle); therefore, if RSet creation fails, activity information is still 
+        logged (a status column indicates such a case).</p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Embed security within RSet queries</td>
+                <td valign="TOP" class="lines">Determines whether security-related SQL is 
+      added directly to a query WHERE clause (Yes), or security is applied after 
+      to the results of the initial query (No). These values correspond to on/off 
+      in the SysConfig.RSetEmbedSecurity column. <br />
+      Note that adding security-related SQL to a WHERE clause may affect query 
+      performance. </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">SQL Statement Timeout</td>
+                <td valign="TOP" class="lines"> This sets the number of seconds SQL statements 
+      can run before a statement timeout error is generated. OOB, the default 
+      is set to 300 seconds. However, shorter timeouts may be required to achieve 
+      better protection for specific implementations. 
+      <p>This setting is implemented in the sapphire.util.DBUtil class, which 
+        is used by all LabVantage database APIs to execute SQL statements (database 
+        object provided to Actions, QueryProcessor, SDIProcessor). It is also 
+        implemented in Adhoc Query Hibernate database calls. </p></td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">SQL Obfuscation</td>
+                <td valign="TOP" class="lines">Determines whether SQL or SQL snippets sent 
+      to/from a browser client are obfuscated.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StabilityDataDefinitions"></a>Stability 
+        Data Definitions</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines"><b>Option</b>
+                </td>
+                <td valign="TOP" class="lines"><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Protocol Product SDC</td>
+                <td valign="TOP" class="lines">Used only with Stability, this is the KeyId 
+ of the SDC used for the Protocol Product.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Study Product Column</td>
+                <td valign="TOP" class="lines">Used only with Stability, this 
+ is the KeyId of the column used for the Study Product.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Translations"></a>Translations</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines" bgcolor="#EBEBEB"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Auto fill temporary translation table</td>
+                <td valign="TOP" class="lines">If set, the TransMasterTemp table is populated 
+      with text where no translation was found. </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Show Translations</td>
+                <td valign="TOP" class="lines">If set, all text that are translated server-side 
+      or client-side will be tagged.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="FileManagement"></a>File Management</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#EBEBEB">
+                <td valign="TOP" class="lines" bgcolor="#EBEBEB"><b>Option</b> </td>
+                <td valign="TOP" class="lines"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Maximum Upload File Size</td>
+                <td valign="TOP" class="lines">If set, this is the maximum size (in Mega Bytes) of 
+      files that can be uploaded. If not provided, this defaults to the servlet 
+      definition in the web application (web.xml) which is 10 MB. When dealing with Attachment uploads, 
+      this maximum can be overridden by the <a href="policies/AttachmentPolicy.htm">Attachment 
+      Policy</a>. This also sets the limit for <a href="sdms/sdms_external_collectors.htm">external SDMS Collectors</a>.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Maximum Download File Size</td>
+                <td valign="TOP" class="lines">If set, this is the maximum size (in Mega Bytes) of 
+      files that can be downloaded. If not provided, file size is not restricted 
+      by this property.</td>
+            </tr>
+            <tr>
+                <td valign="TOP" class="lines">Maximum Data File Size</td>
+                <td valign="TOP" class="lines">If set, this is the maximum size (in Mega Bytes) of 
+      files that can be uploaded as an example data file in <a href="datafile/datafiledef.htm">Data 
+      File Definition</a> maintenance. If not provided, this defaults to 1 Mb. 
+      If a value of less than zero is provided, this defaults to "Maximum 
+      Upload File Size".</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

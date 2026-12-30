@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Element">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal Maint Element</title>
+        <meta name="description" content="Describes the properties of a Stellar Maint Element." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal MaintStellarElement</h1>
+        <p>When a Stellar page is created using the <a href="maint-stellar-page-types.htm">MaintStellarPageType</a>, the MaintStellarElement and the MaintStellarPageType combine to create a page that can save new data or update existing data. This article explains the properties of the maint element for Stellar portal pages.</p><a name="StellarMaintElement"></a>
+        <h1>Stellar Maint Element</h1>
+        <p>When a maintenance page is created for use in a portal, three different elements can be added. The MaintStellarElement is one of them. The property tree for this element can be viewed by navigating to System Admin &gt; Web Page Designer &gt; Stellar. From here, you can edit the MaintStellarElement. The properties of this element are described here. </p>
+        <br />
+        <img src="../../images/portal/maint-stellar-element.png" alt="MaintStellarElement properties example." />
+        <p>These same properties will be inherited by any page you create using this element according to the property tree node selected when the page is created.</p>
+        <h1>Property Groupings</h1>
+        <p>Some properties will be grouped into collections of properties. See the example in the screen capture above. These groupings are described here.</p>
+        <table border="1" cellspacing="2" cellpadding="2" summary="This table describes the property groups that can be configured for Stellar Maint pages.">
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Group</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>SDC</p>
+                    </td>
+                    <td>
+                        <p>Choose the SDC that will be updated when changes are saved from this maintenance page.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p><a href="#Columns">Columns</a>
+                        </p>
+                    </td>
+                    <td>
+                        <p>Add columns from the chosen SDC or from other tables as they relate to columns in the primary table of this SDC. These columns can be displayed and updated in the maintenance page.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p><a href="#Sections">Sections</a>
+                        </p>
+                    </td>
+                    <td>
+                        <p>These are areas of the page that will display columns. When in wizard mode, these sections can be placed on sequential steps through which the user will progress as they click 'Next'.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p><a href="#PageStyle">Page Style</a>
+                        </p>
+                    </td>
+                    <td>
+                        <p>Your choice of Single Page or Wizard will influence the visibility of the next property group and ultimately the behavior of the page.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p><a href="#SinglePageStyle">Single Page Layout</a>
+                        </p>
+                    </td>
+                    <td>
+                        <p>When the Page Style is Single Page, this property grouping allows you to choose the layout and sections for the layout.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p><a href="#Wizard">Wizard Steps</a>
+                        </p>
+                    </td>
+                    <td>
+                        <p>When the Page Style is Wizard, identify the sections that will appear on various wizard steps.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="ExamplePageStyles"></a>
+        <br />
+        <table border="1" cellspacing="2" cellpadding="10">
+            <tbody>
+                <tr>
+                    <td>Example of a Single Page style</td>
+                    <td>Example of a Wizard style</td>
+                </tr>
+                <tr>
+                    <td width="490">
+                        <img src="../../images/portal/maint-stellar-element-singlepage.png" width="450" height="290" alt="Example of a Single Page style" />
+                    </td>
+                    <td width="490">
+                        <img src="../../images/portal/maint-stellar-element-wizard_459x290.png" alt="Example of a Wizard style" style="width: 459;height: 290;" />
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="Columns"></a>
+        <br />
+        <h1>Columns</h1>
+        <p>Any column that will be displayed on a maintenance page will need to be added to this property collection.</p>
+        <br />
+        <table border="1" cellspacing="2" cellpadding="5">
+            <th scope="col" width="15%">
+                <p>Property</p>
+            </th>
+            <th scope="col">
+                <p>Description</p>
+            </th>
+            <th scope="col" width="30%">
+                <p>Example</p>
+            </th>
+            <tr title="Which column type is being edited. Use Display Column type if retrieving and displaying a non-primary column">
+                <td>
+                    <p>Column Source Type</p>
+                </td>
+                <td>
+                    <p>Choose one of four types. If this column will retrieve and display a value from a column that is not in the primary table, use Display Column
+		   </p>
+                    <ul>
+                        <li value="1"><a href="#PrimaryColumnProperties">Primary Column</a> - The most frequently used type. This utilizes LabVantage's data definition toolkit to retrieve columns from the primary table of the SDC.</li>
+                        <li value="2"><a href="#CategoryList">Category List</a> - Choose to allow assignment of one or more categories to an SDI. Categories are managed as multiple values inside a maintenance column</li>
+                        <li value="3"><a href="#TestMethodsColumnProperties">Test Methods</a> - Similar to Category List, one or more test methods (workitems) can be added to an SDI. For example, this type of column would allow the user to add tests to a sample.</li>
+                        <li value="4"><a href="#DisplayColumnProperties">Display Column</a> - This will allow you to type in the SQL for a select. Use&#160; [columnid] syntax to drive the SQL off another column's value. This can cascade.</li>
+                    </ul>
+                </td>
+                <td>
+                    <p>This example shows a column configured using the Test Methods Column Source Type. Multiple values can be selected from the list which adds them to the column. Values are removed by clicking the 'X' for that value in the column.</p>
+                    <img src="../../images/portal/maint-stellar-element-testmethod.png" width="200" height="240" alt="Test Methods Column in the user experience" />
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Title</p>
+                </td>
+                <td>
+                    <p>Field label as it will appear to the user.</p>
+                </td>
+                <td>
+                    <p>In this example, the title is Request Date</p>
+                    <img src="../../images/portal/maint-stellar-element-columntitle.png" width="250" height="70" alt="Example of the title on a field" />
+                </td>
+            </tr>
+        </table><a name="PrimaryColumnProperties"></a>
+        <br />
+        <h2>Primary Column Properties</h2>
+        <p>When the Column Source Type is Primary Column, these properties will apply.</p>
+        <table border="1" cellspacing="2" cellpadding="5">
+            <th scope="col" width="15%">
+                <p>Property</p>
+            </th>
+            <th scope="col">
+                <p>Description</p>
+            </th>
+            <th scope="col" width="20%">
+                <p>Example</p>
+            </th>
+            <tr title="A primary column from the primary SDC">
+                <td>
+                    <p>Primary Column Id</p>
+                </td>
+                <td>
+                    <p>A column from the primary table of the chosen SDC.</p>
+                </td>
+                <td>
+                    <p>s_requestid</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Identifier</p>
+                </td>
+                <td>
+                    <p>This will fill automatically when you select a Primary Column Id. Do not attempt to change this value directly. It must match the Primary Column Id.</p>
+                </td>
+                <td>
+                    <p>s_requestid</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_tooltip_ROW" title="Set text to show as hover tooltip. You can use [columnid] expressions.">
+                <td nowrap="">
+                    <p>Tooltip</p>
+                </td>
+                <td>
+                    <p>Enter some text to show as hover tooltip. You can use [columnid] expressions.</p>
+                </td>
+                <td>
+                    <p>Request Identifier</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_show_ROW" title="Set to N to hide the column from the form. The column will NOT be visible in the grid layout property editor either">
+                <td nowrap="">
+                    <p>Show Column</p>
+                </td>
+                <td>
+                    <p>Choose Yes or No. Set to No to hide the column from the page. The column will not be visible in the grid layout property editor configured below.</p>
+                </td>
+                <td>
+                    <p>Yes</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_reftypeid_ROW" title="The reftype describing the column values">
+                <td nowrap="">
+                    <p>Ref Type Id</p>
+                </td>
+                <td>
+                    <p>Typically used when the Edit Mode is RefType or Read Only and the Read Only display mode is Icon.</p>
+                </td>
+                <td>
+                    <p>Choose any value from the list that relates to the data stored in this column.</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_displayvalue_ROW" title="A semi-colon list of Property=Value pairs">
+                <td nowrap="">
+                    <p>Display Values</p>
+                </td>
+                <td>
+                    <p>Used when the Edit Mode is Read Only. This allows values to be abbreviated when needed to conserve space on the page.</p>
+                </td>
+                <td>
+                    <p>PendingAcceptance=PA;<br />
+		       Accepted=A;InProgress=IP</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_editmodeprops_ROW" title="">
+                <td nowrap="">
+                    <p>Edit Mode Properties</p>
+                </td>
+                <td>
+                    <p>How the field will be presented for edit. Choose Read Only if the field should never be edited.
+			 </p>
+                    <ul>
+                        <li value="1">Default - plain text</li>
+                        <li value="2"><a href="#SimpleTextEditMode">Simple Text</a> - allows adornments such as '%'. <span data-usefontface="false" data-contrast="none" lang="EN-US"> This is a simple piece of text to display before or after the entered text</span>.</li>
+                        <li value="3"><a href="#MaskedTextEditMode">Masked Text</a> - An input mask can be provided to restrict and guide the user to enter text in a specific format.</li>
+                        <li value="4">Password - value is obscured with asterisks</li>
+                        <li value="5"><a href="#LongTextEditModes">Long Text</a> - Allows multiple rows of text. You can specify the initial number of rows (default 2) for the input field. As the user types, the number of rows will increase up a max number of rows (default 4) – at which point a scroll bar will appear.</li>
+                        <li value="6"><a href="#DropdownEditMode">Dropdown</a> - RefType, DisplayValue or SDC droplist style. If RefType, pick a Reftype for the Ref Type Id property. If Display Value, enter these as semi-colon delimited values.</li>
+                        <li value="7">CheckBox - Allows selection by tick mark. A checkbox can be driven off either a RefType or display value.</li>
+                        <li value="8"><a href="#SimpleTextEditMode">Numeric</a> - Allows adornments and numbers only. When numeric is chosen, an additional property is available for Number Mode. This allows you to restrict the number to integers only or to allow also decimals.</li>
+                        <li value="9">Date Only - Presents a calendar for choosing a date. Also allows the user to type a valid date.</li>
+                        <li value="10">Date + Time - Presents a calendar with time.</li>
+                        <li value="11">Read Only - Used for display only of a retrieved value.</li>
+                    </ul>
+                </td>
+                <td>
+                    <p>Default</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_rendermodeprops_ROW" title="">
+                <td nowrap="">
+                    <p>Read Only Properties</p>
+                </td>
+                <td>
+                    <p>How the column will be rendered in readonly mode. Choose a Mode.
+ For a detailed description of these modes, please see <a href="list-stellar-element.htm#RenderProperties">List Element Render Properties</a>.
+		       </p>
+                    <ul>
+                        <li value="1">Regular - plain text</li>
+                        <li value="2">Avatar - display an image from a file</li>
+                        <li value="3">Dual Column - show multiple values concatenated</li>
+                        <li value="4">ProgressBar - show a bar with a number approaching a maximum</li>
+                        <li value="5">Styled Text - text that is styled according to value rules</li>
+                        <li value="6">Icon - display an image using rules or Reference Types</li>
+                        <li value="7">Chip - display the value on a colored oval.</li>
+                    </ul>
+                </td>
+                <td>
+                    <p>Regular</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_rendermodeprops_0_dateformat_ROW" title="Date format to apply to the value">
+                <td nowrap="">
+                    <p>Date Format</p>
+                </td>
+                <td valign="top">
+                    <p>If the edit mode is Date + Time or Date Only, choose the display format for the date</p>
+                    <ul>
+                        <li value="1">S.........M/d/yy</li>
+                        <li value="2">M.........MMM d, yyyy</li>
+                        <li value="3">S S.........M/d/yy h:mm a</li>
+                        <li value="4">S M.........M/d/yy h:mm:ss a</li>
+                        <li value="5">M S.........MMM d, yyyy h:mm a</li>
+                        <li value="6">M M.........MMM d, yyyy h:mm:ss a</li>
+                    </ul>
+                </td>
+                <td>
+                    <p>Choose a value from the list</p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_defaultvalue_ROW">
+                <td nowrap="">
+                    <p>Default Value</p>
+                </td>
+                <td valign="top">
+                    <p>The default value for the field. Use [params.value] to allow the default value to be passed through.</p>
+                    <p>Any u_ column you have added to the sysuser table can be substituted such as [currentuser.u_clientuserid]. This example assumes you have added a column called u_clientuserid.</p>
+                    <p>Other columns that are available through this "currentuser.{columnid}" syntax include:</p>
+                    <ul>
+                        <li value="1">sysuserid</li>
+                        <li value="2">sysuserdesc</li>
+                        <li value="3">name</li>
+                        <li value="4">department</li>
+                        <li value="5">departmentid</li>
+                        <li value="6">defaultdepartmentid</li>
+                        <li value="7">initials</li>
+                        <li value="8">email</li>
+                        <li value="9">phone</li>
+                    </ul>
+                </td>
+                <td>
+                    <p>[currentuser.sysuserid]</p>
+                    <p>For textual columns, like the notes column, substitutions can be made as part of a longer default text such as, "This was created by [currentuser.name]". </p>
+                </td>
+            </tr>
+            <tr id="root_0_columns_0_help_ROW" title="Help text to display below the input field">
+                <td nowrap="">
+                    <p>Help Text</p>
+                </td>
+                <td>
+                    <p>Help text to display below the input field</p>
+                </td>
+                <td>
+                    <p>Date on which you will send the samples</p>
+                </td>
+            </tr>
+            <tr>
+                <td><a name="Behaviors"></a>
+                    <p>Behaviors</p>
+                </td>
+                <td>
+                    <table cellpadding="0" border="1" cellspacing="0">
+                        <tr>
+                            <td rowspan="4">
+                                <p>Availability</p>
+                            </td>
+                            <td>
+                                <p>Behavior</p>
+                            </td>
+                            <td valign="top">
+                                <p>Choose the display behavior to be applied when the conditions of the rules are met.</p>
+                                <ul>
+                                    <li value="1">Normal - editable</li>
+                                    <li value="2">Hidden - not displayed but the page will retain the space for this field</li>
+                                    <li value="3">Read Only - not editable but displayed with normal formatting</li>
+                                    <li value="4">Disabled - not editable and displayed as greyed out</li>
+                                    <li value="5">Removed - similar to hidden except space that would have been used by this field will be made available to other fields on the page</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Rules</p>
+                            </td>
+                            <td>
+                                <p>Add criteria that when matched will trigger the above behavior.
+					   </p>
+                                <ul>
+                                    <li value="1">Column ID - Column with a value for comparison</li>
+                                    <li value="2">Operator - Choose how to compare a column value to the below value</li>
+                                    <li value="3">Value - Value for comparison</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>And / Or</p>
+                            </td>
+                            <td>
+                                <p>Choose And to require that all rules be matched in order to trigger the behavior. Choose Or to trigger if any rule is matched.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td nowrap="">
+                                <p>Also clear value</p>
+                            </td>
+                            <td>
+                                <p>If the field was populated with a value and some rule was met to hide or remove this field, should that also clear any value from this field preventing that value from being saved? Yes or No.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4">
+                                <p>Mandatory</p>
+                            </td>
+                            <td>
+                                <p>Is Mandatory?</p>
+                            </td>
+                            <td>
+                                <p>If and when the field should be mandatory. Default is No. If yes, an asterisk will appear along with the field title in the page.</p>
+                                <ul>
+                                    <li value="1">Yes - always required to have a value unless using Save as Draft</li>
+                                    <li value="2">No - not required for a full save.</li>
+                                    <li value="3">Based on Rules - create a rule that determines when the field is required to be filled</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr title="Message to show if the field is left blank">
+                            <td>
+                                <p>Rules </p>
+                            </td>
+                            <td>
+                                <p>Add criteria that, when matched, will make this field mandatory.
+                     </p>
+                                <ul>
+                                    <li value="1">Column ID - Column with a value for comparison</li>
+                                    <li value="2">Operator - Choose how to compare a column value to the below value</li>
+                                    <li value="3">Value - Value for comparison</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr title="Message to show if the field is left blank">
+                            <td>
+                                <p>And / Or</p>
+                            </td>
+                            <td>
+                                <p>Choose And to require that all rules be matched in order to trigger the behavior. Choose Or to trigger if any rule is matched.</p>
+                            </td>
+                        </tr>
+                        <tr id="root_0_columns_0_behaviors_0_mandatory_0_message_ROW" title="Message to show if the field is left blank">
+                            <td>
+                                <p>Failure Message</p>
+                            </td>
+                            <td>
+                                <p>Provide a text string that will inform the user that this field is mandatory and why the record cannot be saved. </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p>Add DB Max String Length</p>
+                            </td>
+                            <td colspan="2">
+                                <p>If set to Y, text primary columns will get a max-string validation based on the database column size. If a max text length validation rule has been applied, then the input field will prevent the user from entering more characters than the max.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p>Additional Validation</p>
+                            </td>
+                            <td colspan="2">
+                                <p>Add rules beyond making sure the field has a value to determine if the user has properly completed the field before moving on. Click the Add button to begin adding these rules. The properties will behave the way the rules are described above for Availability and Mandatory.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <p>Show Character Counter</p>
+                            </td>
+                            <td colspan="2">
+                                <p>If Yes, this will display a countdown of the remaining number of characters the user is permitted to type into this field.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>When the page detects missing mandatory data, the field border will turn red.</p>
+                </td>
+            </tr>
+        </table><a name="SimpleTextEditMode"></a>
+        <br />
+        <h2>Simple Text and Numeric Edit Mode</h2>
+        <p>Both Simple Text and Numeric edit modes support adornments. These can be before, after, or both before and after the user's entry. Example:</p>
+        <p>
+            <img src="../../images/portal/maint-stellar-element-adornments.png" width="210" height="67" alt="" />
+            <img src="../../images/portal/maint-stellar-element-adornments2.png" width="198" height="61" alt="" />
+        </p><a name="DropdownEditMode"></a>
+        <br />
+        <h2>Dropdown Edit Mode</h2>
+        <p>When the Edit Mode is Dropdown, complete the appropriate property values for the desired effect.</p>
+        <table cellpadding="0" border="1" cellspacing="0">
+            <th scope="col" width="15%">
+                <p>Property</p>
+            </th>
+            <th scope="col">
+                <p>Description</p>
+            </th>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - SDC </p>
+                </td>
+                <td>
+                    <p>The system data collection that contains the values for this dropdown</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - From</p>
+                </td>
+                <td>
+                    <p>Query from tables to pull the list of SDIs. Supports [columnid] substitution for cascading effect </p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Where</p>
+                </td>
+                <td>
+                    <p>Query criteria. Supports [columnid] substitution for cascading effect</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Order By</p>
+                </td>
+                <td>
+                    <p>Orderby for the SDIs. By default this will sort by the keyid1</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Display Mode</p>
+                </td>
+                <td>
+                    <p>What columns to display in the dropdown. The default is Id + Description
+            </p>
+                    <ul>
+                        <li value="1">
+                            <p>Id - The keyid1 column</p>
+                        </li>
+                        <li value="2">
+                            <p>Id + Description - The keyid1 column and the description column</p>
+                        </li>
+                        <li value="3">
+                            <p>Display Value - Provide a list of values for selection. <span data-usefontface="false" data-contrast="none" lang="EN-US">This can be value1;value2;value3</span>. Or a list of displays for values such as <span data-usefontface="false" data-contrast="none" lang="EN-US">value1=This is value1;value2=This is value 2</span>​</p>
+                        </li>
+                        <li value="4">
+                            <p>Multi Column Dropdown - Allows more than one column to be displayed in the dropdown. An example might be Test Method and Version.</p>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Alternate Id Column</p>
+                </td>
+                <td>
+                    <p>Some SDCs may have an alternate identifier. An example is locations. Choose the column that you would like to have appear an alternative column from the dropdown of SDIs that will get selected.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Alternate Desc Column</p>
+                </td>
+                <td>
+                    <p>An alternative column from the dropdown SDIs to display as the description column</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Translate Description/Formatted</p>
+                </td>
+                <td>
+                    <p>Option to translate the description in the dropdown.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Templates Only</p>
+                </td>
+                <td>
+                    <p>Show only SDIs where the templateflag = Y in the dropdown</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown - Hide Clear Icon</p>
+                </td>
+                <td>
+                    <p>If yes, do not show the 'X' clearing icon that would otherwise allow a value to be removed. Always hidden if the column is mandatory</p>
+                </td>
+            </tr>
+        </table>
+        <br /><a name="MaskedTextEditMode"></a>
+        <br />
+        <h2>Masked Text Edit Mode</h2>
+        <p>A String representing the input mask. Use the special characters shown below to restrict input in that character position. Any of the special characters can be escaped with a "\" to make it appear as a literal.</p>
+        <ul>
+            <li value="1">0 — Requires a digit (0-9)</li>
+            <li value="2">1 — Requires a digit (1-9)</li>
+            <li value="3">9 — Requires a digit (0-9) or a space</li>
+            <li value="4"># — Requires a digit (0-9), space, plus (+), or minus (-) sign</li>
+            <li value="5">L — Requires a letter (a-Z)</li>
+            <li value="6">m — Requires a letter (a-z) - lowercase</li>
+            <li value="7">M — Requires a letter (A-Z) - uppercase</li>
+            <li value="8">? — Requires a letter (a-Z) or a space</li>
+            <li value="9">A — Requires an alphanumeric (0-9, a-Z)</li>
+            <li value="10">a — Requires an alphanumeric (0-9, a-Z) or a space</li>
+            <li value="11">&amp; — Requires a character (excluding space)</li>
+            <li value="12">C — Requires a character or a space</li>
+        </ul>
+        <p>Additionally, you can provide a placeholder such as a hash ( # ) or underscore ( _ ) to help the user understand the format of the value they will be entering.</p><a name="LongTextEditModes"></a>
+        <br />
+        <h2>Long Text Properties</h2>
+        <p>When the edit mode is Long Text, enter the Initial Rows and Max Rows. If the user types beyond the max rows, a scroll bar will appear.</p>
+        <p>
+            <img src="../../images/portal/maint-stellar-element-longtext.png" width="186" height="65" alt="Long text properties" /> <img src="../../images/portal/maint-stellar-element-longtext2.png" width="406" height="208" alt="Long text field as seen in the client portal" /></p><a name="CategoryList"></a>
+        <h2>Category List Column Properties</h2>
+        <p>When the Column Source Type is chosen to be Category List, the properties available for configuration will be a reduced set of those that are described for <a href="#PrimaryColumnProperties">Primary Columns</a>. The purpose for this type of column is to allow multiple <a href="../maint/categories.htm">category</a> assignments to an SDI. Example:</p>
+        <p>
+            <img src="../../images/portal/maint-stellar-element-categorylist.png" width="185" height="201" alt="Category field as seen in the client portal" />
+        </p><a name="TestMethodsColumnProperties"></a>
+        <br />
+        <h2>Test Methods Column Properties</h2>
+        <p>When the Column Source Type is chosen to be Test Methods, the properties available for configuration will be a reduced set of those that are described for <a href="#PrimaryColumnProperties">Primary Columns</a>. The purpose for this type of column is to allow multiple <a href="../../elims/tests/addingtests.htm">Test</a> assignments to an SDI. In addition to the properties described above, these properties will be available for configuration:</p>
+        <table id="root_0_columns_20__PROPERTYLIST" border="1" cellspacing="0" cellpadding="0">
+            <tr>
+                <td nowrap="" rowspan="5">
+                    <p>Test Method Properties</p>
+                </td>
+                <td nowrap="">
+                    <p>Query From and Where</p>
+                </td>
+                <td>
+                    <p>SQL syntax for from and where clauses which will define the table and criteria to pull the list of test methods. Supports [columnid] substitution for a cascading effect.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Store Version</p>
+                </td>
+                <td>
+                    <p>If set to Y, then the workitem record selected will include the version selected. If set to N the version will be left null.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Chip Display Format</p>
+                </td>
+                <td>
+                    <p>There are two aspects to this column's display configuration. One is the chip that is displayed in the column after values are selected. This property can show something different than what is selected in the droplist if desired. Use a column from the workitem table using [columnid] syntax to define how the chip should display. If no format is supplied, this will show keyid1 in the chip. Example below.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Dropdown Display Format</p>
+                </td>
+                <td>
+                    <p>This formats the display of selectable values in the list. The selected values will display as a chip in the column using the format above. You can set this lookup format when the selectable values in the list should show something other than just keyid1. Use the [columnid] syntax to define which columns from the workitem table to display in the droplist.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Group By Category</p>
+                </td>
+                <td>
+                    <p>If Yes, Test Methods in the dropdown will be grouped using their category assignment.</p>
+                </td>
+            </tr>
+        </table>
+        <p>This example demonstrates the the Chip display format showing the keyid1 for selection which is the default. "SAPPHIREData" is a category by which this list is grouped.</p>
+        <p>
+            <img src="../../images/portal/maint-stellar-element-testmethod.png" width="200" height="240" alt="Test Methods column as seen by a portal user" />
+        </p><a name="DisplayColumnProperties"></a>
+        <br />
+        <h2>Display Column Properties</h2>
+        <p>A display column allows you to show read-only information using columns in the database outside the primary columns. Retrieved values are displayed using the chosen display renderer as described in <a href="#PrimaryColumnProperties">Primary Column Properties</a>. You can either type in a SQL statement or use the LabVantage standard <em>fkcolumnid.columnid</em> syntax.</p>
+        <table cellpadding="0" border="1" cellspacing="0">
+            <tr>
+                <td nowrap="">
+                    <p>Display Column SQL</p>
+                </td>
+                <td>
+                    <p>SQL to retrieve a display value. The where clause should include [columnid] where columnid is any column in this system data collection.</p>
+                </td>
+            </tr>
+            <tr>
+                <td nowrap="">
+                    <p>Display Column FK.Columnid</p>
+                </td>
+                <td>
+                    <p>A foreign key value to display using the format [fkcolumnid.columnid]</p>
+                </td>
+            </tr>
+        </table><a name="Sections"></a>
+        <br />
+        <h1>Sections</h1>
+        <p>Columns added to the Columns property group will need to be added to a Section. Add more sections to create groupings for columns or to place different columns or elements on different steps of a wizard. Example:</p>
+        <br />
+        <p>
+            <img src="../../images/portal/maint-stellar-element-sections.png" width="706" height="239" alt="Sections in the client portal" />
+        </p>
+        <br />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col" width="25%">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Section Id</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this section. Avoid changing these identifiers to prevent problems with the wizard steps.</p>
+                    </td>
+                    <td>
+                        <p>attachments</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Title</p>
+                    </td>
+                    <td>
+                        <p>Text that will appear as a section header. Columns will appear beneath this title.</p>
+                    </td>
+                    <td>
+                        <p>Files</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Icon</p>
+                    </td>
+                    <td>
+                        <p>Image that will appear to the left of the title.</p>
+                    </td>
+                    <td>
+                        <p>upload2</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Icon Color</p>
+                    </td>
+                    <td>
+                        <p>Display color of the icon</p>
+                    </td>
+                    <td>
+                        <p>pallette.success.dark</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td height="34">
+                        <p>Help Text</p>
+                    </td>
+                    <td>
+                        <p>Provide a textual phrase that will assist the user in understanding the purpose for this section. This will appear to the right of the section title.	         </p>
+                    </td>
+                    <td>
+                        <p>Use this section to add or edit attachments to this request.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Section Type</p>
+                    </td>
+                    <td>
+                        <p>Choose Primary Group to configure a grid of columns from the previous property group. </p>
+                        <p>Choose Detail Element to add an element such as the attachment element.</p>
+                    </td>
+                    <td>
+                        <p>Detail Element</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Grid Layout</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Section Type is Primary Group	         </p>
+                    </td>
+                    <td>
+                        <p>See <a href="#GridLayout">Grid Layout</a></p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Input Field Style</p>
+                    </td>
+                    <td>
+                        <p>Choose one of four variants. 
+	 This table gives examples of how these styles will appear. The same style will be applied to all fields in this section.<br /></p>
+                        <div align="center">
+                            <table border="1" cellspacing="2" cellpadding="5">
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <p>None</p>
+                                        </td>
+                                        <td>
+                                            <p>Fields are Read Only</p>
+                                        </td>
+                                        <td>
+                                            <p>Field value will be shown without the option to enter or edit data.</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p>Underlined</p>
+                                        </td>
+                                        <td>
+                                            <p>Field input area is underlined</p>
+                                        </td>
+                                        <td>
+                                            <img src="../../images/portal/maint-stellar-element-underlined.png" width="175" height="50" alt="Underlined" />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p>Outlined</p>
+                                        </td>
+                                        <td>
+                                            <p>Field input area is outlined</p>
+                                        </td>
+                                        <td>
+                                            <img src="../../images/portal/maint-stellar-element-outlined.png" width="175" height="48" alt="Outlined" />
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p>Filled</p>
+                                        </td>
+                                        <td>
+                                            <p>Field input area and title has a light gray background</p>
+                                        </td>
+                                        <td>
+                                            <img src="../../images/portal/maint-stellar-element-filled.png" width="175" height="50" alt="Filled" />
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <br />
+		 You can also set these properties
+		 <ul><li value="1">Size - Default is Small. Normal will provide a little more cell padding making the input field appear larger. This does not change the font size.</li><li value="2">Spacing Horizontal - Change the horizontal spacing of the input fields which will override the theme setting.</li><li value="3">Spacing Vertical - Change the density of the input fields vertically.</li></ul></td>
+                    <td>
+                        <p>Outlined</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Element ID</p>
+                    </td>
+                    <td>
+                        <p>Applies when the Section Type is Detail Element. Identify the element that is also added to this page for inclusion in this section..</p>
+                    </td>
+                    <td>
+                        <p>attachments</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Read Only</p>
+                    </td>
+                    <td>
+                        <p>Choose Yes or No. This section can be set to read only to prevent edits to all the columns in this section. If this should be conditional, you can use behavior rules.</p>
+                    </td>
+                    <td>
+                        <p>No</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Behaviors</p>
+                    </td>
+                    <td>
+                        <p>Add rules that will determine if this section will be hidden, read only, or disabled. These are the same rule settings that are available for <a href="#Behaviors">Column Properties</a>.</p>
+                    </td>
+                    <td>
+                        <p>Read Only = Yes</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="GridLayout"></a>
+        <br />
+        <h2>Grid Layout</h2>
+        <p>When the section type is Primary Group, you will be able to add columns to a grid that will structure your form by both sequencing and sizing the fields. Any column that is not added to a section will not be displayed on the page.</p>
+        <p>The width of a field in the grid is calculated based on the idea that the screen has 12 blocks that can be filled horizontally. If a column occupies 7 blocks and the next column needs 6 blocks, they cannot both occupy the same row. The five blocks on the first row will then be unoccupied white space in this example: </p>
+        <p />
+        <table width="840" border="1" cellspacing="2" cellpadding="2">
+            <tbody>
+                <tr>
+                    <th width="70" scope="col">1</th>
+                    <th width="70" scope="col">2</th>
+                    <th width="70" scope="col">3</th>
+                    <th width="70" scope="col">4</th>
+                    <th width="70" scope="col">5</th>
+                    <th width="70" scope="col">6</th>
+                    <th width="70" scope="col">7</th>
+                    <th width="70" scope="col">8</th>
+                    <th width="70" scope="col">9</th>
+                    <th width="70" scope="col">10</th>
+                    <th width="70" scope="col">11</th>
+                    <th width="70" scope="col">12</th>
+                </tr>
+                <tr>
+                    <td align="center" colspan="7" bgcolor="#DDF721"><strong>Column 1 (width = 7)</strong>
+                    </td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr>
+                    <td align="center" colspan="6" bgcolor="#B4F703"><strong>Column 2 (width = 6)</strong>
+                    </td>
+                    <td colspan="5" align="center" bgcolor="#FFA5F3"><strong>Column 3 (width = 5)</strong>
+                    </td>
+                    <td>&#160;</td>
+                </tr>
+            </tbody>
+        </table>
+        <p> For optimal use of screen space, consider how you order and size each column so that sequential items occupy the available blocks thus avoiding unused white space on a page. For example, column 3 above could be placed before column 2 and therefore use the available space on row 1 if desired.</p>
+        <p>As you can see, a width of 12 would always occupy all the available screen width and would not permit another column to appear horizontally to the right on the page. The actual pixel width of each column is determined by the browser.</p>
+        <ol>
+            <li value="1">To begin adding columns to the grid, click Edit. <span data-usefontface="false" data-contrast="none" lang="EN-US">The editor&#160;is not&#160;available if some columns have missing or unsaved column ids.</span>​</li>
+            <br />
+            <p>
+                <img src="../../images/portal/maint-stellar-element-editgrid_500x56.png" alt="Opening the grid layout editor" style="width: 500;height: 56;" />
+            </p>
+            <li value="2">You can add columns one at a time. Or, you can click 'Add All Unused' to place all columns from your column collection into the grid.<br /><p><img src="../../images/portal/maint-stellar-element-definewidths.png" alt="The grid layout editor" /></p></li>
+            <li value="3">As needed, you can increase the width by increasing the number shown within the placeholder for each column. These can also be reordered using the right or left arrow key on your keyboard.<br /><p><img src="../../images/portal/maint-stellar-element-columnwidths.png" width="218" height="87" alt="Column sizing in the grid layout editor" /></p></li>
+        </ol>
+        <p>The editor provides an active preview of the layout as you move and resize the columns using the up/down and left/right arrow keys. Use ctrl+X to remove a column. Use ctrl+d to force a new row even when there is space available on the selected row.</p>
+        <p>The editor provides an active preview of the layout as you move and resize the columns using the up/down and left/right arrow keys. Use ctrl+X to remove a column. Use ctrl+d to force a new row even when there is space available on the selected row.</p><a name="PageStyle"></a>
+        <h1>Page Style</h1>
+        <p>Your choice of style will hide or reveal additional properties. As shown in <a href="#ExamplePageStyles">Example Page Styles</a>, this can be either Single Page or Wizard.</p>
+        <p><a name="SinglePageStyle"></a>
+        </p>
+        <br />
+        <h2>Single Page Style</h2>
+        <p>The Single Page style allows you to configure your single page layout. This gives you the opportunity to sequence and size the sections.</p>
+        <br />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+	     Properties for 
+	 Singe Page Style
+	   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Layout</p>
+                    </td>
+                    <td>
+                        <p>Choose List or Tiles
+			   </p>
+                        <ul>
+                            <li value="1">List - Each section will be displayed one under the other as you move down the page</li>
+                            <li value="2">Tiles - Sections can be displayed side-by-side. The width of each section is determined by the "tile width" property in the Sections group below. This uses the same <a href="#GridLayout">12 column grid</a> as is described for columns.</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>Tiles</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Sections</p>
+                    </td>
+                    <td>
+                        <p>If no sections are added then all sections will be displayed in the order that they have been listed in the Sections property group. When using the Tiles layout, sections can be assigned a Tile Width
+           </p>
+                        <ul>
+                            <li value="1">Section ID - Identifier for this section</li>
+                            <li value="2">Tile Width - Number of tiles occupied by this section when the Layout is Tiles</li>
+                            <li value="3">Show - Choose Yes or No. Set to No if the Section should be hidden. <span data-usefontface="false" data-contrast="none" lang="EN-US">When hidden, a section on a page will disappear and its space filled by other&#160;sections vertically, or horizontally when using&#160;</span><span data-usefontface="false" data-contrast="none" lang="EN-US">section tiles.</span>​</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>Tiled Sections</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table><a name="Wizard"></a>
+        <br />
+        <h2>Wizard Page Style</h2>
+        <p>When the Page Style is set to Wizard, you can configure these properties.</p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+	     Properties for
+ Wizard Page Styles
+	   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Show Progress Header</p>
+                    </td>
+                    <td>
+                        <p>Yes or No. When there are only a couple steps, the progress header might be unnecessary.<br /></p>
+                        <p>
+                            <img src="../../images/portal/maint-stellar-element-progressheader.png" width="391" height="130" alt="Progress bar for a client wizard page" />
+                        </p> </td>
+                    <td>
+                        <p>Yes</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Wizard Steps</p>
+                    </td>
+                    <td>
+                        <p>Add steps in the sequence that they will appear as the user clicks Next.
+             </p>
+                        <ul>
+                            <li value="1">Title - Text that will appear in the Progress Header for this step</li>
+                            <li value="2">Layout - Choose List or Tiles. The properties will be the same as the described properties in <a href="#SinglePageStyle">Single Page Style</a></li>
+                            <li value="3">Sections - Add the <a href="#Sections">sections</a> that will appear on this step of the wizard</li>
+                            <li value="4">Show - Choose No to hide this step for now. If all sections on a wizard step are hidden, then the wizard step will be hidden also. If displayed, the progress stepper will update to show/hide the appropriate steps. Hidden sections and steps do not contribute to validation checks on a full save.</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <p>Ordered Sections</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+    </body>
+</html>

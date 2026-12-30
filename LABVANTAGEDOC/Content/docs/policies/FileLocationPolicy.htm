@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>File Location Policy</title>
+        <meta name="description" content="Describes the File Location Policy, which determines default file locations for file lookups." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          File Location Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The File Location Policy determines default file locations for some attachment storage options and for some file lookups. The primary means of configuring file storage options for transactional data is set in the <a href="../maint/attachments.htm#ConfigureanAttachmentRepository">Attachment Repository Rules</a>. If the file in question is used for DFD,  eForms, Reporting, ELN, the SendMail action, or Workflows, the settings in this policy may apply.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property</span>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#EBEBEB">File Locations</td>
+                    <td class="lines"> Specifies information required to locate and display the 
+      file. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Id</td><td class="lines">String that uniquely identifies this set of properties.</td></tr><tr align="left" valign="top"><td class="lines">File Location</td><td class="lines">Path to the directory containing the file.</td></tr><tr align="left" valign="top"><td class="lines">Location title</td><td class="lines"> Displayed name of the location.</td></tr><tr align="left" valign="top"><td class="lines">Long Description</td><td class="lines">Long description displayed for the location.</td></tr><tr align="left" valign="top"><td class="lines">Image</td><td class="lines">Image displayed for the location.</td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines">If no File Locations are found in the File Location 
+            Policy, the location defaults to LABVANTAGE_HOME.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#EBEBEB">Default Location</td>
+                    <td class="lines">Default location if no root path is specified. Note that 
+      if the <a href="SecurityPolicy.htm">Security Policy</a> "Allow Root 
+      Path" is set to "No", this will always be the default location.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#EBEBEB">File Type Management</td>
+                    <td class="lines">
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                            <tbody>
+                                <tr align="left" valign="top">
+                                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span>
+                                    </td>
+                                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span>
+                                    </td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Allow Blank extension</td>
+                                    <td class="lines">If "No", users are not permitted to upload files that have no extension/mime type.</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">File types to exclude</td>
+                                    <td class="lines">Provide comma separated list of extensions of file types that will not be permitted. Examples: BAT, EXE, PS1</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">File types to include</td>
+                                    <td class="lines"> Provide a comma-separated list of extensions of file types to be allowed. All others will not be allowed. If an extension is in both the included and excluded list, then the excluded list will prevail.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#EBEBEB">Known File Types</td>
+                    <td class="lines">
+                        <p>File signatures can be used to identify or verify the content of a file. Such signatures are known as magic numbers or Magic Bytes. Using known file types, the files being uploaded by users can be checked against the Magic Byte signature. If the signature does not match, the upload is not allowed. Here is an example of a file extension that would normally be allowed (.zip). However, the signature on this file is not valid. The file was renamed from .pdf to .zip and therfore is not actually a zip file.</p>
+                        <p>
+                            <img src="../../images/policies/filelocation001.png" alt="You can't upload files of the type." />
+                        </p>
+                        <p>Configure the <a href="SecurityPolicy.htm">Security Policy</a> &gt; File Upload and Download &gt; Check File Type on Upload and Max File Size for File Type check to enable or disable this checking and set a threshold for the file sizes that will be checked.</p>
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                            <tbody>
+                                <tr align="left" valign="top">
+                                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Property Name</span>
+                                    </td>
+                                    <td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> Description</span>
+                                    </td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Name</td>
+                                    <td class="lines">String that uniquely identifies this set of properties</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Extension</td>
+                                    <td class="lines">Actual file extension such as .DOCX</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Thumbnail Image</td>
+                                    <td class="lines">The basic image for this type of file which is displayed when the file is being uploaded</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Named Type</td>
+                                    <td class="lines">Options include 
+              <p>CONFIG,CHEMICAL, TEXT, LOG, RICHTEXT, DATABASE, WORD, EXECUTABLE,  IMAGE, MEDIA, ADOBE, POWERPOINT, SYSTEM, EXCEL, WEB, ZIP, PRINT, UNKNOWN</p><p>Configure the Reftype "NamedType" to represent these names.</p></td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Mime Type</td>
+                                    <td class="lines">A&#160;media type&#160;(also known as a&#160;Multipurpose Internet Mail Extensions or MIME type) is a standard that indicates the nature and format of a document, file, or assortment of bytes.&#160;It is defined and standardized in IETF's&#160;<a href="https://tools.ietf.org/html/rfc6838" rel="noopener">RFC 6838</a>.</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Image Ref</td>
+                                    <td class="lines">The identifier of an image as registred within the System Admin. This will be visible to a user</td>
+                                </tr>
+                                <tr align="left" valign="top">
+                                    <td class="lines">Magic Bytes</td>
+                                    <td class="lines">The Magic number to validate the file content. One reference list is provided at <a href="https://www.garykessler.net/library/file_sigs.html">https://www.garykessler.net/library/file_sigs.html</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>See these topics for areas of LabVantage that currently use the File Location 
+  Policy:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td><a href="../datafile/datafiledef.htm">Data File Definitions</a>
+                    <p> The <a href="../datafile/datafiledef.htm#LoadinganExampleFile">Loading an Example File for the Parser</a> uses the "Upload → Custom" node to define the upload directory.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <a href="FormsPolicy.htm">Forms Policy</a></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <a href="ELNPolicy.htm">ELN Policy</a></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td><a href="../maint/reports.htm#Reports">Reports and Execute Reports → 
+        Reports</a>
+                    <p> The "ReportLookUp → Custom" node is used to define the 
+        Report Location. For configuration details, see the <a href="../maint/reports.htm#ReportLocation">Location 
+        field in the Report Maintenance page</a>.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td><a href="SecurityPolicy.htm">Security Policy → Server Side File 
+        Browser</a>
+                    <p>Using the Security Policy to lock navigation to File Locations means 
+        that you cannot navigate anywhere outside of the File Location Policy &gt; Upload &gt; Custom.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <a href="../workflows/WorkflowTaskStepDefinitions.htm#FileChooserStep">Workflow 
+      Task Step Definition → FileChooserStep</a></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table class="linesblk" border="0" bgcolor="#C0C0C0" width="9" height="9" style="margin-top: 0.3em;" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td> <a href="../../actions/sapphire/action/SendMail.html">SendMail Action</a><p>When using the SendMail Action, you can send one or more attachments with the email. For each attachment, you would enter the filename of the attachment prefaced by the full path to the file.  Only attach files from locations defined in the FileLocationPolicy &gt; SendMail &gt; Custom collection. Or, you can  send in a "filelocationpolicynode" property with the File Location Policy node ID as a value.  It will then check the attached file path against all locations in the provided node and if found (or a child of the location is found) then it will attach the file and send the mail. If the location is not valid then it will throw an invalid parameter exception and the email will not be sent.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

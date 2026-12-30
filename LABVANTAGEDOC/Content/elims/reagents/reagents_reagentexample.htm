@@ -1,0 +1,2296 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Consumables|Example">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Consumable Example</title>
+        <meta name="description" content="Specific to Consumables Module. Provides an example of how to setup Consumables and covers settings required to use Consumables throughout LabVantage." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;">
+          Consumable Example</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#Scope">Scope</a>
+                                                </p>
+                                                <p class="index2"><a href="#StartingAssumptions">Starting
+ Assumptions</a>
+                                                </p>
+                                                <p class="index2"><a href="#Outline">Outline</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#AddReagentTypes">Add Consumable Types</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AddReagentLots">Add Consumable Lots</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AddReagentTypetoParameterList">Add Consumable Type to Parameter List</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#EnterDatafortheQualitySample">Enter Data for the
+ Quality Sample</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#UseaReagentinDataEntry">Use a
+ Consumable in Data Entry</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#UseaReagentinAQC">Use a Consumable in AQC</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Scope"></a>Scope</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>This example covers settings required to use Consumables throughout <a name="PRODUCT_NAME"></a>LabVantage.
+ Consumable pages also contain some optional features not demonstrated by these
+ examples. Additionally, there are several ways you can perform these operations
+ in various orders. These features and variants serve no purpose in demonstrating
+ Consumable flow, and would result in confusion during a demonstration of overall
+ Consumable functionality. When you are up to it, optional features are covered
+ in these references:</p>
+            <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="reagents_reagenttypes.htm">Consumable Types</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="reagents_reagentlots.htm">Consumable Lots</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="reagents_reagentlotstatus.htm">Consumable Lot Status</a>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StartingAssumptions"></a>Starting Assumptions</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>In addition to example data supplied with <a name="PRODUCT_NAME"></a>LabVantage, this example assumes
+ the following items exist:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk">Unit</td>
+                    <td class="lines">
+        One Unit:
+        <table border="0" cellspacing="5" cellpadding="2"><tr><td class="lines">Tablet</td></tr></table>
+        When creating this Unit, put it into the "Volume Units" Category.      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk"> Container Types</td>
+                    <td class="lines"> Three Container types:
+        <table border="0" cellspacing="5" cellpadding="2"><tr><td class="lines">100 Tablet Bottle</td></tr><tr><td class="lines">1000 ml Bottle</td></tr><tr><td class="lines">200 ml Bottle</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk">Parameter Lists</td>
+                    <td class="lines"> Three Parameter Lists with these Parameters:
+        <table border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Parameter List</td><td class="lines">Parameters</td></tr><tr><td class="lines">RedPL</td><td class="lines">Red1</td></tr><tr><td class="lines">GreenPL</td><td class="lines">Green2</td></tr><tr><td class="lines">BrownPL</td><td class="lines">Red1 and Green2</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk">Test Methods</td>
+                    <td class="lines"> Three Test Methods using these Parameter Lists:
+        <table border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Test Method</td><td class="lines">Parameter List</td></tr><tr><td class="lines">RedTM</td><td class="lines">RedPL</td></tr><tr><td class="lines">GreenTM</td><td class="lines">GreenPL</td></tr><tr><td class="lines">BrownTM</td><td class="lines">BrownPL</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk">Consumable Mixing Stages</td>
+                    <td class="lines">Two Stages:
+                    <table border="0" cellspacing="5" cellpadding="2"><tr><td class="lines">Mixing</td></tr><tr><td class="lines">Grinding</td></tr></table></td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Outline"></a>Outline</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Creating a Consumable Lot</b>
+                    </td>
+                </tr>
+            </table>
+            <p>We will create a Consumable Lot called "BrownCL".</p>
+            <p>To begin with, we will create three Consumable Types for "RedCT",
+ "GreenCT", and "H2OCT". These define the "Recipe"
+ for mixing Consumable Lot "BrownCL":</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#EBEBEB" align="left" valign="top">
+                    <td class="linesblk"><b>Consumable Type</b>
+                    </td>
+                    <td class="linesblk"><b>Quantity</b>
+                    </td>
+                    <td class="linesblk"><b>From Container Type...</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">RedCT</td>
+                    <td class="lines">1 Tablet</td>
+                    <td class="lines">100 Tablet Bottle</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">GreenCT</td>
+                    <td class="lines">2 Tablets</td>
+                    <td class="lines">100 Tablet Bottle</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">H2OCT</td>
+                    <td class="lines">Fill to volume</td>
+                    <td class="lines">1000 ml Bottle</td>
+                </tr>
+            </table>
+            <p> Next, we will create a fourth Consumable Type called "Brown" to use
+ as a template for creating Consumable Lot "Brown". This Consumable Type
+ defines the "Recipe":</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#EBEBEB" align="left" valign="top">
+                    <td class="linesblk"><b>Consumable Type</b>
+                    </td>
+                    <td class="linesblk"><b>Recipe</b>
+                    </td>
+                    <td class="linesblk"><b>From Container Type...</b>
+                    </td>
+                    <td class="linesblk"><b>After mixing, put in...</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" rowspan="3">BrownCT</td>
+                    <td class="lines">1 Tablet</td>
+                    <td class="lines">100 Tablet Bottle</td>
+                    <td class="lines" rowspan="3">
+        10&#160;&#160;200 ml Bottles
+        <p> (100 ml in each Bottle)</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">2 Tablets</td>
+                    <td class="lines">100 Tablet Bottle</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Fill to volume</td>
+                    <td class="lines">1000 ml Bottle</td>
+                </tr>
+            </table>
+            <p>For Consumable Type"BrownCT", you will also specify creation of a
+ "Quality Sample" (to test the Consumable itself), and define information
+ required to enter data for several aspects of Consumable use:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr bgcolor="#EBEBEB" align="left" valign="top">
+                    <td class="linesblk"><b>Information</b>
+                    </td>
+                    <td class="linesblk"><b>Use</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Quality Sample Test Methods</td>
+                    <td class="lines">Test the "Quality Sample". </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Consumable Params</td>
+                    <td class="lines">
+        Parameter List containing the Parameters that hold results of the Quality
+ Sample test.
+        <p>Our example uses Parameter List "BrownPL", containing Parameters
+ "Red1" and "Green2".</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Used By Parameter List</td>
+                    <td class="lines"> Parameter List that uses Consumable Type "BrownCT"
+ for Data Entry.
+        <p>Our example uses the "Alkali Metals" Parameter List.</p></td>
+                </tr>
+            </table>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/elims/reagents/reagentexample_001.png" width="730" height="365" />
+                    </td>
+                </tr>
+            </table>
+            <p>After creating Consumable Types, we will create three Consumable Lots for "RedCL",
+ "GreenCL", and "H2OCL". Each will inherit the Amounts
+ and Container Type defined by its respective Consumable Type. Each of these lots
+ generates a Trackable Item for its Container.</p>
+            <p>Next, we will create a fourth Consumable Lot for "BrownCL". In addition
+ to generating a Trackable Item for each container, it will specify the "Reference Data". These are the Parameters in the Parameter List defined by the
+ Consumable Type's "Consumable Params"... which will hold the results
+ of the "Quality Sample" test.</p>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/elims/reagents/reagentexample_002.png" width="742" height="243" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Using the Consumable Lot</b>
+                    </td>
+                </tr>
+            </table>
+            <p>After all Consumable Types and Consumable Lots are created, you will:</p>
+            <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Test and enter data for the "Quality Sample".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Use the Consumable in Data Entry on the "Alkali Metals" Parameter
+ List.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Use the Consumable in AQC as a control to test relative percent recovery.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="AddReagentTypes"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Add Consumable Types</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Add three Consumable Types called "RedCT", "GreenCT",
+ and "H2OCT":</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open the Consumable Type List page (Lab Admin →
+          Process → Consumable Types) and click
+ "Add".</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/elims/reagents/rg_example_addreagenttype_001_1156x222.png" style="width: 1156;height: 222;" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>For each of the three Consumable Types, specify only the information shown
+ in the table below (and nothing else), then Save each:</p>
+                        <table border="0" cellspacing="0" cellpadding="2" style="margin-top: 0em;margin-bottom: 0em;">
+                            <tr align="left" valign="top">
+                                <td bgcolor="#EBEBEB"><b>NOTE:</b>
+                                </td>
+                                <td>&#160;</td>
+                                <td> After saving each Consumable Type, you can use the "Add Another"
+ button to add the next one. </td>
+                            </tr>
+                        </table>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_002.png" width="1166" height="446" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td>&#160;</td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">RedCT</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">GreenCT</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">H2OCT</span></b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Consumable Type</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines"> Consumable Type </td>
+                                            <td class="lines">RedCT</td>
+                                            <td class="lines">GreenCT</td>
+                                            <td class="lines">H2OCT</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_003.png" width="1167" height="180" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td>&#160;</td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">RedCT</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">GreenCT</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">H2OCT</span></b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Expected Amount</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Expected Amount</td>
+                                            <td class="lines">100</td>
+                                            <td class="lines">100</td>
+                                            <td class="lines">1000</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Expected Amount Unit</td>
+                                            <td class="lines">Tablet</td>
+                                            <td class="lines">Tablet</td>
+                                            <td class="lines">ml</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Type</td>
+                                            <td class="lines">100 Tablet Bottle</td>
+                                            <td class="lines">100 Tablet Bottle</td>
+                                            <td class="lines">1000 ml Bottle</td>
+                                        </tr>
+                                    </table>
+                                    <p>Check the Manage Container Inventory Flag in order to see Container 
+                Information during Data Entry.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Add a fourth Consumable Type called "BrownCT":</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open the Consumable Type List page (Lab Admin →
+          Process → Consumable Types) and click
+ "Add".</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/elims/reagents/rg_example_addreagenttype_001_1156x222.png" style="width: 1156;height: 222;" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Specify only this information (and nothing else):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_004.png" width="1158" height="290" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Consumable Type</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines"> Consumable Type </td>
+                                            <td class="lines">BrownCT</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Quality Sample Required</td>
+                                            <td class="lines">Check this.</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Quality Sample Template</td>
+                                            <td class="lines">Any Sample Template will do... such as "QC".</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Consumable Params</td>
+                                            <td class="lines">BrownPL</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_005.png" width="1035" height="179" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Expected Amount</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Expected Amount</td>
+                                            <td class="lines">1000</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Expected Amount Unit</td>
+                                            <td class="lines">ml</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Expected No of Containers</td>
+                                            <td class="lines">10</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Tracking Method</td>
+                                            <td class="lines">Individual</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Type</td>
+                                            <td class="lines">200 ml Bottle (we're putting this Consumable
+ into 10 200ml Bottles)</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">3.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Save this, then specify only the following information (and nothing
+ else):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_006a.PNG" width="507" height="158" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Stage</b> </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Grinding</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Mixing</td>
+                                        </tr>
+                                    </table>
+                                    <p>&#160;</p>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_006.png" width="889" height="164" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Recipe</b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                        <td class="lines">Amount</td>
+                                                        <td class="lines">Unit</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">RedCT</td>
+                                                        <td class="lines">1</td>
+                                                        <td class="lines">Tablet</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                        <td class="lines">Amount</td>
+                                                        <td class="lines">Unit</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">GreenCT</td>
+                                                        <td class="lines">2</td>
+                                                        <td class="lines">Tablet</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                        <td class="lines">Fill to Volume</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">H2OCT</td>
+                                                        <td class="lines">Check this.</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <p>Note that when saved the Recipe is ordered and grouped by Stage.</p>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_006b.PNG" width="875" height="197" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagenttype_008.png" width="1019" height="172" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Quality Sample Test
+ Method</b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr>
+                                                        <td bgcolor="#EBEBEB" class="lines">Test Method</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">RedTM</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">GreenTM</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">4.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Save this.</p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="AddReagentLots"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Add Consumable Lots</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Add three Consumable Lots called "RedCL", "GreenCL",
+ and "H2OCL":</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open the New Consumable Lot List page (Consumables →
+          New Consumable Lots).</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/elims/reagents/rg_example_addreagentlot_001.png" width="1145" height="137" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">&#160; </td>
+                    <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                    </td>
+                    <td>&#160;</td>
+                    <td>
+        "Receive Consumable" is intended for use with Consumables purchased
+ from a vendor.
+        <p>"Mix Consumable" is intended for use with Consumables you are mixing.</p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>For each of the three Consumable Lots, click "Mix Consumable",
+ specify the "Consumable Type" and "Description" as
+ shown below, then Save it:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_002.png" width="802" height="186" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td>&#160;</td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">RedCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">GreenCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">H2OCL</span></b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Consumable Lot</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines"> Consumable Type </td>
+                                            <td class="lines">RedCT</td>
+                                            <td class="lines">GreenCT</td>
+                                            <td class="lines">H2OCT</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Description</td>
+                                            <td class="lines">RedCL</td>
+                                            <td class="lines">GreenCL</td>
+                                            <td class="lines">H2OCL</td>
+                                        </tr>
+                                    </table>
+                                    <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0em;">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td> Consumable Lot identifiers are automatically generated.</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">3.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Note the inheritance for each (you don't have to enter anything):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_003.png" width="1002" height="153" />
+                                    </p>
+                                    <p style="margin-left: 1em;">The Amounts are inherited from each
+ Consumable Type (RedCL is shown above as an example):</p>
+                                    <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td>&#160;</td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">RedCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">GreenCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">H2OCL</span></b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Amounts</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB">Initial Amount</td>
+                                            <td>100</td>
+                                            <td>100</td>
+                                            <td>1000</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB">Amount Unit</td>
+                                            <td>Tablet</td>
+                                            <td>Tablet</td>
+                                            <td>ml</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB">Container Type</td>
+                                            <td>100 Tablet Bottle</td>
+                                            <td>100 Tablet Bottle</td>
+                                            <td>1000 ml Bottle</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">4.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>In each Consumable Type, you did not specify a "Quality Sample"
+ or "Approvals", each of these Consumable Lots changes to "Active"
+ after you save them. See <a href="reagents_reagentlotstatus.htm">Consumable
+ Lot Status</a> to view the life cycle.</p>
+                        <p>Note the "Containers" tab. The Containers are inherited from
+ each Consumable Type (H20CL is shown below as an example):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_004.png" width="1029" height="167" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td>&#160;</td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">RedCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">GreenCL</span></b>
+                                            </td>
+                                            <td bgcolor="#000000" class="linesblk"><b><span style="color: #FFFFFF;">H2OCL</span></b>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Containers</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container</td>
+                                            <td class="lines">TI generated by<br />
+                    RedCT Consumable Type</td>
+                                            <td class="lines">TI generated by<br />
+                    GreenCT Consumable Type</td>
+                                            <td class="lines">TI generated by<br />
+                    H2OCT Consumable Type</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Type</td>
+                                            <td class="lines">100 Tablet Bottle</td>
+                                            <td class="lines">100 Tablet Bottle</td>
+                                            <td class="lines">1000 ml Bottle</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Available Amount</td>
+                                            <td class="lines">100</td>
+                                            <td class="lines">100</td>
+                                            <td class="lines">1000</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Unit</td>
+                                            <td class="lines">Tablet</td>
+                                            <td class="lines">Tablet</td>
+                                            <td class="lines">ml</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Add a fourth Consumable Lot called "BrownCL". Specify the Consumable
+ Type and Description:</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open the New Consumable Lots List page (Consumables →
+          New Consumable Lots) and click "Mix Consumable".</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/elims/reagents/rg_example_addreagentlot_001.png" width="1145" height="137" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Specify the Consumable Type and Description:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_005.png" width="834" height="187" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Consumable Lot</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines"> Consumable Type </td>
+                                            <td class="lines">BrownCT</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Description</td>
+                                            <td class="lines">BrownCL</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0.5em;margin-bottom: 0em;">
+                            <tr align="left" valign="top">
+                                <td bgcolor="#DCDCDC"><b>NOTE:</b>
+                                </td>
+                                <td>&#160;</td>
+                                <td> The Status of the Consumable Lot is "Initial". See <a href="reagents_reagentlotstatus.htm">Consumable
+ Lot Status</a> to view the life cycle.</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">3.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Note the inheritance (you don't have to enter anything):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_006.png" width="995" height="150" />
+                                    </p>
+                                    <p style="margin-left: 1em;">The Amounts are inherited from Consumable
+ Type "BrownCT":</p>
+                                    <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Amounts</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Initial Amount</td>
+                                            <td class="lines">1000</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Amount Unit</td>
+                                            <td class="lines">ml</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Type</td>
+                                            <td class="lines">200 ml Bottle</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Initial Containers</td>
+                                            <td class="lines">10</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Tracking Method</td>
+                                            <td class="lines">Individual</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">4.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Save this.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">5.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Under the Recipe tab, the three Consumable Types are inherited from the
+ "BrownCT" Consumable Type:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_007.png" width="1123" height="250" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Recipe</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td class="lines">
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">RedCT</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="lines" rowspan="3">
+                                                <p>For each Consumable Type, note that:</p>
+                                                <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                                    <tr align="left" valign="top">
+                                                        <td>•</td>
+                                                        <td>"Consumable Lot" and "Container"
+ are used only if you want a specific Consumable Lot or
+ Container. Choosing either of these automatically populates
+ the other.</td>
+                                                    </tr>
+                                                    <tr align="left" valign="top">
+                                                        <td>•</td>
+                                                        <td>"Use Amount" and "Amount Unit"
+ for "RedCT" and "GreenCT" are inherited
+ from each Consumable Type.</td>
+                                                    </tr>
+                                                    <tr align="left" valign="top">
+                                                        <td>•</td>
+                                                        <td>For "H2OCT", "Use Amount" is not
+ inherited from the Consumable Type because it was "Fill
+ to Volume".</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td class="lines">
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">GreenCT</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td class="lines">
+                                                <table border="0" cellspacing="5" cellpadding="2">
+                                                    <tr bgcolor="#EBEBEB">
+                                                        <td class="lines">Consumable Type</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="lines">H2OCT</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">6.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Note the information under the Containers tab:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_008.png" width="1127" height="406" />
+                                    </p>
+                                    <p style="margin-left: 0em;">The Amounts are inherited from Consumable
+ Type "BrownCT":</p>
+                                    <table class="linesblk" style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Containers</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container</td>
+                                            <td class="lines">Shows the automatically-generated TrackItemId
+ that has been created to track each Container.</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Container Type</td>
+                                            <td class="lines">Shows the 200 ml Bottle.</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Available Amount and Unit</td>
+                                            <td class="lines">Shows that 100 ml is available. Since 1000
+ ml will be put into 10 Containers, the Available Amount in
+ each is 100 ml.</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines" height="106">Status</td>
+                                            <td class="lines" height="106">Container status is "Invalid".
+ It should change to "Valid" when the status of the
+ Consumable Lot changes to "Active". See <a href="reagents_reagentlotstatus.htm">Consumable
+ Lot Status</a> to view the life cycle.</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">7.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Note that "Consumable Params" shows the Parameters in the
+ Parameter List specified by "Consumable Params" in Consumable
+ Type "BrownCT":</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_009.png" width="835" height="166" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Reference Data</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Parameter<br />
+                    Type<br />
+                    Replicate </td>
+                                            <td class="lines">Shows "Red1" and "Green2".</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Display Value<br />
+                    Units </td>
+                                            <td class="lines">After you enter data for the Quality Sample,
+ the "Display Value" will show the entered data.
+                  </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">8.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Note that "Quality Samples" shows the Quality Sample generated
+ by Consumable Type "BrownCT" (because you told it to generate
+ a Quality Sample):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_010.png" width="757" height="159" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Quality Samples</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Sample<br />
+                    Description<br />
+                    Sample Type<br />
+                    Status </td>
+                                            <td class="lines">Shows information about the Quality Sample.</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">9.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>One last thing to note... "Certification" shows Parameter
+ Lists that can use this Consumable Lot. By default, the asterisk wildcard
+ is always automatically inserted, indicating all Parameter Lists can
+ use it:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_011.png" width="619" height="148" />
+                                    </p>
+                                    <table class="linesblk" style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2">
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#C0C0C0" class="linesblk"><b>Certification</b>
+                                            </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Parameter List</td>
+                                            <td class="lines">*</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td bgcolor="#EBEBEB" class="lines">Certification Type</td>
+                                            <td class="lines">Consumable Certification</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">10.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Return to the New Consumable Lots List page. Since this Consumable Lot has
+ a "Quality Sample", click the "Activate" button
+ and provide the required ESig authorization. See <a href="reagents_reagentlotstatus.htm">Consumable
+ Lot Status</a> to view the life cycle.</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_012.png" width="934" height="146" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>All Consumable Lots are now "Active" and can be viewed in the Consumable 
+          Lots List page (Consumables → Consumable Lots).</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_addreagentlot_013.png" width="1144" height="177" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="AddReagentTypetoParameterList"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Add Consumable Type to Parameter List</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Edit the "BrownPL" Parameter List and add the "BrownCT"
+ Consumable Type to the Parameter List (necessary before using the Consumable in
+ data entry). Do this in the Consumable
+ Types detail of the <a href="../../docs/maint/parameterlists.htm" target="_blank">Parameter List Maintenance page</a> for the "BrownPL"
+ Parameter List. Under the "Consumable Types" detail, specify these
+ values, then save the Parameter List:</p>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <p>
+                            <img src="../../images/elims/reagents/rg_examplex_addRTparamlist.png" width="1042" height="142" />
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;"><b>Parameter List Maintenance Page for "BrownPL"</b>
+            </p>
+            <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#C0C0C0" class="linesblk"><b>Consumable Types</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>
+                        <table border="0" cellspacing="5" cellpadding="2">
+                            <tr>
+                                <td bgcolor="#EBEBEB" class="lines">Consumable Type</td>
+                                <td bgcolor="#EBEBEB" class="lines">Version</td>
+                                <td bgcolor="#EBEBEB" class="lines">Use Amount</td>
+                                <td bgcolor="#EBEBEB" class="lines">Unit</td>
+                            </tr>
+                            <tr>
+                                <td class="lines">BrownCT</td>
+                                <td class="lines">1</td>
+                                <td class="lines">2</td>
+                                <td class="lines">ul</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="EnterDatafortheQualitySample"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Enter Data for the Quality Sample</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Enter data for the "BrownCL" Consumable Lot's Quality Sample:</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Go to Samples → Manage.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>In the Sample List page, select the Quality Sample, then click DataEntry.</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_enterqcsampledata_001.png" width="1155" height="197" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">3.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Enter these values for the Quality Sample (recall that the Test Methods
+ are the Quality Sample Test Methods defined by the "BrownCT"
+ Consumable Type (RedTM and GreenTM):</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_enterqcsampledata_002.png" width="953" height="206" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td bgcolor="#EBEBEB">Parameter</td>
+                                <td>&#160;</td>
+                                <td bgcolor="#EBEBEB">Enter</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>Green2</td>
+                                <td>&#160;</td>
+                                <td>100</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>Red1</td>
+                                <td>&#160;</td>
+                                <td>200</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">4.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p> Save and Release..</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Review the Quality Sample:</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Go to Samples → Review.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Select the Quality Sample, click "Review", then change the
+ "Disposition" to "Approved".</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_enterqcsampledata_003.png" width="1334" height="211" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Click "Review" and provide the required ESig authorization.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>d.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>View the Results:</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">1.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open the Consumable Lots List page (Consumables →
+          Consumable Lots) and edit the "BrownCL" Consumable Lot.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><span style="color: #FFFFFF;"><b><span style="color: #000000;">2.</span></b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Look under the "Consumable Params" tab. The "Display
+ Value" shows the values you just entered for the Quality Sample's
+ Parameters (Red1 and Green2).</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_enterqcsampledata_004.png" width="823" height="167" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="UseaReagentinDataEntry"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Use a Consumable in Data Entry</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Create a Sample and add the "BrownTM" Test to it.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Open data entry for this Sample:</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_reagentdataentry_001.png" width="1033" height="175" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Click "Choose Consumable". This opens the Consumables Data Entry
+ page. This page lets you select multiple Consumables for multiple Samples
+ that share the same Test.</p>
+                        <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../../images/elims/reagents/rg_example_reagentdataentry_002.png" width="836" height="208" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="UseaReagentinAQC"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+          Use a Consumable in AQC</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>To use a Consumable in AQC, you must have a Test Method that has the same Parameters
+ as the Consumable Lot's "Reference Data". In this example, Consumable
+ Lot "BrownCL" defines Parameters "Red1" and "Green2".
+ The "BrownTM" Test Method has these Parameters.</p>
+            <p>Create this using Lab Admin → Tests
+    → Test Methods. The Parameter List is
+ the one specified by the "Consumable Params" tab of the "BrownCT"
+ Consumable Type which, in our example, is Parameter List "BrownPL".</p>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>a.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Create a QC Method:</p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 3em;" border="0" cellspacing="5" cellpadding="2">
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">QC Method</td>
+                    <td class="lines" align="left" valign="top">NaCl</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">Test Methods</td>
+                    <td class="lines" align="left" valign="top">Add the "BrownTM"
+ Test Method.</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">QCMethodSampleTypes</td>
+                    <td class="lines" align="left" valign="top">Add a Control in the first position.</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">Consumable Type</td>
+                    <td class="lines" align="left" valign="top">Choose "BrownCT".
+ For the Amount, enter 30ul.</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">Calculation
+ Action </td>
+                    <td class="lines" align="left" valign="top">Choose "QCCalcCtrlPRecovery"
+ (this is relative percent recovery). </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>b.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Create a QC Batch:</p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 3em;" border="0" cellspacing="5" cellpadding="2">
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">QC Batch</td>
+                    <td class="lines" align="left" valign="top">This is automatically generated.</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">QC Method</td>
+                    <td class="lines" align="left" valign="top">Choose the "BrownTM"
+ QC Method.</td>
+                </tr>
+                <tr>
+                    <td class="lines" bgcolor="#EBEBEB" align="right" valign="top">QC Batch
+ Items:</td>
+                    <td class="lines" align="left" valign="top">
+        Add an Unknown (click "Add Unknown Samples" and choose a
+ Sample that has been Received). The Consumable (Control) will be in the
+ first position, and Unknown in the second.
+        <p> When redirected to the Batch Maintenance page, you have to choose
+ two types of Controls:</p><table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Under the QC Batch SampleTypes tab, choose the "BrownCL"
+ Consumable Lot corresponding to the Container that has the Control.</td></tr><tr align="left" valign="top"><td>•</td><td>Under the Consumables tab, choose the "BrownCL" Consumable
+ Lot to be used in every position.</td></tr></table></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>c.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td> In the QCBatchList page, choose the Batch you just created, then click
+ Data Entry.
+        <p>For both the Control and Unknown, enter these values for Red1 and Green2,
+ then Save:</p><table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB">Parameter</td><td>&#160;</td><td bgcolor="#EBEBEB">Enter</td></tr><tr align="left" valign="top"><td>Red1</td><td>&#160;</td><td>50</td></tr><tr align="left" valign="top"><td>Green2</td><td>&#160;</td><td>100</td></tr></table><p>The relative percent recovery should return:</p><table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB">Parameter</td><td>&#160;</td><td bgcolor="#EBEBEB">Entered Value</td><td>&#160;</td><td bgcolor="#EBEBEB">Rel%Recovery</td></tr><tr align="left" valign="top"><td>Red1</td><td>&#160;</td><td>50</td><td>&#160;</td><td>25</td></tr><tr align="left" valign="top"><td>Green2</td><td>&#160;</td><td>100</td><td>&#160;</td><td>100</td></tr></table></td>
+                </tr>
+            </table>
+            <p>Here's the story:</p>
+            <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>We did a relative percent recovery test on the QC Batch. But in order
+ to test the unknown, we must also test the known (the solution of this
+ particular Container of this particular Consumable Lot). So...</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>We tested the Control and entered the data for the Control (50 for "Red1"
+ and 100 for "Green2").</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Consider that relative percent recovery is a percentage of the actual
+ value calculated by AQC... ideally 100%. We know the actual value is 200
+ for "Red1", and 100 for "Green2". These are the results
+ of the Quality Sample test indicated in the "Reference Data"
+ tab for the "BrownCL" Consumable Lot. So...
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB">Parameter</td><td>&#160;</td><td bgcolor="#EBEBEB">Entered Value</td><td>&#160;</td><td bgcolor="#EBEBEB">Reference Data</td><td>&#160;</td><td bgcolor="#EBEBEB">Relative Percent Recovery</td></tr><tr align="left" valign="top"><td>Red1</td><td>&#160;</td><td>50</td><td>&#160;</td><td>200</td><td>&#160;</td><td>25</td></tr><tr align="left" valign="top"><td>Green2</td><td>&#160;</td><td>100</td><td>&#160;</td><td>100</td><td>&#160;</td><td>100</td></tr></table></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160; </p>
+            <p>&#160; </p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </div>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

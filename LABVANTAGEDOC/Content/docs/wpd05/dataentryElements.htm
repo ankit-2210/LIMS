@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Elements">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: dataentry Elements</title>
+        <meta name="description" content="Properties and options available when creating or modifying dataentrylist and dataentrygrid Elements, which render Data Entry cells for 'Classic' Data Entry pages." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        dataentry Elements</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="500">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="201">
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><b><a href="#Overview">Overview</a></b>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><b><a href="#DataentrylistElement">dataentrylist 
+ Element</a></b>
+                                </p>
+                                <p class="index2"><a href="#DataentrylistElementDescription">Description</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrylistOptions">Options</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrylistElementExample">Example</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrylistElementProperties">Properties</a>
+                                </p>
+                                <p class="index2"><a href="#OtherDataEntryFeatures">Other Data Entry 
+ Features</a>
+                                </p>
+                                <p class="index3"><a href="#DataentrylistElementDataLocking">Data 
+ Locking</a>
+                                </p>
+                                <p class="index3"><a href="#DataentryElementsJavaScript">JavaScript 
+ Functions</a>
+                                </p>
+                                <p class="index3"><a href="#DataEntryCopyandFillFeatures">and Fill 
+ Features</a>
+                                </p>
+                                <p class="index3"><a href="#BehaviorofonChangeEventsinDataEntryElements">Behavior 
+ of onChange Events</a>
+                                </p>
+                                <p class="index3"><a href="#ReleasedData">Released Data</a>
+                                </p>
+                                <p class="index3"><a href="#DataEntrySorting">Sorting</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="10">&#160;</td>
+                <td width="1">&#160; </td>
+                <td width="237">
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><b><a href="#DataentrygridElement">dataentrygrid Element</a></b>
+                                </p>
+                                <p class="index2"><a href="#DataentrygridElementDescription">Description</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrygridOptions">Options</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrygridExamples">Examples</a>
+                                </p>
+                                <p class="index2"><a href="#DataentrygridElementProperties">Properties</a>
+                                </p>
+                                <p class="index2"><a href="#DataEntryGridFeatures">Additional Features</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>These dataentry Elements (<a href="#DataentrylistElement">dataentrylist</a> 
+  and <a href="#DataentrygridElement">dataentrygrid</a>) are used only with <a href="../../elims/tests/nongwtdataentrypages.htm">Classic 
+  Data Entry pages</a>.</p>
+        <p>You must render these Elements using an <a href="../tags.htm#element">element 
+ tag</a> in one of your own Page Types or a custom JSP. You must be thoroughly 
+ familiar with JSPs and <a href="../tags.htm"><a name="PRODUCT_NAME"></a>LabVantage Custom Tags</a> in order 
+ to do this. For example:</p>
+        <p class="code1">&lt;sapphire:sdiform id="DEList"&gt;</p>
+        <p class="code2">&lt;sapphire:sdi sdcid="Sample" keyid1="S-010605-00001;S-010605-00003;S-010605-00005" 
+ request="primary,dataset,dataitem"&gt;</p>
+        <p class="code3">&lt;sapphire:element elementid="DEListElement" type="dataentrylist"/&gt;</p>
+        <p class="code2">&lt;/sapphire:sdi&gt;</p>
+        <p class="code1">&lt;/sapphire:sdiform&gt;</p>
+        <p>Note that:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../tags.htm#sdi">sdi tag</a> retrieves the result sets. You 
+ must specify the primary, dataset, and dataitem <a href="../tags.htm#SDIResultSetTypes">Result 
+ Set Types</a> (you need them to enter data).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Attributes of the element tag must point to the relevant Element and Element 
+ Type (read all of <a href="../wpd06.htm#WorkingwithJSPs">Working with JSPs</a>, 
+ particularly the <a href="../wpd06.htm#PageTypeExampleElementProperties">Example 
+ Using Element Properties</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Nesting all of this within an sdiform tag lets you do things such as pass 
+ the form id to a JavaScript function (see <a href="#DataentryElementsJavaScript"> 
+      JavaScript Functions for Data Entry Elements</a>).</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="DataentrylistElement"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        dataentrylist Element</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrylistElementDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">Dataentrylist Elements render a collapsible/expandable list 
+ of SDIs and their associated Data Sets. For each Data Item, this Element renders 
+ an input field for entering data. </p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrylistOptions"></a>Options</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Specialized 
+ Variables</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">In addition to the <a href="../wpd02.htm#Variables">Variables</a> 
+  available for use in all Elements, the dataentrylist Element also lets you use 
+ the following specialized variables:</p>
+        <table style="margin-left: 2em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Variable</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Returns...</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>[datasetkey]</td>
+                <td> All keys required to describe the current Data Set. The following example 
+ shows the syntax of the return: 
+      <p class="indbig1">sdcid=Sample&amp;keyid1=S-01&amp;paramlistid=Metals&amp;paramlistversionid=1&amp;variantid=1&amp;dataset=1</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>[dataitemkey]</td>
+                <td>All keys required to describe the current Data Item. The following example 
+ shows the syntax of the return: 
+      <p class="indbig1">sdcid=Sample&amp;keyid1=S-01&amp;paramlistid=Metals&amp;paramlistversionid=1&amp;variantid=1&amp;dataset=1&amp;paramid=Al&amp;paramtype=Standard&amp;replicateid=1</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>[rowid]</td>
+                <td> Number of the current row in the HTML table rendered on the page. Dataentry 
+ Elements render each row as an HTML &lt;input&gt; tag, and assign identifiers 
+ to each rendered row using the syntax 
+      <p class="indbig1">din_enteredtext</p><p>where n is the row number beginning from zero, e.g., di0_enteredtext, 
+ di1_enteredtext, di2_enteredtext. The [rowid] variable returns the value 
+ of n.</p><p>To get the value of this variable for any row, you can use JavaScript 
+ and the DOM to do something like</p><p class="indbig1"> document.getElementById( 'di[rowid]_enteredtext' ).value</p></td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Data 
+ Identification</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1"> As mentioned above in Specialized Variables, Dataentry Elements 
+ render each row as an HTML &lt;input&gt; tag. To provide additional information 
+ about the retrieved data, Dataentry Elements render the following attributes 
+ of the &lt;input&gt; tag:</p>
+        <table style="margin-left: 2em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Attribute</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>released</td>
+                <td> Indicates whether or not data have been Released: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr><td>Y = </td><td>Released</td></tr><tr><td>N = </td><td>Not Released</td></tr></table><p>Also see <a href="#ReleasedData">Released Data</a> in the section <a href="#OtherDataEntryFeatures">Other 
+ Data Entry Features</a> below. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>mandatory</td>
+                <td> Indicates whether or not data entry is mandatory: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr><td>Y = </td><td>Mandatory</td></tr><tr><td>N = </td><td>Not Mandatory</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>datatype</td>
+                <td> Indicates one of the standard <a name="PRODUCT_NAME"></a>LabVantage Data Types: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr><td bgcolor="#DCDCDC"><b>Value</b></td><td bgcolor="#DCDCDC"><b><a name="PRODUCT_NAME"></a>LabVantage Data Type</b></td></tr><tr><td>D</td><td>Date</td></tr><tr><td>N</td><td>Numeric</td></tr><tr><td>NC</td><td>Numeric Calculated</td></tr><tr><td>R</td><td>Reference Type</td></tr><tr><td>S</td><td>SDI</td></tr><tr><td>T</td><td>Text</td></tr><tr><td>V</td><td>Validated Reference Type</td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrylistElementExample"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-top: 1em;margin-bottom: 1em;margin-left: 1em;">
+            <img src="../../images/screens/DataentrylistElement.jpg" width="557" height="339" />
+        </p>
+        <p class="indbig1">The following items reference the representative example above. 
+ Properties of the dataentrylist Element control the behavior of these items.</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td colspan="2"><b>Referenced Item</b>
+                </td>
+                <td><b>Feature Shown</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>1</td>
+                <td>Primary</td>
+                <td> Values retrieved from columns in the primary SDC. Use the "Show 
+ Primary" property to show/hide these values. 
+      <p>Expanding/collapsing the Primary shows/hides Data Sets assigned to SDIs 
+ belonging to the primary SDC.</p><p>The checkbox "selects" the Primary, allowing you to use JavaScript 
+ functions (see <a href="#DataentryElementsJavaScript">JavaScript Functions 
+ for Data Entry Elements</a>).</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2</td>
+                <td> Data Set</td>
+                <td> Values retrieved from the Data Set assigned to the SDI. 
+      <p>Expanding/collapsing the Data Set shows/hides Data Items in the Data 
+ Set. Use the "Show Dataitem header" property to show/hide the 
+ header for the Data Items. </p><p>A checkbox in the header "selects" all Data Items (Al and Fe) 
+ in the Data Set. Similarly, each Data Item has a checkbox. These let you 
+ use JavaScript functions.</p><p>In this example, the "Value" column of the Data Set is the 
+ "Data Entry Column".</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3</td>
+                <td>Data Set header</td>
+                <td> header identifying the Data Set columns. Use the "Show Dataset header" 
+ property to show/hide this.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4</td>
+                <td>Data Item header</td>
+                <td>header identifying the Data Item columns. Use the "Show Dataitem 
+ header" property to show/hide this.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrylistElementProperties"></a>dataentrylist 
+ Element Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120"> Show Primary</td>
+                <td> Yes shows SDIs belonging to the primary SDC. You will be entering data 
+ for the Data Sets assigned to these SDIs. This renders an HTML table row 
+ containing information defined by the values of the Primary Columns properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Show Dataitem</td>
+                <td>Yes shows Data Items in each Data Set.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Show Dataset header</td>
+                <td>Yes renders a header for each Data Set assigned to each SDI. The header 
+ contains information for each Data Set column, as defined by the Dataset 
+ Columns properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Show Dataitem header</td>
+                <td>Yes renders a header for Data Items in each Data Set. The header contains 
+ information for each Data Item column, as defined by the Dataitem Columns 
+ properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Show Checkbox</td>
+                <td>"Yes" shows selection checkboxes before each Parameter and Data 
+ Item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120"><a name="DataentrylistReadOnly"></a>Read Only</td>
+                <td> "Yes" displays the value as read-only. 
+      <table width="500" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>Your Data Entry page should look at this property to determine whether 
+ or not it should lock the data. If View Only is "Yes", data 
+ should not lock.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Primary Columns</td>
+                <td> Specifies attributes of the columns for the Primary SDC: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistPrimaryColumnIdProperty"></a>Column 
+ Id</td><td>Column identifier for SDIs belonging to the primary SDC. For example, 
+ if the SDC is Sample, you would enter s_sampleid (minimally), and 
+ possibly other columns such as sampledesc, createdt, etc.</td></tr><tr align="left" valign="top"><td width="120">title</td><td>Text rendered on the page to identify the Column Id (above).</td></tr><tr align="left" valign="top"><td width="120">Width</td><td>Width of the column in pixies.</td></tr><tr align="left" valign="top"><td width="120">Alignment</td><td>Horizontal alignment of values within the rendered column (left, 
+ middle, right).</td></tr><tr align="left" valign="top"><td width="120"> Link URL</td><td> Specifies attributes of a hyperlinked Column Id (above): 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>Destination of the link, specified as a call to the Request 
+ Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+ Controller</a> and <a href="../wpd02.htm#Variables">Variables</a>.</td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Name of the window in which the linked page opens. You can 
+ enter any name here, and the new window (browser instance) will 
+ automatically assume that name. If you do not specify a target, 
+ the linked page opens in the current window.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistPrimaryColumnsDisplayValue"></a>Display 
+ Value</td><td>Values displayed in place of the corresponding retrieved values. 
+ Separate each with a semicolon. For example, if you retrieve values 
+ from the createby column, you could specify JDrake=JD. All values 
+ retrieved as JDrake would then be displayed as JD. This works only 
+ if you replace the entire retrieved string (it does not work on partial 
+ strings).</td></tr><tr align="left" valign="top"><td width="120" height="21"><a name="DataentrylistPrimaryColumnsPseudocolumn"></a>Pseudocolumn</td><td height="21">A "pseudocolumn" is a column that is rendered 
+ on the page, but does not exist in the SDC. Do not choose a database 
+ columnid when specifying a pseudocolumn. If you want to access this 
+ pseudocolumn using a JavaScript function or another pseudocolumn, 
+ specify an identifier of your own choice. 
+            <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+ For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+ the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+ columns defined by the <a href="#DataentrylistPrimaryColumnIdProperty">Column 
+ Id</a> property for the Primary Columns. In this case, you can 
+ hide the actual column so that only the pseudocolumn is displayed. 
+ For example, you could specify <b>Date: [moddt]</b> to display 
+ the date and time a Sample was last modified (such as <b>Date: 
+ 8/1/2003 15:36:24</b>), but only if you have previously chosen 
+                  <b>moddt</b> as one of the columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21">Translate Value</td><td height="21">"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Dataset Columns</td>
+                <td> Specifies attributes of the columns containing the Data Sets: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnIdProperty"></a>Column 
+ Id</td><td>Identifier for a column (in the SDIDataItem database table) containing 
+ Data Set information. In general, you would enter paramlistid as a 
+ minimum (this is the column identifier for the Data Sets).</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnstitle"></a>title</td><td>Text rendered on the page to identify the Column Id (above).</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsWidth"></a>Width</td><td>Width of the column in pixels.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsAlignment"></a>Alignment</td><td>Horizontal alignment of values within the rendered column (left, 
+ middle, right).</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsMode"></a>Mode</td><td>Specifies how the input form control (generated HTML input tag) 
+ works. This tool automatically determines if you have chosen an appropriate 
+ mode to display the data (defined in the third column below). If not, 
+ it selects an appropriate mode. Possible values: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#CDCDCD"><td><b>Value</b></td><td><b>Description</b></td><td><b>Designed for use with . . .</b></td></tr><tr align="left" valign="top"><td>input</td><td>Equivalent to type=text attribute of HTML input tag. As an 
+ example, this lets you use the page to add SDIs.</td><td>Inputs such as the "description" column of SDCs.</td></tr><tr align="left" valign="top"><td>readonly</td><td>Equivalent to readonly attribute of HTML input tag.</td><td>All data.</td></tr><tr align="left" valign="top"><td>hidden</td><td>Equivalent to type=hidden attribute of HTML input tag.</td><td>All data.</td></tr><tr align="left" valign="top"><td>lookup</td><td>Text field with capability to open "Lookup Page" 
+ and find a value of "string" data type.</td><td>SDC data (such as finding SDI Ids or SDC links).</td></tr><tr align="left" valign="top"><td>dropdownlist</td><td>Equivalent to HTML select tag that inserts a select form control.</td><td>SDC data and Reference Type data.</td></tr><tr align="left" valign="top"><td>checkbox</td><td>Equivalent to type=checkbox attribute of HTML input tag.</td><td>Reference Type data. This works the same as it does in HTML, 
+ i.e., you need two values. Therefore, use a Reference Type having 
+ two Reference Values. The first Reference Value you specify 
+ is the "checked" value, the second is the "unchecked".</td></tr><tr align="left" valign="top"><td>radiobutton/vertical</td><td>Equivalent to type=radio attribute of HTML input tag. This 
+ arranges the radios vertically within the column.</td><td rowspan="2">Reference Type data, generally best for choosing 
+ from more than two values.</td></tr><tr align="left" valign="top"><td>radiobutton/horizontal</td><td>Equivalent to type=radio attribute of HTML input tag. This 
+ arranges the radios horizontally within the column.</td></tr><tr align="left" valign="top"><td>datelookup</td><td>Date field with capability to open a search window and find 
+ a value of "date" data type.</td><td><a name="PRODUCT_NAME"></a>LabVantage "date" data type. </td></tr><tr align="left" valign="top"><td>password</td><td>Entry field that displays asterisks for each character you 
+ enter.</td><td>Entering passwords.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsLinkURL"></a>Link 
+ URL</td><td> Specifies attributes of a hyperlinked Column Id (above): 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>Destination of the link, specified as a call to the Request 
+ Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+ Controller</a> and <a href="../wpd02.htm#Variables">Variables</a>.</td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Name of the window in which the linked page opens. You can 
+ enter any name here, and the new window (browser instance) will 
+ automatically assume that name. If you do not specify a target, 
+ the linked page opens in the current window.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsCSSClass"></a>CSS 
+ Class</td><td>Class in the CSS defined for the Layout. The default CSS is WEB-CORE/stylesheets/sapphire.css.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDatasetColumnsLookupURL"></a>Lookup 
+ URL</td><td>Specifies the page used as the Lookup Page that opens when you click 
+ a hyperlinked title defined by the Link URL property (above): 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>URL of the Lookup Page, specified as a call to the Request 
+ Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+ Controller</a> and <a href="../wpd02.htm#Variables">Variables</a>.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21">Display Value</td><td height="21">See the description of <a href="#DataentrylistPrimaryColumnsDisplayValue">Display 
+ Value for Primary Columns</a>.</td></tr><tr align="left" valign="top"><td width="120" height="21">Pseudocolumn</td><td height="21">A "pseudocolumn" is a column that is rendered 
+ on the page, but does not exist in the SDC. Do not choose a database 
+ columnid when specifying a pseudocolumn. If you want to access this 
+ pseudocolumn using a JavaScript function or another pseudocolumn, 
+ specify an identifier of your own choice. 
+            <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+ For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+ the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+ columns defined by the <a href="#DataentrylistDatasetColumnIdProperty">Column 
+ Id</a> property for the Dataset Columns. In this case, you can 
+ hide the actual column so that only the pseudocolumn is displayed. 
+ For example, you could specify <b>Date: [moddt]</b> to display 
+ the date and time a Sample was last modified (such as <b>Date: 
+ 8/1/2003 15:36:24</b>), but only if you have previously chosen 
+                  <b>moddt</b> as one of the columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21"><a name="DataentrylistDatasetColumnsEvents"></a>Events</td><td height="21">JavaScript function to execute in response to an event 
+ occurring on the form control: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+ in the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Event</td><td>DHTML event that executes the JavaScript function.</td></tr><tr align="left" valign="top"><td width="120">JavaScript</td><td>JavaScript function to execute in response to the event. Your 
+ function can be in a *.js file referenced from the page, or 
+ in the page itself.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21">Translate Value</td><td height="21">"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Dataitem Columns</td>
+                <td>Specifies attributes of the columns containing the Data Items for the 
+ relevant Data Set: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDataitemColumnIdProperty"></a>Column 
+ Id</td><td>Identifier for a column (in the SDIDataItem database table) containing 
+ Data Item information. In general, you would enter paramid as a minimum 
+ (this is the column identifier for the Parameter).</td></tr><tr align="left" valign="top"><td width="120">title</td><td>See the description of <a href="#DataentrylistDatasetColumnstitle">title 
+ property for Dataset Columns</a> above.</td></tr><tr align="left" valign="top"><td width="120">Width</td><td>See the description of <a href="#DataentrylistDatasetColumnsWidth">Width 
+ property for Dataset Columns</a> above. </td></tr><tr align="left" valign="top"><td width="120">Alignment</td><td>See the description of <a href="#DataentrylistDatasetColumnsAlignment">Alignment 
+ property for Dataset Columns</a> above. </td></tr><tr align="left" valign="top"><td width="120">Mode</td><td>Specifies how the input form control (generated HTML input tag) 
+ works. Functionality is the same as the <a href="#DataentrylistDatasetColumnsMode">Mode 
+ property for Dataset Columns</a> above.</td></tr><tr align="left" valign="top"><td width="120">Link URL</td><td> Specifies <a href="#DataentrylistDatasetColumnstitle">LinkURL property 
+ for Dataset Columns</a> above.</td></tr><tr align="left" valign="top"><td width="120">CSS Class</td><td>
+            See the description of <a href="#DataentrylistDatasetColumnsCSSClass">CSSClass 
+ property for Dataset Columns</a> above.
+            <table width="500" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>If using WEB-OPAL/stylesheets/opal.css, set the class to dataentry_list_field_input. 
+ This sets proper borders for data fields.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Lookup Page</td><td>See the description of <a href="#DataentrylistDatasetColumnsLookupURL">Lookup 
+ Page property for Dataset Columns</a> above.</td></tr><tr align="left" valign="top"><td width="120">Lookup URL</td><td>See the description of <a href="#DataentrylistDatasetColumnsLookupURL"> 
+            Lookup URL property for Dataset Columns</a> above.</td></tr><tr align="left" valign="top"><td width="120">Display Value</td><td>See the description of <a href="#DataentrylistPrimaryColumnsDisplayValue">Display 
+ Value for Primary Columns</a>.</td></tr><tr align="left" valign="top"><td width="120" height="21">Pseudocolumn</td><td height="21">A "pseudocolumn" is a column that is rendered 
+ on the page, but does not exist in the SDC. Do not choose a database 
+ columnid when specifying a pseudocolumn. If you want to access this 
+ pseudocolumn using a JavaScript function or another pseudocolumn, 
+ specify an identifier of your own choice. 
+            <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+ For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+ the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+ columns defined by the <a href="#DataentrylistDataitemColumnIdProperty">Column 
+ Id</a> property for the Dataitem columns. In this case, you 
+ can hide the actual column so that only the pseudocolumn is 
+ displayed. For example, you could specify <b>Date: [moddt]</b> 
+                  to display the date and time a Sample was last modified (such 
+ as <b>Date: 8/1/2003 15:36:24</b>), but only if you have previously 
+ chosen <b>moddt</b> as one of the columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21">Events</td><td height="21">See the description of <a href="#DataentrylistDatasetColumnsEvents">Events 
+ property for Dataset Columns</a> above. </td></tr><tr align="left" valign="top"><td width="120" height="21">Translate Value</td><td height="21">"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Data Entry Column</td>
+                <td> Specifies attributes of the column in which you will enter data: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">title</td><td>Text rendered on the page to identify the Data Entry Column.</td></tr><tr align="left" valign="top"><td width="120">Position After</td><td>Column immediately preceding the Data Entry Column (enter the value 
+ of the Column Id property).</td></tr><tr align="left" valign="top"><td width="120">Translate Value</td><td>"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrylistDataEntryColumnDataEntryColors"></a>Data 
+ Entry Colors</td><td> Background cell color identifying the kind of data being entered: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Mandatory</td><td>Required data.</td></tr><tr align="left" valign="top"><td width="120">Calculation</td><td>Data that is the result of a <a name="PRODUCT_NAME"></a>LabVantage Calculation.</td></tr><tr align="left" valign="top"><td width="120">Specification</td><td> This property lets you associate a cell color with a Spec 
+ Condition that is associated with a Specification Limit. For 
+ example, if you wanted to associate the following Spec Conditions 
+ and colors: 
+                  <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr bgcolor="#DCDCDC"><td><b>Spec Condition</b></td><td><b> Color</b></td></tr><tr><td>Fail</td><td>Red</td></tr><tr><td>Warning</td><td>Orange</td></tr><tr><td>Pass</td><td>Green</td></tr></table><p>Specify:</p><p style="margin-left: 1em;">Fail=Red;Warning=Orange;Pass=Green;</p></td></tr><tr align="left" valign="top"><td width="120">Error</td><td>Data value that has thrown an error during processing.</td></tr></table><p>This property accepts both hex colors (#FFFFFF) and browser color 
+ names (white). </p></td></tr><tr align="left" valign="top"><td width="120">Events</td><td>JavaScript function to execute in response to an event occurring 
+ in the data entry field: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+ in the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Event</td><td>DHTML event that executes the JavaScript function.</td></tr><tr align="left" valign="top"><td width="120">JavaScript</td><td>JavaScript function to execute in response to the event. Your 
+ function can be in a *.js file referenced from the page, or 
+ in the page itself.</td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="OtherDataEntryFeatures"></a>Other Data 
+ Entry Features</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Except where noted, the following behaviors and features apply to both dataentrylist 
+ and <a href="#DataentrygridElement">dataentrygrid</a> Elements.</p>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataentrylistElementDataLocking"></a>Data Locking</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;"><a name="PRODUCT_NAME"></a>LabVantage "locks" data being accessed by 
+ another user. For current data locking strategy, see <a href="../wpd02.htm">Data 
+ Locking Strategy</a> in section 2 <a href="../wpd02.htm#DataLockingStrategy">Properties 
+ Overview</a>.</p>
+        <p style="margin-left: 1em;">The dataentrylist Element also contains the <a href="#DataentrylistReadOnly">Read 
+ Only</a> property, which lets you decide whether or not to lock all data for 
+ the Element.</p>
+        <p />
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataentryElementsJavaScript"></a>JavaScript Functions for Data 
+ Entry Elements</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">You may find the following JavaScript functions handy when 
+ dealing with Data Entry Elements.</p>
+        <table style="margin-left: 2em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Function</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedPrimary()</td>
+                <td> Returns the keys for all selected SDIs belonging to the primary SDC. 
+ When used with the dataentrygrid Element, if no SDIs are selected, this 
+ returns the key for the SDI in the current cell. 
+      <p>The character escape code %3B separates each SDI key. Example: </p><p class="indbig1">S-01%3BS-03%3BS-05</p><p>This function should be in WEB-CORE\elements\scripts\dataentry.js.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedPrimaryIndexes</td>
+                <td>Similar to getSelectedPrimary(), but returns the HTML row numbers for 
+ the selected SDIs rather than the keys. When used with the dataentrygrid 
+ Element, if no SDIs are selected, this returns the row number relevant to 
+ the current cell.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedDatasets()</td>
+                <td> Returns all keys required to describe all selected Data Sets. When used 
+ with the dataentrygrid Element, if no Data Sets are selected, this returns 
+ the key for the Data Set in the current cell. 
+      <p>The character escape code %3B separates each Data Set. Example: </p><p class="indbig1">S-01;Metals;1;1;1%3BS-03;Metals;1;1;1%3BS-05;Metals;1;1;1</p><p>This function should be in WEB-CORE\elements\scripts\dataentry.js.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedDatasetIndexes()</td>
+                <td>Similar to getSelectedDatasets(), but returns the HTML row numbers for 
+ the selected SDIs rather than the keys. When used with the dataentrygrid 
+ Element, if no Data Sets are selected, this returns the row number relevant 
+ to the current cell.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedDataitems()</td>
+                <td> Returns all keys required to describe all selected Data Items. When used 
+ with the dataentrygrid Element, if no Data Items are selected, this returns 
+ the key for the Data Item in the current cell. 
+      <p>The character escape code %3B separates each Data Item. Example: </p><p class="indbig1">S-01;Metals;1;1;1;Al;Standard;1%3BS-03;Metals;1;1;1;Al;Standard;1%3BS-05;Metals;1;1;1;Al;Standard;1</p><p>This function should be in WEB-CORE\elements\scripts\dataentry.js.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getSelectedDataitemIndexes()</td>
+                <td>Similar to getSelectedDataitems(), but returns the HTML row numbers for 
+ the selected SDIs rather than the keys. When used with the dataentrygrid 
+ Element, if no Data Items are selected, this returns the row number relevant 
+ to the current cell.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>sdiSubmitFormCommand()</td>
+                <td> Generic function designed to save data on any page. However, by nesting 
+ the sdi and element tags within an sdiform tag, you can save data entered 
+ in the form by sending the value of the id attribute of the sdiform to the 
+ function: 
+      <p class="code1" style="margin-top: 0.5em;">&lt;sapphire:button text="Save" 
+ action="sdiSubmitFormCommand( 'save', 'DEList' )"/&gt;</p><p class="code1">&lt;sapphire:sdiform id="DEList"&gt;</p><p class="code2">&lt;sapphire:sdi sdcid="Sample" keyid1="S-010605-00001;S-010605-00003;S-010605-00005" 
+ request="primary[batchid.batchdesc],dataset,dataitem[keyid1.sampledesc]"&gt;</p><p class="code3">&lt;sapphire:element elementid="DEListElement" 
+ type="dataentrylist"/&gt;</p><p class="code2">&lt;/sapphire:sdi&gt;</p><p class="code1">&lt;/sapphire:sdiform&gt;</p><p>This function should be in WEB-CORE\scripts\tags.js.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>getChangesMade()</td>
+                <td> Returns "true" if the contents of an input field has changed; 
+ otherwise, returns "false". 
+      <p>This function should be in WEB-CORE\scripts\tags.js.</p></td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataEntryCopyandFillFeatures"></a>Data Entry Copy and Fill Features</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">In Data Entry Elements (as well as <a href="maintElement.htm">maint</a> 
+  Elements), right-clicking in a cell opens a Shortcut Menu, which provides "Cut", 
+ "Copy", and "Paste" functionality. For a description, see 
+  <a href="maintElement.htm#MaintenanceGridCopyandFillFeatures">Maintenance Grid 
+ Copy and Fill Features</a>. </p>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="BehaviorofonChangeEventsinDataEntryElements"></a>Behavior of onChange 
+ Events in Data Entry Elements</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">In response to an onChange event, the Data Entry Elements (as 
+ well as the <a href="maintElement.htm">maint Element</a>) execute a default JavaScript 
+ function. You can substitute your own function, or execute yours in addition 
+ to the default function.</p>
+        <p class="indbig1">For the syntax required to do this, see the <a href="../tags.htm#sdiinputonchange">onchange</a> 
+  attribute of the <a name="PRODUCT_NAME"></a>LabVantage Custom Tag <a href="../tags.htm#sdiinput">sdiinput</a> 
+  (<a name="PRODUCT_NAME"></a>LabVantage uses this tag to render HTML input form controls).</p>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ReleasedData"></a>Released Data</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">The following behavior applies to data that have been Released:</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Released data are rendered in italic.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Any controls (such as buttons) associated with entered data are disabled 
+ after the data has been Released.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataEntrySorting"></a>Sorting</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1">As stated in the <a href="#Overview">overview</a> 
+  of the Data Entry Elements, the <a href="../tags.htm#sdi">sdi tag</a> retrieves 
+ the result sets. The <a href="../tags.htm#propsmatch">propsmatch</a> attribute 
+ of the sdi tag determines the sort order of data rendered by the elements:</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If propsmatch="Y", data sorts according to the order defined 
+ in the keyid1, paramlistid, paramlistversionid, variantid, and dataset attributes. 
+ The rset routines define the order and the rsetseq column is used in the 
+ sorting.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If propsmatch is not specified (or is "N"), the default or current 
+ sorting model is used: keyids are sorted in alphabetical order, followed 
+ by dataset sequence, paramlistid/version/variant, param sequence, paramid, 
+ paramtype, and replicateid.</td>
+            </tr>
+        </table>
+        <p class="indbig1">When multiple Data Sets exist in the grid display, the keyid 
+ and dataset now defines the row grouping.</p>
+        <p class="indbig1">&#160;</p>
+        <p class="breakaft" /><a name="DataentrygridElement"></a>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        dataentrygrid Element</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrygridElementDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Dataentrygrid renders a SDIs and their associated Data Sets in a grid layout. 
+ For each Data Item, this Element renders an input field for entering data.</p>
+        <p>As with the <a href="#DataentrylistElement">dataentrylist Element</a>, you 
+ must render the dataentrygrid Element using an <a href="../tags.htm#element">element 
+ tag</a> in one of your own Page Types or a custom JSP (see <a href="#Overview">Data Entry Overview</a>).</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrygridOptions"></a>Options</h2>
+                </td>
+            </tr>
+        </table>
+        <p>This Element accepts the same specialized variables and provides the same data 
+ identification features as the dataentrylist Element (see <a href="#DataentrylistOptions">Options</a> 
+  for the <a href="#DataentrylistElement">dataentrylist Element</a>).</p>
+        <p>You can display Data Sets vertically down the left of the grid ("Test 
+ Orientation: Down"), or horizontally across the top of the grid ("Test 
+ Orientation: Across").</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrygridExamples"></a>Examples</h2>
+                </td>
+            </tr>
+        </table>
+        <table width="572" style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Test 
+ Orientation: Down</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1" style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../../images/screens/DEGridElementDown.jpg" width="572" height="83" />
+        </p>
+        <table width="432" style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Test 
+ Orientation: Across</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig1" style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../../images/screens/DEGridElementAcross.jpg" width="432" height="123" />
+        </p>
+        <p class="indbig1">The following items reference the representative examples above.</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td colspan="2"><b>Referenced Item</b>
+                </td>
+                <td><b>Feature Shown</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>1</td>
+                <td>Primary</td>
+                <td> Values retrieved from columns in the primary SDC.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2</td>
+                <td> Data Set</td>
+                <td> Values retrieved from the Data Set assigned to each SDI. 
+      <p>If the Test Orientation is Down, the "Data Entry Column" is 
+ under each SDI.</p><p>If the Test Orientation is Across, the "Data Entry Column" 
+ is under each Data Set.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataentrygridElementProperties"></a>dataentrygrid 
+ Element Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120"> Test Orientation</td>
+                <td> Specifies the grid position of Data Sets (here referred to as "Tests") 
+ in relation to their associated SDIs (which belong to the primary SDC): 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Across<br />
+            Displays Data Sets horizontally across the top of the grid, with the 
+ associated SDIs displayed vertically in the left-most column.</td></tr><tr align="left" valign="top"><td>•</td><td> Down<br />
+            Displays Data Sets vertically in the left-most column, with the associated 
+ SDIs displayed horizontally across the top of the grid.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120"> Columns</td>
+                <td> Specifies attributes of columns in the primary SDC: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"><a name="DataentrygridColumnIdProperty"></a>Column Id</td><td>Column identifier for SDIs belonging to the primary SDC. For example, 
+ if the SDC is Sample, you would enter s_sampleid (minimally), and 
+ possibly other columns such as sampledesc, createdt, etc.</td></tr><tr align="left" valign="top"><td width="120">title</td><td>Text rendered on the page to identify the Column Id (above).</td></tr><tr align="left" valign="top"><td width="120"> Link URL</td><td> Specifies attributes of a hyperlinked Column Id (above): 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>Destination of the link, specified as a call to the Request 
+ Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+ Controller</a> and <a href="../wpd02.htm#Variables">Variables</a>.</td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Name of the window in which the linked page opens. You can 
+ enter any name here, and the new window (browser instance) will 
+ automatically assume that name. If you do not specify a target, 
+ the linked page opens in the current window.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Display Value</td><td>See the description of <a href="#DataentrylistPrimaryColumnsDisplayValue">Display 
+ Value for Primary Columns</a> in the dataentrylist Element.</td></tr><tr align="left" valign="top"><td width="120" height="21">Pseudocolumn</td><td height="21">A "pseudocolumn" is a column that is rendered 
+ on the page, but does not exist in the SDC. Do not choose a database 
+ columnid when specifying a pseudocolumn. If you want to access this 
+ pseudocolumn using a JavaScript function or another pseudocolumn, 
+ specify an identifier of your own choice. 
+            <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+ For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+ the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+ columns defined by the <a href="#DataentrygridColumnIdProperty">Column 
+ Id</a> property. In this case, you can hide the actual column 
+ so that only the pseudocolumn is displayed. For example, you 
+ could specify <b>Date: [moddt]</b> to display the date and time 
+ a Sample was last modified (such as <b>Date: 8/1/2003 15:36:24</b>), 
+ but only if you have previously chosen <b>moddt</b> as one of 
+ the columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120" height="21">Translate Value</td><td height="21">"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="120">Data Entry Column</td>
+                <td>Specifies attributes of the column in which you will enter data: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="120"><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">title</td><td>Text rendered on the page to identify the Data Entry Column.</td></tr><tr align="left" valign="top"><td width="120">Position After</td><td>Column immediately preceding the Data Entry Column (enter the value 
+ of the Column Id property).</td></tr><tr align="left" valign="top"><td width="120">Translate Value</td><td>"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr><tr align="left" valign="top"><td width="120">Data Entry Colors</td><td>Same as dataentrylist (see the description of <a href="#DataentrylistDataEntryColumnDataEntryColors">Data 
+ Entry Colors</a> in the dataentrylist Element.).</td></tr><tr align="left" valign="top"><td width="120">Events</td><td>JavaScript function to execute in response to an event occurring 
+ in the data entry field: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+ in the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Event</td><td>DHTML event that executes the JavaScript function.</td></tr><tr align="left" valign="top"><td width="120">JavaScript</td><td>JavaScript function to execute in response to the event. Your 
+ function can be in a *.js file referenced from the page, or 
+ in the page itself.</td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataEntryGridFeatures"></a>Additional 
+ Features</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Shared Features</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 2em;">Dataentrygrid shares many features of the dataentrylist 
+ Element (see <a href="#OtherDataEntryFeatures">Other Data Entry Features</a> 
+  in the <a href="#DataentrylistElement">dataentrylist Element</a> description).</p>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Scrolling with Selection</b>
+                </td>
+            </tr>
+        </table>
+        <p class="indbig2">If a the content of a dataentrygrid is larger than the page 
+ area, scrolling the grid (horizontally or vertically) maintains the column and 
+ row headers at the top of the page.</p>
+        <p class="indbig2">Selecting cells by clicking and dragging causes the page to 
+ scroll automatically.</p>
+        <p class="indbig1">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

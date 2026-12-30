@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|CMT">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Configuring CMT</title>
+        <meta name="description" content="Describes how to configure Configuration Management and Transfer." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FFFFFF;
+}
+
+.style2
+{
+	color: #FF0000;
+}
+
+.style3
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Configuring CMT</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EnablingSDCsforCMT">Enabling SDCs for CMT</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15" height="23">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CMTPolicy">CMT Policy</a>
+                                                <p class="index2"><a href="#GlobalProperties">Global Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDISnapshotDefinitionProperties">SDI Snapshot Definition Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#AdditionalSDCTransferDefinitionProperties">Additional SDC Transfer Definition Properties</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td height="23">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#SpecialConsiderations">Special Considerations</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td>
+                                                <p class="index1">&#160;</p>
+                                                <p class="index2">&#160;</p>
+                                                <p class="index2">&#160;</p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td>
+                                                <p class="index1">&#160;</p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="Overview" id="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>OOB, SDC definition and CMT Policy options have been defined to represent typical settings for each SDC. </p>
+        <p>Should you need to adjust this configuration, CMT Policy lets you configure global Change Control properties as well as define the content and transfer details for generated SDI Snapshots and their Transfer (Minimum transfer). Optionally, choose to identify and define Transfer details for any additional SDIs  to be included in a Full Transfer. </p>
+        <p>The following graphic provides  a preview of how CMT configuration determines Change Control processes as well as SDI Snapshot and transfer content.</p>
+        <p>
+            <img src="../../images/cmt/cmt_configdiagram.png" width="1440" height="1396" />
+        </p>
+        <p>&#160;</p>
+        <p><a name="EnablingSDCsforCMT" id="EnablingSDCsforCMT"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Enabling SDCs for CMT</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Consider the SDCs for which you want to enable Change Control. Most likely you will  want to control changes made to  system configuration properties (such as Reference Types, Webpages or Queries) and Master Data (such as Test Methods, Specifications or Sample Templates).  Since it would be cumbersome to track changes made to instance data (such as individual Sample SDIs) you can control how changes are tracked for a given SDC. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Enable Change Control</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>OOB, the Change Control option will be set based on the SDC. Navigate to System Admin → Configuration → SDCs. In the Security/Update Options tab choose how to enable Change Control.</p>
+        <table width="200" border="1" bordercolor="#666666">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_ConfigureSDC.PNG" width="718" height="221" />
+                </td>
+            </tr>
+        </table>
+        <p>You have the following options.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Option</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">No</td>
+                <td class="lines">This SDC is not under Change Control.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Under Parent Change Control</td>
+                <td class="lines">This SDC depends on its parent to track changes. Meaning when an SDI is included (or referenced) within a parent SDI, and changes are made to the referenced SDI, only the Parent SDI is checked out. 
+              <p>For example, when changes are made to Product Variants listed on a Product SDI only the Product (parent) is checked out as the Product Variant SDIs are embeddd in the Product's SDI Snapshot. A Change Log is generated for the Product only.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Yes</td>
+                <td class="lines">Turn Change Control on for this SDC (when Change Control is enabled in the <a href="#" class="selected">CMT Policy</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Template Only</td>
+                <td class="lines">Only Template SDIs are under  Change Control for this SDC. In cases such as Samples you might not want to control and track each change made to individual Sample SDIs. However, you would want to track changes made to a Sample Template. 
+            <p> As an example, Sample Templates are considered Master Data whereas Individual Sample SDIs are considered instance data. Change Control is only supported for Master Data and Configuration Data.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table width="490" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 1.5em;">
+                                    <img src="../../images/base/warnicon.jpg" width="40" height="35" />
+                                </p>
+                            </td>
+                            <td width="423">
+                                <p style="margin-top: 0em;margin-bottom: 0.5em;">Certain SDCs represent instance data and are determined OOB to not be under Change Control.</p>
+                                <p style="margin-top: 0em;margin-bottom: 0.5em;"> Before enabling Change Control for these SDCs review the <a href="#" class="selected">CMT Policy</a>. You may need to  define SDI Snapshot and Transfer details for that SDC. Failure to do so may result in errors or incorrect transfer of data.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span class="style3">Define  SDI Snapshot </span>Titles</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In addition, define the titles used to identify these SDC details when displayed in the SDI Snapshot Viewer. The following fields are provided in the Tables  detail. </p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_configSDC.PNG" width="1326" height="198" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="5" style="margin-left: 1em;">
+            <tr align="left" bgcolor="#dcdcdc" valign="top">
+                <td class="linesblk"><b>Field</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Table Label</td>
+                <td class="lines">When displayed in an <a href="cmt_snapshots.htm">SDI Snapshot</a> use this label to identify this SDC table.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Item Display Format</td>
+                <td class="lines">When displaying table data in an SDI Snapshot, use this format for column titles.
+      <p>For example: </p><p>[sdcid] [keyid1] (v[keyid2]) [keyid3]</p><p>All the "place holders" are substituted by the actual column values.  If a typo occurs in the column name you will see a display string without substitution.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Following is an example of the Snapshot Viewer showing the example above.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_configSDCb.png" width="1166" height="337" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p><a name="CMTPolicy" id="InitiateaChangeRequest3"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1">Configure the Check In SDI Dialog</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Configure the Check in SDI dialog using the CheckInSDI Dialog&#160;Page Type. Optionally, customize the dialog for each SDC. You can change  the title, whether or not Users are shown other Checked Out Items, require Check In Comments, as well as the height and width of the dialog. See <a href="../wpd04/CheckInSDIDialogPageType.htm">CheckInSDIDialog Page Type</a> for more information.</p>
+        <p>
+            <img src="../../images/cmt/cmt_PTCkIndialogb.PNG" width="896" height="575" />
+        </p>
+        <p>&#160;</p>
+        <p><a name="CMTPolicy" id="InitiateaChangeRequest2"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1">CMT Policy</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The bulk of CMT configuration is done in the CMT Policy.  The policy controls what is bundled in the logical SDI Export  "Minimum" transfer, what is exported in a "Full" transfer, and any rules for importing (such as how the system handles importing versioned SDIs). The policy also defines global properties.</p>
+        <p>If the SDC is simple (such as the Parameter SDC), additional definitions are not needed and the properties are taken from the Sapphire (Custom) node. </p>
+        <p>Policy definition (aside from the global properties) is SDC based. Meaning that for each SDC node listed in the left pane, SDC specific property definitions have been defined. OOB most system configuration and Master Data related SDCs have been pre-configured. Within the Policy, clicking the corresponding node (SDC) in the left pane removes the Global properties and presents a collection of properties for the selected SDC. </p>
+        <p>The following sections detail these properties:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#GlobalProperties">Global Change Control and Transfer properties</a>. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#SDISnapshotDefinitionProperties">SDI Snapshot Content and Transfer Definition Properties</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#AdditionalSDCTransferDefinitionProperties">Additional SDC Transfer Definition Properties</a>.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GlobalProperties" id="GlobalProperties"></a>Global Properties</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Global settings are applied to all Change Control and Transfer operations throughout LabVantage. OOB, certain SDCs are determined to be under Change Control by default (when Change Control is enabled globally).</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Global - Enable Change Control</td>
+                    <td class="linesblk">Determines whether or not Change Control is enabled.  
+        All configuration and master data SDCs are initially defined as requiring Change Control. This property is a quick way to turn off Change Control entirely if needed.
+        <p>When "Yes", the Change Control Menu is added to SDCs under change control.  Any changes made are tracked and captured within an associated Change Log.          </p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> If Change Control has been enabled ("Yes") and you are turning it off (changing to "No"),  any currently Checked Out items must have been Checked In or Cancelled. </td></tr></table><p>Optionally, choose "Deferred to Master Repository" to defer Change Control to a Master Repository. See <a href="cmt_remoteuseofcmt.htm">CMT Master Repository</a> for more information.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Advanced Property
+      <p>Global - Master Repository</p></td>
+                    <td>When Enable Change Control is "Deferred to Master Repository", configure access to the remote server (Master Repository).  
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Field</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Master Repository Server URL</td><td class="lines">The URL used to connect to the Master Repository.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Master Repository Server Authentication Token</td><td class="lines">The Authentication Token for the External User defined  for remote connection from this local server. </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><a name="OverrideLocalChanges"></a>Check Out Override Local Changes</td><td class="lines">When "Yes" the "<a href="cmt_remoteuseofcmt.htm#OverrideLocalChanges">Override Local Changes</a>" option in the Master Repository Operation dialog (Update) is checked by default.</td></tr></tbody></table>
+      See <a href="cmt_remoteuseofcmt.htm">CMT Remote Server (Master Repository)</a> for more information.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Global - Default Transfer Tool</td>
+                    <td class="linesblk">Determines which Transfer tool will be used (by  default) during Export and Import operations.  The value defined here determines which tool is used by the Export Wizard and provides the default value for the "Specify Format of Import file" dropdown when using the Import Wizard.
+        <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">CMT - Configuration Management Transfer</td><td class="lines">Configuration Management and Transfer provides control when making configuration changes. Use <a href="cmt_changerequests.htm">Change Requests</a>, the <a href="cmt_checkoutcheckin.htm">Check Out/Check</a> In system and <a href="cmt_changelogs.htm">Change Logs</a> to track changes to controlled SDCs. 
+                  <p><a href="cmt_transfer.htm">CMT Transfer</a>  provides the opportunity to review all changes made before Export.    At Import, extensive matching and validation checks are performed between the source and target systems.</p><p>This is the default behavior.</p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">When exporting from a Change Request or Change Logs, CMT Export is always used.</td></tr></table></td></tr><tr align="left" valign="top"><td height="41" class="lines">CTT - Legacy Configuration Transfer Tool</td><td class="lines"> The Configuration Transfer Tool is a set of integrated transfer tools distributed 
+ throughout LabVantage. 
+                  <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">If you attempt to import SDCs to a controlled environment using CTT, a warning message indicates that any data imported using CTT will not be captured in a Change Log.</td></tr></table></td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">When "CMT - Configuration Management Transfer" is selected, CMT Transfer is always used, even when Change Control is disabled.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Global - Change Request</td>
+                    <td class="linesblk">Determines Change Request behavior.
+        <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Require Acceptance</td><td class="lines">When "Yes" Change Requests are automatically "Accepted" upon Saving. If "No",  a Change Request must be Accepted manually.</td></tr><tr align="left" valign="top"><td class="lines">Mandatory For Check out</td><td class="lines">When "Yes" an "Accepted" Change Request must be specified at Check Out. </td></tr><tr align="left" valign="top"><td class="lines">Export Requires Approval</td><td class="lines">Determines whether or not a Change Request requires Approval before Export.
+                <p>When "Yes" only "Approved" Change Requests can be exported.</p></td></tr><tr align="left" valign="top"><td class="lines">Auto Populate Check Out Dialog</td><td class="lines">When "Yes" the most recently used Change Request is automatically populated in the Change Request Dialog. 
+                This is the default behavior.
+                  <p>When "No" the field is blank. </p></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><a name="CMTAdminRole"></a>Global - CMT Administrator Role</td>
+                    <td class="linesblk">Users having this role are permitted to Check In an SDI regardless of who checked it out.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Global - Disable User on Import</td>
+                    <td class="linesblk">Determines whether or not to disable a User (by default) when created on Import.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Global - Block Invalid Checksum</td>
+                    <td class="linesblk">Determines whether or not to allow an Invalid Checksum Package to be imported.<br />
+      Regardless of the value selected, a warning will be displayed at Import if the Checksum validation fails.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Advanced property 
+      <p>Global - Certifications Owner</p></td>
+                    <td class="linesblk ">Determines the owner of primary Certifications. 
+        <p class="style3">Certifications are considered from either the User's perspective (all Certifications for a specific User) or the SDIs perspective (User's certified for this Parameter List). When under Change Control, it is important to determine from which perspective Certifications are controlled. </p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Field</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">User</td><td class="lines">Certifications can only be managed from the User maintenance page and are rendered as readonly on the SDI maintenance page.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Certified for SDI</td><td class="lines">Certifications can only be managed from the SDI maintenance page and are rendered as readonly on User maintenance page.</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">This applies only when " Enable Change Control" is "Yes". When "No", Certifications can be managed from both sides.</td></tr></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDISnapshotDefinitionProperties" id="SDISnapshotDefinitionProperties"></a>SDI Snapshot Definition Properties</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The SDI Snapshot is a logical SDI that includes, in addition to the primary SDI, any embedded SDIs, reverse FKs, detail tables, one side of many to many tables, and sdixxxx tables.</p>
+        <p>An SDI Snapshot is taken initially when an SDI is checked out to preserve the "before" state, and again at Check In to capture changes made. These SDI Snapshots are used to view and compare the state of the SDI at any point during the Change Control process. In addition, the values included in this  SDI Snapshot (its content) make up the "Minimum" Export when transferring changed data. Primary SDC content and any embedded SDCs are automatically included during visualization and Transfer. Unless expressly excluded, any detail tables are also included in the SDI Snapshot and Minimum Transfer. </p>
+        <p>Using the CMT Policy Snapshot properties, define SDI Snapshot content as well as the Import and Export options used when transferring. Optionally, configure a different set of properties for each SDC. If properties are not defined specifically for an SDC the Sapphire (Custom) node is used.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">SDC to Control/Transfer</td>
+                    <td class="linesblk">The SDC for which these SDI Snapshot and Transfer properties are defined (corresponds to the node selected). Selecting the SDC in the left pane populates this field with the selected SDC. 
+        <p>If you need to add property definitions for an SDC not listed in the left pane select the  SDC from the dropdown list. </p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">The SDC, Property Tree, and WebPage SDCs are not available as they cannot  be configured in CMTPolicy.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Snapshot - Primary SDC</td>
+                    <td class="linesblk">Determines SDI Snapshot and Export/Import options for Primary SDC values.
+        <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">Define properties for viewing or transferring Primary SDI Snapshot 
+                  content.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Flush Target</td><td class="lines">When "Yes", the SDI is flushed (removed entirely) on the target system before Import.</td></tr><tr align="left" valign="top"><td class="lines">Target Import Option</td><td class="lines">Import Option when this SDI already exists on the target system. 
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Override Existing</td><td class="lines">Updates  the entire SDI Snapshot when the SDI already  exists on the target. 
+                                  <p>To determine whether or not an SDI exists on the target, the import logic compares either the KeyID values when not keygenerated, or <a href="#AlternateIdentifiers">Alternate Identifiers</a>/UUID when it is keygenerated.</p></td></tr><tr align="left" valign="top"><td class="lines">Ignore if Exists</td><td class="lines">Ignore  the SDI if it exists on the target (if not, insert the SDI).</td></tr><tr align="left" valign="top"><td class="lines">Regenerate Auto Key</td><td class="lines">Generate a new Auto Key identifier. 
+                                  <p>Typically, if the primary record is key generated, you will want to regenerate the KeyID1 value.</p></td></tr></tbody></table><p>When set, this property is included in the Export package and becomes the default value on the target system.</p></td></tr><tr align="left" valign="top"><td height="189" class="lines">Target Import Versioned SDI Option</td><td class="lines">Import Option for Versioned SDIs when this SDC already exists on the target system. 
+                            <p></p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Always Create a New Version.</td><td class="lines">When the same version of an SDI already exists on the target system, always create a new version.
+                                  <p>The new version will either be provisional or Current depending on the Version status in the SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Update the Same Version on Target Only if Provisional.</td><td class="lines">When the same version of an SDI already exists on the target system, update the existing version only when it is "Provisional".
+                                  <p>When the existing version is "Current" or "Active", always create a new version.</p></td></tr></tbody></table><p>When attempting to match  the same version, the UUID is tried first (if it exists), if not found, the match is made using the version number.</p>
+                            When set, this property is included in the Export package and becomes the default value on the target system.</td></tr><tr align="left" valign="top"><td class="lines">Allow Importer to Choose Option</td><td class="lines">When "Yes", this gives the Importer (at the time of Import) the opportunity to  override the default Import option (as configured in the previous two properties).</td></tr><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC. 
+                          <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Dept. Security Columns</td><td class="lines">Determines which Department related Security columns will be excluded.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">None</td><td class="lines">Both the  SecurityUser and SecurityDepartment columns are included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Security User Only</td><td class="lines">The SecurityDepartment columns are included, but the SecurityUser columns are not included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Both</td><td class="lines">Neither the Security Department or SecurityUser columns are included in the SDI Snapshot.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Exclude SDI Security Columns</td><td class="lines">When "No", the reference to the SDI SecuritySet object will be included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list. 
+                          <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User. </p></td></tr><tr align="left" valign="top"><td class="lines"><a name="AlternateIdentifiers"></a>Alternative Identifier Column(s)</td><td class="lines">When SDIs are keygenerated, often you need to determine whether or not the SDI already exists on the target system.   These are the alternate columns that are meaningful to identify the SDI.<br /><p>Specify one or more alternative columns on which to match records. Define a comma separated list. This can also be a call to a stored procedure that returns the alternate identifier.</p></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Snapshot - Embedded SDCs</td>
+                    <td class="linesblk">The SDI Snapshot is the logical entity, and is often more than simply the primary SDI record.  This section defines the different records that comprise the SDI Snapshot and how those records are transferred.
+        <p>Following is a collection of Snapshot content to be included in the logical SDI Snapshot:</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Whether or not these properties are enabled for this SDC.</td></tr><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">When shown in the SDI Snapshot Viewer, this describes the child SDI.</td></tr><tr align="left" valign="top"><td class="lines">Link Type</td><td class="lines">How is this SDC linked to the Primary SDC.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Foreign Key</td><td class="lines">The embedded SDI is linked to the Primary SDI by a Foreign Key.
+                        <p>An example (OOB) would be that the "Simple" Product SDI references an embedded Specification, therefore the Specification is included in the Product SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Foreign Key</td><td class="lines">The embedded SDI is linked to the Primary SDI by a Reverse Foreign Key.                        
+                        <p>An example (OOB) would be the Product Variant SDI is a child record of the Product SDI and therefore is included in the Product's SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Soft Link</td><td class="lines">The embedded SDI is linked to the Primary SDI by a Reverse Soft Link.
+                        <p>For example, the Instrument SDC has a Reverse Soft Link to the SchedulePlanItem SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">By SQL</td><td class="lines">The link is provided using SQL.
+                        <p>The embedded SDI is linked to the Primary SDI by SQL. An example (OOB) is the Stability Protocol which embeds the Schedule Plan in the Protocol's SDI Snapshot.</p></td></tr></tbody></table><p>Depending on the Link Type selected, the Link Id, Reverse Soft Link Props, or Where Clause properties become available where you can define the link.</p></td></tr><tr align="left" valign="top"><td class="lines">SDC Id</td><td class="lines">SDC Id of the Embedded SDC for which you are defining these properties.</td></tr><tr align="left" valign="top"><td class="lines">Link Id</td><td class="lines">Define the Link Id when Link Type is "Foreign Key" or "Reverse Foreign Key".
+                  <p>Following is an example of a Reverse Foreign Key Link when defining the scheduleplanitem to be within the Schedule Plan:</p><p>SchedulePlanItem;SchedulePlan Link</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Soft Link Props</td><td class="lines">Define properties for the Reverse Soft Link "Link Type".
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Link SDC Id Column</td><td class="lines">The SDC id of the child SDC whose column(s) you want to link.</td></tr><tr align="left" valign="top"><td class="lines">Link KeyId1 Column</td><td class="lines">Keyid1 of the column in the child SDC for this link.
+                        <p> This dropdown shows the column list for  the linked SDC. </p></td></tr><tr align="left" valign="top"><td class="lines">Link KeyId2 Column</td><td class="lines">Keyid2 of the column to link.</td></tr><tr align="left" valign="top"><td class="lines">Link KeyId1 Column</td><td class="lines">Keyid3 of the column to link.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Where Clause</td><td class="lines">Define a Where Clause depending on the Link Type (above).
+                  <p>Tokens supported: keyid1, keyid2 and keyid3. Any columnid of the primary SDC. Acts as the Query Where for By SQL Links and Restrictive Where for Reverse Foreign Key and Reverse Soft Links.</p><p>Example By SQL Link when defining the SchedulePlan as part of the Stability Protocol SDI Snapshot: </p><p>scheduleplanid in ( select scheduleplanid from protocol_scheduleplan where protocolid='[keyid1]')</p></td></tr><tr align="left" valign="top"><td class="lines">Reference Policy Node</td><td class="lines">CMT Policy Property Node to refer to for additional property definitions.
+                <p>When defining any of the above embedded SDIs in the parent SDI Snapshot, the system needs to know how to handle that embedded SDI.  This property lets you reference the Policy Node for that embedded SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">When a Policy Node is not specifically referenced (above), define transfer related properties for viewing or transferring the embedded SDIs included in the primary SDIs SDI Snapshot.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Flush Target</td><td class="lines">When "Yes", the SDI is flushed (removed entirely) on the target system before Import.</td></tr><tr align="left" valign="top"><td class="lines">Import Option</td><td class="lines">Import Option when this SDC already exists on the target system.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Override Existing</td><td class="lines">Updates  the entire SDI Snapshot when the SDI already  exists on the target.
+                                    <p>To determine whether or not an SDI exists on the target, the import logic compares either the KeyID values when not keygenerated, or <a href="#AlternateIdentifiers">Alternate Identifiers</a>/UUID when it is keygenerated.</p></td></tr><tr align="left" valign="top"><td class="lines">Ignore if Exists</td><td class="lines">Ignore  the SDI if it exists on the target (if not, insert the SDI).</td></tr><tr align="left" valign="top"><td class="lines">Regenerate Auto Key</td><td class="lines">Generate a new Auto Key identifier.
+                                    <p>Typically, if the primary record is key generated, you will want to regenerate the KeyID1 value.</p></td></tr></tbody></table><p>When set, this property is included in the Export package and becomes the default value on the target system. The target system option is ignored.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                          <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Dept. Security Columns</td><td class="lines">Determines which Department related Security columns will be excluded.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">None</td><td class="lines">Both the  SecurityUser and SecurityDepartment columns are included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Security User Only</td><td class="lines">The SecurityDepartment columns are included, but the SecurityUser columns are not included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Both</td><td class="lines">Neither the Security Department or SecurityUser columns are included in the SDI Snapshot.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Exclude SDI Security Columns</td><td class="lines">When "No", the reference to the SDI SecuritySet object will be included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                          <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr><tr align="left" valign="top"><td class="lines">Alternative Identifier Column(s)</td><td class="lines">When SDIs are keygenerated, often you need to determine if the SDI already exists on the target system.   These are the alternate columns that are meaningful to identify the SDI.<br /><p>Specify one or more alternative columns on which to match records. Define a comma separated list.</p></td></tr><tr align="left" valign="top"><td class="lines">Import Before Primary</td><td class="lines">Determines whether or not this SDI is Imported before "Yes" or after "No" the Primary SDI.</td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Snapshot - Include All Detail Tables</td>
+                    <td class="linesblk">Whether or not to include all detail tables in the SDI Snapshot. 
+      <p>In most cases all detail tables are included in the SDI Snapshot. However, some  detail tables might include instance data (such as the scheduleevent detail table for SchedulePlanItem) and should not be included. In this case, choose "No". Then using the "Add" button in the Snapshot - Detail Tables section below, identify and define properties for the SDCs to include.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Snapshot - Detail Tables</td>
+                    <td class="linesblk">Define a collection of detail tables to be included in the logical SDI Snapshot.
+        <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Whether or not these SDI Detail Table property definitions are enabled for the SDC.</td></tr><tr align="left" valign="top"><td class="lines">Table Name</td><td class="lines">The table to include. Choose from a list of  all the Detail, Many to Many, and Detail of detail tables of an SDC.</td></tr><tr align="left" valign="top"><td class="lines">Include in Transfer</td><td class="lines">Whether or not to include this detail table when transferring the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">Define  Transfer options for the detail tables when the SDI Snapshot is included in the Transfer. 
+                  Define transfer related properties for viewing or transferring the detail tables included in the primary SDIs SDI Snapshot.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                          <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                          <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Transfer FK Links</td><td class="lines">Whether or not to transfer any associated Foreign Key linked SDIs.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled?</td><td class="lines">When "Yes" Foreign Key linked SDIs are transferred. The default is "Yes".</td></tr><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">Provide a more meaningful name for this link.</td></tr><tr align="left" valign="top"><td class="lines">Link Id</td><td class="lines">Define the Link Id.</td></tr><tr align="left" valign="top"><td class="lines">Reference Policy Node</td><td class="lines">CMT Policy Property Node to refer to for additional property definitions.
+                          <p>When defining any of the above embedded SDIs in the parent SDI Snapshot, the system needs to know how to handle that embedded SDI.  This property references another node for that embedded SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">The Transfer Options are shown or hidden depending on whether the Reference Policy Node value is populated. If the Reference Policy Node value is populated, then only the "Import Options" are shown. The remaining properties are collected from the corresponding SDC's Primary SDC propertylist section.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Flush Target</td><td class="lines">When "Yes", the SDI is flushed (removed entirely) on the target system before Import.</td></tr><tr align="left" valign="top"><td class="lines">Import Option</td><td class="lines">Import Option when this SDI already exists on the target system.
+                                    <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Override Existing</td><td class="lines">Updates  the entire SDI Snapshot when the SDI already  exists on the target.
+                                              <p>To determine whether or not an SDI exists on the target, the import logic compares either the KeyID values when not keygenerated, or <a href="#AlternateIdentifiers">Alternate Identifiers</a>/UUID when it is keygenerated.</p></td></tr><tr align="left" valign="top"><td class="lines">Ignore if Exists</td><td class="lines">Ignore  the SDI if it exists on the target (if not, insert the SDI).</td></tr><tr align="left" valign="top"><td class="lines">Regenerate Auto Key</td><td class="lines">Generate a new Auto Key identifier.
+                                              <p>Typically, if the primary record is key generated, you will want to regenerate the KeyID1 value.</p></td></tr></tbody></table><p>When set, this property is included in the Export package and becomes the default value on the target system. The target system option is ignored.</p></td></tr><tr align="left" valign="top"><td height="189" class="lines">Import Versioned SDI Option</td><td class="lines">Import Option for Versioned SDIs when this SDC already exists on the target system.
+                                    <p></p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Always Create a New Version.</td><td class="lines">When the same version of an SDI already exists on the target system, always create a new version.
+                                              <p>The new version will either be provisional or Current depending on the Version status in the SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Update the Same Version on Target Only if Provisional.</td><td class="lines">When the same version of an SDI already exists on the target system, update the existing version only when it is "Provisional".
+                                              <p>When the existing version is "Current" or "Active", always create a new version.</p></td>
+                                            upd</tr></tbody></table><p>When attempting to match  the same version, the UUID is tried first (if it exists), if not found, the match is made using the version number.</p>
+                                    When set, this property is included in the Export package and becomes the default value on the target system.</td></tr><tr align="left" valign="top"><td class="lines">Allow Importer to Choose Option</td><td class="lines">When "Yes", this gives the Importer (at the time of Import) the opportunity to  override the default Import option (as configured in the previous two properties).</td></tr><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                                    <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Dept. Security Columns</td><td class="lines">Determines which Department related Security columns will be excluded.
+                                    <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">None</td><td class="lines">Both the  SecurityUser and SecurityDepartment columns are included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Security User Only</td><td class="lines">The SecurityDepartment columns are included, but the SecurityUser columns are not included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Both</td><td class="lines">Neither the Security Department or SecurityUser columns are included in the SDI Snapshot.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Exclude SDI Security Columns</td><td class="lines">When "No", the reference to the SDI SecuritySet object will be included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                                    <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr><tr align="left" valign="top"><td class="lines">Alternative Identifier Column(s)</td><td class="lines">When SDIs are keygenerated, often you need to determine if the SDI already exists on the target system.   These are the alternate columns that are meaningful to identify the SDI.<br /><p>Specify one or more alternative columns on which to match records. Define a comma separated list.</p></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Snapshot - SDIxxx Detail Tables</td>
+                    <td class="linesblk">SDIxxx details tables are a collection of detail tables that can be associated with any SDI (this might include Attachments, Approval Types).  When used, they are often part of the parent's SDI Snapshot.
+        <p>Define the Export/Import options for those details.</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Whether or not these SDIxxx Detail Table property definitions are enabled.  
+                  <p> In the Sapphire (Custom) node  SDIxxx tables are enabled, this can be changed here if needed.</p></td></tr><tr align="left" valign="top"><td class="lines">Table Name</td><td class="lines">The table to include. </td></tr><tr align="left" valign="top"><td class="lines">Include in Transfer</td><td class="lines">Whether or not to include this SDIxxx detail table when transferring the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">                  Define transfer related properties for viewing or transferring the SDIxxx detail tables included in the primary SDI's SDI Snapshot.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                          <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                          <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Transfer FK Links</td><td class="lines">Whether or not to transfer any associated Foreign Key linked SDIs.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled?</td><td class="lines">When "Yes" Foreign Key linked SDIs are transferred. The default is "Yes".</td></tr><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">Provide a more meaningful name for this link.</td></tr><tr align="left" valign="top"><td class="lines">Link Id</td><td class="lines">Choose the link id.</td></tr><tr align="left" valign="top"><td class="lines">Reference Policy Node</td><td class="lines">CMT Policy Property Node to refer to for additional property definitions.
+                          <p>When defining any of the above embedded SDIs in the parent SDI Snapshot, the system needs to know how to handle that embedded SDI.  This property references another node for that embedded SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">Transfer Options are shown or hidden depending on whether the Reference Policy Node value is populated. If the Reference Policy Node value is populated, then only the "Import Options" are shown. The remaining properties are collected from the corresponding SDC's Primary SDC propertylist section.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Flush Target</td><td class="lines">When "Yes", the SDI is flushed (removed entirely) on the target system before Import.</td></tr><tr align="left" valign="top"><td class="lines">Import Option</td><td class="lines">Import Option when this SDI already exists on the target system.
+                                    <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Override Existing</td><td class="lines">Updates  the entire SDI Snapshot when the SDI already  exists on the target.
+                                              <p>To determine whether or not an SDI exists on the target, the import logic compares either the KeyID values when not keygenerated, or <a href="#AlternateIdentifiers">Alternate Identifiers</a>/UUID when it is keygenerated.</p></td></tr><tr align="left" valign="top"><td class="lines">Ignore if Exists</td><td class="lines">Ignore  the SDI if it exists on the target (if not, insert the SDI).</td></tr><tr align="left" valign="top"><td class="lines">Regenerate Auto Key</td><td class="lines">Generate a new Auto Key identifier.
+                                              <p>Typically, if the primary record is key generated, you will want to regenerate the KeyID1 value.</p></td></tr></tbody></table><p>When set, this property is included in the Export package and becomes the default value on the target system. The target system option is ignored.</p></td></tr><tr align="left" valign="top"><td height="189" class="lines">Import Versioned SDI Option</td><td class="lines">Import Option for Versioned SDIs when this SDC already exists on the target system.
+                                    <p></p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Always Create a New Version.</td><td class="lines">When the same version of an SDI already exists on the target system, always create a new version.
+                                              <p>The new version will either be provisional or Current depending on the Version status in the SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Update the Same Version on Target Only if Provisional.</td><td class="lines">When the same version of an SDI already exists on the target system, update the existing version only when it is "Provisional".
+                                              <p>When the existing version is "Current" or "Active", always create a new version.</p></td>
+                                            upd</tr></tbody></table><p>When attempting to match  the same version, the UUID is tried first (if it exists), if not found, the match is made using the version number.</p>
+                                    When set, this property is included in the Export package and becomes the default value on the target system.</td></tr><tr align="left" valign="top"><td class="lines">Allow Importer to Choose Option</td><td class="lines">When "Yes", this gives the Importer (at the time of Import) the opportunity to  override the default Import option (as configured in the previous two properties).</td></tr><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                                    <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Dept. Security Columns</td><td class="lines">Determines which Department related Security columns will be excluded.
+                                    <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">None</td><td class="lines">Both the  SecurityUser and SecurityDepartment columns are included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Security User Only</td><td class="lines">The SecurityDepartment columns are included, but the SecurityUser columns are not included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Both</td><td class="lines">Neither the Security Department or SecurityUser columns are included in the SDI Snapshot.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Exclude SDI Security Columns</td><td class="lines">When "No", the reference to the SDI SecuritySet object will be included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                                    <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr><tr align="left" valign="top"><td class="lines">Alternative Identifier Column(s)</td><td class="lines">When SDIs are keygenerated, often you need to determine if the SDI already exists on the target system.   These are the alternate columns that are meaningful to identify the SDI.<br /><p>Specify one or more alternative columns on which to match records. Define a comma separated list.</p></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AdditionalSDCTransferDefinitionProperties" id="AdditionalSDCTransferDefinitionProperties"></a>Additional SDC Transfer Definition Properties</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In addition to the "Minimum" SDI Snapshot Export, you can  perform a "Full" Export.   Using the "Transfer Additional SDIs" properties, specify any additional associated SDIs (to the primary SDC) to include in the "Full" Transfer. For example, when Exporting a Workitem, decide whether or not to also Export its associated Parameter Lists. </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Transfer - Additional SDCs</td>
+                    <td class="linesblk">&#160;A collection of other related and referenced SDIs that are to be included in a Full transfer.
+        <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Whether or not these property definitions are enabled for this SDC.</td></tr><tr align="left" valign="top"><td class="lines">Alias</td><td class="lines">When shown in the SDI Snapshot Viewer, this describes the child SDI.</td></tr><tr align="left" valign="top"><td class="lines">Link Type</td><td class="lines">How is this SDC linked to the Primary SDC.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Foreign Key</td><td class="lines">The SDI is linked to the Primary SDI by a Foreign Key.
+                            <p>An example (OOB) would be that the "Simple" Product SDI references an embedded Specification, therefore the Specification is included in the Product SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Many to Many</td><td class="lines style2 style3 style2"> The Many to Many link is used to capture any many-to-many links present for an SDI. 
+                            <p>For example, a User may be linked to multiple Departments via the departmentsysuser table. When exporting a User,  all Departments for that User will be exported.</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Foreign Key</td><td class="lines">The  SDI is linked to the Primary SDI by a Reverse Foreign Key.
+                            <p>An example (OOB) would be the Product Variant SDI is a child record of the Product SDI and therefore is included in the Product's SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Soft Link</td><td class="lines">The SDI is linked to the Primary SDI by a Reverse Soft Link.                          
+                            <p>For example, the Instrument SDC has a Reverse Soft Link to the SchedulePlanItem SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">By SQL</td><td class="lines">The link is provided using SQL.
+                          <p>The SDI is linked to the Primary SDI by SQL. An example (OOB) is the Stability Protocol which embeds the Schedule Plan in the Protocol's SDI Snapshot.</p></td></tr></tbody></table><p>Depending on the Link Type selected, the Link Id, Reverse Soft Link Props, or Where Clause properties become available where you can define the link.</p></td></tr><tr align="left" valign="top"><td class="lines">Link Id</td><td class="lines">Define the Link Id when Link Type is "Foreign Key" or "Reverse Foreign Key".
+                  <p>Following is an example of a Reverse Foreign Key Link when defining the scheduleplanitem to be within the SchedulePlan:</p><p>SchedulePlanItem;SchedulePlan Link</p></td></tr><tr align="left" valign="top"><td class="lines">Reverse Soft Link Props</td><td class="lines">Define properties for the Reverse Soft Link Link Type.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Link SDC Id Column</td><td class="lines">The SDC id of the SDC whose column(s) you want to link.</td></tr><tr align="left" valign="top"><td class="lines">Link KeyId1 Column</td><td class="lines">Keyid1 of the column to link.
+                          <p>This dropdown shows the columns list for the linked SDC. </p></td></tr><tr align="left" valign="top"><td class="lines">Link KeyId2 Column</td><td class="lines">Keyid2 of the column to link.</td></tr><tr align="left" valign="top"><td class="lines">Link KeyId1 Column</td><td class="lines">Keyid3 of the column to link.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Where Clause</td><td class="lines">Define a Where Clause depending on the Link Type (above).
+                  <p>Tokens supported: keyid1, keyid2 and keyid3. Any columnid of the primary SDC. Acts as the Query Where for By SQL Links and Restrictive Where for Reverse Foreign Key and Reverse Soft Links.</p><p>Example By SQL Link: </p><p>scheduleplanid in ( select scheduleplanid from protocol_scheduleplan where protocolid='[keyid1]')</p></td></tr><tr align="left" valign="top"><td class="lines">Reference Policy Node</td><td class="lines">CMT Policy Property Node to refer to for additional property definitions.
+                <p>When defining any of the above embedded SDIs in the parent SDI Snapshot, the system needs to know how to handle that embedded SDI.  This property references another node for that embedded SDC.</p></td></tr><tr align="left" valign="top"><td class="lines">Transfer Option</td><td class="lines">Define transfer related properties for viewing or transferring the additional SDIs included in the primary SDI's SDI Snapshot.
+                  <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Flush Target</td><td class="lines">When "Yes", the SDI is flushed (removed entirely) on the target system before Import.</td></tr><tr align="left" valign="top"><td class="lines">Import Option</td><td class="lines">Import Option when this SDI already exists on the target system.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Override Existing</td><td class="lines">Updates  the entire SDI Snapshot when the SDI already  exists on the target.
+                                      <p>To determine whether or not an SDI exists on the target, the import logic compares either the KeyID values when not keygenerated, or <a href="#AlternateIdentifiers">Alternate Identifiers</a>/UUID when it is keygenerated.</p></td></tr><tr align="left" valign="top"><td class="lines">Ignore if Exists</td><td class="lines">Ignore  the SDI if it exists on the target (if not, insert the SDI).</td></tr><tr align="left" valign="top"><td class="lines">Regenerate Auto Key</td><td class="lines">Generate a new Auto Key identifier.
+                                      <p>Typically, if the primary record is key generated, you will want to regenerate the KeyID1 value.</p></td></tr></tbody></table><p>When set, this property is included in the Export package and becomes the default value on the target system. The target system option is ignored.</p></td></tr><tr align="left" valign="top"><td height="189" class="lines">Import Versioned SDI Option</td><td class="lines">Import Option for Versioned SDIs when this SDC already exists on the target system.
+                            <p></p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Always Create a New Version.</td><td class="lines">When the same version of an SDI already exists on the target system, always create a new version.
+                                      <p>The new version will either be provisional or Current depending on the Version status in the SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td class="lines">Update the Same Version on Target Only if Provisional.</td><td class="lines">When the same version of an SDI already exists on the target system, update the existing version only when it is "Provisional".
+                                      <p>When the existing version is "Current" or "Active", always create a new version.</p></td>
+                                    upd</tr></tbody></table><p>When attempting to match  the same version, the UUID is tried first (if it exists), if not found, the match is made using the version number.</p>
+                            When set, this property is included in the Export package and becomes the default value on the target system.</td></tr><tr align="left" valign="top"><td class="lines">Allow Importer to Choose Option</td><td class="lines">When "Yes", this gives the Importer (at the time of Import) the opportunity to  override the default Import option (as configured in the previous two properties).</td></tr><tr align="left" valign="top"><td class="lines">Exclude Audit Columns</td><td class="lines">Whether or not to exclude Audit Columns when transferring this SDC.
+                            <p> Audit columns record any changes made to SDIs.</p></td></tr><tr align="left" valign="top"><td class="lines">Exclude Dept. Security Columns</td><td class="lines">Determines which Department related Security columns will be excluded.
+                            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">None</td><td class="lines">Both the  SecurityUser and SecurityDepartment columns are included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Security User Only</td><td class="lines">The SecurityDepartment columns are included, but the SecurityUser columns are not included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Both</td><td class="lines">Neither the Security Department or SecurityUser columns are included in the SDI Snapshot.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Exclude SDI Security Columns</td><td class="lines">When "No", the reference to the SDI SecuritySet object will be included in the SDI Snapshot.</td></tr><tr align="left" valign="top"><td class="lines">Additional Exclude Column List</td><td class="lines">Define additional columns to exclude when transferring this SDC. Define a comma separated list.
+                            <p>Some SDIs have instance level columns within the master data records.  When this is the case, these instance level columns should be excluded from the SDI Snapshot.   Examples of OOB SDCs that have instance level columns are Product Variant, SchedulePlanItem, and User.</p></td></tr><tr align="left" valign="top"><td class="lines">Alternative Identifier Column(s)</td><td class="lines">When SDIs are keygenerated, often you need to determine if the SDI already exists on the target system.   These are the alternate columns that are meaningful to identify the SDI.<br /><p>Specify one or more alternative columns on which to match records. Define a comma separated list.</p></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1"><a name="SpecialConsiderations" id="InitiateaChangeRequest"></a>Special Considerations</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Certain SDCs require special consideration when configuring for Transfer. See <a href="cmt_transfer.htm#SpecialTransferConsiderations">CMT Transfer  → Special Transfer Considerations</a> for more information.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

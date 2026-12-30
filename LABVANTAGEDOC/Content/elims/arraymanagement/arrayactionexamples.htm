@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Array Management">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Array Management API Usage Examples</title>
+        <meta name="description" content="Provides example information for using Array Actions." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <div>
+            <h1><a name="Top"></a>
+            </h1>
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Array Management API Usage Examples</span></big>
+                            </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                        </td>
+                    </tr>
+                    <tr height="27">
+                        <td>
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                <tr align="left" valign="top">
+                                    <td>
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#Overview">Overview</a> </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#MasterPlateCreationandContentLoading">Master Plate Creation and Content Loading</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#MasterPlateContentManagement" class="index1">Master 
+                      Plate Content Management</a>
+                                                    <p class="index2"><a href="#AddingContentatItemZoneLevel">Adding Content at Item Zone Level</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#AddEditiContentatZoneLevel">Add/Edit Content at Zone Level</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#DeleteIndividualContents">Delete Individual Contents</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#MasterPlateDataEntry">Master 
+                        Plate Data Entry</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#InputDataasCrosstabofLabelsandResultsbyParameters">Input Data as Crosstab of Labels and Results by Parameters</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#UploadingZoneLevelResults">Uploading Zone Level Results</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#UploadingItemLevelDataWheretheDataisRepresentedasanImage">Uploading Item Level Data Where the Data is Represented as an Image</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#CustomPlateTransfer">Custom Plate Transfer</a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="15">&#160; </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <p>&#160;</p>
+            </div>
+        </div>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <a name="Overview"></a>Overview</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>This document provides various examples designed to help you understand the capabilities of the Array Management OOB Actions and their usage scenarios.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="MasterPlateCreationandContentLoading" id="DFDArrayResults"></a></span>Master Plate Creation and Content Loading</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>A typical use case is the creation of master plates (based on instrument generated files) that define data mapping. For example, once Samples have been placed on the Instrument (Decapper), a series of activities will result in a csv file detailing the creation of a master plate and mapping of Samples to individual wells. See the file format below and the semantics of the relevant columns.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Data File Column</strong>
+                </td>
+                <td class="linesblk"><strong>Semantics</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="147" bgcolor="#EBEBEB" class="lines">Position (Column A)</td>
+                <td width="444" class="lines">The identification of the Tube. Corresponds to an Array cell in LabVantage.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">SRCTubeID (Column E)</td>
+                <td class="lines">The barcode associated with each Sample loaded in a Tube or an Array cell in LabVantage.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Volume (Column G)</td>
+                <td class="lines">The volume of Sample loaded into each Tube or Array cell in microliters.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">SRCRackID (Column I)</td>
+                <td class="lines">The identity of the rack or Array being loaded, saved into a user column u_barcode on LV_Array SDC.
+    <p>In the following examples, the assumption is that all of the Array cells belong to a single plate.</p></td>
+            </tr>
+        </table>
+        <p>The data from the csv file can be imported into LabVantage using <a href="../../docs/datafile/datafiledef.htm">Data 
+  File Definitions</a>. </p>
+        <p>The following examples discuss various scenarios that illustrate how data from 
+  instrument files can be uploaded into LabVantage using Data File Import functionality 
+  and OOB Array Management API Actions. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Exapmple1" id="Exapmple1"></a>Example 1</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The position for each of the tubes (cells) is specified for <strong>all</strong> wells (1 through 96), in sequential order.</p>
+        <p style="margin-left: 1em">
+            <img src="../../images/elims/arrays/a_arrayactionsEx1a.png" width="825" height="417" />&#160;</p>
+        <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Create a Data File Definition with the style specified as Simple Grid. Note that most of the Array Management Actions allow for processing all the cells of the Array in a single call to the Array Actions, and hence the Process Block Size can be set to "All Items".</p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <img src="../../images/elims/arrays/a_arrayactionsEx1b.png" width="652" height="182" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>In the parser tab, define the fields for the data that needs to be imported into LIMS. The semantics for each of the columns is outlined in the introduction to this section.</p>
+                    <table class="linesblk" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellpadding="2" cellspacing="5">
+                        <tr align="left" valign="top" bgcolor="#EBEBEB">
+                            <td class="lines"><strong>Field</strong>
+                            </td>
+                            <td class="lines"><strong>Type</strong>
+                            </td>
+                            <td class="lines"><strong>Description</strong>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">platebarcode</td>
+                            <td class="lines">cell</td>
+                            <td class="lines">The green cell D4 corresponds to a cell field "platebarcode".</td>
+                        </tr>
+                        <tr>
+                            <td class="lines">position</td>
+                            <td class="lines">column</td>
+                            <td class="lines">The pink column (starting at A3 to the end of the file) corresponds to the "positions" in the well where the sample is to be loaded.</td>
+                        </tr>
+                        <tr>
+                            <td class="lines">samplebarcode</td>
+                            <td class="lines">column</td>
+                            <td class="lines">The beige column (starting at F3 to the end of the file) corresponds to the "sample bar codes" for the samples to be loaded.</td>
+                        </tr>
+                        <tr>
+                            <td class="lines">volume</td>
+                            <td class="lines">column</td>
+                            <td class="lines">The blue column (starting at G3 to the end of the file) corresponds to the volume of the sample to be loaded in microliters.</td>
+                        </tr>
+                    </table>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <p style="margin-bottom: 0em">
+                                    <img src="../../images/elims/arrays/a_arrayactionsEx1c.png" width="913" height="503" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The processing rules for importing this data includes the following steps. The details for each of the steps depend on how the "position" column in the data file is to be interpreted. Positions in column A is the ordinal number 1, 2 ...; 96 corresponding to the wells of the 8 by 16 Array (loading direction is horizontal) and the Samples are to be loaded sequentially in the Array. </p>
+                    <p>The processing rules appear as follows:</p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <p style="margin-bottom: 0em">
+                                    <img src="../../images/elims/arrays/a_arrayactionsEx1d.png" width="343" height="339" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">a.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Adding an Array with a predefined ArrayMethod applied to it. </p>
+                    <p>The platebarcode is saved in the user column u_platebarcode in the LV_Array SDI.</p>
+                    <p>Create Array Action step takes as input, the <strong>arraylayoutid</strong> and <strong>arraymethodid</strong> details. The <strong>platebarcode</strong> is mapped onto to a custom column to persist in the Array created. The output property indicating the arrayid is stored in <strong>[action0.arrayid]</strong> block property.</p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <p>
+                                    <img src="../../images/elims/arrays/a_arrayactionsEx1e.png" width="482" height="431" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">b.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Determining the sampleids from the samplebarcodes. </p>
+                    <p>The next step is to translate the sampletubeid to sampleids in LabVantage. This is accomplished using the FindKeyId action step. The return value consists of the list of Sample id's (semicolon separated) and is mapped to action block property [action1.foundkeyid1]. </p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <p>
+                                    <img src="../../images/elims/arrays/a_arrayactionsEx1f.png" width="484" height="281" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#c0c0c0"><span style="color: #ffffff;"><b><span style="color: #000000;">c.</span></b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Loading the Samples into specified positions.</p>
+                    <p>The final step involves calling LoadArray action with default start position 
+        (the first well) which loads the "Unknown" zone sequentially 
+        using Horizontal loading direction. </p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <p>
+                                    <img src="../../images/elims/arrays/a_arrayactionsEx1g.png" width="466" height="815" />
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>The following input properties are specified for the LoadArray action call:</p>
+                    <table border="0" cellpadding="2" cellspacing="5">
+                        <tr align="left" valign="top">
+                            <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                            <td width="520" class="lines">Arrayid, the output property from the CreateArray action.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">2.</td>
+                            <td class="lines">ArrayMethod, ArrayMethodVersion.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">3.</td>
+                            <td class="lines">Zone: Unknown.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">4.</td>
+                            <td class="lines">Level: Item, since we are loading content for each Tube and not the entire zone.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">5.</td>
+                            <td class="lines">Content: Indicates whether we are loading Unknowns/Controls/Treatments/Transfer content. In this case, we specify it as Unknown.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">6.</td>
+                            <td class="lines">Volume: Target Volume to be loaded, corresponds to each content item.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">7.</td>
+                            <td class="lines">Volume units: Hardcoded to value "ul".</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">8.</td>
+                            <td class="lines">Content SDC: "Sample" since you are loading Sample SDIs.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">9.</td>
+                            <td class="lines">Concentration: Target Concentration. If not defined, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">10.</td>
+                            <td class="lines">Concenetration Units: Target Concentration Units. If not defined, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">11.</td>
+                            <td class="lines">Create Child: Determines whether or not to create Derivative Child Samples. Defaults from the <a href="masterdatasetup.htm#DefineArrayLoading">Array Method</a> if defined. If not, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">12.</td>
+                            <td class="lines">Child Sample Type: Defines the Sample Type of Derivative Child Samples. If not defined, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">13.</td>
+                            <td class="lines">Content Keyid1: List of samples returned by Step 2, where the samples are identified by their tube ids.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">14.</td>
+                            <td class="lines">Validate Source Volume: Checks to ensure that the "Target Volume" value does not exceed the Source Volume. 
+          <p>If "Y" (Default), the Volume is validated. If the Target Volume is greater than the Source Volume, an exception is thrown to indicate insufficient volume. </p><p>If "N", the Volume is not checked. </p><p>If the Source Volume is 0.0 the Target well is incremented by the specified Volume. </p><p>If the Source Volume is less than the specified Volume, the Source is decremented to 0.0 and the Target well is incremented by the specified Volume.</p></td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">15.</td>
+                            <td class="lines">Source Volume Decrement: The Source Volume to decrement on Content Transfer.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">16.</td>
+                            <td class="lines">Source Volume Decrement Units: Units for the Source Volume Decrement.</td>
+                        </tr>
+                    </table>
+                    <table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#ebebeb"><b>NOTE:</b> </td>
+                            <td>&#160;</td>
+                            <td>If the default "Horizontal" loading direction does not apply, the user needs to specify the Loading Direction as:  "Vertical", "HorizontalSnaking" or "VerticalSnaking".</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Exapmple2" id="Exapmple2"></a>Example 2</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The position for each Tube is specified as an Array Item Label, the  list does not include all the cells of the Array, and can be in any order.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx2a.png" width="848" height="164" />
+        </p>
+        <p>The DFD definition in Example 2 is almost identical to Example 1, except for the call to the LoadArray Action. It is replaced with a call to LoadArrayByPosition. This example highlights the fundamental difference between LoadArray and LoadArrayByPosition. The LoadArray allows for loading contiguous cells of the Array from a specified "Start Item" based on a "Load Direction", while LoadArrayByPosition allows you to choose wells in any order and they can be listed explicitly by their labels.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx2b.png" width="428" height="550" />
+        </p>
+        <p>The inputs to the LoadArrayByPositon action are as follows:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Arrayid: The output property from Step 1.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Zone: Name of the zone being loading.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Content SDC: Sample in this case.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Content Keyid1: List of samples found by Step 2.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">Array Item Label: Labels from position field.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">6.</td>
+                <td class="lines">Volume: Target Volume from field defined.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">7.</td>
+                <td class="lines">Volume Units: Hardcoded to ul.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">8.</td>
+                <td class="lines">Validate Source Volume: Checks to ensure that the "Volume" value does not exceed the Source Volume.
+      <p>If "Y" (Default), the Volume is validated. If the Target Volume is greater than the Source Volume, an exception is thrown to indicate insufficient volume. </p><p>If "N", the Volume is not checked. </p><p>If the Source Volume is 0.0 the Target well is incremented by the specified Volume. </p><p>If the Source Volume is less than the specified Volume, the Source is decremented to 0.0 and the Target well is incremented by the specified Volume.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">9.</td>
+                <td class="lines">Create Child Sample: Determines whether or not to create Derivative Child Samples. Defaults from the <a href="masterdatasetup.htm#DefineArrayLoading">Array Method</a> if defined. If not defined, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">10.</td>
+                <td class="lines">Child Sample Type: Defines the Sample Type of Derivative Child Samples. If not defined, the defaults are assumed to be the values specified in the last applied Array Method.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">11.</td>
+                <td class="lines">Source Volume Decrement: The Source Volume to decrement on Content Transfer.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">12.</td>
+                <td class="lines">Source Volume Decrement Units: Units for the Source Volume Decrement.</td>
+            </tr>
+        </table>
+        <p>The table below illustrates the similarities and differences between LoadArray and LoadArrayByPosition.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="147" class="linesblk"><strong>LoadArray</strong>
+                </td>
+                <td width="444" class="linesblk"><strong>LoadArrayByPosition</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Only the Start Position is specified explicitly using startitemlabel or startitemid property. 
+      <p>The default start position is assumed to be the first well in the zone. </p><p>The rest of the cells are loaded sequentially based on the content list, load direction specified.</p></td>
+                <td class="lines">Each position to be loaded is specified explicitly using arrayitemlabel or arrayitemid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray loads content at item or zone level.</td>
+                <td class="lines">LoadArrayByPosition is meant for loading content at item level only.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray honors arrangement rules specified in the zone layout when loading content at "item" level.</td>
+                <td class="lines">LoadArrayByPosition also honors arrangement rules specified in the zone layout when loading content at "item" level.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray optionally creates an Array if the input arrayid property is not specified. If overflow flag is specified as "C", extra Arrays are created to use up all the contents specified as input.</td>
+                <td class="lines">LoadArrayByPosition requires the arrayid to be specified always. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray cannot be called to perform loading on "Adhoc Zones". The arrayitem-zone is assumed to be predefined</td>
+                <td class="lines">LoadArrayByPosition can handle Adhoc Zones, when content is being loaded into specified wells, the corresponding arrayitems are automatically added to the zone as arrayzoneitems. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray takes care of decrementing the source volumes and also updating the totalvolume on arrayitems.    </td>
+                <td class="lines">LoadArrayByPosition also takes care of decrementing the source volumes and updating the totalvolume on arrayitems.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Exapmple3" id="Exapmple3"></a>Example 3</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Positions are specified as an ordinal number and the positions may be in any 
+  order and cherry picked.</p>
+        <p>In this case the positions are identified by Ordinal Number i.e. well A1 -&gt; 
+  1. A2 -&gt; 2, A12 -&gt; 12...;. B1 -&gt; 13 and so on. The example file is 
+  shown below.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx3a.png" width="839" height="157" />
+        </p>
+        <p>&#160;</p>
+        <p>The DFD in this example is very similar to  Example 2. The LoadArrayByPosition action is used, but the field position specified as "Ordinal Number" needs to be converted to arrayitemid to be input to the action.<br /><img src="../../images/elims/arrays/a_arrayactionsEx3b.png" width="468" height="417" /><br /><br />
+The arrayitemid uses the groovyutil class "arrayutil" and calls the method positionToArrayItemId as follows:</p>
+        <p>[$G{arrayutil.positionToArrayItemId( action0.arrayid, fields.position.toString(), 8,16,"H" )}]</p>
+        <p>The groovy function takes the following inputs: </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Arrayid, returned by Step 1.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Positions: The list of ordinal numbers specified in the "position" field.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Rows: The number of rows in the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Columns: The number of columns in the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">itemsequence: Specified as "H" - Horizontal, "V" 
+      - Vertical, "HS" - Horizontal Snaking, "HV" - Vertical 
+      Snaking</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="Exapmple4" id="Exapmple4"></a>Example 4</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Instrument file includes information to load a Reagent for the Entire Zone.</p>
+        <p>Suppose the excel file in Example 1, includes the details of the reagentlot 
+  to be loaded for the entire zone.</p>
+        <p>Define cell fields for the three fields highlighted below.<br /><img src="../../images/elims/arrays/a_arrayactionsEx4a.png" width="508" height="136" /><br />
+  Assume that the MasterPlateExample is defined as follows:<br /><img src="../../images/elims/arrays/a_arrayactionsEx4b.png" width="937" height="546" /><br /></p>
+        <p>
+        </p>
+        <p>The DFD in Example 1 needs to be modified to add the following steps after the Array is created.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx4c.png" width="150" height="168" />
+        </p>
+        <p>&#160;</p>
+        <p>The GetSDITrackItem Action step determines a Trackitem for the ReagentLot specified. Note that the Mode must be specified as "self".</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx4d.png" width="457" height="257" />
+        </p>
+        <p>The LoadArray action is called to do the zone level loading for the unload 
+  zone to load the reagent lot specified. Note that the inputs specified to the 
+  LoadArray action.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Arrayid: The Array that is to be loaded.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Zone: The name of the zone, in this case "Unknown".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Content: In this case "Control".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">ContentSDC: TrackItemSDC is what needs to be specified for Reagents.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">Content Keyid1: The trackitemid found for the specified reagent output property of GetSDITrackItem action.</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsEx4e.png" width="473" height="667" />
+            <br />
+        </p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="MasterPlateContentManagement" id="DFDArrayResults4"></a></span>Master Plate Content Management</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>In the previous section, we discussed various Loading use cases. Loading is a "complex" operation which has many intrinsic assumptions about the way things work:</p>
+        <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="8">•</td>
+                <td width="971">Arrangement rules are assumed to be static and are honored</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Volume management rules for the source item are fixed and honored</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Updating the totalvolume for Array item happens as part of the operation as well.</td>
+            </tr>
+        </table>
+        <p>There may be a situation when you require finer control on the contents and exceptions to the rules mentioned above.  The following sections discuss various content management scenarios.
+</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="AddingContentatItemZoneLevel" id="Exapmple5"></a>Adding Content at Item or Zone Level</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>AddArrayContent is the OOB action that can be used in situations such as the caller does not want to use the automatic volume calculations and does not want to honor arrangement rules for some specific contents.</p>
+        <p> In the image below, we depict the properties that need to be specified to 
+  AddArrayContent action to add content at item level. This example assumes that 
+  we are adding samples to three specific cells A1;B1;C1. The inputs can be specified 
+  as:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Arrayid: The input arrayid whose content is being managed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Zone: The name of zone to which content is being added.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Level: "item" indicates that the item is being loaded for the individual cell and not the entire zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Array item label: List of positions to which content is to be added.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">Content Item: List of Contents being added, in this case all the contents of type "Unknown".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">6.</td>
+                <td class="lines">Content SDCid: List of Content SDCs, in this case all them are "Sample" SDIs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">7.</td>
+                <td class="lines">Content Keyid1: List of Content keys being added to each of the positions.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">8.</td>
+                <td class="lines">Volume: Individual volume values for each content being added.</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPCMex1a.png" width="472" height="575" />
+            <br />
+            <br />
+  Note that to add contents at the Zone level, the input properties that change 
+  are: </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Level is specified as Zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Zone: Name of the zone is to be specified.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Arrayitem label is not applicable.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">The rest of the information about list of contents is identical.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>AddArrayContent, when invoked with the level as item, the difference between LoadArrayByPosition and AddArrayContent is highlighted below.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="147" class="linesblk"><strong>LoadArrayByPosition</strong>
+                </td>
+                <td width="444" class="linesblk"><strong>AddArrayContent</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArrayByPosition honors the arrangement rules and takes care of dilutions and <br />
+      Repeats in the layout. It also loads the repeats and dilutions<br /></td>
+                <td class="lines">AddArrayContent just adds the specified content at the arrayitem or zone level. Arrangement rules are ignored.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Source  volume is decremented by LoadArrayByPosition.</td>
+                <td class="lines">Source volume is untouched by AddArrayContent.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">ArrayItem total volume is incremented based on how much content is loaded into each position.</td>
+                <td class="lines">ArrayItem total volume is not incremented. The user must explicitly make a call to EditArrayItem action to update totalvolume for the well.</td>
+            </tr>
+        </table>
+        <p>When the AddArrayContent is called for level = 'zone' the difference between 
+  LoadArray and AddArrayContent is as follows: </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="147" class="linesblk"><strong>LoadArray</strong>
+                </td>
+                <td width="444" class="linesblk"><strong>AddArrayContent</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">LoadArray takes care of decrementing the amount from the source <br /></td>
+                <td class="lines">AddArrayContent does not decrement the amount from the source</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">ArrayItem total volume is incremented based on how much content is loaded for each position in the zone</td>
+                <td class="lines">ArrayItem total volume is not changed. The user must explicitly make a call to EditArrayItem action to update totalvolume for the well.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="AddEditiContentatZoneLevel" id="Exapmple6"></a>Add/Edit Content at Item or Zone Level</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The call to AddArrayContent to load content at zone level looks very similar 
+  to Example 1, except: </p>
+        <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="8">•</td>
+                <td width="971">Level is specified as zone</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>No need to identify any arrayitems</td>
+            </tr>
+        </table>
+        <p> <img src="../../images/elims/arrays/a_arrayactionsMPCMex2a.png" width="479" height="520" /><br /><br />
+  Note that EditArrayContent is analogous to AddArrayContent to modify contents 
+  that were previously added via LoadArray actions or AddArrayContent. Content 
+  can be edited at Item level or Zone level.<br /></p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="DeleteIndividualContents" id="Exapmple7"></a>Delete Individual Contents</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>DeleteArrayContent allows you to "delete" content items added by 
+  Loading or AddArrayContent Actions.</p>
+        <p>It does not take care of volume restoration to the source or the totalvolume 
+  in arrayitem.</p>
+        <p>The input properties are:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Arrayid : identify the Array to be updated.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Level: item or zone .</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Array items IDs or Array Item Labels: to identify the list of Array items whose content is to be deleted, used when level is "item". For each well identified, the content to be deleted is identified by the corresponding item in the lists specified for:
+      
+      <br /><table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;"><tr align="left" valign="top"><td width="8">•</td><td width="971">Content</td></tr><tr align="left" valign="top"><td>•</td><td>Content sdcid</td></tr><tr align="left" valign="top"><td>•</td><td>Content Keyid1</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Zone: The zone for which content is to be deleted, used when level is "zone". The content to be deleted is identified by:
+      <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;"><tr align="left" valign="top"><td width="8">•</td><td width="971">Content</td></tr><tr align="left" valign="top"><td>•</td><td>Content sdcid</td></tr><tr align="left" valign="top"><td>•</td><td>Content Keyid1</td></tr></table></td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPCMex3a.png" width="424" height="306" />
+            <br />
+        </p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> <span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="MasterPlateDataEntry" id="DFDArrayResults5"></a></span>Master Plate Data Entry</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>
+        </p>
+        <p>Once Arrays are loaded, they are sent to instruments for analysis to capture 
+  data for each parameter of interest. Instruments typically generate text/csv 
+  files that need to be uploaded into LabVantage to be reviewed by the user. The 
+  following sections describe various formats of data returned by instruments 
+  that can be uploaded using the OOB Array Data Entry Action via Data File Import 
+  functionality.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="InputDataasCrosstabofLabelsandResultsbyParameters" id="Exapmple8"></a>Input Data as Crosstab of Labels and Results by Parameters</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The OOB DFD "ExampleArrayResults" can be used for this purpose. The 
+  format of the excel data, mapped on to various fields is illustrated in the 
+  screen shot below. The results are entered a cross tab grid of the Array item 
+  labels and the results for the Array item for each parameter. The list of parameters 
+  is not fixed and can be extended to add more parameters.<br /><br /><img src="../../images/elims/arrays/a_arrayactionsMPDEex1a.png" width="536" height="619" /></p>
+        <p>The processing rules uses the ArrayDataEntry action as shown below.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Array ID is mapped to the input field arrayid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">ArrayMethodId is mapped to the input field arraymethodid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Param: The list of params is mapped to headerRow of params. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Arrayitemlabel: The item label property is mapped to headerColumn field "Label". </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">Results: This property is mapped to "Results" 
+      field - range of the crosstab.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">6.</td>
+                <td class="lines">Level: This property is hard coded to "item".</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPDEex1b.png" width="1120" height="519" />
+            <br />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="UploadingZoneLevelResults" id="Exapmple9"></a>Uploading Zone Level Results</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The OOB DFD "ExampleArrayZoneData" is used for this purpose. This 
+  example illustrates the upload of Array Zone level results. The grid shows the 
+  Minimum/Average/Maximum Parameter results to be uploaded to Positive Control 
+  and Negative Control Zone. Efficiency specified in Cell B2 is uploaded to (Full 
+  Array) zone.<br /><img src="../../images/elims/arrays/a_arrayactionsMPDEex2a.png" width="949" height="296" /><br /></p>
+        <p>The processing rules has two calls for ArrayDataEntry. The first call is to upload results at "zone" level for "Positive Control" and "Negative" control zones.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPDEex2b.png" width="1051" height="519" />
+        </p>
+        <p>&#160;</p>
+        <p>The second call to ArrayDataEntry uploads the Efficiency to "(Full Array)".</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPDEex2c.png" width="1124" height="494" />&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="UploadingItemLevelDataWheretheDataisRepresentedasanImage" id="Exapmple10"></a>Uploading Item Level Data Where the Data is Represented as an Image</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The OOB DFD ExArrayDataBy2DImage can be used for this purpose. The example represents the Array data represented as an image of the Array. The header column is the Row labels, A, B ...; P and the header row is the Column labels 1, 2, 3...;</p>
+        <p>The results range shows the result for each well. The param name is specified in cell B4.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPDEex3a.png" width="930" height="614" />
+        </p>
+        <p>In this case the ArrayDataEntry action is called without any item labels. The results are ordered by sequence of wells, one of the three ways that ArrayDataEntry matches results to wells.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsMPDEex3b.png" width="1095" height="471" />
+        </p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CustomPlateTransfer" id="DFDArrayResults6"></a></span>Custom Plate Transfer</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Consider the following Example where the source Array needs to be mapped onto two targets.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsCTex1a.png" width="859" height="324" />
+        </p>
+        <p>A custom Transfer Method is defined as follows:</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsCTex1b.png" width="427" height="145" />
+        </p>
+        <p>The source column defines a source Array bar code. The assumption in this example 
+  is the barcode is actually used as arrayid for the Arrays created (using CreateArray 
+  action).</p>
+        <p>Each source plate needs to be applied a "Plating" transfer method that does the following.</p>
+        <p>The first 48 wells are transferred twice into 96 wells of plate 1. The next 48 wells are transferred twice into 96 wells of plate 2.<br />
+  Arrays as follows:</p>
+        <p>
+        </p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsCTex1c.png" width="997" height="374" />
+        </p>
+        <h2>
+            <img src="../../images/elims/arrays/a_arrayactionsCTex1d.png" width="996" height="350" />
+        </h2>
+        <p>The DFD to import the Plating.csv file is defined as follows:&#160;</p>
+        <table style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>1.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Note that the process block size is one, to perform transfer  operation on one source Array at a time</p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <img src="../../images/elims/arrays/a_arrayactionsCTex1e.png" width="712" height="185" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>2.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>The fields of the DFD are defined as shown in the illustration below:
+              <table class="linesblk" border="0" cellpadding="2" cellspacing="0"><tr><td><img src="../../images/elims/arrays/a_arrayactionsCTex1f.png" width="666" height="332" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #ffffff;"><b>3.</b></span> </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>The processing rules are defined as follows:</p>
+                    <p> In action0 CreateArray, the target Arrays for the current sourcearrayid 
+        being processed are created<br />
+        In action1 Transfer Array, the sourcearray is transferred using the Plating 
+        TransferMethod to transfer contents to the two destination plates</p>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <img src="../../images/elims/arrays/a_arrayactionsCTex1g.png" width="154" height="249" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>The details of the properties passed to the CreateArray action step are 
+        as follows:</p>
+                    <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+                        <tr align="left" valign="top">
+                            <td width="8">•</td>
+                            <td width="971">Either the arraymethod or a arraylayout is specified for the target Array </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>The number of copies is specified as 2, to create the two destinations</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>The override arrayid is the concatenation of the [destination1] and [destination2] separated by a semicolon. (IDs of the two arrays to be created)</td>
+                        </tr>
+                    </table>
+                    <table class="linesblk" border="0" cellpadding="2" cellspacing="0">
+                        <tr>
+                            <td>
+                                <img src="../../images/elims/arrays/a_arrayactionsCTex1h.png" width="462" height="422" />
+                            </td>
+                        </tr>
+                    </table>
+                    <p>&#160;</p>
+                </td>
+            </tr>
+        </table>
+        <p>The next action step is to do the Transfer.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayactionsCTex1i.png" width="432" height="541" />
+        </p>
+        <p>The inputs to the Transfer action are as follows:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="14" bgcolor="#EBEBEB" class="lines">1.</td>
+                <td width="520" class="lines">Array Transfer Method/Version, the id of the custom Transfer Method to be used for each transfer.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td class="lines">Target Volume: Target Volume to be transferred. Required onlly when the Quantity Handling Flag is "D" or "O". 
+    <p>Defaults from the <a href="transfersmethods.htm#MethodDetails">Array Transfer Method</a> if defined. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td class="lines">Target Volume Units: Target Volume Units. Defaults from the <a href="transfersmethods.htm#MethodDetails">Array Transfer Method</a> if defined. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td class="lines">Target Concentration: Concentration of the Volume to be transferred. Defaults from the <a href="transfersmethods.htm#MethodDetails">Array Transfer Method</a> if defined. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">5.</td>
+                <td class="lines">Target concentration Units: Concentration Units. Defaults from the <a href="transfersmethods.htm#MethodDetails">Array Transfer Method</a> if defined.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">6.</td>
+                <td class="lines">Source Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">7.</td>
+                <td class="lines">Target Array IDs (again concatenation of the two target arrayids).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">8.</td>
+                <td class="lines">Source Volume/Units.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">9.</td>
+                <td class="lines">Other default values set.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

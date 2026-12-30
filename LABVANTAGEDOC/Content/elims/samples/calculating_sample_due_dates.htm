@@ -1,0 +1,389 @@
+<!doctype html>
+<html>
+    <head><title>Calculating Sample Due Dates</title>
+    <meta name="description" content="Describes how LabVantage can automatically determine the due date for a sample." />    
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+   <body bgcolor="#FFFFFF"> 
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Calculating Due Dates for Samples</span></big></p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Purpose">Purpose</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#BatchSamplePolicy">The Batch Sample Policy</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                          <td><table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                          <td><a href="#CopyDownPolicy">The Copy Down Policy</a></td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                          <td><table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                          </td>
+                                          <td><a href="#ConfigurationofMasterData">Configuration of Master Data</a></td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                          <td><table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                          <td><a href="#LockDueDate">The Quick Login Wizard and Lock Due Date</a></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160; </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160; </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Purpose"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Purpose</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            
+  <p>Some laboratories are required to meet certain turn-around  time limits.  This is the idea that a  sample needs to be completed within a set time span in order to avoid unwanted  consequences. Setting a due date for a sample helps your laboratory prioritize  work. This value assists you in finding these time-sensitive samples. The  LabVantage software does not enforce any application logic that requires you to  complete a sample before the due date.   This date is normally used as query criteria.</p>
+  <p>Samples can be logged into LabVantage in various  ways. This includes activities such as creating a batch, a request, using Quick  Login, and others. Depending on the options chosen, the person logging the  sample might have control over setting the due date manually.  Alternatively, you can have the system  calculate the due date automatically. This article describes how to set these  options.  Anyone who has the role for  editing a sample will have the opportunity for manually setting the due date at  any time up until the sample has been reviewed.</p>
+  </div>
+  <div align="left">
+    <a name="BatchSamplePolicy"></a>
+    <p>&#160;</p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">The Batch Sample Policy</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            
+  <p>Fundamental to calculating a date is determining which date is to be used as the basis for the calculation. The system default uses the date that the sample is received (receiveddt). You have the option to choose any other date/time column that is present within the s_sample table. Another popular choice is the date that the sample is logged (createdt). </p>
+  <p>To change this behavior, navigate to System Admin &gt; Configuration &gt; Policies. Here you will be able to edit the BatchSamplePolicy. Open the Sapphire &gt; Custom node of this policy to find the <b>Sample Due Date Offset column</b> property which will allow you to change the value.</p>
+  <p><img src="../../images/samples/sample_due_date_offset_column.png" alt=""/></p>
+<p>Choose a column that holds a date value to which you will add an offset as shown later in this article. Keep in mind that some of these events happen much later in the lifecycle of a sample, well after a sample is already completed (such as disposal). Some events may never happen at all (such as receiving the sample). The due date for the sample will not be calculated until the column chosen is populated with a value. In the example above, there is a chance that the due date will not be calculated at the moment that the sample is logged.</p>
+</div>
+    <div align="left">
+    <a id="CopyDownPolicy"></a>
+    <p>&#160;</p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">The Copy Down Policy</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+  </table>
+            
+  <p>The next determination is the offset value and units. For example, should the due date be calculated as the received date plus 4 days? For different types of samples, this offset value and units may be different. Some samples might be due after 7 days. Others may allow just a few hours, or several weeks. To set the offset (such as the number 7) and units (such as days), you can configure certain master data. The CopyDownPolicy allows you to set which master data configurations will be copied down to the sample for use as the offset and units. Keep in mind that this Copy Down policy allows you to control what copies down to other items as well. For this article, we will focus on what copies down to a sample. </p>
+<p>Navigate to System Admin &gt; Configuration &gt; Policies. Here you will be able to edit the CopyDownPolicy. Open the Sapphire &gt; Custom &gt; Sample &gt; Custom node of this policy. A default LabVantage installation will supply five examples of master data configurations that can be used to provide the offset and units. For this article, we will look at the copy from Product option.</p>
+<p>&#160;</p>
+  <img src="../../images/samples/copy_down_policy.png" alt=""/>
+<p>&#160;</p>
+    <p>Given that the &gt; Copy From &gt; Product &gt; Copy Column Values … property is Yes, you can examine which columns will copy down. Observe the following defaults for the columns duedtoffset and duedtoffsettimeunit</p>
+  <p>&#160;</p>
+  <img src="../../images/samples/copy_down_duedtoffset.png" width="304" height="248" alt=""/>
+  <p>&#160;</p>
+    <p>If your implementation does not use Products, you could configure Sample Types, Requests, or other SDCs as the source of your offset and units. Sample Template configurations will always copy to a sample when a template is used.</p>
+</div>
+<div align="left">
+<a id="ConfigurationOfMasterData"></a>
+<p>&#160;</p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">Configuration of Master Data</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+  </table>
+            
+  <p>As you have seen, different master data configurations can be copied down. This example uses Products. Navigate to Lab Admin &gt; Process &gt; Products </p>
+<p>Create or edit a product. Observe the Due Date Offset and Due Date Offset Unit fields.</p>
+  <p>&#160;</p>
+  <img src="../../images/samples/product_due_date_offset.png" alt=""/>
+  <p>&#160;</p>
+    <p>Utilizing this example and the previous default configurations, any sample logged using this product will be automatically assigned a due date of midnight the morning of 6 days after the received date.</p>
+</div>
+<div align="left">
+<a id="LockDueDate"></a>
+<p>&#160;</p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">The Quick Login Wizard and Lock Due Date</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+  </table>
+            
+  <p>Anyone who can use the Quick Login Wizard will have the option to set the due date and lock it thereby preventing any offset calculations from changing the manually entered due date. Locking the due date does not mean that this date is protected against manual update. Navigate to LIMS &gt; Samples &gt; Quick Login.</p>
+<p>Observe the Due Date and Lock Due Date fields.</p>
+  <p>&#160;</p>
+  <img src="../../images/samples/lock_due_date.png" alt=""/>
+  <p>&#160;</p>
+    <p>To continue with the example in this article, if a product is chosen that has a due date offset of six days, that offset will not be used when the sample is received. Instead the due date will be set as Jan 28, 2021.  This is because the user has elected to lock in their chosen due date as shown here.  Administrators have the option to edit the defaults using Web Page Designer in order to modify the maint element.</p>
+</div>
+<div align="left">
+<a id="OtherExamples"></a>
+<p>&#160;</p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">Other Examples</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+  </table>
+  <p>Using any other manner of logging a sample that does not provide the user an option to lock the due date, LabVantage will calculate the due date when the sample is received. Here are some other scenarios to consider if the sample is logged and received on the same day using Jan 25, 2021 as the basis:</p>
+  <p>&#160;</p>
+  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+    <tbody>
+      <tr align="left" bgcolor="#dcdcdc" valign="top">
+        <td class="linesblk"><b>Lock Due Date</b></td>
+        <td class="linesblk"><b>Due Date Value from User</b></td>
+        <td class="linesblk"><b>Due Date After Receipt</b></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines" bgcolor="#f5f5f5"><p>No</p></td>
+        <td class="lines"><p>Jan 28, 2021</p></td>
+        <td class="lines"><p>Jan 31, 2021</p></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines" bgcolor="#f5f5f5"><p>No</p></td>
+        <td class="lines">
+          <p>&lt;none&gt;</p></td>
+        <td class="lines"><p>Jan 31, 2021</p></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines" bgcolor="#f5f5f5"><p>Yes</p></td>
+        <td class="lines"><p>&lt;none&gt;</p></td>
+        <td class="lines"><p>&lt;none&gt;</p></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>&#160;</p>
+    <p>Please keep in mind that locking a due date only protects it against an update from an automated calculation later. It does not protect it from manual update.</p>
+</div>
+
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+    </body>
+</html>

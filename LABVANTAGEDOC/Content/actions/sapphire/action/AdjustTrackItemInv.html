@@ -1,0 +1,189 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>AdjustTrackItemInv Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:30 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">AdjustTrackItemInv</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Updates Trackable Item quantities.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_TRACKITEMID"><DIV CLASS="p6"><SPAN CLASS="f6">trackitemid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Semicolon-separated list of TrackItemIds.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_QUANTITY"><DIV CLASS="p6"><SPAN CLASS="f6">quantity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Numeric quantity to be updated.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Prefix with + to increment, - to decrement.
+ If you specify multiple trackitemids, the quantity can have either of the following:
+ <ul>
+ <li>Same number of quantities in a semicolon-separated list, with each quantity corresponding to each of trackitem.<li>
+ <li>One quantity applied to all trackitems.</li>
+ </ul></SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_QUANTITYUNIT"><DIV CLASS="p6"><SPAN CLASS="f6">quantityunit</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Can be either a unit defined in the Units table, or you can leave this blank. If not specified, you must set the quantitytype property to a value of "C".</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">If blank, the original unit is used for calculations.
+ If you specify multiple trackitemids,"this property must have the same number of items as there are trackitemids.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_QUANTITYTYPE"><DIV CLASS="p6"><SPAN CLASS="f6">quantitytype</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Can be either C (Containers) or U (Units, which is the default).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">This value is automatically updated if the quantity is a Number+unit or Number+(container).
+ If you specify multiple trackitemids,"this property must have the same number of items as there are trackitemids.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VALIDATEQUANTITY"><DIV CLASS="p6"><SPAN CLASS="f6">validatequantity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Can be either Y or N, defaults to N. If it is specified as Y, if the adjust action causes the volume to go below 0, it fails.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">This v</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITREASON"><DIV CLASS="p6"><SPAN CLASS="f6">auditreason</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITACTIVITY"><DIV CLASS="p6"><SPAN CLASS="f6">auditactivity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITSIGNEDFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">auditsignedflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTNOTIFY"><DIV CLASS="p6"><SPAN CLASS="f6">eventnotify</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Determines whether or not (Y/N) the Action posts an EventNotify Action onto the ToDo List when the Action executes.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Deprecated:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">As of version 7, Event Notify actions are no longer generated</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_APPLYLOCK"><DIV CLASS="p6"><SPAN CLASS="f6">applylock</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Determines whether data are locked (Y) or unlocked (N) while the Action is processing.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_UPDATEQUANTITY"><DIV CLASS="p6"><SPAN CLASS="f6">updatequantity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Updated quantity, in the same units specified by the original Trackable Item.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">This value may be rounded off to the nearest containers unit.</SPAN></DIV></DD></DL>
+<A NAME="RETURN_UPDATEQUANTITYUNIT"><DIV CLASS="p6"><SPAN CLASS="f6">updatequantityunit</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">These are the same units as the Trackable Items' qtyunits.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<A NAME="RETURN_UPDATEQUANTITYTYPE"><DIV CLASS="p6"><SPAN CLASS="f6">updatequantitytype</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Can be C or U, depending in whether the output quantity is measured in "(containers)" or a unit.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4"><b>Examples of Decrementing TrackItem Quantity:</b>
+ <table style="font-size: 8pt" border=1 cellspacing=0 cellpadding=2>
+ <tr bgcolor="#DCDCDC">
+   <td valign=top><b>Input</b></td>
+   <td valign=top><b>TrackItem Quantity</b></td>
+   <td valign=top><b>Output</b></td>
+   <td valign=top><b>Comments</b></td>
+ </tr>
+ <tr>
+   <td valign=top>2ml</td>
+   <td valign=top>10ml</td>
+   <td valign=top>8ml</td>
+   <td valign=top>&nbsp;</td>
+ </tr>
+ <tr>
+   <td valign=top>10ml</td>
+   <td valign=top>2ml</td>
+   <td valign=top>0ml</td>
+   <td valign=top>If the quantity goes below 0, the value is set as 0.<br>The value can go below 0 in the current implementation.</td>
+ </tr>
+ <tr>
+   <td valign=top>2(containers)</td>
+   <td valign=top>5(containers)</td>
+   <td valign=top>3(containers)</td>
+   <td valign=top>&nbsp;</td>
+ </tr>
+ <tr>
+   <td valign=top>200ml</td>
+   <td valign=top>5 liters</td>
+   <td valign=top>4.8 liters</td>
+   <td valign=top>Output in the units of the Trackable Item.</td>
+ </tr>
+ <tr><td valign=top>200 apples</td>
+   <td valign=top>5 liters</td>
+   <td valign=top>5 liters</td>
+   <td valign=top>Throws a SapphireException</td>
+ </tr>
+ <tr>
+   <td valign=top>2(containers) container size=100ml</td>
+   <td valign=top>500ml</td>
+   <td valign=top>300ml</td>
+   <td valign=top>The assumption is that the containers are full.</td>
+ </tr>
+ <tr>
+   <td valign=top>220ml</td>
+   <td valign=top>5(containers)containersize=100ml</td>
+   <td valign=top>2(containers)</td>
+   <td valign=top>2.2 containers is rounded to 3 containers before decrementing the quantity</td>
+ </tr>
+ </table>
+ <p/>
+ <b>Examples of Incrementing TrackItem Quantity:</b>
+ <table style="font-size: 8pt" border=1 cellspacing=0 cellpadding=2>
+ <tr bgcolor="#DCDCDC">
+   <td valign=top><b>Input</b></td>
+   <td valign=top><b>TrackItem Quantity</b></td>
+   <td valign=top><b>Output</b></td>
+   <td valign=top><b>Comments</b></td>
+ </tr>
+ <tr>
+   <td valign=top>2ml</td>
+   <td valign=top>10ml</td>
+   <td valign=top>12ml</td>
+   <td valign=top>&nbsp;</td>
+ </tr>
+ <tr>
+   <td valign=top>2(containers)</td>
+   <td valign=top>5(containers)</td>
+   <td valign=top>7(containers)</td>
+   <td valign=top>&nbsp;</td>
+ </tr>
+ <tr>
+   <td valign=top>200ml</td>
+   <td valign=top>5 liters</td>
+   <td valign=top>5.2 litres</td>
+   <td valign=top>Output in the units of the Trackable Item.</td>
+ </tr>
+ <tr>
+   <td valign=top>2(containers)container size=100ml</td>
+   <td valign=top>500 ml</td>
+   <td valign=top>700 ml</td>
+   <td valign=top>Output in the units of the Trackable Item.</td>
+ </tr>
+ <tr>
+   <td valign=top>220ml</td>
+   <td valign=top>5(containers)</td>
+   <td valign=top>8(containers)</td>
+   <td valign=top>It takes 3 containers to hold 220 ml, and that adds 3 containers to the
+        result.</td>
+ </tr>
+ </table></SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

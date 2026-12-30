@@ -1,0 +1,970 @@
+<html>
+
+    <head><title>Batch Sample Policy</title>
+	<meta name="description" content="Describes the Batch Sample Policy, which determines the behavior of Sample and Batch Life Cycles" />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" /></head>
+ <body bgcolor="#FFFFFF">   
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Batch Sample Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        
+<p>The Batch Sample Policy determines the behavior of Sample and Batch Life Cycles.</p>
+<table border="0" cellpadding="2" cellspacing="5">
+  <tbody> 
+  <tr align="left" valign="top"> 
+    <td bgcolor="#dcdcdc" class="linesblk" width="165"><b>Property Name</b></td>
+    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines" width="165">Sample Creation Policy</td>
+    <td class="lines"> Determines the Sample creation logic for creating a Batch. 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Using Product</td>
+          <td class="lines"> Samples are created depending on the Batch Sample 
+            Count and Sample Template column values of the Product used in the 
+            Batch. See the Examples below.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Using Sampling Plan</td>
+          <td class="lines"> Samples are created as defined in the Sampling Plan 
+            that is applied to the Batch. The Sampling Plan is determined by matching 
+            the Product/Supplier combination, i.e., the Product Variant applicable 
+            to the Batch. See the Examples below.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Using Both</td>
+          <td class="lines">Both of the above are implemented. If you have defined 
+            both a Product Batch Sample Count (with associated Tests and Specifications) 
+            AND a Sampling Plan, Samples will be created based on the Product 
+            and the Sampling Plan. However, any Tests and Specifications defined 
+            for the Product will not be applied to the Samples created by the 
+            Sampling Plan (and vice-versa). See the Examples below.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">None</td>
+          <td class="lines">No Samples are created during Batch creation.</td>
+        </tr>
+        </tbody> 
+      </table>
+      <p><b>Examples</b></p>
+      <p>Assume the following starting conditions:</p>
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="linesblk"><b>Product or Sampling Plan</b></td>
+          <td class="linesblk"><b>Test Method</b></td>
+          <td class="linesblk"><b>Specification</b></td>
+          <td class="linesblk"><b>Sample creation rule</b></td>
+          <td class="linesblk"><b>Comment</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Product Prod1</td>
+          <td class="lines">TM1</td>
+          <td class="lines">Spec1</td>
+          <td class="lines">Batch Sample Count: 2 ; Template: Finished</td>
+          <td class="lines"> Batch Sample Count is mandatory to create Samples, 
+            but Template is not.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Sampling Plan SP1</td>
+          <td class="lines">TM2</td>
+          <td class="lines">Spec2</td>
+          <td class="lines">Count Rule and Template of the applied Level<br />
+            (determined by the Level Rule of the Product Variant Rule)</td>
+          <td class="lines">Count Rule determines the number of Samples that will 
+            be created (assume it is 3).<br />
+            Template is mandatory.</td>
+        </tr>
+      </table>
+      <p>If &quot;Sample Creation Policy&quot; is set to &quot;Using Product&quot;:</p>
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="linesblk" width="280"><b>Samples</b></td>
+          <td class="linesblk" width="85"><b>Test Method</b></td>
+          <td class="linesblk" width="90"><b>Specification</b></td>
+          <td class="linesblk"><b>Comment</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">2 Samples with Product Prod1.<br />
+            Assume the SampleIds are S1 and S2.</td>
+          <td class="lines">TM1</td>
+          <td class="lines">Spec1</td>
+          <td class="lines">Only 2 Samples will be created, and only TM1 and Spec1 
+            will be associated with those Samples.<br />
+            Note that TM2 and Spec2 will not be associated with S1 and S2.</td>
+        </tr>
+      </table>
+      <p>If &quot;Sample Creation Policy&quot; is set to &quot;Using Sampling 
+        Plan&quot;:</p>
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="linesblk" width="280"><b>Samples</b></td>
+          <td class="linesblk" width="85"><b>Test Method</b></td>
+          <td class="linesblk" width="90"><b>Specification</b></td>
+          <td class="linesblk"><b>Comment</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">3 Samples per Sampling Plan SP1.<br />
+            Assume the SampleIds are S3, S4 and S5.</td>
+          <td class="lines">TM2</td>
+          <td class="lines">Spec2</td>
+          <td class="lines">Only 3 Samples will be created, and only TM2 and Spec2 
+            will be associated with those Samples.<br />
+            Note that TM1 and Spec1 will not be associated with S3, S4 and S5.</td>
+        </tr>
+      </table>
+      <p>If &quot;Sample Creation Policy&quot; is set to &quot;Using Both&quot;:</p>
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+          <td class="linesblk" width="280"><b>Samples</b></td>
+          <td class="linesblk" width="85"><b>Test Method</b></td>
+          <td class="linesblk" width="90"><b>Specification</b></td>
+          <td class="linesblk"><b>Comment</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">2 Samples with Product Prod1.<br />
+            Assume the SampleIds are S1 and S2. </td>
+          <td class="lines">TM1</td>
+          <td class="lines">Spec1</td>
+          <td class="lines">2 Samples will be created, and only TM1 and Spec1 
+            will be associated with S1 and S2.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">3 Samples per Sampling Plan SP1.<br />
+            Assume the SampleIds are S3, S4 and S5.</td>
+          <td class="lines">TM2</td>
+          <td class="lines">Spec2</td>
+          <td class="lines">3 different Samples will be created, and only TM2 
+            and Spec2 will be associated with S3, S4 and S5.</td>
+        </tr>
+      </table>
+      <p>Note that Test Methods and Specifications associated with the Product 
+        will never be added to the Samples that are created from a Sampling Plan 
+        (and vice-versa).</p>    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines" width="165">Add Product Specifications 
+      to Sampling Plan Samples</td>
+    <td class="lines"> Determines whether or not Product Specifications are copied 
+      to Sampling Plan Samples. 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Decription</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Yes</td>
+          <td class="lines"> All Specifications associated with the Product are 
+            copied to Samples that are created using a Sampling Plan.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">No</td>
+          <td class="lines">All Specifications associated with the Product are 
+            not copied to Samples that are created using a Sampling Plan.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines" width="165">Synchronize Batch Status<br />
+      to Sample Workflow</td>
+    <td class="lines"> Determines whether or not the Batch Life Cycle is linked 
+      to the Sample Life Cycle. 
+    <p>For proper Submission Batch management lifecycles, this property should be set to &quot;Yes&quot;.  &quot;No&quot; provides provides a backward compatibility option (prior to the introduction of Batch management).</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Yes</td>
+          <td class="lines"> Ensures that the automated Batch Life Cycle functionality 
+            is used during Batch creation. Whenever a Batch is created, Samples 
+            are automatically generated based on the Policy. As testing progresses 
+            for the Samples, the Batch Life Cycle passes through the Initial, 
+            Received, Active, Pending Release, Released, Rejected, and Preliminary 
+            Release states as required.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">No</td>
+          <td class="lines">Existing functionality is retained while creating 
+            Batches and Samples. In other words, Batch Status is not affected 
+            by changes in Sample Status.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines" width="165">Synchronize Request Status 
+      to Sample Workflow</td>
+    <td class="lines">Determines whether or not the Request Life Cycle is linked 
+      to the Sample Life Cycle. 
+    <p>For proper Submission Request management lifecycles, this property should be set to &quot;Yes&quot;.  &quot;No&quot; provides provides a backward compatibility option (prior to the introduction of Batch management).</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Yes</td>
+          <td class="lines"> Ensures that the automated Request Life Cycle functionality 
+            is used during Request creation. Whenever a Request is created, Samples 
+            are automatically generated based on the Policy. As testing progresses 
+            for the Samples, the Request Life Cycle passes through the Initial, 
+            Received, Open, Completed, and Released states as required.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">No</td>
+          <td class="lines">Existing functionality is retained while creating 
+            Requests and Samples. In other words, Request Status is not affected 
+            by changes in Sample Status.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines" width="165">Prod Variant Rule Level Denoting 
+      Skip Batch</td>
+    <td class="lines">Determines which Batch is eligible for direct Approval, 
+      i.e., the intermediate steps of the Batch Life Cycle are skipped. 
+      <p>Note that the Batch Level is determined while applying the Sampling Plan. 
+        The Batch Level must be the same as the value of this property in order 
+        to qualify as a skipped Batch.</p>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines" width="165">Honor Sample Receive Flags</td>
+    <td class="lines"> Determines whether or not Sample status is based on the 
+      AutoReceive flag. 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Yes</td>
+          <td class="lines"> Ensures that Sample status is not derived from the 
+            Template status. Sample status would is set to "Received" if the AutoReceive 
+            flag is checked. Otherwise, Sample status remains "Initial".</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">No</td>
+          <td class="lines">Existing functionality is retained while creating 
+            or editing a Sample.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Maximum Split Batch Count</td>
+    <td class="lines">Enter a number indicating the maximum number of Batches 
+      that can be created when splitting a Batch.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Synchronize Batch Release to Batch Stage</td>
+    <td class="lines">Determines whether or not the Batch Life Cycle is linked 
+      to the Stage Life Cycle.<br />
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Yes</td>
+          <td class="lines">All Batch Stages must be Approved before a Batch can 
+            be Released.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">No</td>
+          <td class="lines">Batch Status is not affected by Stage Life Cycle.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow Rejected Stage</td>
+          <td class="lines">Allows a Batch to be Released with Stages that have 
+            been Rejected. Note that this requires all Stages to be Released, 
+            Rejected, or Cancelled.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SamplingPlan Version to be used For Adhoc 
+      Samples</td>
+    <td class="lines">Determines Which Sampling Plan to use during Sample creation. 
+      <br />
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Force Logged Version</td>
+          <td class="lines"> Sampling Plan Version of the Batch is used to create 
+            Samples</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Force Current Version</td>
+          <td class="lines">Current version of the Sampling Plan is used to create 
+            Samples.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow Selection</td>
+          <td class="lines">The option is given to choose Logged Version or Current 
+            Version.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Release Batches with Open Incidents</td>
+    <td class="lines">Determines whether or not to allow Batches to Finish when 
+      Open Incidents exist.<br />
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Block</td>
+          <td class="lines">Prevents the Batch from Finishing when there are open 
+            Incidents for the Batch and its Samples.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Warn</td>
+          <td class="lines">Confirm whether or not to proceed with Finishing the 
+            Batch when open Incidents are found.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow</td>
+          <td class="lines">Batch will continue to Finished whether or not there 
+            are open Incidents.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Release Batch Stages with Open Incidents</td>
+    <td class="lines">Determines whether or not to allow Batch Stages to Finish 
+      when Open Incidents exist.<br />
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Block</td>
+          <td class="lines">Prevents the Batch from Finishing when there are open 
+            Incidents for the Batch and its Samples.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Warn</td>
+          <td class="lines">Confirm whether or not to proceed with Finishing the 
+            Batch when open Incidents are found.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow</td>
+          <td class="lines">Batch Stages will continue to Finished whether or 
+            not there are open Incidents.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Review Samples with Open Incidents</td>
+    <td class="lines">Determines how to handle Samples when Open Incidents exist.<br />
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Block</td>
+          <td class="lines">Prevents the Sample from being Reviewed when there 
+            are open Incidents.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Warn</td>
+          <td class="lines">Confirm whether or not to proceed with Sample Review 
+            when open Incidents are found.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow</td>
+          <td class="lines">Samples will continue to Reviewed whether or not there 
+            are open Incidents.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Release Request with Open Incidents</td>
+    <td class="lines"> Determines whether or not the Request can go to Approval 
+      if the Request or its Samples have any Open Incidents. 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Block</td>
+          <td class="lines">Prevents the Request from going to Approval if the 
+            Request or its Samples have any Open Incidents.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Warn</td>
+          <td class="lines">Confirm whether or not to send the Request to Approval 
+            when open Incidents are found.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Allow</td>
+          <td class="lines">Requests will continue to be finished whether or not 
+            there are open Incidents.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Process Request Sample Asynchronously</td>
+    <td class="lines">Whether or not to add associated Tests or Specifications to Request Samples asynchronously (in the background). 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top">
+          <td bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td>
+        </tr>
+        <tbody>
+          <tr align="left" valign="top">
+            <td class="lines">Yes</td>
+            <td class="lines">Any Tests or Specifications associated with Request Items are copied to Request Samples asynchronously (background process). Note that when Tests and Specifications are to be copied to a large number of Request Samples, it may take some time for the Tests and Specifications to be applied. </td>
+          </tr>
+          <tr align="left" valign="top">
+            <td class="lines">No</td>
+            <td class="lines">Tests and Specifications are added and applied to the Request Sample synchronously. Any Tests and Specifications are added and applied immediately upon creation of the Request Sample.</td>
+          </tr>
+        </tbody>
+      </table>      </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Release Batch</td>
+    <td class="lines"> Determines if a Batch can be Released when its Parent Batch 
+      is not Released. This lets you build a Genealogy for unsuccessfully Released 
+      Batches (such as Batches with Status of &quot;Rejected&quot; and Disposition 
+      of &quot;Fail&quot;), and allows unsuccessfully Released Batches to be linked 
+      (Parent-to-Child or Child-to-Parent). 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Regardless If Parent Batch Provided</td>
+          <td class="lines">Allows Batches to be Released without having to identify 
+            the parent Batches.</td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Regardless of Parent Batch State</td>
+          <td class="lines">Allows a Batch to be Released whether or not its Parent 
+            Batch is Released.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Only if Parent Batch is Released</td>
+          <td class="lines">Allows a Batch to be Released only when its Parent 
+            Batch is Released.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Allow Any Change to Child Sample</td>
+    <td class="lines"> Determines whether or not child Samples can be managed when  their parent Batch, BatchStage, or Request has been Released or Rejected (when  Approvals are required and when not).
+      <p>Using a Batch as an example:</p>
+      <p>Typically, once a Batch has been Released you can no longer add new or edit its associated (child) Samples without Un Releasing the Batch. You may however want the ability to make changes to these child Samples even when Approvals had been required. In this case, choose to set 
+        &quot;For Released Batch (With Approvals)&quot; to &quot;Yes&quot;. Whether the Batch was manually or automatically Released, the child Samples can be managed. </p>
+      <p>When a parent Batch is automatically released (and is not associated with an Approval Type) and &quot;For Released Batch 
+        (Without Approvals)&quot; is set to &quot;Yes&quot;, the application will recognize that the parent Batch was Auto Released, thus permitting Sample 
+        addition/editing.</p>
+      <p>This logic can be defined for BatchStages and Requests.</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Option</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Batch (With Approvals)</td>
+          <td class="lines"> When &quot;Yes&quot; Samples can be added to (or 
+            edited in) a Released Batch that is associated with an Approval Type.
+            <p>Sample Status can transition to &quot;Disposed&quot; even if this 
+              property is set to &quot;No&quot;. </p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Batch Stage (With Approvals)</td>
+          <td class="lines">When &quot;Yes&quot;  Samples can be added to (or 
+            edited in) a Released Batch Stage that is associated with an Approval 
+            Type.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Request (With Approvals)</td>
+          <td class="lines">When &quot;Yes&quot; Samples can be added to (or 
+            edited in) a Released Request that is associated with an Approval 
+            Type.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Batch (Without Approvals)</td>
+          <td class="lines">When &quot;Yes&quot;  Samples can be added to (or 
+            edited in) a Batch that is Auto Released (since it is not associated 
+            with an Approval Type).
+            <p>Sample Status can transition to &quot;Disposed&quot; 
+              even if this property is set to &quot;No&quot;.</p></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Batch Stage (Without Approvals)</td>
+          <td class="lines">When &quot;Yes&quot; Samples can be added to (or 
+            edited in) a Batch Stage that is Auto Released (since it is not associated 
+            with an Approval Type).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Released Request (Without Approvals)</td>
+          <td class="lines">When &quot;Yes&quot; Samples can be edited in a Request 
+            that is Auto Released (since it is not associated with an Approval 
+            Type).</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Rejected Batch</td>
+          <td class="lines">When &quot;Yes&quot;  Samples can be edited in a Batch 
+            that has been Rejected.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Rejected Batch Stage</td>
+          <td class="lines">When &quot;Yes&quot; Samples can be edited in a Batch 
+            Stage that has been Rejected.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">For Rejected Request</td>
+          <td class="lines">When &quot;Yes&quot; Samples can be edited in a Request 
+            that has been Rejected.</td>
+        </tr>
+        </tbody> 
+      </table>    
+      <p>When set to &quot;No&quot;, child Samples can not be managed once the Batch, BatchStage or Request has been Released (unless unreleased).</p>      </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Cancel Action Behavior</td>
+    <td class="lines"> This option lets you determine what happens to Child Samples 
+      when you Cancel a parent Batch, Batch Stage, Request or Sample. 
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Value</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Do Not Cancel Children</td>
+          <td class="lines">Cancels only the parent. The status of any Child Samples, 
+            Tests and Data Sets does not change.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Cancel All Children</td>
+          <td class="lines">Cancels the parent, all associated Samples, and Tests/Data 
+            Sets on the Sample.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Cancel Incomplete Children</td>
+          <td class="lines">Cancels the parent, associated Samples with a status 
+            of Initial, InProgress or Received, and Tests/Data Sets on Samples 
+            that are not Completed.</td>
+        </tr>
+        </tbody> 
+      </table>
+      <p>The following tables describe the results of Canceling each type of parent 
+        specifically:</p>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Batches</b>          </td>
+        </tr>
+      </table>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="156" bgcolor="#dcdcdc" class="linesblk"><strong>If you choose...</strong></td>
+          <td width="931" bgcolor="#dcdcdc" class="linesblk"><strong>Then...</strong></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Do Not Cancel Children</td>
+          <td class="lines">Only the Batch is canceled. The status of the Batch 
+            Stages, Samples, Tests and Data Sets does not change.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Cancel All Children</td>
+          <td class="lines">The Batch, Batch Stage, and Samples on the Batch and 
+            Batch Stage are canceled. Any Tests/Data Sets on the Sample are also 
+            canceled.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Cancel Incomplete Children</td>
+          <td class="lines">The Batch, Batch Stages with a status of Initial and 
+            InProgress, and Samples on the Batch (and Batch Stages) with a status 
+            of Initial, InProgress or Received are canceled. Any Tests/Data Sets 
+            on Samples that are not Completed are also canceled.</td>
+        </tr>
+        </tbody> 
+      </table>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Batch 
+            Stages</b> </td>
+        </tr>
+      </table>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>If you choose...</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Then...</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Do Not Cancel Children</td>
+          <td class="lines">Only the Batch Stage is canceled. The status of the 
+            Child Samples, Tests and Data Sets does not change.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Cancel All Children</td>
+          <td class="lines">The Batch Stage, Samples on the Batch Stage, and any 
+            Tests/Data Sets on the Sample are canceled.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Cancel Incomplete Children</td>
+          <td class="lines">The Batch Stage, and Samples on the Batch Stage with 
+            a status of Initial, InProgress or Received are canceled. Any Tests/Data 
+            Sets on Samples that are not Completed are also canceled.</td>
+        </tr>
+        </tbody> 
+      </table>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Requests</b>          </td>
+        </tr>
+      </table>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>If you choose...</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Then...</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Do Not Cancel Children</td>
+          <td class="lines">Only the Request is canceled. The status of associated 
+            Child Samples, Tests and Data Sets does not change.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Cancel All Children</td>
+          <td class="lines">The Request, Samples associated with the Request, 
+            and any Tests/Data Sets on the Sample are canceled.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Cancel Incomplete Children</td>
+          <td class="lines">The Request and Samples on the Request with a status 
+            of Initial, InProgress or Received are canceled. Any Tests/Data Sets 
+            on Samples that are not Completed are also canceled.</td>
+        </tr>
+        </tbody> 
+      </table>
+      <p>The Cancel Action Behavior option applies to Submission Requests only.</p>
+      <table border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Samples</b>          </td>
+        </tr>
+      </table>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>If you choose...</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Then...</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Do Not Cancel Children</td>
+          <td class="lines">Only the Sample is canceled.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="18" class="lines">Cancel All Children</td>
+          <td class="lines">The Sample, Tests (with their Data Sets) on the Sample, 
+            and Data Sets on the Sample are canceled.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Cancel Incomplete Children</td>
+          <td class="lines">The Sample, Tests that are not Completed on the Sample 
+            (and their Data Sets that are not Completed), and Data Sets that are 
+            not Completed on the Sample are canceled.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Sample Due Date Offset Column</td>
+    <td class="lines">Specify which Date Column to use when calculating the Due 
+      Date. If not specified, Due Date is calculated based on the Sample's received 
+      date.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SDIWorkitem Due Date Offset Column</td>
+    <td class="lines">Specify whether an sdiworkitem date column or a Sample date 
+      column (cannot be a moddt) is used when calculating the Workitem due Date. 
+      If not specified, the default is Workitem Created date.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Match SDIWorkitem Due Date to Sample</td>
+    <td class="lines">Determines whether or not to change the SDIWorkitem Due 
+      Date to the Sample Due Date if it falls later than the Sample Due Date. 
+      Choose Yes to allow LabVantage to change the Due Date to match the Sample 
+      Due Date.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">Copy Site from Referenced SDI to Sample</td>
+    <td class="lines"> This can be used to maintain the order in which referenced 
+      SDIs will be searched and copy the Site to the Sample from the first referenced 
+      SDI available with a Site Id. This allows changing the copy down order, 
+      introducing a new foreign key link, and disabling a link if required.
+<p>This requires familiarity with Department hierarchies and relevant copy-down 
+        of Master Data. See <a href="../maint/departments.htm#ConfiguringForeignKeyOrderwhenCopyingSitesfromReferencedSDIstoSamples">Departments 
+        &#8594; Master Data Copy-Down &#8594; Configuring Foreign Key Order when 
+        Copying Sites from Referenced SDIs to Samples</a>.</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top"> 
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody> 
+        <tr align="left" valign="top"> 
+          <td class="lines">Column (Referenced Column Id)</td>
+          <td class="lines">Column Id referenced by the Sample.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines">Turn Off</td>
+          <td class="lines">&quot;No&quot; (default) copies the Site from the 
+            referenced SDI. &quot;Yes&quot; disables copying.</td>
+        </tr>
+        </tbody> 
+      </table>    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Batch Count nth Level Rule is used for First Batch of the Level</td>
+    <td class="lines">When &quot;Yes&quot; the ProductVariant BatchCount nth Level Rule will always Pass for the First Batch of the Level. The default is &quot;Yes&quot;.
+      <p>For example, if the rule is &quot;Set Level to Full for every 3rd item  otherwise set level to Reduced&quot;, when this property is set to &quot;Yes&quot; the level of the first Batch created will be &quot;Full&quot; as the first Batch will always pass the rule.  </p>
+      <p>If you prefer  that the first Batch be Reduced, 2nd should be Reduced and 3rd should be Full, set this property to &quot;No&quot;.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Request Department Security</td>
+    <td class="lines"><p>Used only when departmental security is enabled for the Request SDC.
+    </p>
+      <p>Determines whether to copy the &quot;Submitting Department&quot; or &quot;Fulfilling Site&quot; to the primary request's Security Department. </p>
+      <p>This also synchronizes the &quot;Submitter&quot;, &quot;Submitting Department&quot; and &quot;Fulfilling Site&quot; Department security columns if either the &quot;Submitter Department&quot; or &quot;Fulfilling Site&quot; is modified on the Request.</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top">
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody>
+          <tr align="left" valign="top">
+            <td class="lines">Primary Security Department</td>
+            <td class="lines">Whether  to copy the &quot;Submitting Department&quot; or &quot;Fulfilling Site&quot;  to the primary Request's security department (s_request.SecurityDepartment).
+              <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                  <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+                  <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+                </tr>
+                <tbody>
+                  <tr align="left" valign="top">
+                    <td class="lines">From Submitting Department</td>
+                    <td class="lines">Copies the &quot;Submitting Department&quot; (submitbydepartmentid)  to the primary Request's Security Department (s_request.SecurityDepartment).</td>
+                  </tr>
+                  <tr align="left" valign="top">
+                    <td class="lines">From Site Department</td>
+                    <td class="lines">Copies the &quot;Fulfilling Site&quot; department (s_request.sitedepartmentid)  to the primary Request's Security Department (s_request.SecurityDepartment).</td>
+                  </tr>
+                  <tr align="left" valign="top">
+                    <td class="lines">None</td>
+                    <td class="lines">When &quot;None&quot; the policy is not considered.</td>
+                  </tr>
+                </tbody>
+              </table>              
+              <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                  <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                  <td>&#160;</td>
+                  <td class="lines"> When the &quot;Primary Security Department&quot; has a value other than &quot;None&quot;, the value for s_request.requesterid is copied to s_request.securityuser when a Request is added or modified.</td>
+                </tr>
+              </table>              </td>
+          </tr>
+          <tr align="left" valign="top">
+            <td class="lines">Auxiliary Security Department</td>
+            <td class="lines">Whether or not to call the    AddSDISecurityDepartment Action to create a new row in the sdiSecurityDepartment table for either the &quot;Submitting Department&quot;, or  &quot;Fulfilling Site&quot; department.
+              <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                  <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+                  <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+                </tr>
+                <tbody>
+                  <tr align="left" valign="top">
+                    <td class="lines">From Submitting Department</td>
+                    <td class="lines">When a Request is added, the AddSDISecurityDepartment Action creates a row in the sdiSecurityDepartment table for the &quot;Submitting Department&quot; (submitbydepartmentid) value from the Request (s_request). If the &quot;Submitting Department&quot; is modified, then the row previously created (for the request) is removed from sdiSecurityDepartment and a new row is added. This ensures the Request (s_request) &quot;Submitting Department&quot; (submitbydepartmentid) in sync. </td>
+                  </tr>
+                  <tr align="left" valign="top">
+                    <td class="lines">From Site Department</td>
+                    <td class="lines">When a Request is added, the AddSDISecurityDepartment Action creates a row in the sdiSecurityDepartment table for the &quot;Fulfilling Site&quot; (s_request.sitedepartmentid) value from the Request (s_request). If the &quot;Fulfilling Site&quot; is modified, then the row previously created (for the request) is removed from sdiSecurityDepartment and a new row is added. This ensures the Request (s_request) &quot;Fulfilling Site&quot; (s_request.sitedepartmentid) in sync. </td>
+                  </tr>
+                  <tr align="left" valign="top">
+                    <td class="lines">None</td>
+                    <td class="lines">When &quot;None&quot; the policy is not considered.</td>
+                  </tr>
+                </tbody>
+              </table>              
+              <p>&#160;</p></td>
+          </tr>
+        </tbody>
+      </table>      </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Request Sample's Department Security</td>
+    <td class="lines"><p>Used only when departmental security is enabled for the Sample SDC. 
+    </p>
+      <p>Determines whether to copy the &quot;Submitting Department&quot; or &quot;Fulfilling Site&quot; to the primary request sample's Security Department. </p>
+      <p>This also synchronizes the &quot;Submitter&quot;, &quot;Submitting Department&quot; and &quot;Fulfilling Site&quot; Department security columns if either the &quot;Submitter Department&quot; or &quot;Fulfilling Site&quot; are modified on the Request.</p>
+      <table border="0" cellpadding="2" cellspacing="5">
+        <tr align="left" valign="top">
+          <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+          <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+        </tr>
+        <tbody>
+          <tr align="left" valign="top">
+            <td class="lines">Primary Security Department</td>
+            <td class="lines">Whether  to copy the &quot;Submitting Department&quot; or &quot;Fulfilling Site&quot; to the primary Request Sample's Security Department (s_sample.SecurityDepartment).
+              <table border="0" cellpadding="2" cellspacing="5">
+                  <tr align="left" valign="top">
+                    <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+                    <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+                  </tr>
+                  <tbody>
+                    <tr align="left" valign="top">
+                      <td class="lines">From Submitting Department</td>
+                      <td class="lines">Copies the &quot;Submitting Department&quot; (s_request.submitbydepartmentid)  to the primary Request Sample's Security Department (s_request.SecurityDepartment).</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                      <td class="lines">From Site Department</td>
+                      <td class="lines">Copies the &quot;Fulfilling Site&quot; department (s_request.sitedepartmentid)  to the primary Request Sample's Security Department (s_request.SecurityDepartment).</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                      <td class="lines">None</td>
+                      <td class="lines">When &quot;None&quot; the policy is not considered.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              <table border="0" cellspacing="0" cellpadding="2">
+                  <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                    <td>&#160;</td>
+                    <td class="lines"> When the &quot;Primary Security Department&quot; has a value other than &quot;None&quot;, the value for s_request.requesterid is copied to s_sample.securityuser when a Request is added or modified.</td>
+                  </tr>
+              </table></td>
+          </tr>
+          <tr align="left" valign="top">
+            <td class="lines">Auxiliary Security Department</td>
+            <td class="lines">Whether or not to call the    AddSDISecurityDepartment Action to create a new row in the sdiSecurityDepartment table for either the &quot;Submitting Department&quot;, or  &quot;Fulfilling Site&quot; department.
+              <table border="0" cellpadding="2" cellspacing="5">
+                  <tr align="left" valign="top">
+                    <td width="119" bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td>
+                    <td width="517" bgcolor="#dcdcdc" class="linesblk"><b>Description</b></td>
+                  </tr>
+                  <tbody>
+                    <tr align="left" valign="top">
+                      <td class="lines">From Submitting Department</td>
+                      <td class="lines">When a Request Sample is created, the AddSDISecurityDepartment Action creates a row in the sdiSecurityDepartment table for the Request Sample with the value for the &quot;Submitting Department&quot; (s_request.submitbydepartmentid).</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                      <td class="lines">From Site Department</td>
+                      <td class="lines">When a Request Sample is created, the AddSDISecurityDepartment Action creates a row in the sdiSecurityDepartment table for the Request Sample with the value for the &quot;Fulfilling Site&quot; (s_request.sitedepartmentid).</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                      <td height="18" class="lines">None</td>
+                      <td class="lines">When &quot;None&quot; the policy is not considered.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+          </tr>
+        </tbody>
+      </table>      </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">Create Sample Family For Each Request Sample</td>
+    <td class="lines">Whether or not to create a Sample Family SDI for each Request Sample. The default is &quot;No&quot;.
+      <p>This SampleFamily SDI is used to hold common information when a parent sample creates a child sample.  From the context of the child sample, the SampleFamily can hold information about a Subject, Initial Volume, Date Collected, Collection Method, etc. </p>
+      <p>When &quot;Yes&quot;, a new Sample Family SDI is created for each of the request&rsquo;s samples. The Sample Family SDI is linked from the sample.</p>
+      <p>Also, when the SampleFamilySDI is created, the SampleFamily.RequestID and SampleFamily.RequestItemId columns are populated with the appropriate value. </p></td>
+  </tr>
+  </tbody> 
+</table>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

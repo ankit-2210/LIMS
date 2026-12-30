@@ -1,0 +1,1689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Data File Parser</title>
+<meta name="description" content="Describes using the Data File Parser to map data from files into fields for processing by actions." />
+<link rel="stylesheet" href="../../css/lvs.css" type="text/css" />
+</head>
+<body>
+<a name="Top"></a>
+<h1>Data File Parser</h1>
+<p>Describes using the Data File Parser to parse and map data from files into fields for storage in the LabVantage schema.</p>
+<div class="toc">
+<h2>Content</h2>
+    <table><tr><td><ul class="squarebullet">
+        <li><a href="#Overview">Overview</a></li>
+        <li><a href="#styles">Styles</a><br />
+                    <a href="#SimpleGrid">Simple Grid</a><br />
+                    <a href="#CrosstabGrid">Crosstab Grid</a><br />
+                    <a href="#Freeform">Freeform</a><br />
+                    <a href="#Composite">Composite </a></li></ul></td>
+      <td><ul class="squarebullet">
+        <li><a href="#Fields">Fields</a><br />
+                    <a href="#CreatingandRemovingFields">Creating and Removing Fields</a><br />
+                    <a href="#FieldTypes">Field Types</a><br />
+                    <a href="#DataTypes">Data Types</a><br />
+                    <a href="#FieldProperties">Field Properties</a></li>
+        <li><a href="#ValidationRules">Validation Rules</a></li></ul></td>
+        </tr>
+    </table>
+</div>
+<a name="Overview"></a>
+  <p>&#160;</p>
+<h2>Overview</h2>
+  <p>The Data File Parser is a graphical user interface for parsing data files 
+    that are processed according to a <a href="datafiledef.htm">Data File Definition</a>.</p>
+  <p> In this context, parsing refers to creating fields associated 
+    with data (in a cell or range of cells) and mapping the data to the fields. 
+    The processing script (Groovy or Action Block) references these fields and 
+    mapping information when processing the data file. This is what imports the data 
+    into <a name="PRODUCT_NAME"></a>LabVantage.</p>
+  <p>After <a href="datafiledef.htm#LoadinganExampleFile">loading 
+    an example file</a>, click the file from the 
+    list to open the Data File Parser. The parser displays objects in the upper left frame, 
+      properties (for fields) in the bottom left frame, and a grid (spreadsheet) in the right frame. 
+      The grid shows data from the example file in rows-by-columns format. You can select cells, rows, columns, 
+      and ranges.</p>
+<img src="../../images/datafile/DF_ParserFormBuilder.png" alt="Image of the processing tab for a data file definition in LabVantage." />
+  <table>
+    <tr class="graycolumnheading">
+      <td width="20%" class="linesblk">Frame</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Grid<br />
+        (right)</td>
+      <td class="lines">Spreadsheet-like representation of data in the example file. </td>
+    </tr>
+    <tr>
+      <td class="rowheading">Properties Frame<br />
+        (lower left)</td>
+      <td class="lines">Lets you view and set properties of the field selected in the objects frame.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Objects Frame<br />
+        (upper left)</td>
+      <td class="lines">Shows fields defined on the grid. Clicking a field shows
+      in properties in the properties frame.</td>
+    </tr>
+    <tr><a name="IconsintheDataFileParserpage"></a>
+      <td class="rowheading">Icon<br />
+          (far upper right)<br />
+          <img class="icon" src="../../images/datafile/DF_LoadEgFileIcon.png" width="20" height="18" alt="Icon on the top right of the grid representing a button that can be clicked to change the example file used to design the parser." /></td>
+      <td class="lines">When clicked, this allows you to change the example file you are using to establish fields according to the columns and rows present in the file.</td>
+    </tr>
+  </table>
+<a name="GeneralInformation"></a>
+  <p>These abbreviations are displayed in the Grid to define a cell's position relative to the data:</p>
+    <table>
+         <tr class="graycolumnheading">
+             <td class="linesblk">Abbreviation</td>
+             <td class="linesblk">Meaning</td>
+             <td class="linesblk">Description</td>
+        </tr>
+        <tr>
+            <td class="rowheading"> EOF</td>
+            <td class="lines">End of File </td>
+            <td class="lines"> Last column or row containing data.</td>
+        </tr>
+        <tr>
+            <td class="rowheading">FBC</td>
+            <td class="lines">First Blank Column</td>
+            <td class="lines">First blank column encountered.</td>
+        </tr>
+        <tr>
+            <td class="rowheading">FBR</td>
+            <td class="lines">First Blank Row</td>
+            <td class="lines">First blank row encountered.</td>
+        </tr>
+    </table>
+  <p>For example, selecting from cell "A1" to "A EOF" means
+    that the selection is in column A, and from row 1 down to the last row of data.</p>
+<a name="styles"></a>
+  <p>&#160;</p>
+<h2>Styles</h2>
+<p>LabVantage supports four styles of data file definitions. Your selection of a Style will significantly affect how the parser treats the data. These Styles include: SimpleGrid, CrosstabGrid, Freeform and Composite. Composite DFDs are pointers to other SimpleGrid, CrosstabGrid or Freeform DFDs.</p>
+	<img src="../../images/datafile/styles.png" alt="Styles selection in a data file definition."/> 
+<a name="SimpleGrid"></a>
+<h3>Simple Grid</h3>
+    <div class="h2">
+    <p>A "Simple Grid" is a basic grid as shown in the example below.
+    In this example, data is presented in rows with the columns representing the fields. The first row is a column header. Alternatively, data could be presented in columns with the rows representing the fields. This will determine if you select a row or a column when you create fields for parsing rules.</p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="lines">&#160;</td>
+      <td class="rowheading" align="center">A</td>
+      <td class="rowheading" align="center">B</td>
+      <td class="rowheading" align="center">C</td>
+      <td class="rowheading" align="center">D</td>
+      <td class="rowheading" align="center">E</td>
+    </tr>
+    <tr>
+      <td class="rowheading">1</td>
+      <td class="lines">SampleId</td>
+      <td class="lines">SampleType</td>
+      <td class="lines">Description</td>
+      <td class="lines">AnalystId</td>
+      <td class="lines">CreatedDt</td>
+    </tr>
+    <tr>
+      <td class="rowheading">2</td>
+      <td class="lines">S-001</td>
+      <td class="lines">Finished</td>
+      <td class="lines">For production.</td>
+      <td class="lines">GK</td>
+      <td class="lines">2/2/2048</td>
+    </tr>
+    <tr>
+      <td class="rowheading">3</td>
+      <td class="lines">S-002</td>
+      <td class="lines">QC</td>
+      <td class="lines">For test.</td>
+      <td class="lines">LP</td>
+      <td class="lines">2/2/2048</td>
+    </tr>
+    <tr>
+      <td class="rowheading">4</td>
+      <td class="lines">S-003</td>
+      <td class="lines">QC</td>
+      <td class="lines">For test.</td>
+      <td class="lines">US</td>
+      <td class="lines">2/2/2048</td>
+    </tr>
+    <tr>
+      <td class="rowheading">5</td>
+      <td class="lines">S-004</td>
+      <td class="lines">Finished</td>
+      <td class="lines">For production.</td>
+      <td class="lines">TP</td>
+      <td class="lines">2/2/2048</td>
+    </tr>
+  </table>
+         <p> You can define column fields (a range of rows in one column),
+             row fields (a range of columns in one row), or cell
+             fields (individual cells).</p>
+    </div>
+    <a name="CrosstabGrid"></a>
+    <h3>Crosstab Grid</h3>
+    <div class="h2">
+	<p>A Crosstab is a more sophisticated grid with headers as shown
+    in the example below. A Crosstab can consist of:</p>
+		<ul><li>A range field</li>
+		    <li>Zero or more header row fields</li>
+			<li>Zero or more header column fields</li>
+			<li>Zero or more cell fields</li>
+		</ul>
+		<p>Below is an example of a Crosstab layout with 3 header rows, 2 header columns,
+			and a range field consisting of cells B4 through C9. Your example file should
+			follow this general layout. In practice, you can have a different
+			number of headers, rows, starting positions and the like.</p>
+	  <table>
+		<tr align="center">
+				<td></td><td>Row Header<br />Column</td>
+				<td>Test<br />Results</td>
+				<td>Test<br />Results</td>
+				<td></td><td></td>
+		</tr>
+			<tr>
+				<td>&#160;</td><td align="center">&#8595;</td>
+				<td align="center">&#8595;</td>
+				<td align="center">&#8595;</td>
+				<td></td><td></td>
+			</tr>
+		<tr>
+				<td class="rowheading">&#160;</td>
+				<td class="rowheading" align="center">A</td>
+				<td class="rowheading" align="center">B</td>
+				<td class="rowheading" align="center">C</td>
+				<td></td><td></td>
+		</tr>
+			<tr>
+				<td class="rowheading">1</td>
+				<td class="lines"></td>
+				<td class="lines">Metals</td>
+				<td class="lines">Metals</td>
+				<td>&#8592;</td>
+				<td>Column Header Row</td>
+			</tr>
+			<tr>
+				<td class="rowheading">2</td>
+				<td class="lines"></td>
+				<td class="lines">Au (1)</td>
+				<td class="lines">Zn (1)</td>
+				<td>&#8592;</td>
+				<td>Column Header Row</td>
+			</tr>
+			<tr>
+				<td class="rowheading">3</td>
+				<td class="lines"></td>
+				<td class="lines">Standard</td>
+				<td class="lines">Standard</td>
+				<td>&#8592;</td>
+				<td>Column Header Row</td>
+			</tr>
+			<tr>
+				<td class="rowheading">4</td>
+				<td class="lines">Blank</td>
+				<td class="lines">10</td>
+				<td class="lines">70</td>
+			</tr>
+			<tr>
+				<td class="rowheading">5</td>
+				<td class="lines">Unknown</td>
+            <td class="lines">20</td>
+            <td class="lines">80</td>
+          </tr>
+          <tr>
+            <td class="rowheading">6</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">30</td>
+            <td class="lines">90</td>
+          </tr>
+          <tr>
+            <td class="rowheading">7</td>
+            <td class="lines">Dup</td>
+            <td class="lines">40</td>
+            <td class="lines">100</td>
+          </tr>
+          <tr>
+            <td class="rowheading">8</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">50</td>
+            <td class="lines">110</td>
+          </tr>
+          <tr>
+            <td class="rowheading">9</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">60</td>
+            <td class="lines">120</td>
+          </tr>
+          <tr>
+            <td>&#160;</td>
+            <td>&#160;</td>
+            <td>&#160;</td>
+            <td>&#160;</td>
+		  </tr>
+			<tr>
+			  <td>&#160;</td>
+			  <td>&#160;</td>
+				<td colspan="2" align="center"><p>Example of a Range:<br />
+                Cells B4 - C9</p></td>
+          </tr>
+      </table>
+  <p>During processing, a Crosstab grid is deconstructed and normalized to be processed 
+	  as if it were a simple grid. The example below shows how this is done. First,
+	  the Range field is linearized (column B below right). Next, the header column
+	  is replicated once for each column in the range (column A). Then the header
+	  cells Au(1) and Zn(1) are replicated once for each item in the target range
+	  (column C).</p>
+	  <table>
+		<tr>
+		  <td align="center">
+			<table>
+					<tr>
+						<td class="rowheading">1</td>
+						<td class="lines">&#160;</td>
+						<td class="lines">Metals</td>
+						<td class="lines">Metals</td>
+					</tr>
+					<tr>
+						<td class="rowheading">2</td>
+						<td class="lines">&#160;</td>
+						<td class="lines">Au (1)</td>
+						<td class="lines">Zn (1)</td>
+					</tr>
+					<tr>
+						<td class="rowheading">3</td>
+						<td class="lines">&#160;</td>
+						<td class="lines">Standard</td>
+						<td class="lines">Standard</td>
+					</tr>
+					<tr>
+						<td class="rowheading">4</td>
+						<td class="lines">Blank</td>
+						<td class="lines">10</td>
+						<td class="lines">70</td>
+					</tr>
+					<tr>
+						<td class="rowheading">5</td>
+						<td class="lines">Unknown</td>
+						<td class="lines">20</td>
+						<td class="lines">80</td>
+					</tr>
+			  <tr>
+				<td class="rowheading">6</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">30</td>
+            <td class="lines">90</td>
+          </tr>
+          <tr>
+            <td class="rowheading">7</td>
+            <td class="lines">Dup</td>
+            <td class="lines">40</td>
+            <td class="lines">100</td>
+          </tr>
+          <tr>
+            <td class="rowheading">8</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">50</td>
+            <td class="lines">110</td>
+          </tr>
+          <tr>
+            <td class="rowheading">9</td>
+            <td class="lines">Unknown</td>
+            <td class="lines">60</td>
+            <td class="lines">120</td>
+          </tr>
+        </table>
+        <table>
+          <tr>
+            <td>Crosstabbed</td>
+          </tr>
+        </table></td>
+      <td><p>&#8594; </p></td>
+      <td class="lines"><table>
+          <tr>
+            <td align="center">A</td>
+			  <td align="center">B</td>
+			  <td>&#160;</td>
+			  <td align="center">C</td>
+			  <td>&#160;</td>
+		  </tr>
+		  <tr>
+            <td class="lines">Blank</td>
+            <td class="lines">10</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">20</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">30</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Dup</td>
+            <td class="lines">40</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">50</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">60</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Au (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Blank</td>
+            <td class="lines">70</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">80</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">90</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Dup</td>
+            <td class="lines">100</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">110</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+          <tr>
+            <td class="lines">Unknown</td>
+            <td class="lines">120</td>
+            <td class="lines">Metals</td>
+            <td class="lines">Zn (1)</td>
+            <td class="lines">Standard</td>
+          </tr>
+        </table></td>
+    </tr>
+    <tr>
+      <td align="center" />
+      <td />
+      <td align="center"><p>Deconstructed</p></td>
+    </tr>
+  </table>
+</div>
+<a name="Freeform"></a>
+<h3>Freeform</h3>
+<p class="h3">This can have any type of fields. It encompasses functionality of Crosstab
+grids, but allows other undetermined options to be exercised.</p>
+<a name="Composite" id="Composite"></a>
+<h3>Composite</h3>
+<p class="h3">A Composite lets you execute multiple data file imports in sequence by listing the DFDs to be included in the composite grouping. Composite DFDs consist of an ordered sequence 
+    of child DFDs. Each could correspond to different worksheets within the same data file. Since Composite DFDs can only point to one data file at a time, only Excel file formats are currently supported (not text/csv files).</p>
+<p class="h3">Choosing the &quot;Composite&quot; style removes the Parser and Processing details and adds the Data File Definition detail after saving.</p>
+<p class="h3"><img src="../../images/datafile/datafile_Composite1.PNG" alt="Example of a composite style in the DFD maintenance page." /></p>
+<h2>Example of Creating a Composite Data File Definition</h2>
+<p>The data file you use must be a multi-worksheet Excel workbook that includes the sheet names. 
+		You will start by creating a DFD that will parse and import each sheet. 
+		For example, creating a Parameter List in LabVantage may require that you
+		start by creating parameters. Those parameters can subsequently be grouped as
+		parameters on a parameter list. Therefore, the sequence becomes:
+<ol type="1">
+  <li>Create Parameters (DFD #1)</li>
+	<li>Create the Parameter List (DFD #2)</li>
+  <li>Add Parameters to the Parameter List (DFD #3)</li>
+	<li>Create and execute a Composite DFD to import data from these three worksheets in an Excel file.</li>
+</ol>
+</p>
+	<p>Here is an example of an Excel sheet for which a DFD could be created to import this master data into LabVantage:<br /><br />
+		<img src="../../images/datafile/datafile_compositeworksheet1.png" alt="Example of an Excel workbook with three named worksheets." /></p>
+<h3>1. Define the Child Data File Definitions</h3>
+  <div class="h2">
+	  <p>For each sheet to be imported, create a data file definition. </p>
+      <p><img src="../../images/datafile/datafile_Composite2.PNG" alt="Example of a DFD in LabVantage" /></p>
+</div>
+<h3>2. Define the Composite DFD and Set the Commit Scope</h3>
+	<div class="h2">
+		<p>Here is an example of a Composite DFD<br /><br />
+	    <img src="../../images/datafile/compositeexample.png" alt="Example Composite DFD with child DFDs"/> </p>
+		<p>Process Block Size and On Failure action are 
+			defined within each child DFD and can not be defined for the composite DFD. You can, however, define a 
+		commit scope for the composite DFD. </p>
+		<p><table><tr>
+			<td class="rowheading">At end of each worksheet</td>
+			<td class="lines">This option requires each child DFD to ignore its processing options commit size.
+				Each child DFD will commit its data at the end of the import of a single worksheet.<br />
+				Composite DFD import, calls the ImportDataFile for each child DFD with an overriding property 
+				called COMMITSCOPE = &quot;ALL&quot;. This indicates that the transaction is to be committed at 
+				the end of &quot;ALL&quot; the records in the worksheet being processed.</td>
+			</tr>
+			<tr>
+				<td class="rowheading">Defer to child commit rules</td>
+				<td class="lines">This option is the default for all Composite processing. Each child DFD determines the Commit Scope based on the child DFD definition. The Composite does not drive the Commit scope.</td></tr>
+			<tr>
+				<td class="rowheading">When action is committed</td>
+				<td class="lines">This option commits the entire import operation when all the import actions are committed. <br />
+					Composite DFD import, calls the ImportDataFile for each child DFD with an overriding property called COMMITSCOPE = &quot;NONE&quot;. This  makes sure the child DFD import is not committed until all the child DFDs are committed.</td>
+			</tr>
+		</table></p>
+	  <p>During Import, if the uploaded file has all the required worksheets, the wizard indicates that the check has passed. </p>
+		<p><strong> NOTE:</strong> If you attempt to import a file that does not have the required worksheets, you will not be allowed to proceed. Click the back button to upload another file.</p>
+	</div>
+<h3>Validation Log</h3>
+<div class="h2">
+<p>A Validation log is displayed in a single table for all worksheets.  An additional column indicates which worksheet contains errors or warnings (if any). If <strong>any</strong> of the worksheets have Errors, the import cannot proceed.<br /><br />
+    <img src="../../images/datafile/datafile_Composite3.png" alt="Example of an import log." /></p>
+	<p>A single message log entry is created for a Composite DFD import. The Validation Log and Process Log display the Message Log for each child DFD import.</p>
+	<p><img src="../../images/datafile/datafile_Composite4.png" alt="Example of a message in the message log." width="994" height="142" />&#160;</p>
+</div>
+<a name="Fields"></a><a name="CreatingandRemovingFields"></a>
+<h2>Fields</h2>
+<p>This section describes how to create and remove fields. To create a field:</p>
+<ul type="1">
+	<li>Select data in accordance with the <a href="#styles">style</a>,
+        right click within the selection, then select "Add To New Field".</li>
+	<li>In the resulting dialog, specify a field Id (identifier
+        for the field), a title (user-friendly version of the field Id), title
+        and other necessary properties. The dialog automatically detects the type
+        of selection (such as column, row, headercolumn).</li>
+	<li>Click OK. The field is created and appears in
+        the Objects frame.</li>
+</ul>
+  <p>You can right-click a field object in the objects
+    frame to create a field either from a selection (Add Field from Range),
+    or from scratch (Add Empty Fields).</p>
+  <p>To highlight all fields in the grid, right-click 
+    the field, then select Highlight Fields. In addition you can also create 
+    fields of type &quot;input&quot; by choosing the option Add Input Field. 
+    See <a href="#FieldTypes">Field Types</a> for details.</p>
+  <p>To remove an existing Field, right-click the Field,
+    then select "Remove field". </p>
+  <p>When you click a field in the Objects frame, 
+    the range is selected in the grid and the field properties are loaded into 
+    the Properties frame. You can then edit the properties for that field.</p>
+<a name="FieldTypes"></a>
+<h2>Field Types </h2>
+  <p>The types of fields you can create depend on the style you select in the
+    Data File Definition Maintenance page:</p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Style</td>
+      <td class="linesblk">Allowable Field Types</td>
+    </tr>
+	  <tr>
+      <td class="rowheading" rowspan="4">Simple Grid </td>
+      <td class="lines">Cell</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">Row</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">Column</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">Input</td>
+	  </tr>
+	  <tr>
+		  <td class="rowheading" rowspan="5"> Crosstab Grid </td>
+		  <td class="lines"> Cell</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">Range</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">header Row</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">header Column</td>
+	  </tr>
+	  <tr>
+		  <td class="lines">Input</td>
+	  </tr>
+	  <tr>
+		  <td class="rowheading">Freeform</td>
+		  <td class="lines">All</td>
+	  </tr>
+</table>
+	<p>Note the &quot;Input&quot; Field Types. &quot;Input&quot; fields correspond 
+    to additional properties that will be passed on to the <a href="../../actions/sapphire/action/ImportDataFile.html">ImportDataFile</a> Action. Input fields are available in the Processing Rules definition (as is the case with the other fields). The name of the input field should correspond 
+    to the name of the input property passed to ImportDataFile. At run time, the 
+    value of the input fields is determined from the input properties to the ImportDataFile 
+    Action.</p>
+<a name="DataTypes"></a>
+<h2>Data Types</h2>
+  <p>Several of the <a href="#FieldProperties">Field Properties</a> below let 
+    you declare a Data Type. The Data File Parser drives the parsing of data from 
+    Excel files as follows:</p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Excel Cell Format</td>
+      <td class="linesblk">LabVantage Data Type</td>
+      <td class="linesblk">Data File Parser Conversion</td>
+    </tr>
+<tr>
+      <td class="lines"> String</td>
+      <td class="lines">String</td>
+      <td class="lines">The Excel string is parsed without modification.</td>
+</tr>
+<tr>
+      <td class="lines">String</td>
+      <td class="lines">Number</td>
+      <td class="lines">The Excel string must correspond to a valid numeric string 
+        in the User's locale. Parsing errors are reported at runtime.</td>
+</tr>
+<tr>
+      <td class="lines">String</td>
+      <td class="lines">Date</td>
+      <td class="lines">The Excel string must correspond to a valid date string 
+        in the User's locale. Parsing errors are reported at runtime.</td>
+</tr>
+<tr>
+      <td class="lines">Number</td>
+      <td class="lines">String</td>
+      <td class="lines"> The Excel numeric value is converted to a string. Formatting 
+        specified in Excel is retained.</td>
+</tr>
+<tr>
+      <td class="lines">Number</td>
+      <td class="lines">Number</td>
+      <td class="lines"> The Excel numeric value is converted to a numeric string 
+        in the User's locale, then passed to the Actions in the processing script.</td>
+</tr>
+<tr>
+      <td class="lines">Number</td>
+      <td class="lines">Date</td>
+      <td class="lines">The Data File Parser throws an error.</td>
+</tr>
+<tr>
+      <td class="lines">Number<br />
+        DateFormatted </td>
+      <td class="lines">String</td>
+      <td class="lines">The Excel date value is converted to a string. Formatting 
+        specified in Excel is retained.</td>
+</tr>
+<tr>
+      <td class="lines">Number<br />
+        DateFormatted</td>
+      <td class="lines">Number</td>
+      <td class="lines">The Data File Parser throws an error.</td>
+</tr>
+<tr>
+      <td class="lines">Number<br />
+        DateFormatted</td>
+      <td class="lines">Date</td>
+      <td class="lines">The Excel date value is converted to a date string in 
+        the User's locale, then passed to the Actions in the processing script.</td>
+</tr>
+  </table>
+<a name="FieldProperties"></a>
+<h2>Field Properties</h2>
+<p>Here are the field Properties supported by each Field Type and style.</p>
+<a name="Cell"></a>
+<h3>Cell (Simple Grid and Crosstab Grid)</h3>
+<div class="h2">
+  <p><img src="../../images/datafile/datafileparserfieldprop_001.png" alt="Field properties" width="408" height="301" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any 
+        generated Validation errors. For example, if validation requires the Subject 
+        Id to be unique, the Error Prefix for the subjectid field might be &quot;This 
+        Subject must be unique.&quot;. This prefix becomes part of the validation 
+        log to help identify the validation error.<br /></td>
+</tr>
+  </table>
+  <p>Data Range  </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "cell").</td>
+</tr>
+<tr>
+      <td class="rowheading">Column</td>
+      <td rowspan="2" class="lines">Coordinates of the cell defined for the field
+      (number of the column and row).</td>
+</tr>
+<tr>
+      <td class="rowheading">Row</td>
+</tr>
+  </table>
+</div>
+<a name="Row"></a>
+<h3>Row (Simple Grid)</h3>
+  <div class="h2">
+	  <p><img src="../../images/datafile/datafileparserfieldprop_002.png" alt="Field properties" width="403" height="388" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the Field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+</tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "row").</td>
+</tr>
+<tr>
+      <td class="rowheading">Row</td>
+      <td class="lines">Number of the row defined for the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Start Column Type</td>
+      <td class="lines"> Defines how the first column in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">First column in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> absolute</td>
+            <td class="lines">"Start Column" (below).</td>
+</tr>
+<tr>
+            <td class="rowheading">relative</td>
+            <td class="lines">Not supported.</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Start Column</td>
+      <td class="lines">First column in the Range.</td>
+</tr>
+<tr>
+      <td class="rowheading">End Column Type</td>
+      <td class="lines"> Defines how the last column in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">Last column in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> firstblankcolumn</td>
+            <td class="lines"> First blank column encountered.</td>
+</tr>
+<tr>
+            <td class="rowheading">endoffile</td>
+            <td class="lines">Last column containing data.</td>
+</tr>
+<tr>
+            <td class="rowheading">absolute</td>
+            <td class="lines">"End Column" (below).</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">End Column</td>
+      <td class="lines">Last column in the Range. Applies only if "End Column
+        Type" (above) is "absolute".</td>
+</tr>
+  </table>
+</div>
+<a name="Column"></a>
+<h3>Column (Simple Grid)</h3>
+ <div class="h2">
+  <p><img src="../../images/datafile/datafileparserfieldprop_003.PNG" alt="Field properties" width="403" height="392" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+</tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "column").</td>
+</tr>
+<tr>
+      <td class="rowheading">Column</td>
+      <td class="lines">Number of the column defined for the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Start Row Type</td>
+      <td class="lines"> Defines how the first row in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">First row in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> absolute</td>
+            <td class="lines">"Start Row" (below).</td>
+</tr>
+<tr>
+            <td class="rowheading">relative</td>
+            <td class="lines">Not supported.</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Start Row</td>
+      <td class="lines">First row in the Range.</td>
+</tr>
+<tr>
+      <td class="rowheading">End Row Type</td>
+      <td class="lines"> Defines how the last row in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">Last row in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> firstblankrow</td>
+            <td class="lines"> First blank row encountered.</td>
+</tr>
+<tr>
+            <td class="rowheading">endoffile</td>
+            <td class="lines">Last row containing data.</td>
+</tr>
+<tr>
+            <td class="rowheading">absolute</td>
+            <td class="lines">"End Row" (below).</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">End Row</td>
+      <td class="lines">Last row in the Range. Applies only if "End Row Type"
+        (above) is "absolute".</td>
+</tr>
+  </table>
+</div>
+<a name="Range"></a>
+ <h3>Range (Crosstab Grid)</h3>
+	<div class="h2">
+  <p><img src="../../images/datafile/datafileparserfieldprop_004.png" alt="Field properties" width="407" height="389" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+</tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading">Type</td>
+      <td class="lines"> Field Type (should default to "range", but
+        currently says "cellrange").</td>
+</tr>
+<tr>
+      <td class="rowheading">Start Column Type</td>
+      <td class="lines">Defines how the first column in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">First column in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> absolute</td>
+            <td class="lines">"Start Column" (below).</td>
+</tr>
+<tr>
+            <td class="rowheading">relative</td>
+            <td class="lines">Not supported.</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Start Column </td>
+      <td class="lines">First column in the Range.</td>
+</tr>
+<tr>
+      <td class="rowheading">Start Row Type</td>
+      <td class="lines">Defines how the first row in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">First row in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> absolute</td>
+            <td class="lines">"Start Row" (below).</td>
+</tr>
+<tr>
+            <td class="rowheading">relative</td>
+            <td class="lines">Not supported.</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Start Row</td>
+      <td class="lines">First row in the Range.</td>
+</tr>
+<tr>
+      <td class="rowheading">End Column Type</td>
+      <td class="lines">Defines how the last column in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">Last column in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> firstblankcolumn</td>
+            <td class="lines"> First blank column encountered.</td>
+</tr>
+<tr>
+            <td class="rowheading">endoffile</td>
+            <td class="lines">Last column containing data.</td>
+</tr>
+<tr>
+            <td class="rowheading">absolute</td>
+            <td class="lines">"End Column" (below).</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">End Column</td>
+      <td class="lines">Last column in the Range. Applies only if "End Column
+        Type" (above) is "absolute".</td>
+</tr>
+<tr>
+      <td class="rowheading">End Row Type</td>
+      <td class="lines">Defines how the last row in the Range is determined:
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">Last row in the Range is:</td>
+          </tr>
+<tr>
+            <td class="rowheading"> firstblankrow</td>
+            <td class="lines"> First blank row encountered.</td>
+</tr>
+<tr>
+            <td class="rowheading">endoffile</td>
+            <td class="lines">Last row containing data.</td>
+</tr>
+<tr>
+            <td class="rowheading">absolute</td>
+            <td class="lines">"End Row" (below).</td>
+</tr>
+    </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">End Row</td>
+      <td class="lines">Last row in the Range. Applies only if "End Row Type"
+        (above) is "absolute".</td>
+</tr>
+  </table>
+</div>
+	<a name="headerRow"></a>
+<h3>header Row (Crosstab Grid)</h3>
+<div class="h2">
+	<p>A header Row Field defines a single row.</p>
+  <p><img src="../../images/datafile/datafileparserfieldprop_005.png" alt="Field properties" width="405" height="313" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+</tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "headerrow").</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Row</td>
+      <td class="lines">Number of the row defined for the field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Target</td>
+      <td class="lines">Range field to which the header Row applies.</td>
+    </tr>
+  </table>
+</div>
+<a name="headerColumn"></a>
+<h3>header Column (Crosstab Grid)</h3>
+	<div class="h2">
+  <p>A header Column field defines a single column.</p>
+  <p><img src="../../images/datafile/datafileparserfieldprop_006.png" alt="Field properties" width="403" height="298" /></p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in place of the Id (above).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines the selected data (string,
+        number, or date).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+    </tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "headercolumn").</td>
+</tr>
+<tr>
+      <td class="rowheading">Column</td>
+      <td class="lines">Number of the column defined for the field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Target</td>
+      <td class="lines">Range field to which the header Column applies.</td>
+</tr>
+  </table>
+</div>
+<a name="InputField(SimpleGrid)"></a>
+<h3>Input Field (SimpleGrid)</h3>
+	<div class ="h2">
+  <p><img src="../../images/datafile/DF_InputSimpleGrid.png" alt="Field properties" width="403" height="278" /><br />
+    <br />
+    Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in 
+        place of the Id (above).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines 
+        the selected data (string, number, or date).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+    </tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "input").</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Default Value</td>
+      <td class="lines">Default Value of the input field, 
+        if any.</td>
+    </tr>
+  </table>
+</div>
+<a name="InputField(CrosstabGrid)"></a>
+<h3>Input Field (CrosstabGrid)</h3>
+  <div class="h2">
+  <p><img src="../../images/datafile/DF_InputCrosstab.png" alt="Field properties" width="402" height="272" /><br />
+    <br />
+    Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in 
+        place of the Id (above).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines 
+        the selected data (string, number, or date).</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+    </tr>
+    <tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+    </tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "input").</td>
+</tr>
+<tr>
+      <td class="rowheading">Default Value</td>
+      <td class="lines">Default Value of the input field, 
+        if any.</td>
+</tr>
+  </table>
+ </div>
+<a name="InputField(Freeform)"></a>
+  <h3>Input Field (Freeform)</h3>
+  <div class="h2">
+  <p><img src="../../images/datafile/DF_InputFreeForm.PNG" alt="Field properties" width="402" height="274" /></p>
+  <p>&#160;</p>
+  <p>Field Details </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Id</td>
+      <td class="lines">Identifier of the Field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Title</td>
+      <td class="lines">User-friendly alias to display in 
+        place of the Id (above).</td>
+</tr>
+<tr>
+      <td class="rowheading">Data Type</td>
+      <td class="lines"><a name="PRODUCT_NAME"></a>LabVantage Data Type that defines 
+        the selected data (string, number, or date).</td>
+</tr>
+<tr>
+      <td class="rowheading">Validation</td>
+      <td class="lines">Define <a href="#ValidationRules">Validation Rules</a> for this field.</td>
+</tr>
+<tr>
+      <td class="rowheading">Error Prefix</td>
+      <td class="lines">In the Validation Log, this prefix is appended to any generated Validation errors. For example, if validation requires the Subject Id to be unique,  the Error Prefix for the subjectid field might be &quot;This Subject must be unique.&quot;.  
+        This prefix becomes part of the validation log to help identify the validation error.</td>
+</tr>
+  </table>
+  <p>Data Range </p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Type</td>
+      <td class="lines"> Field Type (defaults to "input").</td>
+</tr>
+<tr>
+      <td class="rowheading">Default Value</td>
+      <td class="lines">Default Value of the input field, 
+        if any.</td>
+</tr>
+  </table>
+</div>
+<a name="ValidationRules"></a>
+<h2>Validation Rules</h2>
+  <p>Define Validation Rules when adding new or editing existing field properties. 
+    Click the ellipsis in the &quot;Validation&quot; field of the <a href="#FieldProperties">Field 
+    Properties</a> to open the Validation Editor.</p>
+  <p><img src="../../images/datafile/datafile_validrules1.png" alt="Example of validation rules" width="1089" height="817" class="icon" /></p>
+  <p>For each Validation Rule, specify Validation Error Behavior as one of the 
+    following (checking the Rule shows the Error Behavior options):</p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Option</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading"> Error</td>
+      <td class="lines">The import cannot proceed until the file is fixed. The error displays in &quot;Red&quot; in the Validation Log.</td>
+</tr>
+<tr>
+      <td class="rowheading">Skip</td>
+      <td class="lines">The &quot;record&quot; should not be processed if the success criteria is not met, the rest of the file is processed.  A Warning is added to the Validation Log.
+        <table>
+          <tr>
+            <td bgcolor="#DCDCDC">NOTE:</td>
+            <td>&#160;</td>
+            <td class="lines">A &quot;record&quot; corresponds to a row in a Simple Grid, or a row of the &quot;de-crosstabbed&quot; grid in the case of range fields. </td>
+          </tr>
+        </table></td>
+</tr>
+<tr>
+      <td class="rowheading">Substitute</td>
+      <td class="lines">Specify a replacement value for &quot;rogue&quot; values that did not meet the &quot;Success Criteria&quot; so that the import can proceed safely. A Warning is added to the Validation Log.</td>
+</tr>
+  </table>
+  <p>Following is a list of each Validation Rule and associated options:</p>
+  <table>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Rule</td>
+      <td class="linesblk">Description</td>
+    </tr>
+<tr>
+      <td class="rowheading">Mandatory</td>
+      <td class="lines">Indicates whether or not  a field value is mandatory. Choose to always require a value for this field, or click &quot;Add Condition&quot; to conditionally require a value.
+        <p><img src="../../images/datafile/datafile_validrules2a.PNG" alt="Example of mandatory check requiring a value" width="840" height="80" /></p>
+        <p>&#160;</p>
+        <p>When a Condition is defined (and  exists), a value is required. For example, you might require that &quot;Cigarettes per day&quot; is required if the Subject is a Smoker.<img src="../../images/datafile/datafile_validrules2.PNG" alt="Example mandatory rule that can require a value that meets a condition" width="841" height="109" /></p>
+        <p>Each condition includes three parts:</p>
+        <p>&#160;</p>
+        <table>
+          <tr>
+            <td class="lines"><strong>value1</strong></td>
+            <td class="lines">&#160;</td>
+            <td class="lines"><strong>Comparison Operator</strong></td>
+            <td class="lines">&#160;</td>
+            <td class="lines"><strong>value 2</strong></td>
+          </tr>
+          <tr>
+            <td class="lines">[&lt;fieldid&gt;.value] or [&lt;fieldid&gt;.length] where &lt;fieldid&gt; corresponds to a field in the DFD. </td>
+            <td class="lines">&#160;</td>
+            <td class="lines">Depends on the selection of value1. When comparing field values, the available Comparison Operators is determined by  the Data Type of the field selected for value1.
+              <table>
+                <tr class="graycolumnheading">
+                  <td class="linesblk">Data Type</td>
+                  <td class="linesblk">Comparison Operators</td>
+                </tr>
+                <tr>
+                  <td class="rowheading"> String</td>
+                  <td class="lines">Not Equals, Contains, Does Not Contain, Starts With, Ends With</td>
+                </tr>
+                <tr>
+                  <td class="rowheading">Date</td>
+                  <td class="lines">Before, After, On or Before, On or After</td>
+                </tr>
+                <tr>
+                  <td class="rowheading">Number</td>
+                  <td class="lines">Equals, Not Equals, Greater Than, Greater than Or Equals, Less Than, Less Than Or Equals</td>
+                </tr>
+        </table></td>
+            <td class="lines">&#160;</td>
+            <td class="lines">&lt;literal&gt; or [&lt;fieldid&gt;.value] or [&lt;fieldid&gt;.length] where &lt;fieldid&gt; corresponds to a field in the DFD .</td>
+</tr>
+        </table>
+        <p><br />
+          If the condition evaluates to true, the field is mandatory. </p>
+        <p><strong><a name="LiteralRules"></a>Literal Values</strong></p>
+        <p>Choose to include literal values in conditions  for comparison. The following rules apply when specifying literals:</p>
+<table>
+  <tr>
+            <td>&#8226;</td>
+            <td>For numeric fields, the value should specify the number in US Locale using &quot;.&quot; as the decimal separator</td>
+  </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>For date fields, the value should be one of the following (you cannot specify a specific date string).<br />
+              NOW, TODAY, MIDDAYTODAY, ENDTODAY, YESTERDAY, ENDYESTERDAY, TOMORROW, MIDDAYTOMORROW, ENDTOMORROW, STARTWEEK, ENDWEEK, STARTMONTH, ENDMONTH, STARTPREVMONTH, ENDPREVMONTH, STARTNEXTMONTH, ENDNEXTMONTH, STARTYEAR, ENDYEAR, STARTNEXTHOUR, ENDNEXTHOUR</td>
+          </tr>
+</table>
+        <p>&#160;</p>
+<table>
+  <tr>
+            <td bgcolor="#DCDCDC">NOTE:</td>
+            <td>&#160;</td>
+            <td> If multiple conditions are specified,  a logical AND of all conditions is performed. </td>
+  </tr>
+</table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Distinct Check</td>
+      <td class="lines">The Distinct Check rule lets you flag duplicate values 
+        for a field, or a combination of fields, in the file being imported.
+        <p><img src="../../images/datafile/datafile_validrules3.PNG" alt="Example of a distinck check rule" width="842" height="119" /><br />
+          In the above example, duplicate firstname/lastname values cannot exist (defined against the firstname field).</p>
+        <p>This rule applies for all Data Types.</p></td>
+</tr>
+<tr>
+      <td class="rowheading">Value Check</td>
+      <td class="lines">The Value Check rule allows you to compare the current field value against fixed values or values of other fields.
+        <p>For example:</p>
+        <table>
+          <tr>
+            <td>&#8226;</td>
+            <td>Signup date can be today, or any date in the past.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>Age should be between 18 and 100.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>Study start date should be before the end date.</td>
+          </tr>
+        </table>
+        <p><img src="../../images/datafile/datafile_validrules4.PNG" width="839" height="110" alt="Example value check rule" /></p>
+        <p>Each condition includes three parts:</p>
+        <table>
+          <tr>
+            <td class="lines"><strong>value1</strong></td>
+            <td class="lines"><strong>Comparison Operator</strong></td>
+            <td class="lines"><strong>value 2</strong></td>
+          </tr>
+          <tr>
+            <td class="lines">Select whether you are checking the current fields value or length (choose between [this.value] and [this.length].</td>
+            <td class="lines">Depends on the Data Type of the field.
+              <table>
+                <tr class="graycolumnheading">
+                  <td class="linesblk">Data Type</td>
+                  <td class="linesblk">Comparison Operators</td>
+                </tr>
+                <tr>
+                  <td class="rowheading">[this.value]</td>
+                  <td class="lines">Equals, Not Equals</td>
+                </tr>
+                <tr>
+                  <td class="rowheading">[this.length]</td>
+                  <td class="lines">Equals, Not Equals, Greater Than, Greater than Or Equals, Less Than, Less Than Or Equals</td>
+                </tr>
+        </table></td>
+            <td class="lines">&lt;literal&gt; or [&lt;fieldid&gt;.value] where &lt;fieldid&gt; corresponds to a field in the DFD.  The <a href="#LiteralRules">Literals Rules</a> are the same as those detailed in &quot;Mandatory Conditions&quot;.</td>
+</tr>
+        </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Value List</td>
+      <td class="lines">This rule lets you check the current field value against a pre-defined list of values, then optionally substitute a string for each.
+        <p><img src="../../images/datafile/datafile_validrules5.PNG" alt="Example rule that will substitute one value with another" width="841" height="149" /></p>
+        <p>For example, you might create a list such as   { &quot;Male&quot;, &quot;Female&quot; } for the Gender field.</p>
+        <p>The validation logic checks whether the field Value matches one of the Values in the list. Specify &quot;Substitute&quot; strings for each of the Values. When the field Values are passed  to the Actions in the processing script, they are substituted as &quot;M&quot; or &quot;F&quot; instead of passing Male or Female (as is).</p></td>
+</tr>
+<tr>
+      <td class="rowheading">Value RefType</td>
+      <td class="lines">This rule lets you associate a Reference Type (ReftypeId) with the field.
+        <p><img src="../../images/datafile/datafile_validrules6.PNG" alt="Example rule that checks the value against a list of reference type values" width="840" height="110" /></p>
+        <p>Select the Reference Type with which the field value corresponds. Note that RefType includes the list &quot;RefValues&quot; and corresponding &quot;RefDisplayValue&quot;.</p>
+        <table>
+          <tr class="graycolumnheading">
+            <td class="linesblk">Option</td>
+            <td class="linesblk">The field is validated...</td>
+          </tr>
+<tr>
+            <td class="rowheading"> RefType Value</td>
+            <td class="lines">To ensure it matches one of the Reference Values (M/F/U).</td>
+</tr>
+<tr>
+            <td class="rowheading">RefType Display Value</td>
+            <td class="lines">To ensure it matches one of the Reference Display Values (Male/Female/Unknown).</td>
+</tr>
+<tr>
+            <td class="rowheading">RefType Display Value, substitute with RefType Value</td>
+            <td class="lines">Against the Reference Display Values (Male/Female/Unknown), and it replaces the value with the RefType Value when processing.</td>
+</tr>
+        </table></td>
+    </tr>
+<tr>
+      <td class="rowheading">Groovy Check</td>
+      <td class="lines">Lets you perform additional groovy checks that evaluate 
+        to &quot;Y&quot; or &quot;N&quot; (True/False).
+        <p><img src="../../images/datafile/datafile_validrules7.PNG" alt="Example of a rule using a Groovy expression" width="882" height="125" /><br />
+          For every record being validated, the field values can be referenced using 
+          [fieldname.value] in the groovy code. The current field value can be referenced using
+          [this.value]. </p>
+        <p>For example: </p>
+        <p>For the field &quot;Age&quot; of type &quot;number&quot;, you can have the following
+          Check:</p>
+        <table>
+          <tr>
+            <td>&#160;</td>
+            <td class="lines">[this.value]  &gt; 25 &amp;&amp; [Sex.value] == 'Female'</td>
+          </tr>
+        </table>
+        <table>
+          <tr>
+            <td bgcolor="#DCDCDC">NOTE:</td>
+            <td>&#160;</td>
+            <td>The groovy script is pre-processed to convert the [xxx.value] references to
+              refer to fields.fieldname.value objects before evaluating the groovy script.</td>
+          </tr>
+        </table></td>
+</tr>
+<tr>
+      <td class="rowheading">Regular Expression</td>
+      <td class="lines">Validates the field value against a regular expression.
+        <p><img src="../../images/datafile/datafile_validrulesr.PNG" alt="Example regular expression rule check" width="837" height="91" /><br />
+          For example: </p>
+        <p>Valid Email ID: </p>
+        <table>
+          <tr>
+            <td class="lines">^(.+)@(.+)$</td>
+          </tr>
+        </table>
+        <p>If the value of the field matches the pattern, the validation is successful.</p></td>
+</tr>
+    <tr>
+      <td class="rowheading">SDI Check</td>
+      <td class="lines">This validation rule lets you check whether the SDI corresponding 
+        to the current field value exists (or not) in the database.
+        <table>
+          <tr>
+            <td>&#8226;</td>
+            <td>A field in the data file may correspond to a keycolid of an SDC, or an alternate key column.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>The rule definition includes the sdcid, and identifying the sdc column that corresponds to the current field.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>You can extend the rule to include additional child tables and a where clause.</td>
+          </tr>
+        </table>
+        <p>For example, you might want to check that:</p>
+        <table>
+          <tr>
+            <td>&#8226;</td>
+            <td>A productid exists before associating it with a Sample. </td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td> Material with a specified ID does not already exist before attempting to create a new one.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>A product code exists and we need to replace it with a productid when processing.</td>
+          </tr>
+        </table>
+        <table>
+          <tr>
+            <td class="lines"><table>
+              <tr>
+                  <td width="67" align="center" valign="top"><p><img src="../../images/base/warning_w.jpg" width="47" height="42" class="icon" alt="Warning icon" /></p></td>
+                  <td width="423"><p>The SDI check is made against the database, if a particular SDI is being inserted in the same import operation, it may result in false positives when running in validateonly mode.</p></td>
+                </tr>
+              </table></td>
+          </tr>
+        </table>
+        <p>&#160;</p>
+        <p><img src="../../images/datafile/datafile_validrules8.PNG" alt="Example SDI check rule" width="782" height="175" /></p>
+        <table>
+          <tr class="graycolumnheading">
+            <td class="linesblk">Option</td>
+            <td class="linesblk">Description</td>
+          </tr>
+          <tr>
+            <td class="rowheading"> Type</td>
+            <td class="lines">Specifies whether the validation is to determine that the SDI &quot;Exists&quot; or &quot;Not Exists&quot;.
+              <p style="color: #000000;">&quot;Exists&quot; checks whether exactly one row is returned for the SDI selection criteria. This rule is equivalent to running the following query:</p>
+              <table>
+                <tr>
+                  <td class="lines">select count(*) from &lt;From clause&gt; where &lt;where clause&gt;<br />
+                    Exists is true if count(*) != 0</td>
+                </tr>
+              </table>
+              <p>&quot;Not Exists&quot; is  similar to the &quot;Exists&quot; option except  it looks for the count(*) == 0.</p></td>
+          </tr>
+          <tr>
+            <td class="rowheading">SDC</td>
+            <td class="lines">Identify the SDC to be searched.</td>
+          </tr>
+          <tr>
+            <td class="rowheading">From</td>
+            <td class="lines">Automatically populates the table, corresponding to the primary table, of the SDC. Additional detail tables can be specified by editing the From table.</td>
+          </tr>
+          <tr>
+            <td class="rowheading">Field Column</td>
+            <td class="lines">Identifies which column in the SDC  the field corresponds to. It could be the primary key column or alternate key column. If the field Column is not the primary key, specify the &quot;Substitute column&quot; as the primary key column.</td>
+          </tr>
+          <tr>
+            <td class="rowheading">Where</td>
+            <td class="lines">Specifies a Where Clause. This is automatically populated when a field column is selected:
+              <p>&lt;columnid&gt;=[this value]</p>
+              <p>Choose to edit and add more conditions to the Where Clause.</p></td>
+          </tr>
+        </table>
+        <table>
+          <tr>
+            <td bgcolor="#DCDCDC">NOTE:</td>
+            <td>&#160;</td>
+            <td>If the Import Action is called in Validateonly mode, SDI checks may show the SDIs (being created in the same DFD import) as &quot;not exists&quot;,  since the processing is skipped in that mode.</td>
+          </tr>
+        </table>
+        <h4>Substitute Keycolid</h4>
+        <p> This option can be used in conjunction with  the &quot;Exists&quot; check, where you not only want to check for  an SDI by alternate keycolid, you want the value to be replaced by keycolid when processing.<br />
+          The query executed is:</p>
+        <table width="30%">
+          <tr>
+            <td class="lines"><p>select &lt;keycolid&gt; from &lt;from clause&gt;&nbsp;<br />
+            where &lt;where clause&gt;</p></td>
+          </tr>
+        </table>
+        <p> If no rows are returned, there is a validation failure. Otherwise, the returned keycolid is substituted for the column value when processing.</p></td>
+    </tr>
+<tr>
+      <td class="rowheading">Number Format</td>
+      <td class="lines">When the  Data Type is number, the Number Format validation is available.
+        <p> Number Format lets you specify:</p>
+        <table>
+          <tr>
+            <td>&#8226;</td>
+            <td>A number, using any group separator or decimal separator that can be parsed, provided the field is configured to specify these two properties.</td>
+          </tr>
+          <tr>
+            <td>&#8226;</td>
+            <td>A  date string using any format, in any locale, in any timezone  can be parsed into a Calendar object and processed. </td>
+          </tr>
+        </table>
+        <p><img src="../../images/datafile/datafile_validrules9.PNG" alt="Example of a number format check" width="839" height="89" /></p>
+        <p>In the case of numeric columns, the generated data file may contain numbers generated using a particular Decimal Separator, and Group Separator.<br />
+          For example, assume the generated number is: </p>
+        <table>
+          <tr>
+            <td class="lines">1'234'567.89</td>
+          </tr>
+        </table>
+        <p> The validation editor allows you to configure the Decimal Separator and Group Separator. If the parsing fails, the Error Actions are considered. You can choose to throw an &quot;Error&quot;, &quot;Skip&quot; the record, or &quot;Substitute&quot; with a default value. </p></td>
+</tr>
+<tr>
+      <td class="rowheading">Date Format</td>
+      <td class="lines">When the Data Type is &quot;date&quot;, the Date Format 
+        validation is available.
+        <p>Date fields in the Data File may have a date format that is different from the date format of the User
+          Importing the file. Date Format validation lets you  parse the date correctly from <strong>any</strong> format by specifying a &quot;Locale&quot; 
+          and &quot;Format&quot; string. Additionally, a Time zone can be specified for the date field so that the time is
+          adjusted before processing.</p>
+        <p>&#160;</p>
+        <p><img src="../../images/datafile/datafile_validrule10.png" alt="Example of a date format rule check" width="778" height="112" /></p>
+        <p>If the date field string cannot be parsed into an actual date, a default replacement
+          can be specified as one of the Date Literals. </p></td>
+</tr>
+  </table>
+<p>&#160;</p>
+<p>&#160;</p>
+<button class="top">
+  <a href="#Top" class="top">Top <img class="icon" src="../../images/base/arwup.gif" width="11" height="11" alt="Return to top of page" border="0"></a>
+  </button>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Storage Unit Types</title>
+        <meta name="description" content="Properties and options available when creating or modifying StorageUnitTypes, which define properties of Storage Units rendered by the storageunitrenderer Element." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0em;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Storage Unit Types</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="500">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><b><span style="color: #0000FF;">Storage Unit Types</span></b>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesAccess">Access</a>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesRelatedTopics">Related Topics</a>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesGridProperties">Grid Storage 
+ Unit Type Properties</a>
+                    </p>
+                    <p class="index3"><a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid 
+ Orientation and Index Order</a>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesLinearProperties">Linear Storage 
+ Unit Type Properties</a>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesCircularProperties">Circular 
+ Storage Unit Type Properties</a>
+                    </p>
+                    <p class="index2"><a href="#StorageUnitTypesNoLayoutProperties">"No Layout" 
+ Storage Unit Type Properties</a>
+                    </p>
+                </td>
+                <td width="20">&#160;</td>
+                <td width="15">&#160; </td>
+                <td>
+                    <p class="index1">&#160;</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesAccess"></a>Access</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Each Storage Unit Type defines attributes of a Storage Unit.</p>
+        <p>Four layouts are provided: Grid, Linear, Circular, and No Layout:</p>
+        <p style="margin-left: 1em;"> <img src="../../images/screens/StorageUnitTypeList.png" width="978" height="219" /></p>
+        <p>Properties for each Storage Unit Type are stored in an XML value tree (in a 
+ CLOB) that is associated with the Storage Unit Type.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesRelatedTopics"></a>Related 
+ Topics</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Storage Unit Types define properties of Storage Units rendered by the storageunitrenderer 
+ Element.</p>
+        <p>See the description of the <a href="storageunitrendererElement.htm">storageunitrender 
+ Element</a>, particularly the <a href="storageunitrendererElement.htm#storageunitrendererElementExamples">Examples</a>.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesGridProperties"></a>Grid 
+ Storage Unit Type Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="AllowatRoot"></a>Allow At Root</td>
+                <td>"Yes" allows this Storage Unit Type to be  the root of a Storage hierarchy (such as Freezer or Tank). When using the Create Storage Unit Wizard you will see only Storage Units with this property defined as "Yes"  in the drop down.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="Size"></a>Size</td>
+                <td>
+      Number of child Storage Units allowed for a parent Storage Unit of this 
+ Storage Unit Type.
+      <p>If you specify a number of child Storage Units when creating a Storage 
+ Unit of this Storage Unit Type, the number of child Storage Units is accepted 
+ only if the Size property is not specified.</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#C0C0C0"><td><b>Value</b></td><td><b>Indicates...</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">positive integer </td><td>Fixed number of child Storage Units allowed.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">null</td><td>The user defines the size when creating the Storage Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">0</td><td> No child Storage Units are allowed.</td></tr></table><p> Make certain there no child Storage Unit Types are defined if the <a href="#Size">Size</a> 
+        of the Storage Unit is zero. Also, ensure that a child is defined when 
+ the Size is not zero. </p><p>In the StorageUnit SDC, Size always indicates the actual number of children 
+ in the Storage Unit. This size column is populated when the Storage Unit 
+ is created. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="EnvironmentSelectionAllowed"></a>Environment Selection Allowed?</td>
+                <td> 
+      Whether or not an Environment can be associated for a Storage Unit of 
+ this Storage Unit Type.
+      <p>This is necessary to ensure that a Storage Unit has an appropriate Environment. 
+ For example, Freezers, Racks, and Shelves can each have their own Environment. 
+ However, a Box may or may not have its own Environment. Additionally, 
+ a BoxPos in a Box can never have its own Environment.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="MaximumNumberofTrackItems"></a>Maximum Number of TrackItems</td>
+                <td> Maximum number of Trackable Items that can be stored in a Storage Unit 
+ of this Storage Unit Type:
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#C0C0C0"><td><b>Value</b></td><td><b>Indicates...</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">positive integer</td><td>Fixed number of Trackable Items allowed.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">null</td><td>The user defines the maximum number when creating the Storage Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">0</td><td>None.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">-1</td><td>Unlimited.</td></tr></table><p>Make certain that this value is not zero when the <a href="#Size">Size</a> 
+        of the Storage Unit Type is zero. Also, ensure that when this value is 
+ zero, the Size is not zero.</p><p>This value is copied to the Storage Unit.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="Moveable"></a>Moveable?</td>
+                <td>Whether or not this Storage Unit is moveable.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="Orientation"></a>Orientation</td>
+                <td> 
+      Whether indexing is by row (Row Major) or column (Column Major).
+      <p> This works in conjunction with the <a href="#IndexOrder">Index Order</a> 
+        property. See the examples in <a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid Orientation 
+ and Index Order</a>.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Rows</td>
+                <td>Number of rows in the grid. Automatically populated when a new Storage Unit is created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Columns</td>
+                <td>Number of columns in the grid. Automatically populated when a new Storage Unit is created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="Template"></a>Template</td>
+                <td>SDC for which an SDI is created from a Template and linked to the Storage 
+ Unit when the Storage Unit is created. 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">SDC Id</td><td>SDC Id</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Keyid1</td><td rowspan="3">Identifier of the SDI Template used to create the SDI 
+ that is linked to the Storage Unit.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Keyid2</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Keyid3</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Use SDI as Label</td><td>Whether or not to use the SDI Id as the rendered label.</td></tr></table><p>This is useful to track properties of a specific Storage Unit of a particular 
+ Storage Unit Type, as well as providing the ability to have default properties 
+ for the new SDI. For example:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0" width="130"><b>Storage Unit Type</b></td><td bgcolor="#C0C0C0" width="90"><b>SDC Id</b></td><td bgcolor="#C0C0C0"><b>Result</b></td></tr><tr align="left" valign="top"><td width="130" bgcolor="#EBEBEB">Freezer</td><td width="90">Physical Store</td><td>Creates a Storage Unit SDI, then creates a Physical Store SDI and 
+ links it to the corresponding Storage Unit SDI.</td></tr><tr align="left" valign="top"><td width="130" bgcolor="#EBEBEB">Box</td><td width="90">Box</td><td>Creates a Box SDI and links it to the corresponding Storage Unit 
+ SDI.</td></tr><tr align="left" valign="top"><td width="130" bgcolor="#EBEBEB">Package</td><td width="90">Package</td><td>Creates a Package SDI and links it to the corresponding Storage 
+ Unit SDI.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="IndexOrder"></a>Index Order</td>
+                <td>
+      An Index is a numeric value assigned to a Storage Unit, indicating the 
+ position of the Storage Unit within the parent.
+      <p>The Index Order is the order in which the index is generated and assigned 
+ to the Storage Unit. The Index Order of the parent Storage Unit and the 
+ Index of the child Storage Unit can uniquely identify the geometric position 
+ of a child Storage Unit within the parent.</p><p>This works in conjunction with the <a href="#Orientation">Orientation</a> 
+        property. See the examples in <a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid Orientation 
+ and Index Order</a>.</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Horizontal</td><td> Left -&gt; Right or Right -&gt; Left. See the examples in <a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid Orientation 
+ and Index Order</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Vertical</td><td> Top -&gt; Bottom or Bottom -&gt; 
+            Top. See the examples in <a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid Orientation 
+ and Index Order</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Start at First</td><td>
+            Yes always starts the index in the same position (left or right 
+ for rows, top or bottom for columns.
+            <p>No wraps the index.</p><p>See the examples in <a href="#StorageUnitTypesGridOrientationandIndexOrder">Grid Orientation 
+ and Index Order</a>.</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="LabelGenerationRule"></a>Label Generation Rule</td>
+                <td>
+      A Label Generation Rule generates the label of the child Storage Unit 
+ SDIs within a parent Storage Unit.
+      <p> This currently supports values consisting of only positive integers 
+ or alphabetical letters.</p><p>For Grids, the outputs of the Horizontal and Vertical Label Generation 
+ Rule are combined to form the label of the Storage Unit. The symmetry 
+ in the axis (same number of rows and columns) and/or symmetry in the Label 
+ Generation Rule (same rule for generating Horizontal and Vertical labels) 
+ can reduce the number of ways the label can be displayed for a given Storage 
+ Unit in a storage location. </p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Use Index</td><td>Whether to use the Index of the Parent Storage Unit or specify a Label Generation Rule for Child Storage Unit SDIs. 
+   <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Option</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Yes</td><td>The label of the Child storage Unit is set to the index of the Storage Unit in the Parent (default).</td></tr><tr align="left" valign="top"><td>No</td><td>Use the Horizontal and Vertical options (below when "No" is selected) to specify the label of the Child Storage Unit SDIs.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Horizontal</td><td>Horizontal (row) rules: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Type</td><td>Numeric (integers) or Alphabetical (letters).</td></tr><tr align="left" valign="top"><td>Start At</td><td>First number or character in the index.</td></tr><tr align="left" valign="top"><td>End At</td><td>Last number or character in the index.</td></tr><tr align="left" valign="top"><td>Wrapping Option</td><td> Increment creates an incremental index in ascending order.
+<p> Repeat duplicates the index in each row or column.</p><p>Examples:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#C0C0C0" align="center"><b>Increment</b></td><td>&#160;</td><td bgcolor="#C0C0C0" align="center"><b>Repeat</b></td></tr><tr><td><table border="1" cellspacing="0" cellpadding="2"><tr bgcolor="#C0C0C0" align="center" valign="middle"><td width="20"><b></b></td><td width="20"><b>A</b></td><td width="20"><b>B</b></td><td width="20"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>1</b></td><td width="20">1</td><td width="20">2</td><td width="20">3</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>2</b></td><td width="20">4</td><td width="20">5</td><td width="20">6</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>3</b></td><td width="20">7</td><td width="20">8</td><td width="20">9</td></tr></table></td><td>&#160;</td><td><table border="1" cellspacing="0" cellpadding="2"><tr bgcolor="#C0C0C0" align="center" valign="middle"><td width="20"><b></b></td><td width="20"><b>A</b></td><td width="20"><b>B</b></td><td width="20"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>1</b></td><td width="20">1</td><td width="20">2</td><td width="20">3</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>2</b></td><td width="20">1</td><td width="20">2</td><td width="20">3</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>3</b></td><td width="20">1</td><td width="20">2</td><td width="20">3</td></tr></table></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Vertical</td><td>Vertical (column) rules: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Type</td><td>Numeric (integers) or Alphabetical (letters).</td></tr><tr align="left" valign="top"><td>Start At</td><td>First number or character in the index.</td></tr><tr align="left" valign="top"><td>End At</td><td>Last number or character in the index.</td></tr><tr align="left" valign="top"><td>Wrapping Option</td><td>Increment creates an incremental index in ascending order. 
+                  <p> Repeat duplicates the index in each row or column.</p><p>Examples:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#C0C0C0" align="center"><b>Increment</b></td><td>&#160;</td><td bgcolor="#C0C0C0" align="center"><b>Repeat</b></td></tr><tr><td><table border="1" cellspacing="0" cellpadding="2"><tr bgcolor="#C0C0C0" align="center" valign="middle"><td width="20"><b></b></td><td width="20"><b>A</b></td><td width="20"><b>B</b></td><td width="20"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>1</b></td><td width="20">1</td><td width="20">4</td><td width="20">7</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>2</b></td><td width="20">2</td><td width="20">5</td><td width="20">8</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>3</b></td><td width="20">3</td><td width="20">6</td><td width="20">9</td></tr></table></td><td>&#160;</td><td><table border="1" cellspacing="0" cellpadding="2"><tr bgcolor="#C0C0C0" align="center" valign="middle"><td width="20"><b></b></td><td width="20"><b>A</b></td><td width="20"><b>B</b></td><td width="20"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>1</b></td><td width="20">1</td><td width="20">1</td><td width="20">1</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>2</b></td><td width="20">2</td><td width="20">2</td><td width="20">2</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>3</b></td><td width="20">3</td><td width="20">3</td><td width="20">3</td></tr></table></td></tr></table></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5"><a name="AllowedChildren"></a>Allowed Children</td>
+                <td>The only Storage Unit Type that will be allowed for children of this 
+ parent Storage Unit:
+<table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong>Property Name </strong></td><td bgcolor="#DCDCDC"><strong>Description </strong></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Type</td><td>Storage Unit Type Id.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Allow Creation in Wizard</td><td>When "Yes" a Child will be created in the Wizard.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Is Mandatory Child</td><td>When "Yes" the Child is required.
+<p>The mandatory Child Storage Unit Type is automatically added under the Parent Storage Unit Type in the Storage Unit Creation wizard when its parent storage unit type is selected. The same happens when a Storage Unit is created using AddStorageUnit Action, such as when creating a Box-9X9 Storage Unit. When multiple children are added, only the first is mandatory.</p></td></tr></table><p>All child Storage Units must be of the same Storage Unit Type. This avoids 
+ selecting the wrong Storage Unit Type when creating the child Storage 
+ Unit. This is useful for restrictions, such as a Box that can go in a 
+ Slot when the Slot is on a Rack, but not in a Slot that is directly on 
+ a Shelf. This complex restriction is simplified by referring to the allowed 
+ child Storage Unit Type in the parent's Storage Unit Type.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="386" bgcolor="#F5F5F5"><a name="StorageRestrictions"></a>Storage Restrictions</td>
+                <td>Storage Restrictions allow you to define restrictions when placing trackitems 
+                into a Storage Unit. See <a href="../../elims/storage/managerestrictions.htm">Restrictions</a>
+ for more information about how Restrictions are used by LabVantage.      
+ <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td height="91" bgcolor="#EBEBEB">Restriction Based On</td><td>Restrict access to Storage Unit Type based on:
+                    <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property</b></td></tr><tr align="left" valign="top"><td>TrackItem</td></tr><tr align="left" valign="top"><td>Sample</td></tr><tr align="left" valign="top"><td>Sample Family</td></tr><tr align="left" valign="top"><td>Current User</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Property</td><td>Base Restrictions on one or more Property. The available Properties (when defining custom properties) depend on the value selected in the "Restriction Based On" field.</td></tr><tr align="left" valign="top"><td height="133" bgcolor="#EBEBEB">Restrictions Operator</td><td>Select an operator:
+                    <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property</b></td></tr><tr align="left" valign="top"><td>Equals</td></tr><tr align="left" valign="top"><td>Not Equals</td></tr><tr align="left" valign="top"><td>In</td></tr><tr align="left" valign="top"><td>Not In</td></tr><tr align="left" valign="top"><td>Homogenous</td></tr></table></td></tr><tr align="left" valign="top"><td height="19" bgcolor="#EBEBEB">Property Value</td><td>Value used to determine restrictions.</td></tr><tr align="left" valign="top"><td height="18" bgcolor="#EBEBEB">Failure Message</td><td>Message to display when Storage is restricted.</td></tr><tr align="left" valign="top"><td height="18" bgcolor="#EBEBEB">Active</td><td>When "Yes" Restrictions are applied.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="StorageExplorerProperties"></a>Storage Explorer Properties</td>
+                <td>Storage Explorer provides a sense of the current overall inventory in a given Storage Unit.
+                <span class="lines">Here you can configure the information displayed in Storage Explorer for each Storage Unit Type.   OOB LabVantage provides pre-configured Storage Unit Type Explorer properties that you can change as needed. </span><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td height="91" bgcolor="#EBEBEB">Display Data</td><td>The  information that should display for this Storage Unit Type and in what HTML format.
+                    <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td height="91" bgcolor="#EBEBEB">Display Columns</td><td> Display columns is a collection of columns to be used for substituting the values in HTML format as given in Display HTML.
+                            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Parameter for Substitution</td><td>Parameter ID.</td></tr><tr align="left" valign="top"><td>Column</td><td>Column to display.</td></tr><tr align="left" valign="top"><td>Display Value</td><td>Value displayed in place of the corresponding retrieved value.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Display HTML</td><td>Display columns are from the STORAGEUNIT table and can be configured to have nested selects. Other than the configured columns, the following substitutions are also available:
+                            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>[rownumber]</td><td>The index of the Storage Unit.</td></tr><tr align="left" valign="top"><td>[progressbar]</td><td>Shows the progress bar html indicating the storage unit utilization.
+                                    <p><img src="../../images/screens/StorageUnitTypeExPB.PNG" width="226" height="35" /></p></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Expand on Load</td><td>"Yes"  expands the Storage Unit upon loading.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">View Page</td><td>Page to open when viewing  this Storage Unit. The page will open in a Sapphire dialog with width and height as defined in the View Page property.
+                    <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>View Page</td><td>Opens the Lookup Link where you can build a Sapphire URL.</td></tr><tr align="left" valign="top"><td>Page Width</td><td>Define the page width (such as 400).</td></tr><tr align="left" valign="top"><td>Page Height</td><td>Define the page height (such as 360).</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Colors</td><td>The colors to use while rendering the storage unit.
+                    <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Background Color</td><td>Opens the Lookup Color dialog. Choose a color for the background. </td></tr><tr align="left" valign="top"><td>Font Color</td><td>Opens the Lookup Color dialog. Choose a color for Font. </td></tr><tr align="left" valign="top"><td>Border Color</td><td>Opens the Lookup Color dialog. Choose a color for the border. </td></tr></table><p>&#160;</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="36" bgcolor="#F5F5F5"><a name="SynchronizeContentCustody"></a>Synchronize Content Custody</td>
+                <td>For backward compatibility only. 
+                Defaults to "Yes".
+                <p>When taking custody of non standard Storage 
+                  Containers you may prefer not to synchronize the custody of the contents  of the Storage Container. "No" lets you opt out from synchronizing custody. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="RendererDisplayProperties"></a>Renderer Display Properties</td>
+                <td>Configure the data to be shown in each cell when the Storage Unit Renderer Element renders the Box or any other Storage Unit type of Grid.
+                <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td height="91" bgcolor="#EBEBEB">Display Columns</td><td>A collection of substitution columns whose values will be substituted in the Display Format. These columns are from the STORAGEUNIT table and can be joined to other tables for obtaining additional data, such as Sample Status from S_SAMPLE table.
+                      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Parameter</td><td>Parameter ID.</td></tr><tr align="left" valign="top"><td>Column</td><td>The Column to display.</td></tr><tr align="left" valign="top"><td>Display Value</td><td>Value displayed in place of the corresponding retrieved value.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Display Formats</td><td>Define different HTML data formats to be displayed in the cell. Multiple display formats can be configured. Choose which data format to be displayed while viewing the Box.
+                      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#EBEBEB"><td><b>Property Name</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>title</td><td>title of the Display Format that is visible to the user for selection.</td></tr><tr align="left" valign="top"><td>Format</td><td>HTML format to display data in Cell.</td></tr><tr align="left" valign="top"><td>Default</td><td>If "Yes" this Display Format is shown by default when the page loads.</td></tr><tr align="left" valign="top"><td>Show</td><td>Whether or not to show this display format.</td></tr><tr align="left" valign="top"><td>Show additional information on mouseover</td><td>Whether or not to show the mouse over popup with cell information when user hovers on the cell.</td></tr></table><p>OOB LabVantage provides two configured display formats:
+                      Sample Information shows the information about the Sample in the cell,
+                    Storage Unit Index shows only the storage unit index.</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr><td>Display Format Sample Information</td><td>Display Format Storage Unit Index</td></tr><tr><td><img src="../../images/screens/StorageUnitTypeDF.PNG" width="574" height="394" /></td><td><img src="../../images/screens/StorageUnitTypeDFb.PNG" width="391" height="446" /></td></tr></table><p>&#160; </p></td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="StorageUnitTypesGridOrientationandIndexOrder"></a>Grid Orientation and Index Order</b>
+                </td>
+            </tr>
+        </table>
+        <p>Sixteen pictures are worth sixteen thousand words. Here's what these properties 
+ mean: </p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>T -&gt; B</td>
+                            <td>L -&gt; R</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">2</td>
+                            <td width="20">3</td>
+                            <td width="20">4</td>
+                            <td width="20">5</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">6</td>
+                            <td width="20">7</td>
+                            <td width="20">8</td>
+                            <td width="20">9</td>
+                            <td width="20">10</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">11</td>
+                            <td width="20">12</td>
+                            <td width="20">13</td>
+                            <td width="20">14</td>
+                            <td width="20">15</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">16</td>
+                            <td width="20">17</td>
+                            <td width="20">18</td>
+                            <td width="20">19</td>
+                            <td width="20">20</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">22</td>
+                            <td width="20">23</td>
+                            <td width="20">24</td>
+                            <td width="20">25</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>T -&gt; B</td>
+                            <td>R -&gt; L</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">4</td>
+                            <td width="20">3</td>
+                            <td width="20">2</td>
+                            <td width="20">1</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">10</td>
+                            <td width="20">9</td>
+                            <td width="20">8</td>
+                            <td width="20">7</td>
+                            <td width="20">6</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">15</td>
+                            <td width="20">14</td>
+                            <td width="20">13</td>
+                            <td width="20">12</td>
+                            <td width="20">11</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">20</td>
+                            <td width="20">19</td>
+                            <td width="20">18</td>
+                            <td width="20">17</td>
+                            <td width="20">16</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">24</td>
+                            <td width="20">23</td>
+                            <td width="20">22</td>
+                            <td width="20">21</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr height="20">
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>B -&gt; T</td>
+                            <td>L -&gt; R</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">22</td>
+                            <td width="20">23</td>
+                            <td width="20">24</td>
+                            <td width="20">25</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">16</td>
+                            <td width="20">17</td>
+                            <td width="20">18</td>
+                            <td width="20">19</td>
+                            <td width="20">20</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">11</td>
+                            <td width="20">12</td>
+                            <td width="20">13</td>
+                            <td width="20">14</td>
+                            <td width="20">15</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">6</td>
+                            <td width="20">7</td>
+                            <td width="20">8</td>
+                            <td width="20">9</td>
+                            <td width="20">10</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">2</td>
+                            <td width="20">3</td>
+                            <td width="20">4</td>
+                            <td width="20">5</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>B -&gt; T</td>
+                            <td>R -&gt; L</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">24</td>
+                            <td width="20">23</td>
+                            <td width="20">22</td>
+                            <td width="20">21</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">20</td>
+                            <td width="20">19</td>
+                            <td width="20">18</td>
+                            <td width="20">17</td>
+                            <td width="20">16</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">15</td>
+                            <td width="20">14</td>
+                            <td width="20">13</td>
+                            <td width="20">12</td>
+                            <td width="20">11</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">10</td>
+                            <td width="20">9</td>
+                            <td width="20">8</td>
+                            <td width="20">7</td>
+                            <td width="20">6</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">4</td>
+                            <td width="20">3</td>
+                            <td width="20">2</td>
+                            <td width="20">1</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>T -&gt; B</td>
+                            <td>L -&gt; R</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">6</td>
+                            <td width="20">11</td>
+                            <td width="20">16</td>
+                            <td width="20">21</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">2</td>
+                            <td width="20">7</td>
+                            <td width="20">12</td>
+                            <td width="20">17</td>
+                            <td width="20">22</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">3</td>
+                            <td width="20">8</td>
+                            <td width="20">13</td>
+                            <td width="20">18</td>
+                            <td width="20">23</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">4</td>
+                            <td width="20">9</td>
+                            <td width="20">14</td>
+                            <td width="20">19</td>
+                            <td width="20">24</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">10</td>
+                            <td width="20">15</td>
+                            <td width="20">20</td>
+                            <td width="20">25</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>T -&gt; B</td>
+                            <td>R -&gt; L</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">16</td>
+                            <td width="20">11</td>
+                            <td width="20">6</td>
+                            <td width="20">1</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">22</td>
+                            <td width="20">17</td>
+                            <td width="20">12</td>
+                            <td width="20">7</td>
+                            <td width="20">2</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">23</td>
+                            <td width="20">18</td>
+                            <td width="20">13</td>
+                            <td width="20">8</td>
+                            <td width="20">3</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">24</td>
+                            <td width="20">19</td>
+                            <td width="20">14</td>
+                            <td width="20">9</td>
+                            <td width="20">4</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">20</td>
+                            <td width="20">15</td>
+                            <td width="20">10</td>
+                            <td width="20">5</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>B -&gt; T</td>
+                            <td>L -&gt; R</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">10</td>
+                            <td width="20">15</td>
+                            <td width="20">20</td>
+                            <td width="20">25</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">4</td>
+                            <td width="20">9</td>
+                            <td width="20">14</td>
+                            <td width="20">19</td>
+                            <td width="20">24</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">3</td>
+                            <td width="20">8</td>
+                            <td width="20">13</td>
+                            <td width="20">18</td>
+                            <td width="20">23</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">2</td>
+                            <td width="20">7</td>
+                            <td width="20">12</td>
+                            <td width="20">17</td>
+                            <td width="20">22</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">6</td>
+                            <td width="20">11</td>
+                            <td width="20">16</td>
+                            <td width="20">21</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>B -&gt; T</td>
+                            <td>R -&gt; L</td>
+                            <td>Yes</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">20</td>
+                            <td width="20">15</td>
+                            <td width="20">10</td>
+                            <td width="20">5</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">24</td>
+                            <td width="20">19</td>
+                            <td width="20">14</td>
+                            <td width="20">9</td>
+                            <td width="20">4</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">23</td>
+                            <td width="20">18</td>
+                            <td width="20">13</td>
+                            <td width="20">8</td>
+                            <td width="20">3</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">22</td>
+                            <td width="20">17</td>
+                            <td width="20">12</td>
+                            <td width="20">7</td>
+                            <td width="20">2</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">16</td>
+                            <td width="20">11</td>
+                            <td width="20">6</td>
+                            <td width="20">1</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>T -&gt; B</td>
+                            <td>L -&gt; R</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">2</td>
+                            <td width="20">3</td>
+                            <td width="20">4</td>
+                            <td width="20">5</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">10</td>
+                            <td width="20">9</td>
+                            <td width="20">8</td>
+                            <td width="20">7</td>
+                            <td width="20">6</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">11</td>
+                            <td width="20">12</td>
+                            <td width="20">13</td>
+                            <td width="20">14</td>
+                            <td width="20">15</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">20</td>
+                            <td width="20">19</td>
+                            <td width="20">18</td>
+                            <td width="20">17</td>
+                            <td width="20">16</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">22</td>
+                            <td width="20">23</td>
+                            <td width="20">24</td>
+                            <td width="20">25</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>T -&gt; B</td>
+                            <td>R -&gt; L</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">4</td>
+                            <td width="20">3</td>
+                            <td width="20">2</td>
+                            <td width="20">1</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">6</td>
+                            <td width="20">7</td>
+                            <td width="20">8</td>
+                            <td width="20">9</td>
+                            <td width="20">10</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">15</td>
+                            <td width="20">14</td>
+                            <td width="20">13</td>
+                            <td width="20">12</td>
+                            <td width="20">11</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">16</td>
+                            <td width="20">17</td>
+                            <td width="20">18</td>
+                            <td width="20">19</td>
+                            <td width="20">20</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">24</td>
+                            <td width="20">23</td>
+                            <td width="20">22</td>
+                            <td width="20">21</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>B -&gt; T</td>
+                            <td>L -&gt; R</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">22</td>
+                            <td width="20">23</td>
+                            <td width="20">24</td>
+                            <td width="20">25</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">20</td>
+                            <td width="20">19</td>
+                            <td width="20">18</td>
+                            <td width="20">17</td>
+                            <td width="20">16</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">11</td>
+                            <td width="20">12</td>
+                            <td width="20">13</td>
+                            <td width="20">14</td>
+                            <td width="20">15</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">10</td>
+                            <td width="20">9</td>
+                            <td width="20">8</td>
+                            <td width="20">7</td>
+                            <td width="20">6</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">2</td>
+                            <td width="20">3</td>
+                            <td width="20">4</td>
+                            <td width="20">5</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Row Major</td>
+                            <td>B -&gt; T</td>
+                            <td>R -&gt; L</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">24</td>
+                            <td width="20">23</td>
+                            <td width="20">22</td>
+                            <td width="20">21</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">16</td>
+                            <td width="20">17</td>
+                            <td width="20">18</td>
+                            <td width="20">19</td>
+                            <td width="20">20</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">15</td>
+                            <td width="20">14</td>
+                            <td width="20">13</td>
+                            <td width="20">12</td>
+                            <td width="20">11</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">6</td>
+                            <td width="20">7</td>
+                            <td width="20">8</td>
+                            <td width="20">9</td>
+                            <td width="20">10</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">4</td>
+                            <td width="20">3</td>
+                            <td width="20">2</td>
+                            <td width="20">1</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>T -&gt; B</td>
+                            <td>L -&gt; R</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">10</td>
+                            <td width="20">11</td>
+                            <td width="20">20</td>
+                            <td width="20">21</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">2</td>
+                            <td width="20">9</td>
+                            <td width="20">12</td>
+                            <td width="20">19</td>
+                            <td width="20">22</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">3</td>
+                            <td width="20">8</td>
+                            <td width="20">13</td>
+                            <td width="20">18</td>
+                            <td width="20">23</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">4</td>
+                            <td width="20">7</td>
+                            <td width="20">14</td>
+                            <td width="20">17</td>
+                            <td width="20">24</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">6</td>
+                            <td width="20">15</td>
+                            <td width="20">16</td>
+                            <td width="20">25</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>T -&gt; B</td>
+                            <td>R -&gt; L</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">20</td>
+                            <td width="20">11</td>
+                            <td width="20">10</td>
+                            <td width="20">1</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">22</td>
+                            <td width="20">19</td>
+                            <td width="20">12</td>
+                            <td width="20">9</td>
+                            <td width="20">2</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">23</td>
+                            <td width="20">18</td>
+                            <td width="20">13</td>
+                            <td width="20">8</td>
+                            <td width="20">3</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">24</td>
+                            <td width="20">17</td>
+                            <td width="20">14</td>
+                            <td width="20">7</td>
+                            <td width="20">4</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">16</td>
+                            <td width="20">15</td>
+                            <td width="20">6</td>
+                            <td width="20">5</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>&#160;</td>
+                <td width="15">&#160;</td>
+                <td>&#160;</td>
+            </tr>
+            <tr>
+                <td>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>B -&gt; T</td>
+                            <td>L -&gt; R</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">5</td>
+                            <td width="20">6</td>
+                            <td width="20">15</td>
+                            <td width="20">16</td>
+                            <td width="20">25</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">4</td>
+                            <td width="20">7</td>
+                            <td width="20">14</td>
+                            <td width="20">17</td>
+                            <td width="20">24</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">3</td>
+                            <td width="20">8</td>
+                            <td width="20">13</td>
+                            <td width="20">18</td>
+                            <td width="20">23</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">2</td>
+                            <td width="20">9</td>
+                            <td width="20">12</td>
+                            <td width="20">19</td>
+                            <td width="20">22</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">1</td>
+                            <td width="20">10</td>
+                            <td width="20">11</td>
+                            <td width="20">20</td>
+                            <td width="20">21</td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160;</td>
+                <td>
+                    <p>&#160;</p>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td rowspan="2" align="center" valign="middle"><b>Orientation</b>
+                            </td>
+                            <td colspan="2" align="center"><b>Index Order</b>
+                            </td>
+                            <td rowspan="2" align="center" valign="middle"><b>Start<br />
+            at First</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#C0C0C0">
+                            <td bgcolor="#EBEBEB"><b>Vertical</b>
+                            </td>
+                            <td bgcolor="#EBEBEB"><b>Horizontal</b>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>Column Major</td>
+                            <td>B -&gt; T</td>
+                            <td>L -&gt; R</td>
+                            <td>No</td>
+                        </tr>
+                    </table>
+                    <table border="1" cellspacing="0" cellpadding="2">
+                        <tr bgcolor="#C0C0C0" align="center" valign="middle">
+                            <td width="20"><b></b>
+                            </td>
+                            <td width="20"><b>A</b>
+                            </td>
+                            <td width="20"><b>B</b>
+                            </td>
+                            <td width="20"><b>C</b>
+                            </td>
+                            <td width="20"><b>D</b>
+                            </td>
+                            <td width="20"><b>E</b>
+                            </td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>1</b>
+                            </td>
+                            <td width="20">25</td>
+                            <td width="20">16</td>
+                            <td width="20">15</td>
+                            <td width="20">6</td>
+                            <td width="20">5</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>2</b>
+                            </td>
+                            <td width="20">24</td>
+                            <td width="20">17</td>
+                            <td width="20">14</td>
+                            <td width="20">7</td>
+                            <td width="20">4</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>3</b>
+                            </td>
+                            <td width="20">23</td>
+                            <td width="20">18</td>
+                            <td width="20">13</td>
+                            <td width="20">8</td>
+                            <td width="20">3</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>4</b>
+                            </td>
+                            <td width="20">22</td>
+                            <td width="20">19</td>
+                            <td width="20">12</td>
+                            <td width="20">9</td>
+                            <td width="20">2</td>
+                        </tr>
+                        <tr align="center" valign="middle">
+                            <td width="20" bgcolor="#C0C0C0"><b>5</b>
+                            </td>
+                            <td width="20">21</td>
+                            <td width="20">20</td>
+                            <td width="20">11</td>
+                            <td width="20">10</td>
+                            <td width="20">1</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesLinearProperties"></a>Linear 
+ Storage Unit Type Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Allow At Root</td>
+                <td>See the description of the <a href="#AllowatRoot">Allow at Root</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Size</td>
+                <td>See the description of the <a href="#Size">Size</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Environment Selection Allowed?</td>
+                <td>See the description of the <a href="#EnvironmentSelectionAllowed">Environment Selection Allowed?</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Maximum Number of TrackItems</td>
+                <td>See the description of the <a href="#MaximumNumberofTrackItems">Maximum Number of TrackItems</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Moveable?</td>
+                <td>See the description of the <a href="#Moveable">Moveable?</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Orientation</td>
+                <td>See the description of the <a href="#Orientation">Orientation</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Index Order</td>
+                <td>See the description of the <a href="#IndexOrder">Index Order</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Template</td>
+                <td>See the description of the <a href="#Template">Template</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Label Generation Rule</td>
+                <td>See the description of the <a href="#LabelGenerationRule">Label Generation 
+ Rule</a> property for the Grid. The only difference is that there is only 
+ one Label Generation Rule for Linear. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Allowed Children</td>
+                <td>See the description of the <a href="#AllowedChildren">Allowed Children</a> property for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="18" bgcolor="#F5F5F5">Storage Restrictions</td>
+                <td>See the description of the <a href="#StorageRestrictions">Storage Restrictions</a> property for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Storage Explorer Properties</td>
+                <td>See the description of the <a href="#StorageExplorerProperties">Storage Explorer Properties</a> for the Grid. </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesCircularProperties"></a>Circular 
+ Storage Unit Type Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Allow At Root</td>
+                <td>See the description of the <a href="#AllowatRoot">Allow at Root</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Size</td>
+                <td>See the description of the <a href="#Size">Size</a> property for the 
+ Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Environment Selection Allowed?</td>
+                <td>See the description of the <a href="#EnvironmentSelectionAllowed">Environment 
+ Selection Allowed?</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Maximum Number of TrackItems</td>
+                <td>See the description of the <a href="#MaximumNumberofTrackItems">Maximum 
+ Number of TrackItems</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Moveable?</td>
+                <td>See the description of the <a href="#Moveable">Moveable?</a> property 
+ for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Index Order</td>
+                <td>An Index is a numeric value assigned to a Storage Unit, indicating the 
+ position of the Storage Unit within the parent. 
+      <p>The Index Order is the order in which the index is generated and assigned 
+ to the Storage Unit. The Index Order of the parent Storage Unit and the 
+ Index of the child Storage Unit can uniquely identify the geometric position 
+ of a child Storage Unit within the parent.</p><p>Clockwise indexes in a clockwise pattern.</p><p>Anticlockwise indexes in a counterclockwise pattern.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Template</td>
+                <td>See the description of the <a href="#Template">Template</a> property 
+ for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Label Generation Rule</td>
+                <td>
+      See the description of the <a href="#LabelGenerationRule">Label Generation 
+ Rule</a> property for the Grid. The only difference is that the pattern 
+ is circular:
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#C0C0C0" align="center"><b>Increment</b></td><td>&#160;</td><td bgcolor="#C0C0C0" align="center"><b>Repeat</b></td></tr><tr><td><table border="1" cellspacing="0" cellpadding="2"><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b></b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0"><b>A</b></td><td width="20" bgcolor="#C0C0C0"><b>B</b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">1</td><td width="20">2</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>H</b></td><td width="20">8</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">3</td><td width="20" bgcolor="#C0C0C0"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>G</b></td><td width="20">7</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">4</td><td width="20" bgcolor="#C0C0C0"><b>D</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">6</td><td width="20">5</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0"><b>F</b></td><td width="20" bgcolor="#C0C0C0"><b>E</b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr></table></td><td>&#160;</td><td><table border="1" cellspacing="0" cellpadding="2"><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b></b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0"><b>A</b></td><td width="20" bgcolor="#C0C0C0"><b>B</b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">1</td><td width="20">2</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>H</b></td><td width="20">1</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">1</td><td width="20" bgcolor="#C0C0C0"><b>C</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0"><b>G</b></td><td width="20">2</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">2</td><td width="20" bgcolor="#C0C0C0"><b>D</b></td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20">1</td><td width="20">2</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr><tr align="center" valign="middle"><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0"><b>F</b></td><td width="20" bgcolor="#C0C0C0"><b>E</b></td><td width="20" bgcolor="#C0C0C0">&#160;</td><td width="20" bgcolor="#C0C0C0">&#160;</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Allowed Children</td>
+                <td>See the description of the <a href="#AllowedChildren">Allowed Children</a> 
+      property for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="18" bgcolor="#F5F5F5">Storage Restrictions</td>
+                <td>See the description of the <a href="#StorageRestrictions">Storage Restrictions</a> property for the Grid.              </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Storage Explorer Properties</td>
+                <td>See the description of the <a href="#StorageExplorerProperties">Storage Explorer Properties</a> for the Grid.              </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="StorageUnitTypesNoLayoutProperties"></a>"No 
+ Layout" Storage Unit Type Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="120"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Allow At Root</td>
+                <td>See the description of the <a href="#AllowatRoot">Allow at Root</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Size</td>
+                <td>See the description of the <a href="#Size">Size</a> property for the 
+ Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Environment Selection Allowed?</td>
+                <td>See the description of the <a href="#EnvironmentSelectionAllowed">Environment 
+ Selection Allowed?</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Maximum number of TackItems</td>
+                <td>See the description of the <a href="#MaximumNumberofTrackItems">Maximum 
+ Number of TrackItems</a> property for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Moveable?</td>
+                <td>See the description of the <a href="#Moveable">Moveable?</a> property 
+ for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="120" bgcolor="#F5F5F5">Template</td>
+                <td>See the description of the <a href="#Template">Template</a> property 
+ for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="18" bgcolor="#F5F5F5">Allowed Children</td>
+                <td>See the description of the <a href="#AllowedChildren">Allowed Children</a> property 
+ for the Grid.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="18" bgcolor="#F5F5F5">Storage Restrictions</td>
+                <td>See the description of the <a href="#StorageRestrictions">Storage Restrictions</a> property for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Storage Explorer Properties</td>
+                <td>See the description of the <a href="#StorageExplorerProperties">Storage Explorer Properties</a> for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Renderer Display Properties</td>
+                <td>See the description of the <a href="#RendererDisplayProperties">Renderer Display Properties</a> for the Grid. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Synchronize Content Custody</td>
+                <td>See the description of the <a href="#SynchronizeContentCustody">Synchronize Content Custody</a> for the Grid. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+            <br />
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

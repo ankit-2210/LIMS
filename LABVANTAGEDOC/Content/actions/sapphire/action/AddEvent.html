@@ -1,0 +1,117 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><TITLE>AddEvent Action</TITLE>
+<!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:31 EDT 2021 -->
+<STYLE TYPE="text/css">
+A:link {font-size: 8pt; text-decoration: underline; color: #0000FF}
+.p1 { padding: 1.7pt 2.8pt 1.7pt 2.8pt; background-color:black; border: 1px solid black }
+.p2 { margin: 10pt 0pt 0pt 10pt }
+.p3 { margin:0pt }
+.p4 { margin-left:10pt }
+.p5 { margin-top:19.8pt; padding:1.7pt; background-color:black; border: 1px solid #666666 }
+.p6 { margin: 10pt 2pt 0pt 2pt; padding-left:2pt; background-color:#FFFFFF; border-bottom: 1px solid black }
+.p7 { margin: 4pt 0pt 0pt 10pt }
+.p8 { margin-top:1.4pt }
+.p9 { margin-top:30pt; padding-top:2pt; border-top: 1px solid #808080 }
+.f1 { font-family: "Arial", sans-serif; font-size: 10pt; font-style: normal; font-weight: normal; text-decoration: none; color: black }
+.f2 { font-size: 12pt; font-weight: bold; color: #FFFFFF }
+.f3 { font-size: 8pt; font-weight: bold }
+.f4 { font-size: 8pt }
+.f5 { font-size: 10pt; font-weight: bold; color: #FFFFFF; background-color: black }
+.f6 { font-size: 9pt; font-weight: bold; text-decoration: none; color: black; background-color: #FFFFFF }
+.f7 { font-family: "Verdana", sans-serif; font-size: 7pt; color: black }
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="f1"><DIV CLASS="p1"><SPAN CLASS="f2">AddEvent</SPAN></DIV><DIV CLASS="p2"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Creates or finds an Event SDI, then returns its identifier.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Input Properties</SPAN></DIV><A NAME="PROPERTY_PARTICIPANTID"><DIV CLASS="p6"><SPAN CLASS="f6">participantid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Participant to which to add the new Visit Event.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if eventtype is Visit.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEVENTID"><DIV CLASS="p6"><SPAN CLASS="f6">visiteventid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the parent Visit Event to which to add the new Timepoint Event.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only if eventtype is Timepoint.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTLABEL"><DIV CLASS="p6"><SPAN CLASS="f6">eventlabel</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Event labels to select the Event definition.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTDT"><DIV CLASS="p6"><SPAN CLASS="f6">eventdt</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Event dates specifying when the Events occured.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Only for reoccuring events.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTSTATUS"><DIV CLASS="p6"><SPAN CLASS="f6">eventstatus</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Statuses to be set for the new Events. Defaults to Completed.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITE"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsite</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifiers of the Study Sites which the Participant visited for a Visit Event.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDDEPARTMENT"><DIV CLASS="p6"><SPAN CLASS="f6">visiteddepartment</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the Department associated with the Study Site which the Participant visited for a Visit Event. Used to determine the Visited Site Id.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_VISITEDSITENAME"><DIV CLASS="p6"><SPAN CLASS="f6">visitedsitename</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of site descriptions. Used to determine Visited site</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">no</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_ADHOCEVTFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">adhocevtflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Adhoc Event flag (Y|N). Defaults to N.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">A value of Yes specifies that the Event referred to in the eventlabel property may not be one currently defined for the Protocol, and if the Event cannot be found then a new ad-hoc Event should be created for the Participant. A value of No will generate an error if the eventlabel is not found in the Protocol.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTTYPE"><DIV CLASS="p6"><SPAN CLASS="f6">eventtype</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Type of the Event to create. Must be either Visit or Timepoint.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Yes.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_EVENTDEFID"><DIV CLASS="p6"><SPAN CLASS="f6">eventdefid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">List of Event definitions (identifiers of the Events defined in the Protocol).</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Comments:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">An Event is generated by the Action for the specified Event definition ids.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITREASON"><DIV CLASS="p6"><SPAN CLASS="f6">auditreason</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITACTIVITY"><DIV CLASS="p6"><SPAN CLASS="f6">auditactivity</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<A NAME="PROPERTY_AUDITSIGNEDFLAG"><DIV CLASS="p6"><SPAN CLASS="f6">auditsignedflag</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</SPAN></DIV></DD></DL>
+<DIV CLASS="p4"><SPAN CLASS="f3">Required:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">No.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Output Properties</SPAN></DIV><A NAME="RETURN_NEWEVENTID"><DIV CLASS="p6"><SPAN CLASS="f6">neweventid</SPAN></DIV></A><DIV CLASS="p7"><SPAN CLASS="f3">Description:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV CLASS="p4"><SPAN CLASS="f4">Identifier of the newly added LV_ParticipantEvent SDI or the found LV_ParticipantEvent SDI.  If more than one SDI has been added or found, this is a semicolon-delimited list.</SPAN></DIV></DD></DL>
+<DIV CLASS="p5"><SPAN CLASS="f5">Additional Information</SPAN></DIV><DIV CLASS="p8"><SPAN CLASS="f3">Additional information concerning this Action:</SPAN></DIV><DL CLASS="p3"><DD>
+<DIV><SPAN CLASS="f4">Before creating a new Event, the Action looks for the relevant Event definition in the Protocol.<br>
+ If the event definition is not found and the value of argument "adhocevtflag" is "Yes", this Action creates an adhoc Event (that is, a participantevent without an Event definition is created).
+ This Action creates either a Visit or a Timepoint Event based on the value of the eventtype argument.
+ <p/>
+ Mandatory inputs:<br>
+ 1. If the eventtype argument passed to the action is "Visit", participantid, and eventlabel are mandatory inputs.<br>
+ 2. If the eventtype argument is "Timepoint", visiteventid (eventid of parent visit), and eventlabel are mandatory inputs.
+ <p/>
+ A list of extra LV_PartcipantEvent user fields can be passed to the Action in the event_<column> format (where <column> is the user field of the LV_ParticpantEvent SDC).
+ <p/>
+ This Action is invoked to find/create a participant event (visit or timepoint) when receiving the sample via a TISM page or when the Form is submitted.
+ All multi-value arguments must have the same number of semicolon-separated values.
+ <p/>
+ You can add multiple visit events of a participant by entering multiple values for event labels. Use a semicolon to separate each value. For example, consider the following Input Properties:<br>
+ participantid = p01<br>
+ eventlabel = 1month;2month<br>
+ eventdt = 4/6/2009<br>
+ adhocevtflag = Yes<br>
+ eventtype = Visit  <br>
+ event_usercol = Test<br>
+ This adds 2 visit events with labels 1month & 2month.<br>
+ In this case, all the arguments except eventlabel are expanded to match the width of eventlabel argument.<br>
+ In addition, the action also updates the value of "usercol" column of the ParticipantEvent SDC to test.
+ <p>This Action affects records in the LV_ParticipantEvent SDC table.</p></SPAN></DIV></DD></DL>
+<DIV CLASS="p9"><SPAN CLASS="f7">Copyright &#169; 1999-2016 LABVANTAGE Solutions, Inc.</SPAN></DIV><DIV STYLE="margin-top:6pt"></DIV></DIV>
+</BODY>
+</HTML>

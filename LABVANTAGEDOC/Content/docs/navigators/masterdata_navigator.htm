@@ -1,0 +1,287 @@
+<!doctype html>
+<html>
+    <head><title>Master Data Navigator</title>
+	<meta name="description" content="Explains the use of the Navigator tree view for adding or editing master data" />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+<body bgcolor="#FFFFFF">
+        <a name="Top"></a>
+<table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Master Data Navigator</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    
+      <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+        <tr align="left" valign="top"> 
+          <td>
+            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td /> 
+                    </tr>
+                  </table>
+                </td>
+                <td> 
+                  <p class="index1"><a href="#MasterDataSetup">Master Data Setup</a></p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        
+<p>The Navigator is a Policy-driven feature that allows you to view master data using a drill-down approach. Administrators can use a policy settings to configure the navigator. This Tree View presents an entire hierarchy as a tree of associated objects. You can think of this as a trunk with limbs, branches, and leaves. Selecting a node on the tree, you can then perform operations on them from within this view. This is an efficient alternative to using menus and tabs to access each object in a hierarchy. The Navigator allows three types of trees to be built based on the LabVantage data model: </p>
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td class="linesblk" bgcolor="#DCDCDC"><b>Tree Type</b> </td>
+          <td class="linesblk" bgcolor="#DCDCDC"><b>Examples</b> </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Foreign Key Link</td>
+          <td class="lines">Product &#8594; Batch &#8594; Sample<br />
+            SysUser &#8594; Request &#8594; Batch &#8594; Sample</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Self Linked</td>
+          <td class="lines">StorageUnit &#8594; ParentId<br />
+            Sample &#8594; BasedOnSampleId</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td class="lines" bgcolor="#EBEBEB">Result Set</td>
+          <td class="lines">Workitem &#8594; SDIWorkitem &#8594; Sample<br />
+            StabilityStudy &#8594; Timepoint &#8594; Condition &#8594; Sample</td>
+        </tr>
+</table>
+    <p>As you can see, this tree view is available for many different types of information. Below is one example of using the Navigator with Master Data.</p>
+   
+<p>If no SDIs are selected on a List page that is defined by a Master Data node, 
+  clicking &quot;Navigator&quot; displays a (New SDI) branch that lets you create 
+  a new SDI. As an example, we use the Product SDC. As shown in the Master Data 
+  node hierarchy above, one of the SDC Lists configured for Master Data Setup 
+  is ProductList (P). If no Products are selected in the Product List page, clicking 
+  &quot;Navigator&quot; adds a (New Product) branch as ahown below. This functionality 
+  is configured in the Navigator Policy by setting &quot;Reference Nodes &#8594; 
+  Operations &#8594; Is Add New Node Operation&quot; to &quot;Yes&quot; on the 
+  relevant SDC's reference node. <b></b></p>
+
+<a name="MasterDataSetup"></a> 
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr>
+    <td class="sectionrow1" />    
+    <td class="sectionrow1" />    
+  </tr>
+  <tr>
+    <td class="sectionrow2" />    
+    <td class="sectionrow2" />    
+  </tr>
+  <tr>
+    <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Master Data Setup</span> </h1></td>
+    <td class="sectionrow4"><table class="top">
+      <tr>
+        <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="sectionrow2" />    
+    <td class="sectionrow2" />    
+  </tr>
+  <tr>
+    <td class="sectionrow1" />    
+    <td class="sectionrow1" />    
+  </tr>
+</table>
+<p>Begin by opening a list page that contains master data. While not all list pages will support the use of a Navigator, many do.</p>
+    <p>Next, find and select a record that you want to view in the navigator. If SDIs are selected on the List page, clicking "Navigator" opens and shows the Master Data hierarchy of objects for the selected SDIs. If no records are selected, you are presented with the option for creating a new record.</p>
+    <p>In the example below, we have navigated to LabAdmin &gt; Process &gt; Products. No Product was selected before the highlighted Navigator button was clicked.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/masterdatasetup/MasterDataSetup_002.png" alt="" /></td>
+  </tr>
+</table>
+<p>After saving, the tree is automatically refreshed to render the Product Master 
+  Object hierarchy. </p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/masterdatasetup/MasterDataSetup_003.png" alt="" /></td>
+  </tr>
+</table>
+<p>You can then begin building the Product Master Data hierarchy. Note that the 
+  <a href="../gui/GUI.htm#QuickCreateSDI">Quick Create SDI</a> feature saves time 
+  when working within the Master Data hierarchy. For example, you can use Quick 
+  Create SDI to create a new Material from within the Product Maintenance page.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/gui/GUI_QuickCreateSDI_002.png" alt="" /></td>
+  </tr>
+</table>
+<p> After saving, the tree refreshes to show the newly created Material. Follow-Ups 
+  are identified by the Follow-Up icon.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/masterdatasetup/MasterDataSetup_006.png" alt="" /></td>
+  </tr>
+</table>
+<p>The <a href="../gui/GUI.htm#QuickCreateSDI">Quick Create SDI</a> feature speeds 
+  further construction of the hierarchy. In the example below, an existing Test 
+  Method can be selected or a new one can be created.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/masterdatasetup/MasterDataSetup_004.png" alt="" /></td>
+  </tr>
+</table>
+<p>The same methodology is used for Specifications and Child Ingredients. You 
+  can therefore build the Product Master Data hierarchy without tediousy navigating 
+  through the interface.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/masterdatasetup/MasterDataSetup_005.png" alt="" /></td>
+  </tr>
+</table>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+  
+            <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

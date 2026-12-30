@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Consumables|Reference">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Consumable Lot Status</title>
+        <meta name="description" content="Specific to Consumables Module. Describes Consumable Lot status and associated state transitions." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;">
+          Consumable Lot Status</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="../../images/elims/reagents/rg_reagentstatusflow.png" width="939" height="897" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-left: 0.7em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0" class="linesblk"><b>State</b>
+                </td>
+                <td bgcolor="#C0C0C0" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Initial</td>
+                <td class="lines"> If the Consumable Lot has a "Quality Sample", Consumable
+ Lot Status is "Initial" after the Consumable Lot is first saved.
+      
+ <p>Otherwise, the Consumable Lot is checked to see if it has an "Approval"
+ sepcified.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Pending Approval</td>
+                <td class="lines"> If the Consumable Lot has an "Approval" (Approval
+ Types and Steps), Consumable Lot Status is "Pending Approval".
+      <p>Otherwise, Consumable Lot Status is "Active".</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Rejected</td>
+                <td class="lines">If the "Approval"
+ is rejected, Consumable Lot Status is "Rejected". <br /><br />
+ If the "Quality Sample" is Rejected the Approver is given the following options:
+ <br /><table width="839" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;"><tr align="left" valign="top"><td width="7">•</td><td width="724">Leave the Consumable Lot Status as Initial. </td></tr><tr align="left" valign="top"><td>•</td><td>Set the Consumable Lot Status to Rejected. Note: Once Rejected you can not return the Consumable Lot to an active Status.</td></tr><tr align="left" valign="top"><td>•</td><td>Create a new Quality Sample for the Consumable. The status becomes Active or Pending Approval depending on whether or not Acceptance Approvals are Required.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Active</td>
+                <td class="lines">"Active" indicates the Consumable Lot can be used
+ throughout the system.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">InActive</td>
+                <td class="lines"> "Inactive" indicates that an "Active"
+ Consumable Lot has been Deactivated (such as when other Lots of the same
+ Consumable should be used first).
+      <p>Consumable Lots can be reactivated and deactivated with an ESig authorization.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Cancelled</td>
+                <td class="lines">Consumable Lot is Cancelled and moves to the Historical list 
+      page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Expired</td>
+                <td class="lines">This indicates that the Consumable Lot is past its Expiration
+ Date.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Disposed</td>
+                <td class="lines">"Disposed" indicates that all Containers have
+ been discarded.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Depleted</td>
+                <td class="lines">"Depleted" indicates that the total quantity of
+ the Consumable Lot has been depleted.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>These pages organize Consumable Lots by status:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0" class="linesblk"><b>Page</b>
+                </td>
+                <td bgcolor="#C0C0C0" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">New<br />
+      Consumable<br />
+      Lots</td>
+                <td class="lines"> Shows Status = "Initial":
+      <table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/elims/reagents/rg_list_reagentlotlistpage.png" width="1224" height="207" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Consumable<br />
+      Lots for<br />
+      Approval</td>
+                <td class="lines"> Shows Status = "PendingApproval":
+      <table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/elims/reagents/rg_list_reagentlotsforapproval.png" width="1082" height="195" /></td></tr></table><p>This is for Consumable Lots that have an "Approval" defined ("Approval
+ Types" and "Approval Steps").</p><table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/elims/reagents/rg_list_reagentlotsforapproval_app.png" width="628" height="276" /></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Consumable<br />
+      Lots</td>
+                <td class="lines"> Shows Status = "Active" and "Inactive":
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td>&#160;</td></tr></table><img src="../../images/elims/reagents/rg_list_reagentlots.png" width="1070" height="243" /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0" class="lines">Historic<br />
+      Consumable<br />
+      Lots</td>
+                <td class="lines"> Shows Status = "Rejected", "Expired",
+ "Depleted", "Cancelled" and "Disposed":
+      <table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/elims/reagents/rg_list_historicreagentlots.png" width="1082" height="274" /></td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

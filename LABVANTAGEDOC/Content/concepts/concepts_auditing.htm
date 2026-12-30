@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Common Functionality">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Concepts: Auditing</title>
+        <meta name="description" content="High-level description of how LabVantage audits changes made in the application." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of Auditing</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a> </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDCAuditing">SDC Auditing</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDCAuditingOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#AuditTables">Audit Tables</a>
+                                                </p>
+                                                <p class="index2"><a href="#TraceLogTable">TraceLog Table</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#DynamicAuditing">Dynamic Auditing</a>
+                                                </p>
+                                                <p class="index2"><a href="#DynamicAuditingOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDIMaintenanceExamples">SDI Maintenance 
+                      Examples</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDIAttributesExample">SDI Attributes Example</a>
+                                                </p>
+                                                <p class="index2"><a href="#DataEntryExample">Data Entry Example</a>
+                                                </p>
+                                                <p class="index2"><a href="#ESigPromptExamples">ESig Prompt Examples</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AuditViewPages">AuditView Pages</a> </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#OperationTimestamps">Operation Timestamps</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>LabVantage provides these Auditing utilities:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="#SDCAuditing">SDC Auditing</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="#DynamicAuditing">Dynamic Auditing</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="#AuditViewPages">AuditView Pages</a>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>&#160;<a name="SDCAuditing"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SDC Auditing</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDCAuditingOverview">Overview</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"SDC Auditing" refers to the ongoing processes that record changes made to 
+    SDIs. SDC Auditing is enabled and configured for each SDC by the "Security/Update 
+    Options" for the relevant SDC (see <a href="../docs/maint/sdcs.htm#SecurityUpdateOptions">SDCs 
+    → SDC Primary → Security/Update Options</a>). </p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AuditTables">Audit Tables</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>When you enable Auditing for an SDC, LabVantage creates a duplicate set of 
+    data in an "Audit table". The name of the Audit table is identical to that 
+    of the table supporting the SDC, except that the Audit table name is preceded 
+    by the letter "a" followed by an underscore (such as a_s_sample). The Audit 
+    table tracks each change made to the SDI: </p>
+            <p style="margin-left: 1em;">
+                <img src="../images/base/audittable.jpg" width="484" height="87" />
+            </p>
+            <p>The original table maintains the last changes: 
+  </p>
+            <p style="margin-left: 1em;">
+                <img src="../images/base/audittable2.jpg" width="370" height="47" />
+            </p>
+            <p>With regard to modification of existing records, these are the principal 
+    Auditing columns for each audited record: </p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"ModBy" is the User who last modified the SDI.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"AuditSequence" shows the number of times the table has been 
+        modified. When you change an SDI, the Audit table updates by appending 
+        the new record to its list of old records. The Audit Sequence in the original 
+        SDI then increments to the next highest number.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"TraceLogId" refers to the record in the <a href="#TraceLogTable">TraceLog 
+        table</a>.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TraceLogTable">TraceLog Table</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The TraceLog table maintains a collection of reasons for each change.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="1" cellpadding="5">
+                <tr bgcolor="#EBEBEB">
+                    <td class="linesblk">TRACELOGID</td>
+                    <td class="linesblk">TRACELOGDESC</td>
+                    <td class="linesblk">SDCID</td>
+                    <td class="linesblk">KEYID1</td>
+                    <td class="linesblk">REASON</td>
+                    <td class="linesblk">ACTIVITY</td>
+                    <td class="linesblk">SIGNEDFLAG</td>
+                </tr>
+                <tr>
+                    <td class="lines">68</td>
+                    <td class="lines">Data editing</td>
+                    <td class="lines">Sample</td>
+                    <td class="lines">S-091229-00001</td>
+                    <td class="lines">SampleCreated</td>
+                    <td class="lines">DataEdit</td>
+                    <td class="lines">N</td>
+                </tr>
+                <tr>
+                    <td class="lines">71</td>
+                    <td class="lines">Data editing</td>
+                    <td class="lines">Sample</td>
+                    <td class="lines">S-091229-00001</td>
+                    <td class="lines">Saved Sample</td>
+                    <td class="lines">Save</td>
+                    <td class="lines">Y</td>
+                </tr>
+            </table>
+            <p> These three columns are of particular significance:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Column</b> </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Reason</td>
+                    <td class="lines">This is the reason for the change. If the change requires 
+        an ESig (Electronic Signature), this is the reason you have chosen. If 
+        the change does not require an ESig, the system generates the reason.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Activity</td>
+                    <td class="lines"> This is the system-generated description of the audited 
+        event (such as "DataEdit" or "Save"). This column can be conditionally 
+        populated using the <a href="../docs/wpd05/advancedtoolbarElement.htm#ConcerningSaveButtonActivity">Save 
+        Button Activity</a> property of the <a href="../docs/wpd05/advancedtoolbarElement.htm">advancedtoolbar 
+        Element</a>. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">SignedFlag</td>
+                    <td class="lines">If the change requires an ESig (Electronic Signature), 
+        this value is "Y". If the change does not require an ESig, this value 
+        is "N".</td>
+                </tr>
+            </table>
+            <p>A number of <a href="../actions/index.html">System Actions</a> let you pass 
+    values into these columns using their "auditreason", "auditactivity," and 
+    "auditsignedflag" properties.</p>
+            <p>When records are added or changed, Audit triggers look for a TraceLogId in 
+    the current database session. If found, all records being added or changed 
+    in that transaction are updated with the TraceLogId. This ensures that all 
+    updates in a single transaction have the same TraceLogId.</p>
+            <p>To accomplish this, the TraceLogId is set into the database session using 
+    the stored procedure <span class="code0">lv_app.setappinfotracelog('&lt;tracelogid&gt;')</span>. 
+    After the transaction is complete, the TraceLogId is unset from the database 
+    session. This prevents a TraceLogId from being used in other rows of different 
+    transactions.</p>
+            <p>&#160;</p>
+            <p>&#160;<a name="DynamicAuditing"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Dynamic Auditing</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DynamicAuditingOverview">Overview</a></span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"Dynamic Auditing" is a supplemental auditing feature that records 
+    changes made before saving in the "ActivityLog" table. This feature 
+    is currently supported for the items listed below, and is enabled/disabled 
+    using the property specified for each.</p>
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Element, Page Type, or Policy</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Property and Description</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Dynamic Auditing Example</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>ESig Prompt Example</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a href="../docs/wpd04/MaintenanceFormPageType.htm">MaintenanceForm 
+        Page Type</a>
+                    </td>
+                    <td class="lines"> Dynamic Auditing is configured by the "Enable Dynamic 
+        Audit" property: 
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"> Disables Dynamic Auditing. This is the OOB default 
+              for the Sapphire Product node.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td class="lines">Enables Dynamic Auditing without issuing an ESig 
+              prompt before auditing the changes.</td></tr><tr align="left" valign="top"><td class="lines">Yes (Prompt for Change Reason)</td><td class="lines">Enables Dynamic Auditing and issues an ESig prompt 
+              before auditing the changes. An ESig prompt is issued only when 
+              an existing non-blank value is changed to another value.</td></tr></table></td>
+                    <td class="lines" rowspan="3"><a href="#SDIMaintenanceExamples">SDI Maintenance 
+        Examples</a>
+                    </td>
+                    <td class="lines" rowspan="5"><a href="#ESigPromptExamples">ESig Prompt 
+        Examples</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a href="../docs/wpd05/maintElement.htm">maint Element</a>
+                    </td>
+                    <td class="lines">Dynamic Auditing is configured by the "Enable Dynamic 
+        Audit" property: 
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"> Disables Dynamic Auditing.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td class="lines">Enables Dynamic Auditing without issuing an ESig 
+              prompt before auditing the changes.</td></tr><tr align="left" valign="top"><td class="lines">Yes (Prompt for Change Reason)</td><td class="lines">Enables Dynamic Auditing and issues an ESig prompt 
+              before auditing the changes. An ESig prompt is issued only when 
+              an existing non-blank value is changed to another value.</td></tr><tr align="left" valign="top"><td class="lines">Inherit Page</td><td class="lines">Inherits the value of "Enable Dynamic Audit" 
+              from the Maintenance page (based on the MaintenanceForm Page Type). 
+              This is the OOB default for the Sapphire Product node.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a href="../docs/wpd05/maintattributeElement.htm">maintattribute 
+        Element</a>
+                        <p><a href="../docs/wpd05/sdclinkmaintElement.htm">sdclinkmaint Element</a>
+                        </p>
+                        <p><a href="../docs/wpd05/sdidetailmaintElement.htm">sdidetailmaint Element</a>
+                        </p>
+                    </td>
+                    <td class="lines">Dynamic Auditing is configured by the "Enable Dynamic 
+        Audit" property: 
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"> Disables Dynamic Auditing.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td class="lines">Enables Dynamic Auditing without issuing an ESig 
+              prompt before auditing the changes.</td></tr><tr align="left" valign="top"><td class="lines">Yes (Prompt for Change Reason)</td><td class="lines">Enables Dynamic Auditing and issues an ESig prompt 
+              before auditing the changes. An ESig prompt is issued only when 
+              an existing non-blank value is changed to another value.</td></tr><tr align="left" valign="top"><td class="lines">Inherit maint Element or Page</td><td class="lines">Inherits the value of "Enable Dynamic Audit" 
+              from the maint Element or Maintenance Page (based on the MaintenanceForm 
+              Page Type). This is the OOB default for the Sapphire Product node.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a href="../docs/wpd04/MultiSDIAttributeMaintPageType.htm">MultiSDIAttributeMaint 
+        Page Type</a>
+                    </td>
+                    <td class="lines">Dynamic Auditing is configured by the "Enable Dynamic 
+        Audit" property: 
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"> Disables Dynamic Auditing. This is the OOB default 
+              for the Sapphire Product node.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td class="lines">Enables Dynamic Auditing without issuing an ESig 
+              prompt before auditing the changes.</td></tr><tr align="left" valign="top"><td class="lines">Yes (Prompt for Change Reason)</td><td class="lines">Enables Dynamic Auditing and issues an ESig prompt 
+              before auditing the changes. An ESig prompt is issued only when 
+              an existing non-blank value is changed to another value.</td></tr></table></td>
+                    <td class="lines"><a href="#SDIAttributesExample">SDI Attributes Example</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"><a href="../docs/policies/DataEntryPolicy.htm">Data Entry 
+        Policy</a>
+                    </td>
+                    <td class="lines">Dynamic Auditing is configured by the "Enable Dynamic 
+        Audit of Result Entry" property: 
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">No</td><td class="lines"> Disables Dynamic Auditing. This is the OOB default 
+              for the Sapphire Product node.</td></tr><tr align="left" valign="top"><td class="lines">Yes</td><td class="lines">Enables Dynamic Auditing without issuing an ESig 
+              prompt before auditing the changes.</td></tr><tr align="left" valign="top"><td class="lines">Yes (Prompt for Change Reason)</td><td class="lines">Enables Dynamic Auditing and issues an ESig prompt 
+              before auditing the changes. An ESig prompt is issued only when 
+              an existing non-blank value is changed to another value.</td></tr></table></td>
+                    <td class="lines"><a href="#DataEntryExample">Data Entry Example</a>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b>
+                    </td>
+                    <td class="lines"> In the examples that follow, the ActivityLog has been 
+        filtered to show columns that are relevant to each discussion.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIMaintenanceExamples">SDI 
+          Maintenance Examples</a></span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>When editing Elements in pages based on the MaintenanceForm Page Type, the 
+    ActivityLog can record changes made to the Element before the page is saved. 
+    To see the auditing mechanics, this example uses the sdidetailmaint (dataset) 
+    Element for the Sample Maintenance page (SampleMaint (R5)). We assume Dynamic 
+    Auditing is enabled using an appropriate combination of property values described 
+    in the <a href="#DynamicAuditingOverview">Overview</a> (such as setting "Enable Dynamic Audit" for the MaintenanceForm Page Type to "Yes" for the Sapphire Product node).</p>
+            <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>Create a Sample, but do not add any details to it (such as Tests).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>Add a Test to the Sample, but do not save the page.</td>
+                </tr>
+            </table>
+            <p>If you view the ActivityLog, you will see that it records the change in the 
+    "ActivityType" column ("Detail_Add") even though the page 
+    is not saved:</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_001.png" width="849" height="42" />
+                    </td>
+                </tr>
+            </table>
+            <p>Next:</p>
+            <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>Save the changes.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>Remove a Test, but do not save the page.</td>
+                </tr>
+            </table>
+            <p>The "ActivityType" column shows the change recorded as "Detail_Delete".</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_002.png" width="849" height="62" />
+                    </td>
+                </tr>
+            </table>
+            <p>Reload the page without saving (so the delete never actually happened). Even 
+    though the Test was never actually removed, the ActivityLog continues to show 
+    "Detail_Delete", indicating that the User did (in fact) go through 
+    the removal process in the interface.</p>
+            <p> Note that this also records changes made with the "Move Up" and 
+    "Move Down" buttons. The last row shows the result of moving a selected 
+    Test up one row:</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_003.png" width="921" height="82" />
+                    </td>
+                </tr>
+            </table>
+            <p>Note that the "ActivityGroup" column shows activities that were 
+    done together. In the example below, 3 Tests are added at once without saving, 
+    so they have the same number in the ActivityGroup column. Whenever the values 
+    in ActivityGroup are the same, this means that the changes were done in single 
+    User activity.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_004.png" width="921" height="83" />
+                    </td>
+                </tr>
+            </table>
+            <p>Dynamic Auditing also works on field values. Changing the "Description" 
+    audits the change when you change an existing (non-null) value in a field, 
+    then move focus away from the field.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_010.png" width="773" height="426" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIAttributesExample">SDI Attributes Example</a></span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>When Attribute values are entered for multiple SDIs, the ActivityLog can 
+    record each change before saving. In this example, "Enable Dynamic Audit" 
+    is set to "Yes" for the MultiSDIAttributeMaint Page Type.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_005.png" width="1129" height="322" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataEntryExample">Data Entry Example</a></span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p> Dynamic Auditing can also be done during Data Entry. In this example, "Enable 
+    Dynamic Audit of Result Entry" is set to "Yes" in the Data 
+    Entry Policy. During Data Entry, nothing is audited when you enter or change 
+    a data value while focus is maintained on the cell. The change is recorded 
+    in the ActivityLog when you move focus away from the cell.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_006.png" width="1161" height="304" />
+                    </td>
+                </tr>
+            </table>
+            <p>The example below shows Dynamic Auditing in response to data sent from an 
+    Instrument. </p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_007.png" width="1159" height="375" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ESigPromptExamples">ESig 
+          Prompt</a></span> Examples</h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>"Yes (Prompt for Change Reason)" for the Page Types, Elements, 
+    and Policy described in the <a href="#DynamicAuditingOverview">Overview</a> 
+    issues an ESig prompt when you change an existing (non-null) value in a field 
+    (or Data Entry cell), then move focus away from the field (or cell). Answering 
+    the ESig prompt records the change and reason in the ActivityLog table. An 
+    ESig prompt is not issued if you enter a value into a blank field (or cell). 
+    When ESig Prompt is enabled for detail Elements (as indicated in the <a href="#DynamicAuditingOverview">Overview</a>), 
+    an ESig prompt is not triggered each time a row is moved up or down. </p>
+            <p>Here is an example of an ESig prompt configured in a Maintenance Form:</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_008.png" width="740" height="638" />
+                    </td>
+                </tr>
+            </table>
+            <p>Here is an example of an ESig prompt configured for Data Entry:</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/DynamicAuditing_009.png" width="740" height="472" />
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="AuditViewPages"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          AuditView Pages</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Audit information is rendered by "AuditView" pages. These open for a selected 
+    SDI when the "View Audit" button is clicked. This button is rendered 
+    only on pages that support SDC Auditing (enabled and configured for each SDC 
+    by the "Security/Update Options" for the relevant SDC (see <a href="../docs/maint/sdcs.htm#SecurityUpdateOptions">SDCs 
+    → SDC Primary → Security/Update Options</a>) and are configured 
+    to include this button in the page's <a href="../docs/wpd05/advancedtoolbarElement.htm">advancedtoolbar 
+    Element</a>.</p>
+            <p> AuditView pages show changes recorded by both the <a href="#SDCAuditing">SDC 
+    Auditing</a> and <a href="#DynamicAuditing">Dynamic Auditing</a> processes 
+    (but only if Dynamic Auditing is enabled as described in the <a href="#DynamicAuditingOverview">Dynamic 
+    Auditing Overview</a>). If Dynamic Auditing is enabled, changes recorded through 
+    Dynamic Auditing are identified by the icons below. Clicking an icon shows 
+    the activity recorded by Dynamic Auditing in the ActivityLog table as shown 
+    in the examples in <a href="#DynamicAuditing">Dynamic Auditing</a>. </p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk" width="170"><b>Dynamic Auditing Icon</b>
+                    </td>
+                    <td class="linesblk" width="120"><b>Type of Activity</b>
+                    </td>
+                    <td class="linesblk"><b>Description of Activity</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Green double chevron</td>
+                    <td class="lines">General Activity</td>
+                    <td class="lines">A change made to a field was the only change recorded. 
+        For example, if you make a single change to a Sample Description and save 
+        without changing anything else, this creates a record in the Audit table 
+        (for SDC Auditing) as well as a record in the ActivityLog (for Dynamic 
+        Auditing).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Orange double chevron</td>
+                    <td class="lines">Special Activity</td>
+                    <td class="lines">Several changes were made to a field before saving. For 
+        example, if you change a Sample Description several times before saving, 
+        the Audit table records the last change, but the ActivityLog records all 
+        changes made to the Description prior to the save.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Red double chevron</td>
+                    <td class="lines">Unsaved Activity</td>
+                    <td class="lines">Changes were made to one or more fields but the page was 
+        exited without saving. This can convert to a Special Activity when another 
+        User (or the same User) revisits the page, makes other changes, then saves. 
+        Note that the ActivityLog records an ActivityDate value. If no record 
+        was cut after the ActivityDate, that audit activity is an Unsaved activity.</td>
+                </tr>
+            </table>
+            <p>These scenarios are shown in the example below. A new Sample is created and 
+    the following edits are made in the Sample Maintenance page:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>First, a "General Activity" is performed. The Description 
+        is changed from (null) to "Initial Edit", then the page is saved.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>Next, a "Special Activity" is performed. The Description is 
+        changed from "Initial Edit" to "Secondary Edit". The 
+        User tabs out of the field, but re-enters and changes the Description 
+        again to "Tertiary Edit", then saves the page.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>3.</td>
+                    <td>Finally, an "Unsaved Activity" is performed. The Decription 
+        is changed from "Tertiary Edit" to "Quaternary Edit". 
+        The User then navigates out of the page without saving.</td>
+                </tr>
+            </table>
+            <p>The Audit tables for SDC Auditing show the changes between saves: the initial 
+    Sample creation, the change to "Initial Edit", and the change to 
+    "Tertiary Edit". Note that the change to "Secondary Edit" 
+    in step 2 is not shown.</p>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/AuditViewPage_001.png" width="761" height="388" />
+                    </td>
+                </tr>
+            </table>
+            <p>Clicking the Dynamic Auditing icon shows the changes recorded in the ActivityLog:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>The "General Activity" resulting from the first Description 
+        change from (null) to "Initial Edit" followed by a save.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>The "Special Activity" resulting from the change from "Initial 
+        Edit" to "Secondary Edit", tabbing out and back in, changing 
+        to "Tertiary Edit", then saving.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>3.</td>
+                    <td>The "Unsaved Activity" resulting from the change from "Tertiary 
+        Edit" to "Quaternary Edit" and exiting page without saving.</td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/auditing/AuditViewPage_002.png" width="746" height="567" />
+                    </td>
+                </tr>
+            </table>
+            <p>The Auditview Page contains these additional features:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Clicking the row banner shows/hides the audit section to provide an 
+        alternative to clicking the +/- icons.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Rows are highlighted onMouseOver.</td>
+                </tr>
+            </table>
+            <p>The following toolbar buttons are provided:</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Toolbar Button</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Toggle View</td>
+                    <td class="lines"> Toggles between the view shown in the previous example 
+        (chronological changes) to an "AuditRow" view as shown below. 
+        Columns that have all values as (null) are ignored in this view. Changed 
+        values between SDC Auditing recorded in the Audit table are highlighted. 
+        <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../images/auditing/AuditViewPage_003.png" width="761" height="365" /></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Expand All<br />
+        Collapse All</td>
+                    <td class="lines">Expands/collapses all sections.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Print</td>
+                    <td class="lines">Opens a browser print dialog.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Close</td>
+                    <td class="lines">Closes the browser window.</td>
+                </tr>
+            </table>
+            <p>&#160;&#160;</p>
+            <p><a name="OperationTimestamps"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Operation Timestamps</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>"Operation Timestamps" are recorded for several SDCs. These record 
+    information that identifies when a User executed a specific operation (such 
+    as transitioning an SDI to "Cancelled" state).&#160;The SDCs listed 
+    below provide the specified timestamps out-of-the-box.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>SDC</b>
+                    </td>
+                    <td class="linesblk"><b>Timestamp Column</b> </td>
+                    <td class="linesblk"><b>Populated when transitioning to:</b>
+                    </td>
+                    <td class="linesblk"><b>Cleared when:</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines" rowspan="2">Batch</td>
+                    <td class="lines"> CancelledDt, CancelledBy</td>
+                    <td class="lines"> Cancelled</td>
+                    <td class="lines">UnCancelled</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">HoldDt, HoldBy</td>
+                    <td class="lines">OnHold</td>
+                    <td class="lines">Off Hold</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines" rowspan="2">Request</td>
+                    <td class="lines"> CancelledDt, CancelledBy</td>
+                    <td class="lines"> Cancelled</td>
+                    <td class="lines"> UnCancelled</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">HoldDt, HoldBy</td>
+                    <td class="lines">OnHold</td>
+                    <td class="lines">Off Hold</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">DataSet<br />
+        (SDIData)</td>
+                    <td class="lines">StartedDt, StartedBy</td>
+                    <td class="lines"> InProgress</td>
+                    <td class="lines">N/A</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines" rowspan="2">SDIWorkitem</td>
+                    <td class="lines"> StartedDt, StartedBy</td>
+                    <td class="lines">InProgress</td>
+                    <td class="lines">N/A</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">CancelledDt, CancelledBy</td>
+                    <td class="lines"> Cancelled</td>
+                    <td class="lines">UnCancelled</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Sample</td>
+                    <td class="lines">CancelledDt, CancelledBy</td>
+                    <td class="lines">Cancelled</td>
+                    <td class="lines">UnCancelled</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </div>
+    </body>
+</html>

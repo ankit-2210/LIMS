@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Empower Connector User Interface</title>
+        <meta name="description" content="Describes how to use the LabVantage Empower Connector for bidirectional communication between LabVantage and the Waters Empower Chromatography Data System." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Empower Connector</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p class="style1">&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a> </p>
+                                                <p class="index2"><a href="#OverviewDescription">Description</a>
+                                                </p>
+                                                <p class="index2"><a href="#Architecture">Architecture</a>
+                                                </p>
+                                                <p class="index2"><a href="#EmpowerClient">Empower Client</a>
+                                                </p>
+                                                <p class="index2"><a href="#EmpowerServer">Empower Server</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Download">Download</a>
+                                                </p>
+                                                <p class="index2"><a href="#DownloadOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#Authentication">Authentication</a>
+                                                </p>
+                                                <p class="index2"><a href="#DownloadOptions">Download Options</a>
+                                                </p>
+                                                <p class="index2"><a href="#AQCMode">AQC Mode</a>
+                                                </p>
+                                                <p class="index2"><a href="#MappingPage">Mapping Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#CandidateMode">Candidate Mode</a>
+                                                </p>
+                                                <p class="index2"><a href="#ConfirmationPage">Confirmation Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#Blocking">Blocking</a>
+                                                </p>
+                                                <p class="index2"><a href="#ComponentTableAssociation">Component 
+                      Table Association</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Upload">Upload</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadConfirmationPage">Upload Confirmation Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadPreviewPage">Upload Preview Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadAcknowledgementPage">Upload Acknowledgement Page</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExternalReference">External Reference</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadviaSignoff">Upload via Signoff</a>
+                                                </p>
+                                                <p class="index2"><a href="#ReUploadingResults">Re uploading Results</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>&#160;</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="Overview"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview </span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OverviewDescription">Description</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Empower connector provides two-way communication between LabVantage and 
+  the Waters Empower Chromatography Data System. Empower SampleSetMethods 
+  are created in the current Empower project by downloading pending samples to 
+  Empower. Similarly LabVantage test results are uploaded back to LabVantage.</p>
+        <p>This system supports two modes of operation:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>AQC Mode is used when the sequence is first defined in LabVantage prior 
+      to downloading to the SampleSetMethod.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Candidate Mode is used when selection of samples to include in the SampleSetMethod 
+      is left to the discretion of the Chromatographer.</td>
+            </tr>
+        </table>
+        <p>This system has three major components:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Empower Toolkit Application<br />
+      This is an application invoked from Empower to communicate with LabVantage 
+      for downloading and uploading. These applications are written using the 
+      Empower Toolkit for accessing the Empower database.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>EmpowerUpload Action<br />
+      This is a LabVantage Action that is responsible for persisting results.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>EmpowerPolicy<br />
+      This is a LabVantage Policy that configures details for options for downloading 
+      and uploading, along with other configurable rules.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Architecture">Architecture</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>While one-to-one communication between a single Empower system and a single 
+  LabVantage system may be the norm, this Empower connector also supports from 
+  a single LabVantage server, multiple Empower systems. Each Empower system may 
+  also support multiple Empower Projects. These are diagrammed below:</p>
+        <p>
+            <img src="../../images/empower/EmpowerArchitecture001.png" width="450" height="293" alt="" />
+        </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="EmpowerClient">Empower Client</a></b> </td>
+            </tr>
+        </table>
+        <p>The following diagram is a high level view of the overall architecture of the 
+  system.</p>
+        <p>
+            <img src="../../images/empower/EmpowerArchitecture002.png" width="755" height="337" alt="" />
+        </p>
+        <p>Each Empower System can call an Upload or Download Toolkit application. This 
+  application can be called from either the Empower client application (From the 
+  toolkit menu) or from a Desktop shortcut. When called from the Empower client 
+  application, all log-in information for Empower is provided. However, if launched 
+  externally then the application prompts for any Empower log-in information. 
+  The Empower Toolkit applications embed a browser control that is 
+  used to show familiar LabVantage web pages.</p>
+        <p>The log-on to LabVantage is managed through our LOM (LabVantage
+Object Model) library that uses our web services architecture to pass your RSA-encrypted credentials and subsequently receive a connection id token. The Toolkit
+applications either allow storage of the username and password (encrypted) in
+configuration files, or can prompt for missing information. For example in
+Upload scenarios, a system account for LabVantage can be configured and the
+relevant username for the results picked from the result record. Whereas for
+Download, the username and password can be prompted for on a shared client or
+configured for a particular LabVantage user if a single sign on is used for the Empower system.</p>
+        <p>The diagram above also shows the LabVantage Event Service which
+runs an Empower Polling routine that looks for new Empower "Sign Offs" and uses the
+upload Toolkit application in a silent mode to send the data to LabVantage. An Empower "Sign Off" is a standard way of signaling that the data is complete and valid. The
+LabVantage Event Config is an application that sits in the Windows System Tray
+that allows configuration of the Event service and in turn the Polling. In
+small scale client only Empower systems then this service can be run on the
+single client.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="EmpowerServer">Empower 
+      Server</a></b> </td>
+            </tr>
+        </table>
+        <p>In Empower Server based architectures, The LabVantage Event Service can be 
+  installed on an Empower Server and not on the individual clients. This can then 
+  poll for sign offs from all projects for that Empower system.</p>
+        <p>&#160;</p>
+        <p><a name="Download"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Download </span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DownloadOverview">Overview</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Download application (EmpowerDownload.exe) is launched from the Empower 
+  Toolkit menu item as shown here. The toolkit menu will either be labeled 
+  Applications if created by LabVantage, or it will be combined with any existing 
+  menu. This is supported from both the ProInterface and the QuickStart User 
+  Interfaces regardless of which table is currently selected.</p>
+        <p>
+            <img src="../../images/empower/image004.PNG" width="790" height="168" alt="" />
+        </p>
+        <p>The Download application is used to create a new Empower SampleSetMethod (SSM). 
+  This SSM will ultimately be used to acquire a new SampleSet, which will get 
+  processed, and then uploaded using the Upload application.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Authentication">Authentication</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>As mentioned in the Architecture section above, upon executing the Download application (or the upload application), 
+  you may be presented with the login page shown below:</p>
+        <p>
+            <img src="../../images/empower/image005.PNG" alt="" />
+        </p>
+        <p>Depending on what is configured in the download configuration file, the system 
+  may automatically complete the Username and Database. If the password is configured 
+  as well, this sign on window is automatically bypassed (see <a href="EmpowerConnectorConfiguration.htm#DownloadUploadApplicationConfiguration">Download/Upload 
+  Application Configuration</a>).</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DownloadOptions">Download Options</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>After authenticating, the first panel 
+  of the Download application wizard is shown.</p>
+        <p>
+            <img src="../../images/empower/image006.PNG" alt="" />
+        </p>
+        <p>The user must make 4 elections on this page before
+proceeding in the wizard.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">1.</td>
+                <td> The download mode must be chosen. This defines how the samples from LIMS 
+      are chosen. There are two options that are covered in the following sections <a href="#AQCMode">AQC Mode</a> and <a href="#CandidateMode"> Candidate Mode</a>.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">2.</td>
+                <td> Name the new SampleSetMethod. You have two choices:</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">a.</td>
+                <td> The system generates a unique SampleSetMethod ID of SSM_nnnnnn using 
+      a global counter on the LabVantage server.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">b.</td>
+                <td> The user enters a unique name for this SampleSetMethod in the Current 
+      Empower Project.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">3.</td>
+                <td> Choose a Base SampleSetMethod. This is the SampleSetMethod that is cloned 
+      in creation of the new SampleSetMethod that is being created. The user must 
+      choose the correct Base SampleSetMethod depending on the Chromatography 
+      that is to be performed. 
+      <p>This base SampleSetMethod:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Can contain all features commonly supported by Empower SampleSetMethods. 
+            Any and all details expressed in this Base SampleSetMethod are reflected 
+            in the new SampleSetMethod. The new SampleSetMethod that 
+            is created can also be edited to supply any required details.</td></tr><tr align="left" valign="top"><td>•</td><td>Is commonly sized for the maximum number of SampleSetLines. The 
+            download wizard will update the LIMS IDs corresponding to each of 
+            the Inject Samples or Standards functions. But the download wizard 
+            will not add (or remove) any of the SampleSetLines. Therefore, the 
+            Base SampleSetMethod must be sized for the maximum.</td></tr><tr align="left" valign="top"><td>•</td><td> Must be named with the prefix TMP_ such that this first panel will 
+            present a list of the Base SampleSetMethods to choose.</td></tr></table></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">4.</td>
+                <td> Choose the Chromatography Rules that will be followed. This chooses which Empower Policy configuration setting to follow. Typically 
+      a system may have one set of configured rules. But the capability is provided 
+      to allow the user to choose when multiple sets apply to the current Empower 
+      project. These rules define how: 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Download mappings are to be handled.</td></tr><tr align="left" valign="top"><td>•</td><td>Upload mappings are to be handled.</td></tr><tr align="left" valign="top"><td>•</td><td>Upload options with respect to how various PeakTypes are to be handled.</td></tr><tr align="left" valign="top"><td>•</td><td>Mappings to the various Empower columns are to be handled.</td></tr></table><p>See <a href="EmpowerConnectorConfiguration.htm#PolicyOverview">Policy Overview</a>.</p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AQCMode">AQC Mode</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>AQC mode will associate a single LabVantage QCBatch to the Empower SampleSetMethod. 
+  This requires the defining the QCBatch in advance. The QCBatch would 
+  have already completed the following before downloading to the SampleSetMethod:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Defined the different positions in the sequence that are Standards vs. 
+      Unknowns: 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>AQC Duplicates, Spikes, Blanks and Unknowns are handled by the Empower 
+            Connector mapping to the Inject Sample SampleSetLines.</td></tr><tr align="left" valign="top"><td>•</td><td>AQC Standards are mapped to either the Inject Standard or Inject 
+            Controls SampleSetLines.</td></tr><tr align="left" valign="top"><td>•</td><td>AQC Controls are mapped to the Inject Control SampleSetLines.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The AQC QCSampleTypes for each of the Standard QCSampleType would already 
+      have reference to the ReagentLot used as that Standard. This ReagentLot 
+      would know the actual concentrations for each of the parameters of the standard. 
+      These get download to the Empower Component table</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> If required, the AQC QCBatch would have data entered for the preparation 
+      datasets corresponding to each of the samples. Typically this is where one 
+      enters Sample Weights, Sample Dilutions, or any other information that may 
+      want to be downloaded to Empower in the creation of the SmapleSetMethod.</td>
+            </tr>
+        </table>
+        <p>The advantages of this AQC Mode are</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Full features of AQC still apply including all AQC Calculations, Evaluation 
+      and QCBatch review.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Empower Result and Peak data is uploaded for the Standard samples in addition 
+      to the unknown samples. This is useful, and needed, if you intend to upload 
+      suitability results to LIMS rather than just keeping that in Empower.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>AQC Supports analyst assignment. If your laboratory workflow requires 
+      it, you can have one person define the required QCBatches to be assigned 
+      to the chromatographer for downloading.</td>
+            </tr>
+        </table>
+        <p>The disadvantages of this AQC Mode are</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Requires definition of the master data to map out the structure of the 
+      QCBatch expressed in the QCMethod </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Base SampleSetMethods 
+    should express a similar structure to the QC Batch.</td>
+            </tr>
+        </table>
+        <p>In AQC Mode the second panel of the Download wizard presents a QCBatch selection 
+  page. Shown here is the QCBatch selection page (Webpage=QCBEmpowerLookup).</p>
+        <p>
+            <img src="../../images/empower/image007.PNG" alt="" />
+        </p>
+        <p>Only QCBatches that have the Initial or Inprogress statuses are shown. Prepping 
+  the QCBatch would set the status to InProgress. When the QCBatch does not require 
+  prepping, the status is set to Initial. The user is responsible in distinguishing 
+  between a Prepped Batch and a Batch that requires Prepping. Shown are the number 
+  of QCBatch positions that have been prepped.</p>
+        <p>Only QCBatches that have not been previously download are shown. This is controlled 
+  by checking the qcbatch.blockFlag which is set to a Y when it is downloaded 
+  (see <a href="#Blocking">Blocking</a>).</p>
+        <p>Shown in the Lookup page are the following columns:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>QCBatch ID: Unique Identifier for the QCBatch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Description: Description of the QCBatch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Status: Initial or InProgress.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Creation Date: Date the Batch is created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Assigned Analyst: Suggested or assigned analyst for this QCBatch (Not 
+      used in the above screen shot.)</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Positions: Total number of positions in the QCBatch.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Positions Prepped: Total number of positions prepped in the QCBatch. Should 
+      match the total positions when all Prepped.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>QCMethod: Method used to create this QCBatch.</td>
+            </tr>
+        </table>
+        <p>After choosing a QCBatch, click Next to proceed to the <a href="#MappingPage">Mapping 
+  Page</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MappingPage">Mapping Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The next page of the wizard is the Mapping page (shown here): </p>
+        <p>
+            <img src="../../images/empower/image008.PNG" alt="Mapping Page" />
+        </p>
+        <p>The mapping page contains 3 areas:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Top Left section: Shows the LabVantage object which is either the QCBatch 
+      chosen or the working set of the candidate samples chosen in <a href="#CandidateMode">Candidate 
+      Mode</a>. This section will show information about each of the samples including 
+      its SampleID, the SampleWeight (assuming the Sample Prep has entered a sample 
+      Weight). and in the case of standard samples the appropriate standard level 
+      for those standards. In AQC Mode the standard level may be specified in 
+      the QCMethod, and is designed to align with the Empower SampleSetLine.StandardLevel.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Bottom Left Section: Depending on the Operation Mode (AQC or Candidate), 
+      this section shows information about the working set of standards.
+<table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>In AQC mode, this section shows the QCBatch SampleTypes corresponding 
+            to the Standard Samples.</td></tr><tr align="left" valign="top"><td>•</td><td>In Candidate mode, this section simply shows the working set of 
+            the chosen Reagent Lots to be used for the Standards.</td></tr></table><p>Mapping the Bottom Left Section to the Inject Standards SampleSetLines 
+        will not post Empower Result and Peak data to the Standard samples.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Right Section: Shows the full structure of the SampleSetMethod that is 
+      about to be created. Remember this is based on the Base SampleSetMethod 
+      that is cloned. Shown for each SampleSetLine are: 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Line Number: Sequence number</td></tr><tr align="left" valign="top"><td>•</td><td>Empower Function: Only Injection Samples and Standards are enabled. 
+            Other functions are not manually selectable.</td></tr><tr align="left" valign="top"><td>•</td><td>From: Indicator to show from which line of the Top Left section 
+            this sample has been mapped.</td></tr><tr align="left" valign="top"><td>•</td><td>Vial: Vial number of the AutoSampler as defined in the Base SampleSetMethod.</td></tr><tr align="left" valign="top"><td>•</td><td>Level: Standard level of the calibration sample as defined in the Base SampleSetMethod. 
+            This is used to match against the Standard Level of the Standard Samples 
+            in the Top Left section.</td></tr><tr align="left" valign="top"><td>•</td><td>LIMS ID: Mapped SampleID or the Reagent Lot (Consumable Lot) ID.</td></tr><tr align="left" valign="top"><td>•</td><td>Injs Number of Injections as defined in the Base SampleSetMethod.</td></tr></table><p>Additional columns can be configured to also be presented as configured 
+        in the Empower Policy.</p><p>Note: None of the cells on the Right Section may be modified (see <a href="#MappingPage">Mapping 
+        Page</a>).</p></td>
+            </tr>
+        </table>
+        <p>Next you will associate a line from the left side to a line 
+  on the right side. Provided are the following buttons:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Map Selected: moves the selected Left side row to the selected right 
+      side row. 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>From the Top Left section the number of selected rows much match, 
+            and you can only select from like to like. That is only from Unknowns 
+            to the Inject Sample rows, and from Standards to the Inject Standard 
+            rows.</td></tr><tr align="left" valign="top"><td>•</td><td>From the Bottom Left section, if one row selected at a time, then 
+            that row may be mapped to multiple Standard SampleSetLines on the 
+            right section. Or if multiple rows are selected, then the number of 
+            selected rows much match the number selected on the right section.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Map All: Maps all unmapped rows from the Top Left section to the Right 
+      Section algorithmically matching Standards to the Inject Standard SampleSetLines, 
+      and Unknowns to the Inject Sample SampleSetLines.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>UnmapSelected: Undo the selected maps for individual SampleSetLines.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Unmap All: Undo all previously assigned maps in the SampleSetMethod. 
+    </td>
+            </tr>
+        </table>
+        <p>Drag &amp; Drop</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>As an alternative to using the Map Selected button, you can also 
+      use Drag and drop to take any Sample from the Top Left Section to the Right 
+      section.</td>
+            </tr>
+        </table>
+        <p>Click the Create SampleSetMethod button to persist the new method 
+and direct you to the <a href="#ConfirmationPage">Confirmation Page</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CandidateMode">Candidate Mode</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Candidate mode permits the chromatographer to choose qualified sample tests 
+  to be chosen to be added to the Empower SampleSetMethod. </p>
+        <p>Candidate mode puts more power in the hands of the
+Chromatographer in choosing the samples and reagent/consumable lots to be chosen to be
+downloaded to the Empower SampleSetMethod</p>
+        <p>The chromatographer chooses samples to be mapped to the individual Inject Samples 
+  SampleSetLines. Specifically, chosen are individual instances of the LabVantage 
+  Test object named sdiworkitem.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If required, the sdiworkitem would have data entered of its preparation 
+      datasets. Typically this is where one enters SampleWeights, Sample Dilutions, 
+      or any other information that may want to be downloaded to Empower in the 
+      creation of the SampleSetMethod.</td>
+            </tr>
+        </table>
+        <p>The chromatographer chooses ReagentLots that are to be mapped to the individual 
+  Inject Standard or Inject Control SampleSetLines. These ReagentLots have been 
+  properly qualified such that they contain the actual concentrations of each of 
+  the parameters. This gets download to the Empower component table. </p>
+        <p>The advantages of this Candidate mode are:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The chromatographer determines which samples are to be tested in this 
+      SampleSetMethod without and prebuilt structure in LIMS ahead of time.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>No need to replicate the injection structure expressed in the Base SampleSetMethod 
+      also in the LabVantage master data.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Although a QCBatch is not used in Candidate mode, the system will automatically 
+      create a QCBatch representing the generated SampleSetMethod. This is a light 
+      weight QCBatch in that it does not use a QCMethod, and therefore, no AQC 
+      calculations, evaluations, or review is required. Used only to track the 
+      order of the samples as they were processed by Empower.</td>
+            </tr>
+        </table>
+        <p>The disadvantages of this Candidate Mode are:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>There is no support for uploading Empower Result and Peak data for the 
+      QC samples such as blanks, standards, and controls. It is only the unknown samples that receive uploaded results.</td>
+            </tr>
+        </table>
+        <p>In Candidate Mode, from the Mapping page, you can iteratively choose additional 
+Unknown Samples and Reagent/Consumable Lots</p>
+        <p>Unknown samples are chosen by clicking the Add button on the Mapping page to 
+  open the Workitems Lookup page (Webpage=SDIWIEmpowerLookup) shown here.</p>
+        <p>
+            <img src="../../images/empower/image009.PNG" alt="" />
+        </p>
+        <p>This lookup page displays Sample IDs. However, you are 
+  actually choosing Tests (sdiworkitems) from those samples. Sample SDIWorkitems will be shown if they...</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Have a DatasetStatus of either Initial or Inprogress</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Have not already been assigned to a QCBatch</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Have not been previously downloaded. This is controlled by checking 
+      the sdidata.blockFlag which is set to a Y when it is downloaded (see <a href="#Blocking">Blocking</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Have completed the Preparation Dataset if the test requires Preparation.</td>
+            </tr>
+        </table>
+        <p>Shown in the Lookup page are the following columns</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Sample: Unique Identifier for the Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Description: Description of the Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Sample Status: Initial, Received or InProgress.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>TestMethod: ID of the Test (workitemid).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Version: Version number of the workitem.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Instance: Instance number of the sdiworkitem on this sample. A test can 
+      exist multiple times on a single sample, as is the case when the entire 
+      test needs to be retested.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>TestStatus: Overall status of the test considering the rollup status 
+      of each of the DatasetStatus.</td>
+            </tr>
+        </table>
+        <p>Shown in the Lookup page are a number of queries that may be configured on 
+  this system. When a query is selected, the resulting list of tests 
+  is filtered additionally by the above set of automatic restrictions.</p>
+        <p>Tick to select one or more rows. Click Select &amp; Return to return to the Mapping page.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConfirmationPage">Confirmation
+Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Before exiting the Download application, a preview page of the new SampleSetMethod 
+  is shown.</p>
+        <p>
+            <img src="../../images/empower/image010.PNG" alt="" />
+        </p>
+        <p>By clicking the Finish button, the DownLoad application is
+closed and the SampleSetMethod editor is opened.</p>
+        <p>As a result of an Empower Toolkit bug, you will get the
+following message box on opening the SampleSetMethod editor.</p>
+        <p>
+            <img src="../../images/empower/image011.PNG" alt="" />
+        </p>
+        <p>To continue, click Yes.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Blocking">Blocking</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The system automatically will track what objects have been successfully sent 
+  to Empower. Both at the QCBatch and individual sdidata records.</p>
+        <p>This is done via setting both the qcbatch.BlockFlag and the sdidata.BlockFlag 
+  to a Y.</p>
+        <p>When blocked, won't the object be permitted to be downloaded to another Empower 
+  SmapleSetMethod, but also that the LabVantage data entry page will not permit 
+  entry of Results for the object that is sent to Empower for processing.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Block is set upon successfully creating a new SampleSetMethod on the 
+      download.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Block is cleared upon successfully processing the full SampleSet on 
+      the upload. When the QCBatch status transitions to Completed.</td>
+            </tr>
+        </table>
+        <p>Occasionally, you may need to manually clear the blocks on a QCBatch. The QCBatch 
+  List page provides a system admin button to Reset Blocks. This will automatically 
+  unblock the sdidata.BlockFlag for those sdidata records of the QCBatch.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ComponentTableAssociation">Component Table Association</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Throughout this connector the Empower Peak and the LabVantage dataitem are 
+  mapped. They may be mapped by either of these methods:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Associating the Empower PeakName to the LabVantage ParamID.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Associating the Empower PeakName to the ParamListItem.ParamAlias for that 
+      ParamID.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Upload"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Upload </span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadOverview">Overview</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Upload application (EmpowerUpload.exe) is launched from the Empower Toolkit 
+  menuitem Upload to LabVantage. This is supported from both the ProInterface 
+  and the QuickStart User Interfaces.</p>
+        <p>&#160;</p>
+        <p>The Upload application is used to post results back to LabVantage. This application 
+  runs in two modes:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">1.</td>
+                <td> Manually: Through the Empower User interface, working on the selected 
+      Empower context. Supported are the following contexts.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">a.</td>
+                <td> SampleSet: Uploads the latest Result objects for each Injection/Channel 
+      across the entire SampleSet. Only a single SampleSet supported.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">b.</td>
+                <td> ResultSet: Uploads the latest Result objects for each Injection across 
+      the entire ResultSet. Only a single ResultSet supported.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">c.</td>
+                <td> Result: Uploads individual selected Result objects. But all must be from 
+      a single homogeneous SampleSet.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">2.</td>
+                <td> OnSignoff: When installed on an Empower server, the LabVantage Event 
+      service can be configured to detect the presence of a new signoff. This 
+      causes the corresponding Result object to be uploaded to LabVantage (see 
+      <a href="#UploadviaSignoff">See Upload via Signoff</a>).
+      
+      </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadConfirmationPage">Upload Confirmation Page</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>After authenticating your credentials against the LIMS User list, the first panel of 
+the Upload application wizard is shown.</p>
+        <p>
+            <img src="../../images/empower/image012.PNG" alt="" />
+        </p>
+        <p>Presented on this page is a confirmation that the
+correct Empower data was selected for uploading the results.</p>
+        <p>The check box Verbose Mode is used if you wish to preview the data after clicking Next. If not, 
+  the results are automatically sent to LabVantage.</p>
+        <p>Hit the Next button. If the Verbose Mode was checked this will take you to 
+  the Preview Page. If not, the data will be uploaded, and the outcome of the 
+  upload (success or failure) is show on the final page.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadPreviewPage">Upload 
+        Preview Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If the Verbose Mode is checked, the Upload Preview page will show all data 
+  that needs to be uploaded.</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">Depending on the size of the upload, presentation of the Preview page 
+  can take some time.</td>
+            </tr>
+        </table>
+        <p>The Preview page is shown here.</p>
+        <p>
+            <img src="../../images/empower/image014.PNG" alt="" />
+        </p>
+        <p>Shown on the Preview page are 4 recordsets containing data:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>SampleSet: a one row recordset containing information related to the Empower 
+      SampleSet object. Information shown is generated based on the upload mappings 
+      for the SampleSet object.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>SampleSetLines: a recordset with each row representing an individual Empower 
+      SampleSetLine object. Information shown is generated based on the upload 
+      mapping for the SampleSetLine. Internally, Empower does not provide access 
+      to the SampleSetLine object. The information is combined from the Empower 
+      Result object that is common across all results of the SampleSetLine.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Results: a recordset with each row representing an individual Empower 
+      Result object. Information shown is generated based on the upload mappings 
+      for the Result object. Note, the result object also has access to the information 
+      stored at the Injection and InjectionChannel objects.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Peaks: a recordset with each row representing an individual Empower Result 
+      object. Information shown is generated on based on the upload mappings for 
+      the Peak object.</td>
+            </tr>
+        </table>
+        <p>After reviewing the data, hit the Upload button to call the action to save 
+  the results. In manual mode, the upload occurs with wait. The outcome is shown 
+  on the Upload Acknowledgement page.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadAcknowledgementPage">Upload 
+        Acknowledgement Page</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The last page of the Upload application shows success or failure as a result 
+  of the upload. </p>
+        <p>Click the Finish button to exit the Upload Application.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExternalReference">External Reference</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Empower SampleSet has reference to the QCBatch in one of the custom Empower 
+  Fields. Similarly, the LabVantage system has reference to the Empower objects 
+  from which they are associated. Automatically the QCBatch.ExternalReference 
+  and the sdidataitem.ExternalReference provide this association.</p>
+        <p>The s_qcbatch.ExternalReference is a string that is of the
+format</p>
+        <p class="code1">Project=&lt;project&gt;; database=&lt;database&gt;; samplesetname=&lt;sampleset&gt;;</p>
+        <p>The sdidataitem.ExternalReference is a string that is of the
+format</p>
+        <p class="code1">project=&lt;project&gt;; database=&lt;database&gt;; samplesetname=&lt;sampleset&gt;; 
+  resultsetid=&lt;resultsetid&gt;; resultid&lt;resultid&gt;; channelid&lt;channelid&gt;; 
+  Added=&lt;Y&gt; </p>
+        <p>Where</p>
+        <p style="margin-left: 2em">&lt;project&gt; is the name of the Empower project</p>
+        <p style="margin-left: 2em">&lt;database&gt; is the name of the Empower database</p>
+        <p style="margin-left: 2em">&lt;sampleset&gt; is the name of the SampleSet</p>
+        <p style="margin-left: 2em">&lt;resultsetid&gt; is the identifier of the ResultSet 
+  for this data,</p>
+        <p style="margin-left: 2em">&lt;resultid&gt; is the identifier of the Result for 
+  which this result came from, and</p>
+        <p style="margin-left: 2em">&lt;channelid&gt; is the identifier of the channel from which the result came.</p>
+        <p style="margin-left: 2em">&lt;added&gt; identifies those SDI data items that were added on the fly.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadviaSignoff">Upload via Signoff</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>As an alternate to using the Manual Upload application, the system may be 
+  setup to automatically detect the Empower Signoffs and upload the signed off 
+  results.</p>
+        <p>The LabVantage Event Service will automatically poll for these signoffs. Here's 
+  how it works.</p>
+        <p>The poller makes a connection to a "Master" Empower project. Typically 
+  this could be the top level project in the project hierarchy. From this Master 
+  project, the poller gets access to all Empower sub-projects. Based on the project 
+  status, if it is Unlocked, or Process Only Locked, then the project will be 
+  processed. Lock statuses of ReadOnly Lock and FullProject Lock are bypassed.</p>
+        <p>The poller works in cycles. For each cycle, it starts by connecting to the 
+  Master Project.</p>
+        <p>For each project processed, the poller does the following on each cycle.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">1.</td>
+                <td> Loads the last SignOffID processed for that project.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">2.</td>
+                <td> Finds all signoffs after that SignOffID.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">3.</td>
+                <td> Depending on the configuration, either signoff 1 or signoff 2 is processed.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">4.</td>
+                <td> Depending on the configuration, only process the signoff which has the 
+      correct Signoff reason.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">5.</td>
+                <td> Filter out those signoffs for SampleSets not connected to LIMS. This 
+      is done by examining the eu_PolicyNode column. Only Results of SampleSets 
+      which are non blank are processed.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">6.</td>
+                <td> Group the Results by distinct SampleSets.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">7.</td>
+                <td> Determine the user to Impersonate when uploading the results. This is 
+      configurable. Options include:</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">a.</td>
+                <td> Processing signoff1, impersonating Signoff1 User.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">b.</td>
+                <td> Processing signoff2, impersonating Signoff2 User.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">c.</td>
+                <td> Processing signoff2, impersonating First Signoff1 User.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">8.</td>
+                <td> Call the Upload application in silent mode to post the results to LabVantage 
+      for a single SampleSet, and Impersonating user at a time. </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">9.</td>
+                <td> Wait for the Upload application to complete, pause for a configurable 
+      inter SampleSet duration, and go process the next SampleSet.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">10.</td>
+                <td> After the Last SampleSet, save the last SignOffID for this project.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">11.</td>
+                <td> Pause for a configurable inter project duration and go process the next 
+      project.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">12.</td>
+                <td> After the Last Project, pause for a configurable polling period, before 
+      starting the cycle over again.</td>
+            </tr>
+        </table>
+        <p><a href="EmpowerConnectorConfiguration.htm#LABVANTAGEEventServicePollingProperties">See LabVantage Event Service Polling Properties</a>.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReUploadingResults" id="ReUploadingResults">Reuploading Results</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When Re uploading results, any SDI data items that were previously added on the fly, will be deleted prior to the Re uploading of a reprocessed Empower Results Object. For example, the first time you uploaded results you might have uploaded Unknown "Y" and Unknown "X", the second time you may have only uploaded Unknown "Z". Unknown "Y" and "X" are now meaningless and will be deleted.</p>
+        <p>When a Multiple Channel Instrument is used, the SDI data structure may have a mixture of SDI data items from different channels.  To prevent deleting unknown peaks from a different channel, the channel is identified in the sdidataitem.ExternalReference (channelid). SDI data items added on the fly are identified with an added = Y property. Only unknown Peaks added for the specific channel are deleted.</p>
+        <p><a name="LightweightQCBatchforEmpower"></a> </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Lightweight QC Batch for Empower</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>"Lightweight QC Batch" is an abbreviated <a href="../aqc/qcbatches.htm">QCBatch</a> 
+  that mirrors the position sequence of an Empower SampleSet. &#160; The term 
+  "lightweight" denotes that this QCBatch does not use a QCMethod. Therefore, 
+  no AQC calculations, evaluations, or review &#160;is required.&#160; It is used 
+  only to track the order of Samples as they were processed by Empower.</p>
+        <p>Lightweight QC Batch is used in Candidate mode (selection of samples to include 
+  in the SampleSetMethod is left to the discretion of the chromatographer), thus 
+  permitting the chromatographer to choose qualified Sample Tests to be added 
+  to the Empower SampleSetMethod. While a full QCBatch is not used in Candidate 
+  mode, the system will automatically create a QCBatch representing the generated 
+  SampleSetMethod.</p>
+        <p>&#160;</p><a name="LABVANTAGEConfiguration"></a><a name="EmpowerConfiguration"></a>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        LabVantage Empower Configuration </span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>For details about how LabVantage and Empower are configured to create this two-way communication channel, please see <a href="EmpowerConnectorConfiguration.htm" title="Empower Connector Configuration Help Topic">Empower Connector Configuration</a></p>
+    </body>
+</html>

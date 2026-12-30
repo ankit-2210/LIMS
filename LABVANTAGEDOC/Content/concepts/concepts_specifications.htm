@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|Tests|Concepts">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Concepts: Specifications</title>
+        <meta name="description" content="High-level description and examples of LabVantage Specification processes (Spec Limit Checking and Spec SDI Checking)." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of Specifications</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SpecificationProcesses">Specification 
+ Processes</a>
+                                                </p>
+                                                <p class="index2"><a href="#Overview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#SpecLimitChecking">Spec Limit Checking</a>
+                                                </p>
+                                                <p class="index2"><a href="#SpecSDIChecking">Spec SDI Checking</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SpecLimitCheckingProcess">Spec Limit Checking Process</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SpecSDICheckingProcess">Spec SDI Checking Process</a>
+                                                </p>
+                                                <p class="index2"><a href="#Overview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#RulesEngines">Rules Engines</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExpressionBasedRules">Expression-Based 
+ Rules</a>
+                                                </p>
+                                                <p class="index2"><a href="#BandedandStructuredRules">Banded 
+ and Structured Rules</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1">
+                                                <p class="index1"><a href="#AdditionalInformation">Additional Information</a>
+                                                </p>
+                                                <p class="index2"><a href="#LinkingSpecificationstootherSDCs">Linking 
+ Specifications to other SDCs</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160; </td>
+                                            <td class="index1">&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160; </td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p />
+            <p><a name="SpecificationProcesses"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Specification Processes</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Overview"></a>Overview</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>A "Specification" is a set of numerical limits and rules against 
+    which entered data are checked to provide an indication of the "quality" 
+    of entered data. Two methodologies are available to check data against a Specification:</p>
+        </div>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#SpecLimitChecking">Spec Limit Checking</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="#SpecSDIChecking">Spec SDI Checking</a>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SpecLimitChecking"></a>Spec 
+ Limit Checking</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Spec Limit Checking is conducted at the Data Item level by comparing entered 
+  data to a set of Specification Limits, each of which indicates a "Spec 
+  Condition". When the data value falls with a Specification Limit, the corresponding 
+  Spec Condition is reported.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr>
+                <td align="left" valign="top" bgcolor="#000000" class="linesblk" colspan="4"><b><font color="#FFFFFF">Data 
+      Entry </font></b>
+                </td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">Items 
+      Evaluated During Spec Limit Checking</font></b>
+                </td>
+            </tr>
+            <tr>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Sample</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Data Set</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Parameter</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Data Value</b>
+                </td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Specification 
+      Limit </b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Spec Condition 
+      when Data Value is withing Specification Limit</b>
+                </td>
+            </tr>
+            <tr>
+                <td align="left" valign="top" class="lines">Sample-001</td>
+                <td align="left" valign="top" class="lines">Metals</td>
+                <td align="left" valign="top" class="lines">Au</td>
+                <td align="left" valign="top" class="lines">7.2</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">Au &lt; 10</td>
+                <td align="left" valign="top" class="lines">Out of Spec</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Al</td>
+                <td align="left" valign="top" class="lines">41.4</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">Al &gt; 30</td>
+                <td align="left" valign="top" class="lines">Out of Spec</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Ni</td>
+                <td align="left" valign="top" class="lines">12.6</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">10 ≤ Ni ≤ 15</td>
+                <td align="left" valign="top" class="lines">Warning</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Fe</td>
+                <td align="left" valign="top" class="lines">27.9</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">30 ≥ Fe &gt; 25</td>
+                <td align="left" valign="top" class="lines">Warning</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Pt</td>
+                <td align="left" valign="top" class="lines">19.5</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">15 ≤ Pt ≤ 25</td>
+                <td align="left" valign="top" class="lines">In Spec</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SpecSDIChecking"></a>Spec 
+ SDI Checking</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Spec SDI Checking begins by performing Spec Limit Checking as shown above. 
+  Next, all Spec Conditions generated for the SDI are used to analyze one or more 
+  Specification Rules. The Specification Rules determine the "SDI Condition", 
+  which indicates the quality of all data entered for the SDI.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr>
+                <td align="left" valign="top" bgcolor="#000000" class="linesblk" colspan="4"><b><font color="#FFFFFF">Data 
+      Entry </font></b>
+                </td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" bgcolor="#000000" colspan="4"><b><font color="#FFFFFF">Items 
+      Evaluated During Spec SDI Checking</font></b>
+                </td>
+            </tr>
+            <tr>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Sample</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Data Set</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Parameter</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Data Value</b>
+                </td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Specification 
+      Limit </b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Spec Condition</b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>Specification 
+      Rules </b>
+                </td>
+                <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>SDI Condition</b>
+                </td>
+            </tr>
+            <tr>
+                <td align="left" valign="top" class="lines">Sample-001</td>
+                <td align="left" valign="top" class="lines">Metals</td>
+                <td align="left" valign="top" class="lines">Au</td>
+                <td align="left" valign="top" class="lines">7.2</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">Au &lt; 10</td>
+                <td align="left" valign="top" class="lines">Out of Spec</td>
+                <td align="left" valign="top" class="lines" rowspan="5"> If the Spec Condition 
+      of any<br />
+      Parameter is "Out of Spec",<br />
+      set the SDI Condition to "Fail". 
+      <p>Otherwise, set the SDI Condition<br />
+        to "Pass".</p></td>
+                <td align="left" valign="top" class="lines" rowspan="5">Fail</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Al</td>
+                <td align="left" valign="top" class="lines">41.4</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">Al &gt; 30</td>
+                <td align="left" valign="top" class="lines">Out of Spec</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Ni</td>
+                <td align="left" valign="top" class="lines">12.6</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">10 ≤ Ni ≤ 15</td>
+                <td align="left" valign="top" class="lines">Warning</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Fe</td>
+                <td align="left" valign="top" class="lines">27.9</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">30 ≥ Fe &gt; 25</td>
+                <td align="left" valign="top" class="lines">Warning</td>
+            </tr>
+            <tr>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top">&#160;</td>
+                <td align="left" valign="top" class="lines">Pt</td>
+                <td align="left" valign="top" class="lines">19.5</td>
+                <td align="left" valign="top">
+                    <img src="../images/base/newarrowright_001.png" alt="" width="18" height="15" />
+                </td>
+                <td align="left" valign="top" class="lines">15 ≤ Pt ≤ 25</td>
+                <td align="left" valign="top" class="lines">In Spec</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p />
+            <p><a name="SpecLimitCheckingProcess"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Spec Limit Checking Process</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>This example shows how Spec Limit Checking is conducted. At the Data Item level, 
+  entered data are compared to the numerical Specification Limits. When entered 
+  data falls within these limits, the "Specification Limit Type" defines 
+  a "Spec Condition", which is reported to indicate where the data falls 
+  (such as "Out of Spec" or "In Spec").&#160;</p>
+        <p>
+            <img src="../images/base/spec1b.jpg" width="550" height="673" />
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#B0B0FF"><b>1.</b>
+                </td>
+                <td> 
+      Spec Conditions are associated with Spec Limit Types:
+      <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>The "Spec Condition" is a Reference Type used as a label 
+            to indicate the quality of an entered data value. A single Spec Condition 
+            is reported for each entered data value.</td></tr><tr align="left" valign="top"><td>•</td><td>The "Spec Limit Type" is an SDI used to determine how 
+            the Spec Condition is reported during Data Entry (also see Note 1).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFC062"><b>2.</b>
+                </td>
+                <td> 
+      In the Specification, Spec Limit Types are associated with Specification 
+        Limits:
+      <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>The "Specification" is an SDI that defines Specification 
+            Limits and associates Spec Limit Types with Specification Limits.</td></tr><tr align="left" valign="top"><td>•</td><td>The "Specification Limit" defines a range of values against 
+            which entered data are checked (also see Note 1).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#99FF66"><b>3.</b>
+                </td>
+                <td> The Specification is associated with the SDI. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#FFA8A8"><b>4.</b>
+                </td>
+                <td>Data are entered.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#99CCCC"><b>5.</b>
+                </td>
+                <td> The data value is checked against the Specification. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#CBB1E4"><b>6.</b>
+                </td>
+                <td>The Spec Condition is reported.</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="60" class="linesblk"><b>Note 1:</b> </td>
+                <td class="lines">Limit Type SDCs are also used to define Parameter Limits.&#160; 
+      When you add a Limit Type SDI, the Limit Type Maintenance Page offers a 
+      choice of whether you want to apply the Limit Type to Parameters or Specifications.&#160; 
+      To distinguish from Parameter Limit Types, this documentation uses the term 
+      "Spec Limit Type" to describe Limit Types that define Specifications.&#160; 
+      In the illustration above, the "Outer" Spec Limit Type identifies 
+      a Spec Condition of "Out of Spe"c when a Data Value falls within 
+      a Specification Limit.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="50" class="linesblk"><b>Note 2:</b> </td>
+                <td class="lines"> In the example above, the Spec Limit Type "Outer" 
+      will indicate a Spec Condition of "Out of Spec" when the Data 
+      Value is less than 10 or greater than 30.<b>&#160;</b>&#160;</td>
+            </tr>
+        </table>
+        <p>To summarize, here is what you must do prior to entering data for the SDI:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>a.</td>
+                <td>Enable the Allow Specifications option for the SDC relevant to the SDI 
+ for which you will enter data.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>b.</td>
+                <td>Add Spec Conditions.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>c.</td>
+                <td> Add Spec Limit Types (Limit Type SDIs for use in Specifications rather 
+ than Parameter Limits). 
+      <p> Associate a Spec Condition with each Spec Limit Type.&#160;&#160;</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>d.</td>
+                <td> Add a Specification SDI. In the Specification Maintenance Page: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>For each Parameter you want to check, associate each Specification 
+ Limit with a Spec Limit Type.</td></tr><tr align="left" valign="top"><td>2.</td><td>Enter the Specification Limits.&#160; After you have entered the 
+ limits, you can view or hide some of the limit information displayed 
+ by the Specification Maintenance Page by re-entering the Limit Type 
+ Maintenance Page and exercising these display options.&#160;</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>e.</td>
+                <td>Add the Specification (and Data Set containing the relevant Parameter) 
+ to the SDI for which you will enter data.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <p />
+            <p><a name="SpecSDICheckingProcess"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Spec SDI Checking Process</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Overview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>After the Spec Limit Checking process has determined a Spec Condition for each 
+  Parameter, the check can be further extended by applying "Specification 
+  Rules". These are conditional statements that use the Spec Conditions of 
+  individual Parameters to determine an "SDI Condition", thus providing 
+  an indication of all data entered for an SDI.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="RulesEngines"></a>Rules 
+ Engines </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>There are currently two types of engines that process Specification Rules:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td bgcolor="#DCDCDC"><b>Rules Engine</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Usage</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td bgcolor="#EBEBEB">Expression-Based</td>
+                <td> Expression-Based Rules are no longer supported. This document describes 
+      them only to provide a reference for users of LabVantage 5.2 and earlier 
+      who must transition from LVX/Jaguar.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td bgcolor="#EBEBEB"> Banded 
+      <p> Structured</p></td>
+                <td> These rules work with any supported Application Server.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExpressionBasedRules"></a>Expression-Based 
+ Rules </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <div align="left">
+        </div>
+        <p>As an example, consider entering a Data Value for each of two Parameters (Al
+and Fe).&#160; Both Parameters belong to the Metals Parameter List, a single
+instance (Data Set) of which is assigned to SDI_001.&#160; You want to determine an SDI
+Condition to get an indication of all data for the SDI.</p>
+        <p>
+            <img src="../images/base/specrul3.jpg" width="600" height="454" />
+        </p>
+        <p>The illustration above shows how the entire process works.&#160; The table 
+ below shows how you could define these Specification Rules under the Rules tab 
+ of the Specification Maintenance Page.</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5" width="600">
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Rule</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Specification Rule Syntax and Meaning</b>
+                </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Rule Output</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>SDI Condition<sup>1</sup></b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Stop</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td rowspan="2" class="lines">1</td>
+                <td rowspan="2" class="lines"> if( ConditionsComplete(), "Continue", "Incomplete") 
+      <p>If all Parameters have a Spec Condition, the Rule Output is "Continue" 
+        and Rule 2 is applied.&#160; Otherwise, the Rule Output is "Incomplete" 
+        and no more Rules are applied. </p></td>
+                <td class="lines">Continue</td>
+                <td class="lines">None</td>
+                <td class="lines">No</td>
+            </tr>
+            <tr>
+                <td class="lines">Incomplete</td>
+                <td class="lines">None</td>
+                <td class="lines">Yes</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td rowspan="3" class="lines">2</td>
+                <td rowspan="3" class="lines">if( ConditionExists( "Out of Spec" ), "Reject", 
+      if( ConditionExists( "Warning" ), "Notify", "Accept")) 
+      <p>If the Spec Condition for any Parameter is "Out of Spec", the Rule Output 
+        is "Reject".&#160; Otherwise, check if the Spec Condition for any Parameter 
+        is "Warning"; if so, the Rule Output is "Notify".&#160; Otherwise, the 
+        Rule Output is "Accept".&#160; </p></td>
+                <td class="lines">Reject</td>
+                <td class="lines">Fail</td>
+                <td class="lines">No</td>
+            </tr>
+            <tr>
+                <td class="lines">Notify</td>
+                <td class="lines">Alarm</td>
+                <td class="lines">No</td>
+            </tr>
+            <tr>
+                <td class="lines">Accept</td>
+                <td class="lines">Pass</td>
+                <td class="lines">No </td>
+            </tr>
+        </table>
+        <p class="indbig1"><sup>1 </sup>The Specification Maintenance Page uses the term 
+ Spec Condition to refer to the SDI Condition.&#160; You define SDI Conditions 
+ the same way you define Spec Conditions, i.e., they are Reference Values you 
+ define in the Spec Condition Reference Type.&#160;</p>
+        <p>During execution:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Rules are applied in the order listed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Each Rule returns a Rule Output that you define within the Rule.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>For each Rule, the Rule Output determines the SDI Condition reported.</td>
+            </tr>
+        </table>
+        <p>The above example assesses individual Spec Conditions for each Parameter as 
+  follows:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">1.</td>
+                <td>Rule 1 determines if all Parameters have a Spec Condition.&#160; Spec 
+      SDI Checking requires that all Parameters being checked have an associated 
+      Spec Condition.&#160; Absence of a Spec Condition generally indicates that 
+      data have not been entered for that Parameter.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">&#160;</td>
+                <td width="10">a. </td>
+                <td>If all Parameters have a Spec Condition, Rule 1 returns a Rule Output 
+      of Continue.&#160; Since this Rule Output serves only to continue the checking 
+      process, a Rule Output of Continue does not generate an SDI Condition.&#160; 
+      Since the Stop option is disabled, the process continues and applies Rule 
+      2.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>b.</td>
+                <td>If any Parameter does not have a Spec Condition, Rule 1 returns a Rule 
+      Output of Incomplete.&#160; Since no Spec Conditions have been checked, 
+      a Rule Output of Incomplete does not generate an SDI Condition.&#160; Since 
+      the Stop option is enabled, no further Rules are applied.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">2.</td>
+                <td>Rule 2 determines if the Spec Condition for any Parameter is Out of Spec 
+      or Warning.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">&#160;</td>
+                <td width="10">a. </td>
+                <td>If a Spec Condition is Out of Spec, Rule 2 returns a Rule Output of Reject.&#160; 
+      A Rule Output of Reject generates an SDI Condition of Fail.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>b.</td>
+                <td>If a Spec Condition is Warning, Rule 2 returns a Rule Output of Notify.&#160; 
+      A Rule Output of Notify generates an SDI Condition of Alarm.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>c.</td>
+                <td>If no Spec Condition is Out of Spec or Warning, Rule 2 returns a Rule 
+      Output of Accept.&#160; A Rule Output of Accept generates an SDI Condition 
+      of Pass.</td>
+            </tr>
+        </table>
+        <p>As an example, suppose you set your Specification Limits to indicate the following 
+  Spec Conditions:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0" width="300">
+            <tr>
+                <td width="103">Spec Conditions:</td>
+                <td width="185">In Spec 15 &lt;= x &lt;= 25</td>
+            </tr>
+            <tr>
+                <td width="103" />
+                <td width="185">Warning 5<span style="font-family: 'SymbolProp BT';"> &lt; </span>x &lt; 15</td>
+            </tr>
+            <tr>
+                <td width="103" />
+                <td width="185">Out of Spec 0<span style="font-family: 'SymbolProp BT';"> &lt;= </span>x &lt;= 
+ 5</td>
+            </tr>
+        </table>
+        <p>When you enter data, and as you change it, the two Rules in the previous
+example should yield the following
+results:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5" width="600">
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Data Value</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Spec Condition</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Rule Output</b> </td>
+                <td bgcolor="#EBEBEB" class="linesblk"><b>SDI Condition</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Al</td>
+                <td class="lines">18</td>
+                <td class="lines">In Spec</td>
+                <td rowspan="2" class="lines">Rule 1: Incomplete<br />
+      Rule 2: (none)</td>
+                <td rowspan="2" class="lines">(none)</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Fe</td>
+                <td class="lines">&#160;</td>
+                <td class="lines">&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Fe</td>
+                <td class="lines">3</td>
+                <td class="lines">Out of Spec</td>
+                <td class="lines">Rule 1: Continue<br />
+      Rule 2: Reject</td>
+                <td class="lines">Fail</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Fe</td>
+                <td class="lines">10</td>
+                <td class="lines">Warning</td>
+                <td class="lines">Rule 1: Continue<br />
+      Rule 2: Notify</td>
+                <td class="lines">Alarm</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Al</td>
+                <td class="lines">20</td>
+                <td class="lines">In Spec</td>
+                <td class="lines">Rule 1: Continue<br />
+      Rule 2: Accept</td>
+                <td class="lines">Pass</td>
+            </tr>
+        </table>
+        <p>Specification Rules do nothing more and nothing less than you tell them.&#160; 
+  You must account for all possibilities that can occur during a Data Entry session.&#160; 
+  In general, check for the following occurrences in the order specified:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">1.</td>
+                <td>Check for Spec Conditions<br />
+      Parameters without Spec Conditions indicate that Spec Limit Checking was 
+      not conducted, usually because data have not yet been entered.&#160; Erroneous 
+      results are returned if you do not check for missing Spec Conditions.&#160; 
+      In the example above, Rule 1 performs this check.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="10">1.</td>
+                <td>Check for Spec Conditions from Worst to Best<br />
+      Begin Check for worst-case Spec Conditions, working your way toward best 
+      (such as Rule 2 in the example above).</td>
+            </tr>
+        </table>
+        <p>After these rudimentary checks, you can perform more specific or advanced checking 
+  if required.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="BandedandStructuredRules"></a>Banded 
+ and Structured Rules </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These are easier to use than Expression-Based Rules.</p>
+        <p>Recall from the previous discussions that, when using Specification Rules:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Spec Limit Checking is conducted first. This compares entered data to 
+ a set of Specification Limits, each of which indicates a <b>Spec Condition</b>. 
+ When the data value falls with a Specification Limit, the corresponding 
+ Spec Condition is reported. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Spec SDI Checking begins by performing Spec Limit Checking. Then, all 
+ Spec Conditions generated for the SDI are used to analyze one or more Specification 
+ Rules. The Specification Rules determine the <b>SDI Condition</b>, which 
+ indicates the quality of all data entered for the SDI. </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b>Banded Rules</b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Banded Rules cover the most basic case. Multiple "bands" can be specified, 
+ with the final band being the default condition. Here's an example:</p>
+        <p style="margin-left: 1em;">
+            <img src="../images/base/specrules_banded.jpg" width="600" height="326" />
+        </p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><b>Structured Rules</b>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Structured Rules let you create multiple rules, each defining a series of conditions 
+ according to fixed grammar. The Rules Engine processes each rule individually, 
+ stopping after it processes a rule that returns true. Example:</p>
+        <p style="margin-left: 1em;">
+            <img src="../images/base/specrules_structured.jpg" width="600" height="326" />
+        </p>
+        <p>Unlike Banded Rules, a default condition is not necessary. However, one can 
+ be specified as shown in the above example.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <p />
+            <p><a name="AdditionalInformation"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Additional Information</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b><a name="LinkingSpecificationstootherSDCs"></a>Linking Specifications to other SDCs</b></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The Specification SDC (SpecSDC) is a System SDC, thereby letting you add 
+ columns and link it to any other SDC.&#160; You can relate a Specification 
+ to SDIs by creating an SDC Link from a Specification column to the relevant 
+ SDC.</p>
+            <p>The two models below show the relationship. The first generic model shows 
+ how SDIs "own" a Specification.&#160; The second model is an example 
+ of how Motor Oil can be checked against the Viscosity Spec, which has the 
+ columns Product, Customer, and Grade.&#160; Using three SDC Links, the Viscosity 
+ Spec applies to SDIs in the SDCs Product, Customer, and Grade.</p>
+            <p>
+                <img src="../images/base/speclink2.jpg" width="450" height="168" />
+            </p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </div>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

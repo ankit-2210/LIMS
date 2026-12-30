@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+    <head><title>Action Block Editor</title>
+	<meta name="description" content="Describes the The Action Block Editor, which lets you create Action Blocks using a graphical or script editor." />
+        <link rel="stylesheet" href="../../css/lvs.css" type="text/css" />
+    </head>
+<a name="Top"></a>
+<body>   
+<h1>Action Block Editor</h1>
+        <p>Describes the The Action Block Editor, which lets you create Action Blocks using a graphical or script editor.</p>
+<div class="toc">
+<h2>Content</h2>
+  <table>
+  <tr>
+    <td>
+        <ul>
+            <li class="squarebullet"><a href="#Overview">Overview</a></li>
+          <li class="squarebullet"><a href="#CreatingActionBlocksintheGraphicalEditor">Creating 
+                      Action Blocks in the Graphical Editor</a><br />
+            <a href="#GraphicalEditorOverview">Graphical 
+                      Editor Overview</a><br />
+            <a href="#GraphicalAddingActions">Adding 
+                      Actions</a><br />
+            <a href="#GraphicalSettingActionProperties">Setting Action Properties</a><br />
+            <a href="#SpecifyingPropertyValuesasGroovyExpressions">Specifying Property Values as Groovy Expressions</a><br />
+            <a href="#GraphicalBlockProperties">Block Properties</a><br />
+            <a href="#GraphicalConditionalBlocks">Conditional Blocks</a><br />
+            <a href="#GraphicalReturnProperties">Return 
+                      Properties</a></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+          <li class="squarebullet"><a href="#ScriptEditor">Script Editor</a><br />
+                <a href="#ScriptOverview">Overview</a><br />
+                <a href="#CreatingActionBlocksintheScriptEditor">Creating 
+                      Action Blocks in the Script Editor</a>      
+            </li>
+        </ul>
+    </td>  
+  </tr>  
+  </table>
+</div>
+<a name="Overview"></a>
+    <p>&#160;</p>
+    <h2>Overview</h2>
+    <p>An "Action Block" is a series of Actions that are executed sequentially, <br>
+        and may be driven by conditional logic as required.</p>
+<p>The Action Block Editor lets you create Action Blocks using either a graphical 
+        editor, or an editor designed to work with Groovy script. This feature is integrated 
+into this <a name="PRODUCT_NAME"></a>LabVantage functionality:</p>
+<table>
+  <tr class="graycolumnheading"> 
+    <td class="linesblk"><b>Functionality</b> </td>
+            <td class="linesblk"><b>Use</b> </td>
+  </tr>
+  <tr class="lines"> 
+    <td class="rowheading"><a href="../maint/actions.htm">Actions</a></td>
+    <td class="lines">Create an Action Block that is defined as a User Action 
+                (in the System Admin &#8594; Security &#8594; Actions tramstop, choose &quot;Action 
+    Block&quot; as the &quot;Action Language&quot;).</td>
+  </tr>
+        <tr class="lines"> 
+            <td class="rowheading"><a href="../datafile/datafiledef.htm">Data File Definitions</a></td>
+            <td class="lines">Create the Processing Script that determines how <a name="PRODUCT_NAME"></a>LabVantage 
+                imports data from a file.</td>
+        </tr>
+        <tr class="lines"> 
+            <td class="rowheading"><a href="../forms/eFormIntro.htm">eForms</a></td>
+            <td class="lines">Create the Processing Script that determines what happens 
+                to data entered into a Form.</td>
+        </tr>
+        <tr class="lines"> 
+            <td class="rowheading"><a href="../eventplans/EventPlans.htm">Event 
+                Plans</a></td>
+            <td class="lines">Create Event Functions that define what happens when an 
+                Event fires.</td>
+        </tr>
+        <tr class="lines">
+            <td class="rowheading"><a href="../workflows/WorkflowIntroduction.htm">Workflows</a></td>
+            <td class="lines">Create Processing Scripts for Workflow Step Definitions 
+                and Workflow Task Definitions.</td>
+        </tr>
+</table>
+<a name="CreatingActionBlocksintheGraphicalEditor"></a><a name="GraphicalEditorOverview"></a>
+<p>&#160;</p>
+<div align="left">
+<h2>Creating Action Blocks in the Graphical Editor</h2>
+  <p>The graphical editor offers a pictorial view of the Action Block.</p>
+  <h3><img src="../../images/actionblock/actionblock001.png" alt="Image showing the graphical editor" width="1020" height="503" border="2" /></h3>
+  <table>
+    <tr class="graycolumnheading">
+      <td bgcolor="#FFFFFF">&#160;</td>
+      <td class="linesblk">Frame</td>
+      <td class="lines"><b>Description</b> </td>
+    </tr>
+    <tr>
+      <td bgcolor="#FFCCCC" class="linesblk"><b>1.</b> </td>
+      <td class="linesblk">Object</td>
+      <td class="lines">Defines graphical components that can be used to create 
+        the Action Block.</td>
+    </tr>
+    <tr>
+      <td bgcolor="#99FFCC" class="linesblk"><b>2.</b> </td>
+      <td class="linesblk">Editing</td>
+      <td class="lines">Shows the Action Block and provides basic labeling functions.</td>
+    </tr>
+    <tr >
+      <td bgcolor="#99CCFF" class="linesblk"><b>3.</b> </td>
+      <td class="linesblk">Properties</td>
+      <td class="lines">Defines Action properties.</td>
+    </tr>
+  </table>
+  <p style="margin-left: 2em;">The Toolbar contains these specialized buttons:</p>
+  <table>
+    <tr class="graycolumnheading"> 
+      <td class="linesblk" bgcolor="#DCDCDC" width="150"><b>Button</b> </td>
+      <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+    </tr>
+    <tr>
+      <td class="rowheading" width="150"> Switch to Groovy</td>
+      <td class="lines">Changes views to show the Script Editor (available only 
+        in <a href="../forms/eFormIntro.htm">eForms</a> and <a href="../eventplans/EventPlans.htm">Event 
+        Plans</a>).</td>
+    </tr>
+    <tr > 
+      <td bgcolor="#EBEBEB" class="linesblk" width="150">Test</td>
+      <td class="lines"> This is a debugging tool that executes a processing run 
+        and provides debug messages (available in eForms and Actions). You can 
+        enter property values and test the script for syntax and property definitions. 
+        <p>The behavior of the &quot;Test&quot; button is determined by the &quot;Ajax 
+          Requests &#8594; Allow Groovy Calc Test Execution&quot; property in 
+          the <a href="../policies/SecurityPolicy.htm">Security Policy</a>, which 
+          can be set to actually execute the script (change the database), or 
+          only check syntax but not actually execute the script.</p>
+      </td>
+    </tr>
+  </table>
+</div>
+<a name="GraphicalAddingActions"></a>
+    <p>&#160;</p>
+<h2>Adding Actions</h2>
+      <table>
+        <tr> 
+          <td class="linesblk"><img src="../../images/actionblock/actionblockaddactions001.png" alt="Image showing graphical action block editor side bar" width="195" height="337" /></td>
+          <td class="linesblk"><p>To find an Action, the &quot;Search By&quot; utility features type-ahead (left).</p>
+            <p>Expanding Common Actions lets you choose from the most commonly-used Actions.</p>
+              <p>You can also find Actions By Category.</p></td>
+        </tr>
+      </table>
+<table>
+        <tr>
+          <td class="linesblk"><img src="../../images/actionblock/actionblockaddactions002.png" width="445" height="216" alt="Image showing drag and drop capability of the graphical editor" /></td>
+          <td class="linesblk"><p>To add an Action, drag it from the Object frame to the desired Action 
+              Block in the Editing frame (left).</p>
+              <p>Action Properties are displayed in the Properties frame:</p>
+            <p><img src="../../images/actionblock/actionblockaddactions003.png" alt="Image showing results of drag and drop" width="857" height="213" /></p>
+          </td>
+        </tr>
+</table>
+<p>You can edit both the Action name used in the Action Block (&quot;action0&quot; 
+        in the example above) and the Action Label used to identify it (&quot;AddSDI&quot; 
+in the example above).</p>
+<a name="GraphicalSettingActionProperties"></a>
+    <p>&#160;</p>
+<h2>Setting Action Properties</h2>
+<p>Set Action Properties as follows using lookups where available. </p>
+<p>The SDC ID property also allows you to type in a token ([sdcid] for example, a button would pass in a value for SDC ID). Multiple values can be entered using a semicolon delimiter. Groovy expressions are also supported here. </p>
+<table>
+  <tr> 
+    <td class="lines"><img src="../../images/actionblock/actionblockaddproperties001.png" alt="Image demonstrating use of a lookup page to populate a value" width="587" height="315" /></td>
+    <td class="lines"><img src="../../images/actionblock/actionblockaddproperties002.png" alt="Image demonstrating type ahead capability" width="569" height="286" /></td>
+  </tr>
+</table>
+<p>"Available Properties" represent values defined by the tool that launched the 
+  Action Block Editor. In the example below, the Action Block is executed from 
+  a <a href="../workflows/WorkflowTaskDefinitionMaintenancePage.htm">Workflow 
+  Task Definition Maintenance Page</a>, so &quot;Available Properties&quot; shows 
+  the variables you created (and are therefore available) in that particular Task 
+  Definition. By dragging and dropping the variables into the Action property 
+  fields, you automatically get the context of the variable from its source, i.e., 
+  the Workflow Task Definition:</p>
+<img src="../../images/actionblock/actionblockaddproperties003.png" alt="Image showing drag and drop capability for input properties" width="797" height="380" border="2" />
+<p>In the example below, the Action Block is executed from a <a href="../forms/FormDefinitions.htm">Form 
+  Definition</a>. The &quot;Available Properties&quot; therefore shows all <a href="../forms/FormBuilder001Fields.htm">Fields 
+  in the Form</a> that are available for use as variables in the Action properties:</p>
+<img src="../../images/actionblock/actionblockaddproperties004.png" alt="Image demonstrating drag and drop capability for properties" width="830" height="313" border="2" />
+<a name="SpecifyingPropertyValuesasGroovyExpressions"></a>
+    <p>&#160;</p>
+<h2>Specifying Property Values as Groovy Expressions</h2>
+<p>You can also define and evaluate property values using Groovy expressions. 
+  Pressing Alt-G inserts [$G{}]. This is a Groovy block with an undefined closure. 
+  The closure can be used to create Groovy expressions that involve any &quot;Available 
+  Property&quot;. </p>
+<p>First, consider that any &quot;Available Property&quot; can be simply defined 
+  within the closure. In the example below, the [sampleid] variable is available 
+  as a Form Field. As such, it can also be defined as [$G{fields.sampleid.toString()}]. 
+  Note that a data type conversion is required to enable evaluation of the expression 
+  by the Action (such as toString() in this example).</p>
+<p> This functionality extends to evaluation of Groovy expressions. The example 
+  below is defined by <a href="../forms/FormDefinitions.htm#FormProcessing">Form 
+  Processing in an eForm Form Definition</a>. The expression evaluates the Parameter 
+  List Version, setting it to 1 if null or the version number if not.</p>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockaddproperties005.png" alt="Image showing Groovy conditional evaluation" width="814" height="303" /></td>
+  </tr>
+</table>
+<table border="0" cellspacing="0" cellpadding="2">
+  <tr > 
+    <td bgcolor="#EBEBEB" class="linesblk"> <b>NOTE:</b></td>
+    <td>&#160;</td>
+    <td class="lines">
+      When using the Action Block Editor in a <a href="../datafile/datafiledef.htm">Data 
+        File Definition</a>, the syntax above works only if the Data File Definition's 
+        &quot;Process Block Size&quot; is set to 1 item. If set to more than 1 
+        item, multiple values are returned in a list. In this case, an alternate 
+        syntax is required.
+      <p>See <a href="../datafile/datafiledef.htm#CreatingaProcessingScript">Data 
+        File Definition &#8594; Creating a Processing Script</a> and <a href="../datafile/datafiledef.htm#GroovyUtilities">Data 
+        File Definition &#8594; Groovy Utilities</a>.</p>
+    </td>
+  </tr>
+</table>
+<a name="GraphicalBlockProperties"></a>
+    <p>&#160;</p>
+<h2>Block Properties</h2>
+<p>You can create &quot;Block Properties&quot;, which are available for use throughout 
+  the entire Action Block.</p>
+<p>The easiest way to create a Block Property is to create one using an Output 
+  Property. Note the &quot;Create Block Property&quot; column below. This shows 
+  the Output Properties currently available in the Action Block. Each is created 
+  using the format [action.property]. In the example below, [action0.newkeyid1] 
+  is the default variable created for the &quot;newkeyid1&quot; property of &quot;action0&quot;, 
+  which is the AddSDI Action. To create a Block Property for this output, enter 
+  the new name for the variable. In the example below, we name the Block Property 
+  [newsampleid]. The new Block Property is then added to the &quot;Available Properties&quot; 
+  as shown.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockblockpropnew001.png" alt="Example showing the action block editor" width="841" height="527" /></td>
+  </tr>
+</table>
+<p>You can then use this new Block Property by dragging it to the desired Action 
+  Property as shown in the example below.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockblockpropnew002.png" alt="Example showing how available properties can be dragged and dropped into input properties" width="815" height="265" /></td>
+  </tr>
+</table>
+<p>A &quot;New Block Property&quot; can also be dragged into the Action Block 
+  from the Chart Objects. This is generally used for advanced operations such 
+  as when you want to evaluate a Groovy expression throughout the block, or to 
+  create references (such as setup a literal string for reference). Note that 
+  when referencing Block Properties, Groovy expressions use the &quot;block&quot; 
+  object as shown in the example below, where the output is tested for the existence 
+  of a string value.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockblockpropnew003.png" alt="Example showing the use of a Groovy expression for a block property" width="826" height="337" /></td>
+  </tr>
+</table>
+<p>Checking "Is Groovy Expression" opens a text editor that lets you enter a Groovy 
+  expression rather than choose from the list of variables. When using this Groovy 
+  editor, Ctrl-Space provides a list of all objects, methods, and variables available. 
+  For example, when creating a <a href="../forms/FormDefinitions.htm">Form Definition</a> 
+  using <a href="../forms/eFormIntro.htm">eForms</a> technology, the &quot;Form 
+  Processing&quot; engine exposes a number of discrete variables and methods. 
+  These are listed in <a href="../forms/FormDefinitions.htm#FormProcessing">Form 
+  Definitions &#8594; Form Processing</a>. The example below shows how Ctrl-Space 
+  provides variables and methods for use with the Form Processing expression:</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockconditional002.png" alt="Variables and methods in form processing" width="388" height="411" /></td>
+  </tr>
+</table>
+<a name="GraphicalConditionalBlocks"></a>
+<h2>Conditional Blocks</h2>
+<p>Conditional Blocks let you execute a series of Actions based on conditional 
+  expressions. To add, drag "New Conditional Block" from the "Chart Objects" to 
+  the desired location in the Action Block as shown below.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockconditionalnew0001.png" alt="Example showing the addition of a new conditional block" width="537" height="325" /></td>
+  </tr>
+</table>
+<p>The easiest way of defining conditional expressions is to use the provided 
+  editor as shown below. This provides dropdowns and lookups to help you find 
+  the available properties and establish conditions for each. Multiple conditions 
+  are evaluated using an &quot;And&quot; operator (denoted by an ampersand in 
+  the GUI). If you enable &quot;Is Groovy Expression&quot;, the expressions created 
+  in the editor are not converted to Groovy (and vice-versa). The example below 
+  tests to determine if the subject is a male born on or after the specified date, 
+  then add different Data Sets based on the evaluation.</p>
+<p> Also note that, as shown below, Conditional Blocks can evaluate Actions in 
+  both the &quot;true&quot; and &quot;false&quot; branches. </p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockconditionalnew0002.png" alt="Conditional blocks provide true and false logic gates" width="996" height="446" /></td>
+  </tr>
+</table>
+<p>A &quot;New Conditional Block&quot; can also be dragged into the Action Block 
+  from the Chart Objects. This is generally used for advanced operations such 
+  as when you want to evaluate a Groovy expression throughout the block, or to 
+  create references (such as setup a literal string for reference). Note that 
+  when referencing Block Properties, Groovy expressions use the &quot;block&quot; 
+  object as shown in the example below. This example sends a Bulletin when the 
+  KeyId1 string exists.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockconditionalnew0003.png" alt="Example of no action when a condition is false or the SendBulliten action when a condition is true" width="881" height="336" /></td>
+  </tr>
+</table>
+<table class="linesblk" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+  <tr> 
+    <td> 
+      <table width="800" border="0" cellspacing="0" cellpadding="0">
+        <tr > 
+          <td width="67" align="center"> <img src="../../images/base/warnicon.jpg" alt="Warning icon" width="40" height="35" /> 
+          </td>
+          <td width="500"> 
+            <p style="margin-top: 0em;margin-bottom: 0.5em;">When specifying conditional 
+              expressions for <a href="../eventplans/EventPlans.htm">Event Plans</a>, 
+              you must preface the expression with &quot;inputs&quot;. For example, 
+              if the column used as input is s_sample_productid and you want the 
+              condition to be only when the ProductId is &quot;ProductA&quot;, 
+              the expression would be: inputs.s_sample_productid == &quot;ProductA&quot;.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<a name="GraphicalReturnProperties"></a>
+    <p>&#160;</p>
+<h2>Return Properties</h2>
+<p>&quot;Return Properties&quot; apply to the entire Action Block. Return Properties 
+  are designed to return a value back to the caller of the Action Block. For example, 
+  if the Action Block was called from a Form Definition, a Return Property can 
+  return a key or message after Form submission. You can also do things such as 
+  redirect to a List page with "newkeyid1" submitted (see the <a href="../forms/FormDefinitions.htm#FormProcessingOutput">Form 
+  Processing Output Directives</a> for an example of this). Note that returning 
+  Fields in the output map in Groovy has the same effect.</p>
+<p>When creating a new Return Property, you are required to provide a name for 
+  the property in order for the property values to be shown. Return Property values 
+  then provide a selection list that includes Block Properties and all Action 
+  Output Properties.</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td> <img src="../../images/actionblock/actionblockreturnproperty001.png" alt="Return property values will go into a named variable for downstream use" width="844" height="394" /></td>
+  </tr>
+</table>
+    <a name="ScriptEditor"></a><a name="ScriptOverview"></a>
+<p>&#160;</p>
+<div align="left">
+<h2>Script Editor</h2>        
+<p>The "Script Editor" is provided for Groovy script. This is activated by &quot;Switch 
+  To Groovy&quot; on the toolbar, which is available only in <a href="../forms/eFormIntro.htm">eForms</a> 
+  and <a href="../eventplans/EventPlans.htm">Event Plans</a>.</p>
+        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                
+    <td> <img src="../../images/actionblock/abscript001.png" alt="Showing the line mode editor option." width="884" height="397" /></td>
+            </tr>
+        </table>
+        <p style="margin-left: 2em;">The Editing Panel provides basic editing functions. 
+  The Toolbar contains these specialized buttons:</p>
+        <table style="margin-left: 2em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr >
+                <td class="linesblk" bgcolor="#DCDCDC" width="150"><b>Button</b>
+                </td>
+                <td class="lines" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr >
+                <td bgcolor="#EBEBEB" class="linesblk" width="150"> Switch to Action Block</td>
+                
+    <td class="lines">Changes views to show the Graphical Editor (available only 
+      in <a href="../forms/eFormIntro.htm">eForms</a> and <a href="../eventplans/EventPlans.htm">Event 
+      Plans</a>).</td>
+            </tr>
+            <tr >
+                <td bgcolor="#EBEBEB" class="linesblk" width="150">Test</td>
+                
+    <td class="lines">This offers the same debug capabilities as in the <a href="#GraphicalEditorOverview">Graphical Editor</a>.</td>
+            </tr>
+        </table>
+    </div>
+<a name="CreatingActionBlocksintheScriptEditor"></a>
+    <p>&#160;</p>
+<h2>Creating Action Blocks in the Script Editor</h2>
+    <p>To add Actions to the Action Block, drag the Action from the Action List and 
+        drop it into the desired location in the Editing frame.Action properties and 
+        a processAction call are added.</p>
+    <p>To set Action properties, drag the variable into the required property. The 
+        example below shows an application based on eForms functionality. AddSDI is 
+        required to create Samples when a user fills in a Form Field. In this case, 
+        we enter the SDCId ("Sample"), but drag the returned KeyId1 ("newkeyid1") from 
+        Available Properties. Note that in Forms, values are prefaced with the object 
+        name (such as "fields" and "groups" above).</p>
+<table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                
+    <td> <img src="../../images/actionblock/abscript002.png" alt="Dragging and dropping in line editor mode." width="879" height="397" /></td>
+            </tr>
+        </table>
+<p>&#160;</p>
+<button class="top">
+  <a href="#Top" class="top">Top <img src="../../images/base/arwup.gif" width="11" height="11" alt="Return to top of page" border="0"></a>
+  </button>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+    </body>
+</html>

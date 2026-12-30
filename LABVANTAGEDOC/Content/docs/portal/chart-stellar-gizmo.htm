@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Stellar|Stellar Gizmo">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>ChartStellarGizmo</title>
+        <meta name="description" content="Describes how to configure the chart gizmo for Stellar Portal dashboard pages using the ChartStellarGizmo properties." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Introduction to ChartStellarGizmo</h1>
+        <p>One of the page types available for inclusion in a client portal is the <a href="dashboard-stellar-page-type.htm">DashboardStellarPageType</a>. When a dashboard page is configured, you can include charts on the dashboard that display bar, pie, or donut style charting for client data. The ChartStellarGizmo is used to configure the default properties for these dashboard charts.</p>
+        <h1>Examples of Chart Stellar Gizmos on a Dashboard</h1>
+        <p>These are examples of three different styles of charts that can be added to a dashboard. Also available is a horizontal orientation of the bar chart style (not shown).</p>
+        <p>
+            <img src="../../images/portal/chart-stellar-gizmo.png" alt="Example of three chart gizmos on a dashboard page" />
+        </p>
+        <h1>ChartStellarGizmo Properties</h1>
+        <p>Navigate to System Admin &gt; Web Page Designer &gt; Stellar... and edit the ChartStellarGizmo.</p>
+        <p>The below properties are available for configuration. The same properties can be edited when you add a chart directly to a dashboard page. Charts that have been added to different dashboards can be reconfigured here.</p>
+        <p>The example values in the table below reflect what was used to configure the first chart shown as an example in the previous section.</p>
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+    Properties of the Chart Gizmo for Stellar pages
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                    <th scope="col">
+                        <p>Example</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Datasource</p>
+                    </td>
+                    <td>
+                        <p>The ChartGizmo only works with a <a href="columnvaluecounterstellardatasource.htm">column value counter</a> datasource. This examples uses the Requests SDC to show counts of requests in different statuses. You will need to add both the ChartGizmo and the applicable Datasource to the dashboard.</p>
+                    </td>
+                    <td>
+                        <p>All Requests</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Label</p>
+                    </td>
+                    <td>
+                        <p>Identifier for the chart. This identifier will be added to the Gizmos section of the dashboard page.</p>
+                    </td>
+                    <td>
+                        <p>Requests by Status</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Chart Type</p>
+                    </td>
+                    <td>
+                        <p>Choose Bar, Pie or Donut</p>
+                    </td>
+                    <td>
+                        <p>Bar</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Data Points</p>
+                    </td>
+                    <td>
+                        <p>The datasource identifies the SDC, table, and column from which the data will be derived for this chart. This must be a count of the number of rows. </p>
+                        <p>Add data points for each series that will be displayed as a bar or pie piece in the chart.</p>
+                        <table border="1" cellspacing="2" cellpadding="2">
+                            <tbody>
+                                <tr>
+                                    <th scope="col">
+                                        <p>Property</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>Description</p>
+                                    </th>
+                                    <th scope="col">
+                                        <p>Example</p>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Column Value</p>
+                                    </td>
+                                    <td>
+                                        <p>Value qualifier to match/group the counts of records in this table that match this value. For example if the column value counter data source is looking at SampleStatus on s_sample, then this could be Initial to count the number of samples that have the status of Initial.</p>
+                                    </td>
+                                    <td>
+                                        <p>Draft</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Category Label</p>
+                                    </td>
+                                    <td>
+                                        <p>Label for the bar or pie piece in the chart. This appears at the bottom or in the legend.</p>
+                                    </td>
+                                    <td>
+                                        <p>Draft</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Item Color</p>
+                                    </td>
+                                    <td>
+                                        <p>Color of the bar or pie piece that represents the count of records.</p>
+                                    </td>
+                                    <td>
+                                        <p>pallette.primary.main</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Category Description</p>
+                                    </td>
+                                    <td>
+                                        <p>Extended label to provide additional information. You can use [value] expression to substitute the value in. These descriptions will be shown above the bars or on the pie segments. If this property is left empty, this will default to the Category Label and value.</p>
+                                    </td>
+                                    <td>
+                                        <p>[value] Requests</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Page Id</p>
+                                    </td>
+                                    <td>
+                                        <p>Set a page here if you wish to provide navigation to a page on click of a category/series.</p>
+                                    </td>
+                                    <td>
+                                        <p>LV_SubRequestMaint</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p>Page Parameters</p>
+                                    </td>
+                                    <td>
+                                        <p>Set any page parameters you want to pass through to the target page when the category or series is clicked. You can use expressions [category] for the category value and [value] for the value count.</p>
+                                    </td>
+                                    <td>
+                                        <p>Id = mode</p>
+                                        <p>Value = view</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>
+                        <p>Column values in this example represent status values that could be assigned to a request.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Legend Mode</p>
+                    </td>
+                    <td>
+                        <p>Only applicable for Pie Charts. Sets the mode for the labeling. Specify where the label should appear such as Bottom Legend, Data Labels, or Both</p>
+                    </td>
+                    <td>
+                        <p>Both</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Bar Descriptions</p>
+                    </td>
+                    <td>
+                        <p>Only applicable for bar charts. If yes then the extended descriptions will show above (vertical) or next to (vertical) the bars.</p>
+                    </td>
+                    <td>
+                        <p>Yes</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Orientation</p>
+                    </td>
+                    <td>
+                        <p>Only applicable for bar charts. Vertical or horizontal orientation. Vertical orientation is shown in the example above. Horizontal orientation will display the bars starting on the left and moving to the right with the X-axis being the count.</p>
+                    </td>
+                    <td>
+                        <p>Vertical</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Labels Outside</p>
+                    </td>
+                    <td>
+                        <p>Only applicable for donut mode. Set to Yes to show labels outside the chart or no for labels inside the chart.</p>
+                    </td>
+                    <td>
+                        <p>Yes</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Donut Center Text</p>
+                    </td>
+                    <td>
+                        <p>Only applicable for donut mode. Enter some text to show in the center of the donut chart.</p>
+                    </td>
+                    <td>
+                        <p>Request Status</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+    </body>
+</html>

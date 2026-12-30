@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Formatted Text Editor</title>
+<meta name="description" content="Describes the Formatted Text Editor driven by Ephox TinyMCE." />
+<link rel="stylesheet" href="../css/lvs.css" type="text/css" />
+</head>
+<body>
+<a name="Top"></a>
+<h1>Formatted Text Editor</h1>
+<p>This article describes the formatted text editor driven by Ephox TinyMCE.</p>
+<div class="toc">
+<h2>Content</h2>
+	<ul class="squarebullet">
+		<li><a href="#Overview">Overview</a></li>
+		<li><a href="#SDIMaintenancePages">SDI Maintenance Pages</a></li>
+		<li><a href="#Attachments">Attachments</a></li>
+		<li><a href="#eFormsFormBuilder">eForms Form Builder</a></li>
+		<li><a href="#ELNControls">ELN Controls</a></li>
+		<li><a href="#Phrases">Phrases</a></li>
+		<li><a href="#PhraseSuggestion">Phrase Suggestion</a></li>
+		<li><a href="#LabVantageTinyMCEPlugins">LabVantage TinyMCE Plugins</a></li>
+		<li><a href="#ThirdPartyTinyMCEPlugins">Third-Party TinyMCE Plugins</a></li>
+	</ul>
+</div>
+<a name="Overview"></a>
+<p>&#160;</p>
+<div>
+<h2>Overview</h2>
+  <p>The Formatted Text Editor is used to insert formatted HTML into selected 
+    areas of the LabVantage application. This editor is based on the Ephox TinyMCE 
+    HTML editor. This document covers additional features and behaviors of TinyMCE 
+    that are provided in the Labvantage OOB configuration, and identifies plugins 
+    and buttons using the following conventions:</p>
+	<p><b>Examples:</b></p> 
+	<table><tr>
+		<td>normal text:</td>
+		<td>Provided by Ephox in the TinyMCE editor.</td>
+    </tr>
+    <tr>
+      <td><font color="#FF0000"><b>bold red text:</b></font></td>
+      <td>LabVantage plugins added to the TinyMCE editor.</td>
+    </tr>
+    <tr>
+      <td><b><font color="#009900">bold green text:&#160;</font></b></td>
+      <td>Third-party plugins added to the TinyMCE editor.</td>
+    </tr>
+    <tr>
+      <td>Pipe (|)</td>
+      <td>Denotes a toolbar or menu separator.</td>
+    </tr>
+  </table>
+</div>
+<a name="SDIMaintenancePages"></a>
+  <p>&#160;</p>
+<div>
+<h2>SDI Maintenance Pages</h2>
+  <p>Configured in the <a href="wpd05/maintElement.htm">maint Element</a>, the <a href="wpd05/maintElement.htm#formattedtext">&quot;formattedtext&quot; Column 
+    Mode</a> uses the &quot;<b>PRINTABLE</b>&quot; mode of the TinyMCE editor 
+    control. This renders a basic set of toolbar buttons that can be printed by 
+    the LabVantage Reporting framework.</p>
+  <p><img src="../images/formattedtext/FormattedTextEditor_001.png" alt="Highlighting the notes field of a sample maintenance page" width="817" height="394" /></p>
+  <table width="600">
+    <tr>
+      <td class="rowheading">TinyMCE Plugins</td>
+      <td class="lines">code lists paste textcolor colorpicker table advlist</td>
+    </tr>
+    <tr>
+      <td class="rowheading">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> undo | bold italic underline | alignleft aligncenter 
+        alignright alignjustify | fontsizeselect forecolor | bullist numlist outdent 
+        indent | table</td>
+    </tr>
+  </table>
+ <a name="Attachments"></a>
+	<p>&#160;</p>
+<h2>Attachments</h2>
+  <p>In <a href="maint/attachments.htm">Attachment pages</a>, the &quot;Rich 
+    Text&quot; Attachment Type uses the &quot;<b>FULL</b>&quot; mode of the 
+    TinyMCE editor control. This editor offers more support than the implementation 
+    provided for SDI Maintenance pages, as it does not exclude unprintable formatting.</p>
+ <img src="../images/formattedtext/FormattedTextEditor_002.png" width="722" height="244" alt="Attachment rich text editor" />
+  <table width="600">
+    <tr>
+      <td class="rowheading">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link image charmap anchor searchreplace 
+        visualblocks textcolor colorpicker code fullscreen insertdatetime media 
+        table paste code imagetools <b><font color="#FF0000">lv_insert</font></b></td>
+    </tr>
+    <tr>
+      <td class="rowheading">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: undo redo | bold italic underline | alignleft 
+        aligncenter alignright alignjustify | link image
+        <p>Line 2: fontselect fontsizeselect forecolor | bullist numlist outdent 
+          indent</p></td>
+    </tr>
+    <tr>
+      <td class="rowheading">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link media | <b><font color="#FF0000">lv_insertphrase</font></b></p>
+        <p><b>NOTE:</b><br />
+            &quot;Insert Phrase&quot; inserts predefined <a href="maint/phrases.htm">Phrases</a> into the editor. These are 
+              configured through the &quot;Phrases for Rich Text&quot; collection 
+              in the <a href="policies/AttachmentPolicy.htm">Attachment Policy</a>.</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column</p></td>
+    </tr>
+  </table>
+<a name="eFormsFormBuilder"></a>
+  <p>&#160;</p>
+<a name="eFormsFormBuilderOverview"></a>
+<h2>eForms Form Builder</h2>
+  <p>The eForms <a href="forms/FormBuilder000Overview.htm">Form Builder</a> used 
+    for Forms and Formlets uses TinyMCE configurations that offer advanced controls 
+    required for creating and maintaining Forms.</p>
+  <img src="../images/forms/FormBuilder001.png" alt="Example of the toolbar in the eForm builder" />
+  <p> Several modes of the Editor are used depending on area of functionality 
+    as described below.</p>
+  <a name="FormsLaunchedfromFormMaintenance"></a>
+<h3>Forms Launched from Form Maintenance</h3>
+<div class="h2">
+  <p>Forms launched from Form Maintenance uses the &quot;<b>FORM</b>&quot; mode 
+    of the TinyMCE editor control.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines"> advlist autolink lists link image charmap print preview 
+        hr anchor visualblocks visualchars code insertdatetime media nonbreaking 
+        save table directionality emoticons template paste textcolor colorpicker
+        <p>textpattern imagetools <font color="#FF0000"><b>lv_pages</b></font> <b><font color="#FF0000">lv_forms</font></b> <b><font color="#FF0000">lv_insert</font></b> autosave</p></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: <font color="#FF0000"><b>lv_addpage</b></font> | restoredraft | undo redo | bold italic underline | alignleft aligncenter 
+        alignright alignjustify | link image <font color="#FF0000"><b>lv_draw</b></font> hr charmap <font color="#FF0000"><b>lv_button</b></font>
+        <p>Line 2: fontselect fontsizeselect forecolor backcolor | bullist numlist 
+          outdent indent | <font color="#FF0000"><b>lv_fields</b></font> <b><font color="#FF0000">lv_controlled</font></b> <font color="#FF0000"><b>lv_label</b></font> | <font color="#FF0000"><b>lv_formlet</b></font></p></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Pages: <font color="#FF0000"><b>lv_addpage</b></font> <b><font color="#FF0000">lv_editpage</font></b> <b><font color="#FF0000">lv_removepage</font></b>
+        <p>Edit: undo redo | cut copy paste pastetext | selectall</p>
+        <p>Insert: link anchor | image hr charmap <font color="#FF0000"><b>lv_insertdiv</b></font> <b><font color="#FF0000">lv_insertfieldset</font></b> <b><font color="#FF0000">lv_button</font></b> | <font color="#FF0000"><b>lv_inserthtml</b></font> <b><font color="#FF0000">lv_insertdocument</font></b></p>
+        <p>View: visualaid</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column</p></td>
+    </tr>
+  </table>
+	</div>
+<a name="FormsLaunchedfromFormMaintenance"></a>
+<h3>Forms Launched in the Web Page Designer</h3>
+<div class="h2">
+  <p>Forms launched in the Web Page Designer (such as the <a href="workflows/WorkflowTaskStepDefinitions.htm#eFormStep">eFormStep 
+    Workflow Task Step Definition</a>) use the &quot;<b>SIMPLEFORM</b>&quot; mode 
+    of the TinyMCE editor control.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link image charmap print preview 
+        hr anchor visualblocks visualchars code insertdatetime media nonbreaking 
+        save table directionality emoticons template paste textcolor colorpicker 
+        textpattern imagetools <font color="#FF0000"><b>lv_pages</b></font> <b><font color="#FF0000">lv_forms</font></b> <b><font color="#FF0000">lv_insert</font></b> autosave </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: restoredraft | undo redo | bold italic underline 
+        | alignleft aligncenter alignright alignjustify | link image <font color="#FF0000"><b>lv_draw</b></font> hr charmap <font color="#FF0000"><b>lv_button</b></font>
+        <p>Line 2: fontselect fontsizeselect forecolor backcolor | bullist numlist 
+          outdent indent | <font color="#FF0000"><b>lv_fields</b></font> <b><font color="#FF0000">lv_controlled</font></b> <font color="#FF0000"><b>lv_label</b></font></p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines"><b><font color="#FF0000">lv_addpage</font></b> and <b><font color="#FF0000">lv_formlet</font></b> buttons are missing 
+              from <b>FORM</b> to <b>SIMPLEFORM</b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link anchor | image hr charmap <font color="#FF0000"><b>lv_insertdiv</b></font> <b><font color="#FF0000">lv_insertfieldset</font></b> <b><font color="#FF0000">lv_button</font></b> | <font color="#FF0000"><b>lv_inserthtml</b></font> <b><font color="#FF0000">lv_insertdocument</font></b></p>
+        <p>View: visualaid</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines">The &quot;Page&quot; menu is missing from <b>FORM</b> to <b>SIMPLEFORM</b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+  </table>
+</div>
+<a name="FormsLaunchedfromtheELNFormControl"></a>
+<h3>Forms Launched from the ELN Form Control</h3>
+<div class="h2">
+  <p>Forms launched from the <a href="eln/ELNControls/Form_Control.htm">Form Control</a> use the &quot;<b>SIMPLEFORM</b>&quot; mode of the TinyMCE editor control.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link image charmap print preview 
+        hr anchor visualblocks visualchars code insertdatetime media nonbreaking 
+        save table directionality emoticons template paste textcolor colorpicker 
+        textpattern imagetools <font color="#FF0000"><b>lv_pages</b></font> <b><font color="#FF0000">lv_forms</font></b> <b><font color="#FF0000">lv_insert</font></b> autosave</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: restoredraft | undo redo | bold italic underline 
+        | alignleft aligncenter alignright alignjustify | link image hr charmap
+        <p>Line 2: fontselect fontsizeselect forecolor backcolor | bullist numlist 
+          outdent indent | <font color="#FF0000"><b>lv_elnfields</b></font> <font color="#FF0000"><b>lv_label</b></font></p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines"><b><font color="#FF0000">lv_addpage</font></b>, <b><font color="#FF0000">lv_button</font></b>, <b> <font color="#FF0000">lv_draw</font></b>, <b><font color="#FF0000">lv_controlled</font></b> and <b><font color="#FF0000">lv_formlet</font></b> buttons are missing from <b>FORM</b> to <b>ELNFORM</b>. Also <b><font color="#FF0000">lv_fields</font></b> is swapped for <b><font color="#FF0000">lv_elnfields</font></b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link anchor | image hr charmap <font color="#FF0000"><b>lv_insertdiv</b></font> <b><font color="#FF0000">lv_insertfieldset</font></b> <b><font color="#FF0000">lv_button</font></b> | <font color="#FF0000"><b>lv_inserthtml</b></font></p>
+        <p>View: visualaid</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines">The &quot;Page&quot; menu is missing and <b><font color="#FF0000">lv_insertdocument</font></b> is missing from the &quot;Insert&quot; menu in <b>FORM</b> to <b>ELNFORM</b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+  </table>
+</div>
+	<a name="FormsLaunchedfromFormletMaintenance"></a>
+<h2>Forms Launched from Formlet Maintenance</h2>
+<div class="h2">
+  <p><a href="forms/FieldFormletDef.htm">Formlets</a> use the &quot;<b>FORMLET</b>&quot; 
+    mode of the TinyMCE editor control.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link image charmap print preview 
+        hr anchor visualblocks visualchars code insertdatetime media nonbreaking 
+        save table directionality emoticons template paste textcolor colorpicker 
+        textpattern imagetools <font color="#FF0000"><b>lv_pages</b></font> <b><font color="#FF0000">lv_forms</font></b> <b><font color="#FF0000">lv_insert</font></b> autosave</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: restoredraft | undo redo | bold italic underline 
+        | alignleft aligncenter alignright alignjustify | link image <font color="#FF0000"><b>lv_draw</b></font> hr charmap <font color="#FF0000"><b>lv_button</b></font>
+        <p>Line 2: fontselect fontsizeselect forecolor backcolor | bullist numlist 
+          outdent indent | <font color="#FF0000"><b>lv_fields</b></font> <b><font color="#FF0000">lv_controlled</font></b> <font color="#FF0000"><b>lv_label</b></font></p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines"><b><font color="#FF0000">lv_addpage</font></b> and <b><font color="#FF0000">lv_formlet</font></b> buttons are missing 
+              from <b>FORM</b> to <b>FORMLET</b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link anchor | image hr charmap <font color="#FF0000"><b>lv_insertdiv</b></font> <b><font color="#FF0000">lv_insertfieldset</font></b> <b><font color="#FF0000">lv_button</font></b> | <font color="#FF0000"><b>lv_inserthtml</b></font> <b><font color="#FF0000">lv_insertdocument</font></b></p>
+        <p>View: visualaid</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr>
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+            <td class="lines">The &quot;Page&quot; menu is missing from <b>FORM</b> to <b>FORMLET</b>.</td>
+          </tr>
+        </table></td>
+    </tr>
+  </table>
+</div>
+<a name="PropertyEditorsinPropertyTrees"></a>
+<h3>Property Editors in Property Trees</h3>
+<div class="h2">
+  <p>Certain Property Trees (such as editing the HTML content for the <a href="workflows/WorkflowTaskStepDefinitions.htm#HTMLStep">HTMLStep 
+    Workflow Task Step Definition</a>) use the editor in either of two modes as 
+    described below.</p>
+  <img src="../images/formattedtext/FormattedTextEditor_003.png" width="838" height="208" alt="Rich text in workflows" />
+  <p>&quot;<b>PRINTABLE</b>&quot; mode:</p>
+  <table style="margin-left: 1em" width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">code lists paste textcolor colorpicker table advlist</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines">undo | bold italic underline | alignleft aligncenter alignright 
+        alignjustify | fontsizeselect forecolor | bullist numlist outdent indent 
+        | table </td>
+    </tr>
+  </table>
+  <p>&quot;<b>FULL</b>&quot; mode:</p>
+  <table style="margin-left: 1em" width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link image charmap anchor searchreplace 
+        visualblocks textcolor colorpicker code fullscreen insertdatetime media 
+        table paste code imagetools <font color="#FF0000"><b>lv_insert</b></font></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> Line 1: undo redo | bold italic underline | alignleft 
+        aligncenter alignright alignjustify | link image
+        <p>Line 2: fontselect fontsizeselect forecolor | bullist numlist outdent 
+          indent</p></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link media | template hr</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column</p></td>
+    </tr>
+  </table>
+</div>
+<a name="ELNControls"></a>
+  <p>&#160;</p>
+<h2>ELN Controls</h2>
+   <p>Inserting a <a href="eln/ELNControls/RichText_Control.htm"> Rich Text Control</a> into an <a href="eln/ELNWorksheetManager.htm">ELN/LES Worksheet</a> renders 
+    the editor in "<b>EXPANDABLE</b>" mode. This mode is an advanced custom mode 
+    using an internal LabVantage plugin to expand the toolbar.</p>
+  <table style="margin-left: 1em" width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Plugins</td>
+      <td class="lines">advlist autolink lists link charmap print preview hr anchor 
+        pagebreak visualblocks visualchars code insertdatetime media nonbreaking 
+        save table directionality emoticons template paste textcolor colorpicker 
+        textpattern image imagetools <font color="#FF0000"><b>lv_pages</b></font> <b><font color="#FF0000">lv_forms</font></b> <b><font color="#FF0000">lv_insert</font></b> <b><font color="#FF0000">lv_more</font></b> autosave <font color="#006600"><b><font color="#009900">leaui_formula</font></b></font></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Toolbar Buttons</td>
+      <td class="lines"><p>Line 1: restoredraft | undo redo | bold italic underline | alignleft 
+          aligncenter alignright alignjustify | fontselect fontsizeselect forecolor 
+          backcolor | image <font color="#009900">leaui_formula</font> | <font color="#FF0000"><b>lv_more</b></font></p>
+        <p>Line 2: bullist numlist outdent indent | link <font color="#FF0000"><b>lv_draw</b></font> hr charmap insertdatetime <font color="#FF0000"><b>lv_insertdocument</b></font> media | table</p></td>
+    </tr>
+    <tr align="left" valign="top">
+      <td bgcolor="#EBEBEB" class="linesblk">TinyMCE Menu Bar</td>
+      <td class="lines"> Edit: undo redo | cut copy paste pastetext | selectall
+        <p>Insert: link anchor | image media hr charmap <font color="#FF0000"><b>lv_insertdiv</b></font> <b><font color="#FF0000">lv_insertfieldset</font></b> | <font color="#FF0000"><b>lv_inserthtml</b></font> <b><font color="#FF0000">lv_insertdocument</font></b></p>
+        <p>View: visualaid</p>
+        <p>Format: bold italic underline strikethrough superscript subscript | 
+          formats | removeformat</p>
+        <p>Table: inserttable tableprops deletetable | cell row column</p></td>
+    </tr>
+  </table>
+<a name="Phrases"></a>
+  <p>&#160;</p>
+<h2>Phrases</h2>
+  <p><a href="maint/phrases.htm">Phrases</a> use a modification of the SDI Maintenance 
+    page editor.</p>
+ <img src="../images/formattedtext/FormattedTextEditor_004.png" width="828" height="337" alt="Rich text in a notes phrase" />
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tr align="left" valign="top">
+      <td class="linesblk" bgcolor="#EBEBEB">TinyMCE Plugins</td>
+      <td class="lines">code lists paste textcolor colorpicker table advlist</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="linesblk" bgcolor="#EBEBEB">TinyMCE Toolbar Buttons</td>
+      <td class="lines"> undo | bold italic underline | alignleft aligncenter 
+        alignright alignjustify | fontsizeselect forecolor | bullist numlist outdent 
+        indent | table <b><font color="#FF0000">lv_insertphrase</font></b></td>
+    </tr>
+  </table>
+<a name="PhraseSuggestion"></a>
+  <p>&#160;</p>
+<h2>Phrase Suggestion</h2>
+  <p>The Formatted Text Editor supports <a href="maint/phrases.htm">Phrase</a> suggestion in all places where the editor is used. Suggestion is triggered 
+    by the CTRL+Space key combination.</p>
+  <p> The last word is used as initial suggestion input. If the last word matches 
+    one and only one Phrase Short Cut, the word is replaced with the Phrase plain 
+    (or formatted) text without offering suggestions. If the Phrase Short Cut 
+    is not a direct match, the suggestion editor opens with the last word as input 
+    to wildcard search to the keyword and Phrase text. You can continue to enter 
+    text to narrow down or broaden the suggestion list.</p>
+<a name="LabVantageTinyMCEPlugins"></a>
+<p>&#160;</p>
+<h2>LabVantage TinyMCE Plugins</h2>
+  <p> LabVantage plugins to TinyMCE are summarized below. All LabVantage plugins 
+    begin with the "lv_" prefix. They are highlighted in bold red text in the 
+    preceding sections to make them conspicuous.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tbody>
+      <tr align="left" valign="top" bgcolor="#DCDCDC">
+        <td class="linesblk"><b>Plugin</b></td>
+        <td class="linesblk"><b>Buttons</b></td>
+        <td class="linesblk"><b>Menus</b></td>
+        <td class="linesblk"><b>Description</b></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines"> lv_pages</td>
+        <td class="lines"> lv_addpage</td>
+        <td class="lines"> lv_addpage
+          <p>lv_editpage</p>
+          <p>lv_removepage</p></td>
+        <td class="lines"> Manages the addition, editing and removal of pages. These 
+          are used specifically in Forms to allow paging of content.</td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines"> lv_forms</td>
+        <td class="lines"> lv_formlet
+          <p>lv_button</p>
+          <p>lv_fields</p>
+          <p>lv_elnfields</p>
+          <p>lv_controlled</p>
+          <p>lv_savefield</p>
+          <p>lv_editfield</p>
+          <p>lv_editsimplefield</p>
+          <p>lv_formelement</p>
+          <p>lv_addtogroup</p>
+          <p>lv_saveformlet</p>
+          <p>lv_refreshformlet</p>
+          <p>lv_locksection</p>
+          <p>lv_unlocksection</p>
+          <p>lv_refreshfield</p>
+          <p>lv_rowsection</p>
+          <p>lv_tablesection</p>
+          <p>lv_divsection</p>
+          <p>lv_label</p></td>
+        <td class="lines"> lv_button</td>
+        <td class="lines"> Inserts and manages Labvantage Forms. Allows insertion 
+          of Fields (lv_fields or lv_elnfields) and additional content used by the 
+          Form Builder. Some buttons are used on the main toolbar, whereas others 
+          (such as lv_unlocksection) are used on context toolbars when an item is 
+          selected. lv_fields and lv_elnfields are dropdown buttons offering additional 
+          items.</td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines"> lv_insert</td>
+        <td class="lines"> lv_insertdocument
+          <p>lv_draw</p>
+          <p>lv_originalimage</p></td>
+        <td class="lines"> lv_insertdocument</td>
+        <td class="lines"> Extends the ability to insert content into TinyMCE. The 
+          insertdocument button and menu item allow import from Word using the Aspose 
+          third-party library. The draw and orginalimage toolbar buttons are added 
+          to the image context toolbar (or lv_draw to the main toolbar). The draw 
+          button allows markup of images in the editor, whereas the orginalimage 
+          button allows markup to be cleared and reverts the image back to its orginal 
+          state.</td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines"> lv_more</td>
+        <td class="lines"> lv_more</td>
+        <td class="lines">None </td>
+        <td class="lines"> Extends the editor to give a single ellipsis button that 
+          allows toolbars to be collapsed on initial load and expanded onClick of 
+          the button to show additional toolbars and menus.</td>
+      </tr>
+    </tbody>
+  </table>
+<a name="ThirdPartyTinyMCEPlugins"></a>
+<p>&#160;</p>
+<h2>Third-Party TinyMCE Plugins</h2>
+  <p> Third-party plugins to TinyMCE are summarized below.</p>
+  <table width="75%" border="0" cellspacing="5" cellpadding="2">
+    <tbody>
+      <tr align="left" valign="top" bgcolor="#DCDCDC">
+        <td class="linesblk"><b>Plugin</b></td>
+        <td class="linesblk"><b>Buttons</b></td>
+        <td class="linesblk"><b>Menus</b></td>
+        <td class="linesblk"><b>Description</b></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td class="lines"> leaui_formula</td>
+        <td class="lines"> leaui_formula</td>
+        <td class="lines"> leaui_formula</td>
+        <td class="lines"> Inserts mathematical formulas into the TinyMCE editor. 
+          This launches a simple formula editor that converts the formula into an 
+          image, which is inserted into the editor.
+          <p>For more information, see <a href="http://preview.codecanyon.net/item/tinymce4-formula-editor/full_screen_preview/10917683?_ga=1.232778335.1764640077.1476177996">http://preview.codecanyon.net/item/tinymce4-formula-editor/full_screen_preview/10917683?_ga=1.232778335.1764640077.1476177996</a>.</p></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160; </p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

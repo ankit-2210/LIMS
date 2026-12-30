@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Portal">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal Clients</title>
+        <meta name="description" content="Explains the configuration options you have when managing portal clients as a system administrator." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal Clients</h1>
+        <p>A portal client is similar to a <a href="../maint/departments.htm">Department</a>. A department and a client will both perform automatic data filtration thereby preventing a user from having access to data that belongs to a different group of users. Access to a portal is controlled by membership in a portal&#160;client. A portal client is different than a department since departments carry additional capabilities that pertain to LIMS users and not to portal users. A LIMS user can be a member of a client and a department thereby gaining access to that client's data. A portal user will only be a member of one or more clients and will not be a member of a department.</p>
+        <h1>The Client List Page</h1>
+        <p>Navigate to: System Admin &gt; Portal &gt; Clients</p>
+        <p>The list displays each client identifier and a name/description.</p>
+        <p>
+            <img src="../../images/portal/client-list.png" alt="Example of a populated client list page" />
+        </p>
+        <p>In the toolbar, click Add to add a new client, or select an item on the list to perform an edit. The other buttons in the toolbar offer standard features such as copy, delete, export and others. A couple of unique buttons are described here.</p>
+        <p>Click Import Departments to launch a dialogue allowing you to use a <a href="../datafile/datafile_importMD.htm">Data File Definition</a> to import rows from a spreadsheet.</p>
+        <p>Select one row then click <strong>Manage App Access</strong> to grant or revoke access to an app for users who are members of the selected client. The below screen capture provides an example.</p>
+        <p>
+            <img src="../../images/portal/manage-app-access-client.png" width="523" height="334" alt="Example of Manage App Access from a Client" />
+        </p>
+        <h1>The Client Maintenance Page</h1>
+        <p>The Client maintenance page has two fields that can be edited. The below screen capture and following table describe these columns.</p>
+        <p>When a new client is added, the identifier can be supplied but cannot be edited after the client has been saved.</p>
+        <p>
+            <img src="../../images/portal/client-maint.png" alt="Example of a populated client maintenance page" />
+        </p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+     Descriptions of Client Columns
+   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Column</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Department</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this client</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Description</p>
+                    </td>
+                    <td>
+                        <p>Optional description. This may be visible to some users as the client 'Name' and in some cases it is visible to portal users when a list of values is presented.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Is Shipping Location?</p>
+                    </td>
+                    <td>
+                        <p>If yes (ticked), this client will appear as a selectable value for packages or other items that will be shipped to or sent from a location. If this department is a shipping location, it will need a Primary Address.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Primary Address</p>
+                    </td>
+                    <td>
+                        <p>When a Client is a shipping location, an address identifier will be automatically added and linked to this Client. Use the hyperlink to edit this address to include an address description. The <a href="../../elims/storage/contacts.htm" title="Open the Contacts help topic">contact</a> address description will be shown in read-only mode here. Conceptually, this is the recipient of packages that are shipped to this client. First and last name could be something like 'Sample Receiving'.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>The five detail tabs are described in the sections below.</p>
+        <h1>Client Users Detail</h1>
+        <p>Each client will have one or more <a href="users.htm">users</a> as members in this group. Members will have access to the portal and the data for their client. This detail shows their ID, full name, and email address. Users can be designated as a Portal Admin for this client. This will allow the user to access an additional app in their portal. This app will allow the Portal Admin to administer user accounts for their portal.</p>
+        <p>Use the buttons in this detail to add or remove users from the list of client members.</p>
+        <h1>Apps Detail</h1>
+        <p>Users who are members of a client may be granted access to the <a href="apps.htm">apps</a> displayed in this view-only detail.</p>
+        <p>
+            <img src="../../images/portal/client-apps.png" alt="Client apps detail example" />
+        </p>
+        <p>Return to the list page and use the Manage App Access button in the toolbar if changes are needed to which users will have access to the apps granted for this client.</p>
+        <h1>Portals Detail</h1>
+        <p>LabVantage 8.7 allows just one <a href="manage-portal.htm">portal</a> to be configured. Future versions of LabVantage may allow more than one portal.</p>
+        <p>
+            <img src="../../images/portal/client-portals.png" alt="Portals detail on the client maintenance page" />
+        </p>
+        <h1>Contacts Detail</h1>
+        <p><a href="../../elims/storage/contacts.htm">Contacts</a> are persons who have a relationship to the organization. These persons can be reached when questions or problems arise. These contacts will not have direct access to the portal and may not have have a separate user account for data maintenance.</p>
+        <p>
+            <img src="../../images/portal/client-contacts.png" width="338" height="139" alt="Client contacts detail with example data" />
+        </p>
+        <h1>Categories Detail</h1>
+        <p>This detail does not currently offer any extended functionality beyond allowing an association to a <a href="../maint/categories.htm">category</a> value.</p>
+        <h1>Related Topics</h1>
+        <p><a href="manage-portal.htm">Portal Management</a>
+        </p>
+        <p><a href="users.htm">Client User Accounts</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

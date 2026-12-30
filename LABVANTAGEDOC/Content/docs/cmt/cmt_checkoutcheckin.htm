@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|CMT">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>CMT CheckIn/CheckOut</title>
+        <meta name="description" content="Describes Configuration Management and Transfer Check In, Check Out functionality." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FFFFFF;
+}
+
+.style2
+{
+	color: #FF0000;
+}
+
+.style3
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          CMT Check Out/Check In</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CheckOut">Check Out</a>
+                                                </p>
+                                                <p class="index2"><a href="#PresentingtheCheckOutDialog">Presenting the Check Out Dialog</a>
+                                                </p>
+                                                <p class="index2"><a href="#DeferredCheckOut" class="index3">Deferred Checkout</a>
+                                                </p>
+                                                <p class="index2"><a href="#PerpetualCheckout" class="index3">Perpetual Checkout</a>
+                                                </p>
+                                                <p class="index2"><a href="#CheckingOutaSimpleSDI">Checking Out a Simple SDI</a>
+                                                </p>
+                                                <p class="index2"><a href="#CheckingOutaPropertyTreeSDI">Checking Out a Property Tree SDI</a>
+                                                </p>
+                                                <p class="index2"><a href="#UndoCheckOut">Undo Check Out</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CheckIn">Check In</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1"><a href="#SpecialChangeControlHandling">Special Change Control Handling</a>
+                                                <p class="index2"><a href="#AdhocSearchables">Adhoc Searchables</a>
+                                                </p>
+                                                <p class="index2"><a href="#Gizmos">Gizmos</a>
+                                                </p>
+                                                <p class="index2"><a href="#Hierarchies">Hierarchies</a>
+                                                </p>
+                                                <p class="index2"><a href="#ManytoMany">Many to Many Pages</a>
+                                                </p>
+                                                <p class="index2"><a href="#MultiAttributePageTypes">Multi Attribute Page Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#Notes">Notes</a>
+                                                </p>
+                                                <p class="index2"><a href="#SchedulePlans">Schedule Plans</a>
+                                                </p>
+                                                <p class="index2"><a href="#StorageUnitsandPhysicalStores">Storage Units and Physical Stores</a>
+                                                </p>
+                                                <p class="index2"><a href="#TheSDCSDC">The "SDC" SDC</a>
+                                                </p>
+                                                <p class="index2"><a href="#WebPages">Web Pages</a>
+                                                </p>
+                                                <p class="index2"><a href="#WorksheetTemplates">Worksheet Templates</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td width="15">&#160;
+                    <p class="index1">&#160;</p></td>
+                                            <td>&#160;</td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160;</td>
+                                            <td width="15">&#160;</td>
+                                            <td>
+                                                <p class="index1">&#160;</p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="Overview" id="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The Check Out/Check In system provides control when making configuration changes.</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                    <td>&#160;</td>
+                    <td class="lines"> Whether or not Check Out/Check In options are available for an SDC is determined by global, and SDC specific properties defined in the <a href="../policies/CMTPolicy.htm">CMT Policy</a>.</td>
+                </tr>
+            </table>
+            <p>Placing your environment under Change Control and enabling the Check Out/Check In system means that anytime you Add, Edit or Delete a controlled SDI it must be checked out. While checked out only eligible Users can make changes. </p>
+            <p>An SDI can be checked out to an individual User or a development team (defined as a "Development Group" <a href="../maint/departments.htm">Department</a>). Once checked out, the SDI is unavailable to other Users (the SDI is shown as read only) until the SDI is checked back in. While working in change control mode Users can save changes as often as necessary without checking in. </p>
+            <h2><strong>Group Changes</strong>
+            </h2>
+            <p>Before initiating a controlled  session consider adding a <a href="cmt_changerequests.htm">Change Request</a>. Change Requests help to manage configuration changes by grouping all changes under one  Change Request. This lets you specify who is responsible for making the changes, a date by which to complete the changes, and  details about what prompted the change. </p>
+            <p>You then have the ability to transfer all changes associated with the Change Request to another system, at the same time.</p>
+            <h2><strong>Control and Track Changes</strong>
+            </h2>
+            <p>Upon Check Out the following occurs:</p>
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>A <a href="cmt_changelogs.htm">Change Log</a> is generated. Any changes are tracked and associated with this Change Log event. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•&#160;</td>
+                    <td>An <a href="cmt_snapshots.htm">SDI Snapshot</a> is taken to retain a record of the initial configuration, before any changes are made.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If defined, the Change Log and SDI Snapshots are associated with the specified <a>Change Request.</a></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> The SDI is shown in read only mode to any Users who are not either the Current User (who performed the Check Out) or if a Department was specified on a Change Request, a member of that Department. SDIs remain unavailable for editing until Checked In.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                    <td>&#160;</td>
+                    <td class="lines"> Before you initiate a change control session, ensure that  the <a href="cmt_configuringcmt.htm">CMTPolicy</a> and each <a href="../maint/sdcs.htm">SDC</a> is configured according to your requirements. </td>
+                </tr>
+            </table>
+            <p>
+            </p>
+            <p>
+            </p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingChangeLogs" id="GeneratingChangeLogs"></a>Generating Change Logs at Check Out</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Each time  an SDI is checked out, a Change Log event is generated. Change Logs keep track of any changes made to the SDI between Check Out and Check In. A given SDC could have several Change Log events. The Change Log event status corresponds to the status of the changes. Changes Logs with a status of "Checked Out" indicates that changes are still in progress. "Checked In" indicates changes are complete. </p>
+            <p>See <a href="cmt_changelogs.htm">Change Logs</a> for more detailed information.</p>
+            <p>
+            </p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IdentifyingCheckedOutSDIs" id="IdentifyingCheckedOutSDIs"></a>Identifying Checked Out SDIs</span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>When Change Control is enabled,  icons are displayed on the various list and maintenance pages. These icons notify the User that the SDI is currently checked out, and whether or not the current User is eligible to make changes. The following icons are displayed:</p>
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+                <tbody>
+                    <tr align="left" bgcolor="#dcdcdc" valign="top">
+                        <td class="linesblk"><b>Icon</b> </td>
+                        <td class="linesblk"><b>The SDI is checked out to...</b> </td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td class="lines">
+                            <div align="center">
+                                <img src="../../images/cmt/cmt_ckdoutIconCurrentUser.PNG" width="25" height="29" />
+                            </div>
+                        </td>
+                        <td class="lines">The current User. The current User is allowed to make changes and Check In the SDI.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td class="lines">
+                            <div align="center">
+                                <img src="../../images/cmt/cmt_Ckdouticondiffdept.PNG" width="48" height="36" />
+                            </div>
+                        </td>
+                        <td class="lines">A  Department in which the current User is a member. The current User is allowed to make changes and Check In the SDI.</td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td class="lines">
+                            <div align="center">
+                                <img src="../../images/cmt/cmt_ckdouticondifferentUser.PNG" width="27" height="29" />
+                            </div>
+                        </td>
+                        <td class="lines">Another User. The current User is shown a read only view and is not allowed to Check In the SDI.
+                    <p>Hovering over the icon shows the User to which the SDI has been checked out.</p></td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td class="lines">
+                            <div align="center">
+                                <img src="../../images/cmt/cmt_Ckdoutdiffdept.PNG" width="46" height="35" />
+                            </div>
+                        </td>
+                        <td class="lines">A Department in which the current User is not a member. The  current User is shown a read only view and is not allowed to Check In the SDI.
+                    <p>Hovering over the icon shows the Department to which the SDI has been checked out.</p></td>
+                    </tr>
+                    <tr align="left" valign="top">
+                        <td class="lines">
+                            <div align="center">
+                                <img src="../../images/cmt/cmt_ckdouticonnode.PNG" width="33" height="32" />
+                            </div>
+                        </td>
+                        <td class="lines">One or more of the Property Tree nodes are checked out. </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EnablingChangeControl" id="EnablingChangeControl"></a>Enabling Change Control</span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Change Control is enabled globally using the <a href="cmt_configuringcmt.htm#GlobalProperties">CMT Policy</a> "Global - Enable Change Control" property. This property turns Change Control on or off throughout LabVantage. When Change Control is turned on, each SDC further determines how Change Control impacts its SDIs.  </p>
+            <p>OOB each SDCs Change Control setting is pre-defined according to the function of the SDIs. Typically SDCs that represent configuration or master data are under change control ("Yes"). SDCs that represent instance data are not ("No"). </p>
+            <p>Depending on the function of the SDI, an SDC might also be set to either "Template Only" (for example, the Sample SDC is set so that only Sample Templates are under change control), or "Under Parent Change Control" (as an example, when changes are made to Product Variants, only the parent Product is checked out). See <a href="../maint/sdcs.htm#SDCChangeControl">SDCs</a> for more information.</p>
+            <p>When enabled, a Change Control menu is added to the list or maintenance pages of any controlled SDC. Choose to use the Check Out menu option to initiate a Change Control session or as you begin to make changes, upon Saving, a Check Out dialog is presented.</p>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Remote Check Out/Check In</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>CMT provides an option to remotely Check Out, Check In and transfer directly from a remote server.  You can also view comparison SDI Snapshots between the local system and the remote server. See <a href="cmt_remoteuseofcmt.htm">CMT Remote Server</a> for more information.</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>
+            </p>
+            <div align="left">
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1"><a name="CheckOut" id="IdentifyingCheckedOutSDIs2"></a>Check Out</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <p>Any controlled SDI is eligible for Check Out (provided it is not already checked out by another User). Check Out is performed either manually using the "Check Out" button, or deferred. <a href="#DeferredCheckOut">Deferred Check Out</a> occurs when changes are made to a controlled SDC without first clicking the "Check Out" button. The Check Out process begins  upon Saving.</p>
+        <p>Depending on the complexity of the SDI, Check Out may have a different effect. In simple cases the entire SDI is checked out and unavailable to ineligible Users. Complex SDIs (such as Property Trees and SDIs with many detail tables) might offer Check Out of specific nodes or detail items individually. In these cases an additional deferred Check Out, or a Check Out menu is presented. See <a href="#SpecialChangeControlHandling">Special Change Control Handling</a> for details.</p>
+        <h2><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CheckOutvsRSetLocking" id="InitiateaChangeRequest2"></a>Check Out vs RSet Locking</span></span>
+        </h2>
+        <p>SDI Check Out serves the same purpose as locking an SDI during edit (to prevent data collision by multiple users). However, unlike RSet, Check Out is persistent until the SDI is checked back in. The purpose of both  is to disallow edit, not only when the SDI is locked in another RSet but also when checked out to a different User/Department group.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PresentingtheCheckOutDialog" id="EnablingChangeControl3"></a>Presenting the Check Out Dialog</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The start of a Check Out session is typically indicated when the Check Out dialog is presented. However, several factors determine at what point the Check Out dialog is presented during a change control session.</p>
+        <p>The Check Out dialog <strong>is</strong> presented when:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A User manually clicks the Check Out button, the Check Out dialog displays.&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A User makes changes to an SDI before clicking the Check Out button. The Check Out dialog displays upon saving (<a href="#DeferredCheckOut">Deferred Check Out</a>).&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A User is managing an SDI that contains multiple SDIs (such as a Biobanking Study or Schedule Plan), some of which are independently controlled. The Check Out dialog is automatically presented each time an independently controlled SDI is modified.</td>
+            </tr>
+        </table>
+        <p>Under certain conditions the Check Out dialog <strong>is not</strong> presented when changes have been made:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>A <a href="#PerpetualCheckout">Perpetual Check Out</a> session has been started. Changes made to controlled SDIs are automatically checked out using the details of the initial (first check out of the perpetual check out session) Check Out.&#160;</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The SDC is determined be under Parent Change Control. SDIs who are solely dependent on their parents are not checked out independently. When modified, only the parent SDI is checked out.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DeferredCheckOut" id="EnablingChangeControl2"></a>Deferred Check Out</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Deferred Check Out occurs any time a change is made to a controlled SDI and the "Check Out" button has not been specifically used. </p>
+        <p>When using Deferred Check Out mode, the checkout is performed as a separate transaction, prior to starting the save transaction.  As a result, if the save transaction fails due to a validation error, the SDI will be checked out, and you can then either resolve the validation error or undo the checkout.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PerpetualCheckout"></a>Perpetual Check Out</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Perpetual Check Out allows each new change (across multiple SDIs) to reference  the initial Check Out details.  The Check Out dialog is not displayed each time you make a change. </p>
+        <p>As you begin the perpetual Check Out session, in the first  Check Out dialog presented, check "Do not prompt again".</p>
+        <p>
+            <img src="../../images/cmt/cmt_perpcheckout.PNG" width="695" height="351" />
+        </p>
+        <p>&#160;</p>
+        <p>While in Perpetual Check Out mode, you are free to make changes across multiple SDIs. Aside from the presence of the Check Out Options indicator in the layout status bar you will not be prompted or reminded that you are in perpetual check out mode. As you move about the system and edit SDIs, they are checked out to you and associated with the initial Check Out details.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Manage  Perpetual Check Out</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>The perpetual Check Out session ends when either the current User logs out, or perpetual Check Out is turned off.</p>
+        <p>&#160;</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_perpcheckout2.png" width="535" height="75" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p> Clicking "Check Out Options" in the layout status bar opens the Manage Check Out Options dialog. </p>
+        <p>&#160;</p>
+        <p>Here, you can uncheck "Do not prompt again" to end a Perpetual Check Out session, or make changes to the Check Out details (such as switch to a different Change Request).</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_endperpcheckout.PNG" width="694" height="350" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CheckingOutaSimpleSDI" id="CheckingOutaSimpleSDI"></a>Checking Out a Simple SDI</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>  To begin a change control session, navigate to the list or maintenance page of any controlled SDC. The Change Control menu options are available. For details about checking out a Property Tree see <a href="#CheckingOutaPropertyTreeSDI">Checking out a Property Tree SDI</a>.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_listcheckout.PNG" width="1204" height="223" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Choose one or more SDIs and click "Check Out", the  Check Out dialog displays. </p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_ckoutdialog.png" width="434" height="246" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Check Out  can be associated with a <a href="cmt_changerequests.htm">Change Request</a>, or  independent (a single Change Log will be associated with the changes).</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Change Request</td>
+                    <td class="lines">Choose the Change Request under which you would like to Check Out this SDI. Whether or not a Change Request is required is determined by the "Mandatory for Check Out" property in the CMT Policy.
+        See <a href="cmt_configuringcmt.htm#GlobalProperties">Configuring CMT</a> for details.
+        <p>The lookup opens the Select Change Request dialog. Only "Accepted" Change Requests are shown. The previously selected Change Request is remembered and defaults (when the "Auto Populate Check Out Dialog" <a href="cmt_configuringcmt.htm#CMTPolicy">CMT Policy</a> property is set to "Yes"). </p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Check Out To</td>
+                    <td class="lines">Associate these changes with the Current User, or choose a specific "Development Group" Department (when selected, a Department Lookup is provided).  Choosing a Development Group Department allows any User within that Department to make changes to this SDI  while checked out.
+<table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> The current User does not need to be a member of the Development Group, and retains rights as the user who performs the Check Out regardless of membership to the Dev elopement Group. </td></tr></table><p><span class="style2"><span class="style3"><a name="DevelopmentGroup"> </a>Consider defining a team of Users responsible for making configuration changes. Add a  "Development" <a href="../maint/departments.htm">Department</a> and check the "Development Group" option. When </span></span>checking out an SDI to a Department,  the list of available Departments is restricted to those with the "Development Group" option checked.  These Departments  are excluded from use by Department Security.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Do not prompt again</td>
+                    <td class="lines">When checked, the Check Out dialog will not be presented again upon clicking  Save  during the current session. 
+      <p>If you expect to make changes to several different SDIs consecutively (within the same session), choose to indicate a perpetual Check Out. Meaning that for each SDI you change in this session there is no need to present the Check Out dialog. Each change will be associated with values specified on the initial Check Out until the perpetual session is ended. See <a href="#PerpetualCheckout">Perpetual Check Out</a> for more information.</p></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Click "OK" to "Check Out" the SDI. </p>
+        <p>Upon Check Out, the CheckOutSDI Action checks out the SDI (making it unavailable to ineligible Users) and creates a <a href="cmt_changelogs.htm">Change Log</a> entry with a status of "Checked Out". 
+  A Check Out <a href="cmt_snapshots.htm">SDI Snapshot</a> is taken of the SDI to preserve the original configuration, before changes are made.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="WhatGetsCheckedOut" id="WhatGetsCheckedOut"></a>What is Checked Out</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>When a simple SDI is checked out, the entire SDI including all primary information, any embedded SDCs and any included details are checked out. A singe Change Log is generated.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ActionsthatinitiateCheckOut" id="WhatGetsCheckedOut2"></a>Actions that Initiate Change Control</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Any action that results in adding, changing or deleting primary SDI information or associated SDI information will initiate the change request process. This includes operations such as Copy, Save as Template, Delete and Import. New SDIs are added in the "Checked Out" state. They can be reviewed, edited, and finally checked in.&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CheckingOutaPropertyTreeSDI" id="CheckingOutaPropertyTreeSDI"></a>Checking Out a Property Tree</span> SDI</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Enabling Change Control on the PropertyTree SDC enables Change Control for all types of Property Trees (such as Policies, Elements, Page Types, Gizmos, etc.). CMT supports checking out  either the entire Property Tree, only the Definition Tree (Details, Property Definition and Required Elements), or individual nodes of the Property Tree including the root node.  These are covered in the following sections.</p>
+        <p>When Change Control is enabled, Check Out and Check In buttons are available on both the List and Property Tree pages.</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Check Out the Entire Property Tree</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Check Out the entire Property Tree using the Check Out button on  the list page.  This protects the entire Property Tree, preventing other Users from making changes to any of the nodes while checked out.</p>
+        <p>From the list page, Select one or more SDIs and click "Check Out". </p>
+        <p>The example below shows the Policy List, however Check Out applies to all the different types of Property Trees.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOutbuttons.PNG" width="1222" height="178" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Note that the Check Out dialog title indicates you are checking out the Full Property Tree.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOutdialogFull.PNG" width="574" height="299" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p class="style2 style3">Once Checked Out, an icon on the list page indicates that the SDI (the entire Property Tree) is checked out.&#160;</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOutdialogFullb.PNG" width="401" height="201" />
+                </td>
+            </tr>
+        </table>
+        <p class="style2 style3">&#160;</p>
+        <p>The icon is also shown within the Property Tree at the top level.</p>
+        <table width="200" border="1">
+            <tr>
+                <td><span class="style2 style3"><img src="../../images/cmt/cmt_PTChkInOutbuttons3.PNG" width="790" height="211" /></span>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Check Out Individual </span>Nodes</h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>If you know you are only making changes to specific nodes within the Property Tree, choose to Check Out only those nodes, individually. This ensures that the other nodes are available to other Users. While an individual Node is checked out you cannot check out the entire Property Tree.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">Certain Property Trees do not allow modification of the nodes (such as Password Validate, External Authentication, ELN Control Definitions). The change control buttons for these Property Trees are shown in the right hand side of the Property Editor frame.
+      <p>In these cases, the FULL Property Tree is always checked out.</p></td>
+            </tr>
+        </table>
+        <p>To Check Out an individual node within the Property Tree, from the list page, select the SDI and click "Edit". Once within the Property Tree, select a particular node and click the "Check Out" icon <img src="../../images/cmt/cmt_PTChkOticon.PNG" width="27" height="24" />. Depending on which Node is currently selected, Change Control  acts accordingly.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOut1.PNG" width="883" height="324" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The Check Out Dialog title identifies the specific node to be checked out.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOut1b.PNG" width="614" height="238" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;Once checked out the icon is shown next to the checked out node.</p>
+        <table width="200" border="1">
+            <tr>
+                <td>
+                    <img src="../../images/cmt/cmt_PTChkInOutNode.PNG" width="948" height="307" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>When individual nodes of a Property Tree are checked out, the nodes Check Out Icon is shown on the list page.</p>
+        <table border="0" cellpadding="2" cellspacing="0" style="margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td bgcolor="#333333">
+                    <img src="../../images/cmt/cmt_PropertyTreeCkOutnodelistIcon.PNG" width="1322" height="200" />
+                </td>
+            </tr>
+        </table>
+        <p>
+        </p>
+        <p>
+        </p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span class="style3">Actions that Initiate </span>Change Control</h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>  Performing any kind of activity on a node (such as adding, deleting or modifying) will require the corresponding node to be checked out.  </p>
+        <p>Most changes to a Property Tree node require Check Out, however there are some exceptions: </p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>Move up, Move Down, and AutoSort</strong>
+                    <p>    Changing the location of a node in the Property Tree  is not considered  a change to the node data. Therefore, it does not trigger a Change Control check.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>Copying a Node</strong>
+                    <p>When copying a node, the selected (existing) node is not checked out. Only the new node is checked out.<br /></p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><strong>Rename</strong>
+                    <p>When  renaming a node, the existing node is checked out, a Change Log is generated with a status of "Renamed". The new node (with the new name) is also checked out and a  Change Log is generated.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines"> When a node is deleted or renamed, the change must be transferred using  the Change Log. Once a node is renamed or deleted, it is no longer visible on the Property Tree.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Check Out Validations</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+When checking out  a Property Tree, the following validations are applied:
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>When performing a Full checkout, the system checks if the Full Tree or any node of the tree is already checked out. If so, then check out is not allowed.</td></tr><tr align="left" valign="top"><td>•</td><td>When performing a Check Out on a Node, the system checks if the Full tree of that specific node is already checked out. If so, then check out is not allowed. If the current User has the full tree checked out, then no other checkout of any Node is required.</td></tr></table><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UndoCheckOut" id="InitiateaChangeRequest4"></a>Undo Check Out</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Lets you undo (or roll back) any changes made since Check Out. This is useful If you checked out the wrong SDI, or wish to revert any changes already made back to the original (before Check Out) configuration. Undo Check Out honors all validations performed by a typical Edit SDI operation.</p><p>Only changes made since the most recent Check Out will be rolled back. Undo Check Out cannot rollback to a previous Check Out.​ </p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> Undo Checkout does not revert back any other linked data which may have been generated as the result of changes to the selected SDI.</td></tr></table><p>&#160;</p><p>Undo Check Out  is only available  on the SDI Maintenance page, within the Change Control Menu.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_ckinoutUndoCheckOut.PNG" width="761" height="376" /></td></tr></table><p>&#160;</p><p>Upon clicking Undo Checkout, you are prompted to confirm the rollback.​ Undo Check Out calls the UndoCheckOutSDI Action.</p><p>&#160;</p><p class="style3"></p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DeletingaControlledSDI" id="InitiateaChangeRequest3"></a>Deleting a Controlled SDI</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>An SDI under change control must be checked out before it can be deleted. </p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> If you begin the process of deleting an SDI, continue through the Check Out dialog and press "OK", then decide not to delete the SDI, the SDI may have moved into the Check Out process and will need to be checked back in. </td></tr></table><p>&#160;</p><p>When an SDI is deleted, and Change Logs exist for the SDI:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>If the latest Change Log has a status of "Checked Out" the Change Log will be Checked In and the Change Log status will be changed  to "Deleted".</td></tr><tr align="left" valign="top"><td>•</td><td>If the latest Change Log has a status of "Checked In", the status is changed  to "Deleted".</td></tr></table><p>&#160;</p><p>&#160;</p><p></p><p><a name="CheckIn" id="InitiateaChangeRequest"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1">Check In</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>When you are finished making all expected changes, check the SDI back in. You have the following options:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>Use the "Check In" button on  the SDI or Property Tree  list or maintenance pages.</td></tr><tr align="left" valign="top"><td>•</td><td>From the Change Log List page, Check In all checked out SDIs associated with a Change Log.</td></tr></table><p> During Check In,
+  a check is made to ensure that the SDI is checked out to the current User (or their Department), if so the Check In SDI dialog displays.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_PTCkIndialog.png" width="892" height="243" /></td></tr></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Field</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Comments</td><td class="lines">OOB, you are required to provide an explanation of the change (Check In Comments). Choose to make these comments optional by setting the "Check In Comments Mandatory" property (<a href="../wpd04/CheckInSDIDialogPageType.htm">CheckISDIDialog Page Type</a>) to "No".</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">SDI to Check In</td><td class="lines">The SDIs to be checked
+        in. 
+        A hyperlink is provided where you can view the SDI.
+        <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">In some cases (certain SDIs) there is no page on which to view the SDI. In that case, no link is provided.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Checked Out On</td><td class="lines">Date on which the SDI was checked out.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Change Request</td><td class="lines">A link is provided to the associated Change Request. </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><img src="../../images/cmt/cmt_CLlistviewchangesicon.PNG" width="25" height="24" /></td><td class="lines">View a comparison of the original SDI Snapshot and the current state of the SDI by clicking the <a href="cmt_snapshots.htm#ComparisonView">View Changes</a> icon.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">Found - Additional Checked Out items</td><td class="lines">In addition to the selected SDI, any additional SDIs checked out by you (the current User) are also shown and available for Check In (by clicking the "Found n other checked out items. Click here to view." hyperlink).
+        <table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_PTCkIndialogb.PNG" width="896" height="575" /></td></tr></table><p>Choose to filter the list of available SDIs using the "SDC" and "Change Request" dropdown options.</p></td></tr></tbody></table><p>&#160;</p><p>Upon clicking "Check In" a Check In <a href="cmt_snapshots.htm">SDI Snapshot</a> is taken of the changed SDI(s), the Change Log status is updated to "Checked In" and the maintenance page is refreshed.</p><p>&#160;</p><p>The Check In dialog is configurable using the <a href="../wpd04/CheckInSDIDialogPageType.htm">CheckISDIDialog Page Type</a>.</p><p>&#160;&#160;</p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span class="style1"><a name="SpecialChangeControlHandling" id="InitiateaChangeRequest7"></a>Special Change Control Handling</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Change Control is supported for most SDCs with the following exceptions:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>LV_ChangeRequest, LV_ChangeLog&#160;</td></tr><tr align="left" valign="top"><td>•</td><td>&#160;All D-type SDCs</td></tr><tr align="left" valign="top"><td>•</td><td>Any OOB SDC whose "Change Control" option is set to "No" (OOB)</td></tr><tr align="left" valign="top"><td>•</td><td>Adhoc Queries</td></tr></table><p>In addition, certain SDCs require special Change Control handling. The following sections detail these special circumstances.</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AdhocSearchables" id="WebPages2"></a>Adhoc Searchables</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>The Adhoc Searchables page (Edit SDC) is a standard SDC maintenance page and is supported by Change Control. Choose to either manually Check Out a Searchable SDC before making changes, or upon saving after managing searchable columns (deferred Check Out is initiated). </p><table width="200" border="1" cellpadding="4"><tr><td valign="top">Check Out an SDC manually on the Edit SDC page.
+      <p>&#160;</p><p><img src="../../images/cmt/cmt_SCadhocquery.PNG" width="430" height="235" /></p></td><td valign="top">Deferred Check Out occurs upon clicking Save when managing searchable columns (if not already checked out manually).
+      <p><img src="../../images/cmt/cmt_SCadhocqueryb.PNG" width="473" height="205" /></p></td></tr></table><p>&#160;</p><p>If an SDC is currently checked out to another User, the SDC  is read only (the checkbox is unavailable).</p><p>Adhoc Query is not currently supported by Change Control.</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Gizmos" id="WebPages3"></a>Gizmos</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Change Control for Gizmos is the same as for other SDCs with the following exceptions:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>Change Control in the Gizmo SDC must be set to "Yes".</td></tr><tr align="left" valign="top"><td>•</td><td>When viewed within a Gizmo Type Tree, the entire Gizmo can be checked out using the Check Out and Check In buttons in the left pane. 
+      <p>However, to Check Out a Gizmo Component, use the Change Control menu provided in the Gizmo maintenance page (in the right frame). </p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_SCgizmotype.PNG" width="1036" height="473" /></td></tr></table></td></tr><tr align="left" valign="top"><td>•</td><td>Change Control for a Gizmo Type is the same as any other Property Tree. Please see <a href="#CheckingOutaPropertyTreeSDI">Checking Out a Property Tree SDI</a> for detailed information. </td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Hierarchies" id="Queries2"></a>Hierarchies</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>SDIs within hierarchical structures are checked out independently within the hierarchy.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_CKioHierarchiesb.PNG" width="676" height="206" /></td></tr></table><p>&#160;</p><p>When checked out and displayed within an SDI Snapshot the hierarchy path is included for reference.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_CKioHierarchies.PNG" width="920" height="253" /></td></tr></table><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ManytoMany" id="WebPages5"></a>Many to Many Pages</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Many to many tables provide relationships between two  primary SDIs.  For example:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>departmentsysuser provides a relationship between the User and Department SDC.</td></tr><tr align="left" valign="top"><td>•</td><td>Jobtypesysuser provides a relationship between the User and LV_JobType SDC.</td></tr></table><p>Since many to many pages represent multiple  SDIs that may be managed from the perspective of either SDI, LabVantage has pre-determined (depending on the relationship) which SDI to check out when changes are made. </p><p>For example:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>Departmentsysuser changes are captured in the User Snapshot. Not in the Department Snapshot.</td></tr><tr align="left" valign="top"><td>•</td><td>Jobtypesysuser changes are captured in the User Snapshot. Not in the Jobtype Snapshot.</td></tr></table><p> If the associated SDIs are managed, the SDI is checked out accordingly and rendered as read only when displayed.</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MultiAttributePageTypes" id="MultiAttributePageTypes"></a>Multi Attribute Page Types</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>When multiple SDIs are represented in a single view (Multi Attribute page types), and the Primary SDI is not checked out, or is checked out by another User, any associated SDIs that have been checked out are identified  using the various Check Out icons, and are read only. The checked out status is indicated in the heading. </p><p>&#160;</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_GWTCkInOut.png" width="1076" height="220" /></td></tr></table><p>To make changes to a multi attribute maintenance grid the Primary SDI must be checked out to the Current User. </p><p>Deferred Check Out is not available. This means that until the SDI is first Checked Out,  the multiSDIAttributeMaint page is read only.</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Notes" id="Queries5"></a>Notes</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>When and SDI under Change Control includes associated Notes, those Notes are not controlled. Notes can be edited. Keep in mind however, that when transferred, any Notes that exist on the target (for the SDI) will be replaced.</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td height="27" class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulePlans" id="WebPages7"></a>Schedule Plans</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Schedule Plans and Schedule Plan Items can be managed independently when under Change Control. </p><p>The Schedule Plan itself references Master Data or primary information. Any time primary information is modified the primary Schedule Plan is checked out.</p><p>Schedule Plan Items  might represent a schedule for a defined Source SDC (such as a Sample Point). Schedule Plan Items are managed independently when each of the following is true for the Source SDC:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>The SDC Definition Option "Change Control" is "Yes".&#160;</td></tr><tr align="left" valign="top"><td>•</td><td>The SDC Definition option "May be Scheduled" is checked. </td></tr><tr align="left" valign="top"><td>•</td><td>The Source SDC Policy Node in  <a href="cmt_configuringcmt.htm">CMT Policy</a> defines SchedulePlanItem as an Embedded SDC.</td></tr></table><p> When all of the above is true, those Source SDCs are controlled independently from the Schedule Plan's primary data. When modified, only that Schedule Plan Item is checked out.  When the Schedule Plan is viewed by an unauthorized  User the Schedule Plan Item is shown as readonly. </p><p>However, within those Schedule Plan Items certain information may be considered instance data. Since these columns may need to be managed from the perspective of the Schedule Plan, you have the option to exclude those columns from Change Control within the <a href="cmt_configuringcmt.htm">CMT Policy</a>. This allows Schedule Plan Item columns  to be editable despite being checked out to another User. See <a href="#ExcludingColumnsfromChangeControl">Excluding Columns from Change Control</a> for more information.</p><p>Following is an example of a Schedule Plan whose Schedule Plan Items are in various states of control.</p><p><img src="../../images/cmt/cmt_SCckoinSchedPlan.png" width="1354" height="317" /></p><p>Each Schedule Plan Item is controlled accordingly as described above. In this example the entire Schedule Plan is not checked out. Each Schedule Plan Item identifies its own state of control from the current User's perspective.</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" bgcolor="#dcdcdc" valign="top"><td class="linesblk"><b>Scenario</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><img src="../../images/cmt/cmt_ckdouticondifferentUser.PNG" width="27" height="29" /></td><td class="lines">The associated SDI is checked out to another User. The Schedule Plan Item is rendered as readonly. Any columns expressly excluded from Change Control would be available for editing.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><img src="../../images/cmt/cmt_ckdoutIconCurrentUser.PNG" width="25" height="29" /></td><td class="lines">The 
+        SDI is checked out to the current User.  All columns are editable.
+        <p>&#160;</p></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><img src="../../images/cmt/cmt_CKoutinControlledSPI.PNG" width="37" height="27" /></td><td class="lines">The Schedule Plan Item is independently controlled but not currently checked out, and no changes have been made.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5"><img src="../../images/cmt/cmt_CKoutinControlledSPIb.PNG" width="39" height="27" /></td><td class="lines">The Schedule Plan Item is independently controlled, not currently checked out, and changes have been made. Upon Saving the Schedule Plan Item will be checked out to the current User. Once checked out, the green checked out icon is shown.</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#f5f5f5">No icon</td><td class="lines">When no icon is displayed, the associated SDC has not been specified as independently controlled. This Schedule Plan Item will be controlled as part of the Schedule Plan (this Schedule Plan Item is considered primary to the Schedule Plan).</td></tr></tbody></table><p>The primary Schedule Plan is only checked out when changes are made to primary information. Otherwise, when changes are only made to independently controlled Source SDCs, only those Schedule Plan Items are checked out. If both primary information and an independently controlled Schedule Plan Item is modified, a single Check Out dialog is presented but a Change Log is generated for both.</p><p>Note  that columns excluded from independently controlled SDCs are considered primary data and will not initiate Change Control (for the Source SDC) when modified. Upon saving, the entire Schedule Plan will be checked out. These changes are included in a Change Log generated for the Schedule Plan.</p><p>Schedule Plan Items that reference Source SDIs that are not under change control, or are not part of the Source SDIs SDI Snapshot are automatically checked out (deferred) with the Parent Schedule Plan SDI upon saving.&#160;</p><p>The Schedule Plan "Start" and "Stop" operations can always be modified.&#160;</p><p>Note that when viewing Change History (for the Schedule Plan) you will only see Change Logs for the Schedule Plan.&#160;</p><p>&#160;</p><table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0"><tr><td height="6"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExcludingColumnsfromChangeControl"></a>Excluding Columns from Change Control</span> </h2></td></tr><tr><td height="4" bgcolor="#B5CEDE"></td></tr></table><p>Specify certain columns as always editable  (even when checked out by another User), and not under change control. These columns can be changed without the need to check out the independent SDI. Specifically list them in the "Additional Exclude Column List" property on the <a href="cmt_configuringcmt.htm">CMT Policy</a>.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_CKoutinSPpolicy.png" width="1153" height="358" /></td></tr></table><p>&#160;</p><p>Note that the Schedule Plan Item is rendered as read only with the exception of the excluded columns. These are highlighted in green.</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_CKoutinSPpolicyb.png" width="1104" height="73" /></td></tr></table><p>&#160;</p><p>Certain columns are always rendered as editable as they are considered Schedule Plan item instance 
+data even if the master data has been checked out by another user (such as Start Date and Stop Date). </p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="StorageUnitsandPhysicalStores" id="WebPages4"></a>Storage Units</span> and Physical Stores</h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Storage Units can be Exported and Imported using CMT but are not supported by Change Control. &#160;</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TheSDCSDC"></a>The "SDC" SDC</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Change Control for SDC SDIs is the same as other SDCs. There are however  some special considerations:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>In addition to the primary and detail tables of the SDC SDC, the following tables are also included in the SDI Snapshot:
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td class="lines"><strong>systable</strong><p>Contains information about all the tables present in the SDC. It can be a primary table or a detail or detail of detail table.</p></td></tr><tr align="left" valign="top"><td class="lines"><strong>sysref</strong><p>Contains information about all the references from any table of the SDC.</p></td></tr><tr align="left" valign="top"><td class="lines"><strong>sysref</strong><p>Columncontains information about the columns used for references for any table of the SDC.</p></td></tr><tr align="left" valign="top"><td class="lines"><strong>sysextendedcolumn</strong><p>Contains information about all extended columns for any table of the SDC.</p></td></tr><tr align="left" valign="top"><td class="lines"><strong>sdcproperty</strong></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td>•</td><td>Special handling is provided for Component development mode for the following tables. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>syscolumn</td></tr><tr align="left" valign="top"><td>•</td><td>syscolumnproperty</td></tr></table><p>When in Component mode, only the component column information is stored in the SDI Snapshot.</p></td></tr><tr align="left" valign="top"><td>•</td><td>The SDC SDI of the SDC SDC cannot be modified and an SDI Snapshot cannot be captured.</td></tr><tr align="left" valign="top"><td>•</td><td>Undo Check Out cannot be performed on the SDC SDI.</td></tr></table><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="WebPages" id="WebPages"></a>Web Pages</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p> Change Control for Web Pages is essentially the same as other SDCs with a few exceptions. </p><p>Check Out and Check In are available on both list and maintenance pages.</p><p></p><table border="0" cellpadding="2" cellspacing="0" style="margin-left: 1em;"><tr align="left" valign="top"><td><img src="../../images/cmt/cmt_SCwebpageB.PNG" width="777" height="274" /></td><td>&#160;</td><td bgcolor="#666666"><div align="center"><img src="../../images/cmt/cmt_SCwebpage.PNG" width="306" height="319" /></div></td></tr></table><p>Consider the following when making controlled changes to Web Pages:</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td>•</td><td>Web Pages are always checked out as a whole including all elements. PageType and Layout configurations are present inside the WebPage.</td></tr><tr align="left" valign="top"><td>•</td><td>Webpages can be controlled when viewed under the context of a Property Tree, such as an Element or Page Type property tree.
+      <table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_SCwebpage2.PNG" width="427" height="400" /></td></tr></table></td></tr><tr align="left" valign="top"><td>•</td><td>Check Out is required when adding or removing an element.</td></tr><tr align="left" valign="top"><td>•</td><td>When adding an element to a Webpage, you can Check Out any additional pages added to the tree. In such cases, the selected Webpage is also checked out.</td></tr><tr align="left" valign="top"><td>•</td><td>During new Webpage creation, you are  prompted to Check Out the Webpage.</td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="WorksheetTemplates" id="WebPages6"></a>Worksheet Templates</span> </h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Change Control is only supported on Worksheet Templates. Since Worksheets are "Save" as you go, deferred Check Out is not provided. A Worksheet must be manually checked out prior to making any changes. Upon Check Out, the checked out icons are displayed on the list and maintenance pages accordingly.&#160;</p><table width="200" border="1"><tr><td><img src="../../images/cmt/cmt_SCWorksheet1.PNG" width="1237" height="190" /></td></tr></table><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></body>
+</html>

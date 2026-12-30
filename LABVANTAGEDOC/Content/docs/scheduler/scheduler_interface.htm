@@ -1,0 +1,1003 @@
+<html>
+
+    <head><title>Scheduler Interface</title>
+	<meta name="description" content="Describes the Scheduler GUI." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">
+<!--
+.style1 {color: #FF0000}
+.style2 {
+	color: #000000;
+	font-weight: bold;
+}
+.style4 {color: #000000}
+-->
+        </style>
+</head>
+<body bgcolor="#FFFFFF">
+<h1><a name="Top"></a> </h1>
+<table class="pageheader">
+            <tr>
+                <td class="pageheadercolor"> 
+      <h1> 
+        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Scheduler Interface</span></big> </p>
+      </h1>
+    </td>
+  </tr>
+</table>
+<p class="style1">&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+  <tr height="27"> 
+    <td class="contentcolor" width="100%"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span> 
+      </h2>
+    </td>
+  </tr>
+  <tr height="27"> 
+    <td width="100%"> 
+      <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+        <tr align="left" valign="top"> 
+          <td> 
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td> 
+                  <p class="index1"><a href="#RequiredReading">Required 
+                    Reading</a> </p>                </td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td>
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td><a href="#NodeHierarchy">Node Hierarchy</a></td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td> 
+                  <p class="index1"><a href="#CreatingaSchedulePlan">Creating a Schedule Plan</a></p>
+                  <p class="index2"><a href="#SchedulePlanPages">Schedule Plan Pages</a></p>
+                  <p class="index2"><a href="#ScheduleExcludes">Schedule Excludes</a></p>
+                  <p class="index2"><a href="#SchedulingTab">Scheduling Tab</a></p>                </td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td> 
+                  <p class="index1"><a href="#CreatingFolders">Creating 
+                    Folders</a> </p>                </td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td> 
+                  <p class="index1"><a href="#CreatingPlanItems">Creating Plan Items</a> </p>                </td>
+              </tr>
+              <tr align="left" valign="top"> 
+                <td width="15"> 
+                  <table class="squarebullet">
+                    <tr> 
+                      <td />                    </tr>
+                  </table>                </td>
+                <td> 
+                  <p class="index1"><a href="#ManagingaSchedulePlan">Managing 
+                    a Schedule Plan</a> </p>
+                  <p class="index2"><a href="#AddingorDeletingaPlanItem">Adding or Deleting a  
+                    Plan Item</a> </p>
+                  <p class="index2"><a href="#CopyinganExistingPlanItem">Copying an Existing Plan 
+                    Item</a></p>
+                  <p class="index2"><a href="#MovingaPlanItem">Moving a Plan Item</a></p>
+                  <p class="index2"><a href="#TurningSchedulesOnorOff">Turning Schedules On 
+                    or Off</a></p>
+                  <p class="index2"><a href="#ShowingEventsforaPlanItem">Showing Events for a Plan Item</a></p>
+                  <p class="index2"><a href="#ExecutingAdhocEvents">Executing Adhoc Events</a></p>
+                  <p class="index2"><a href="#ViewingandEditingTestsAssociatedwithaPlanItem">Viewing and Editing Tests Associated with a Plan Item</a></p>
+                <p class="index2"><a href="#HideSchedulePlan">Hide (or Show) a Schedule Plan Items</a></p></td>
+              </tr>
+              
+              <tr align="left" valign="top">
+                <td><table class="squarebullet">
+                  <tr>
+                    <td />                  </tr>
+                </table></td>
+                <td><a href="#DefiningSchedulesOutsideoftheScheduler">Defining Schedules Outside of the Scheduler</a></td>
+              </tr>
+            </table>
+          </td>
+          <td width="15">&#160; </td>
+          <td> 
+            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+              <tr align="left" valign="top"> 
+                <td width="15">&#160; </td>
+                <td> 
+                  <p class="index1">&#160;</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<p>&#160;</p>
+<div align="left">
+  <p><a name="RequiredReading" id="RequiredReading"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow3"> 
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Required Reading</span> </h1>
+      </td>
+      <td class="sectionrow4"> 
+        <table class="top">
+          <tr> 
+            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+              <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr> 
+      <td class="sectionrow2" /> 
+      <td class="sectionrow2" /> 
+    </tr>
+    <tr> 
+      <td class="sectionrow1" /> 
+      <td class="sectionrow1" /> 
+    </tr>
+  </table>
+  </div>
+<p>Please read <a href="scheduler_principles.htm">Scheduler Principles</a> before 
+  proceeding. You must know this information before attempting to use the interface.</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<div align="left">
+  <p><a name="Introduction" id="RequiredReading4"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Introduction</span> </h1></td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+</div>
+<p>The Scheduler Interface provides a graphical means for defining and viewing a Schedule Plan. The Schedule Plan is  displayed in a hierarchy format (Node) which can include Folders, used to group Plan Items, or Plan Items defined directly within the Plan.  Your organization will choose to allow manual definition of this hierarchy, or provide a pre-defined hierarchy to use when Plans are added. When adding a new Schedule Plan choose either:</p>
+<table width="919" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+  <tr align="left" valign="top">
+    <td width="8">&#8226;</td>
+    <td width="903"><strong>Managed</strong>
+        <p>Managed Schedule Plans are pre-defined Plan structures or hierarchies.  This option helps to promote consistency when adding Schedule Plans. The pre-defined hierarchy defaults into the Plan providing an established Node Hierarchy. Plan Items can then be added and are displayed within the pre-defined structure. See <a href="../policies/SchedulePlanPolicy.htm">Schedule Plan Policy</a> for more information about defining Managed Schedule Plans.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Scheduler (Un-managed)</strong>
+        <p>When creating a new Schedule Plan only the Plan itself will be defined. You can then manually add Folders and Plan Items. </p></td>
+  </tr>
+</table>
+<p>Once the Hierarchy is defined, Plan Items can be added at each level, and are displayed within the Node Hierarchy. Using the Node Hierarchy  you can manage Plan Items either individually or as a group when Folders are used. Easily Stop or Start a Plan, view scheduled Events for a Plan Item and view or edit tests.</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<div align="left">
+  <p><a name="NodeHierarchy" id="RequiredReading2"></a> </p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Node Hierarchy</span> </h1></td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+</div>
+<p>  Following are examples of the Node Hierarchy.</p>
+<p><strong>Scheduler</strong>, the Node Hierarchy will initially contain only the Plan itself to which you can manually add Folders and Plan Items.</p>
+<p><img src="../../images/scheduler/sched_nodehierarchy1.png" width="929" height="135" /></p>
+<p>&#160;</p>
+<p><strong>Managed</strong>, choose the pre-defined (Policy Node) Schedule Plan when adding the Plan, the Hierarchy displays with all the pre-defined levels.</p>
+<p><img src="../../images/scheduler/sched_nodehierarchy2.png" width="1516" height="138" /></p>
+<p>Once the hierarchy is in place add Plan Items at either the Plan level itself or within Folders. </p>
+<h2>Levels of the Node Hierarchy</h2>
+<p>The following illustration shows each level and how Plan Items  are displayed within the Node Hierarchy.</p>
+<p>&#160;</p>
+<p><img src="../../images/scheduler/sched_nodehierarchy.png" width="1405" height="674"></p>
+<p>&#160;</p>
+<p>The following sections describe how to create a Schedule Plan, manually create Folders,    and add Plan Items. See <a href="../policies/SchedulePlanPolicy.htm">Schedule Plan Policy</a> for information about pre-defining Managed Schedule Plans.</p>
+<p>&#160;</p>
+<div align="left">
+  <p><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaSchedulePlan"></a></span></span></p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3">
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Creating a Schedule Plan</span> </h1>
+      </td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27"> 
+      <td class="subsectionrow1"> 
+        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulePlanPages"></a>Schedule 
+          Plan Pages</span> </h2>
+      </td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+  
+</div>
+<p>To Create a Schedule Plan navigate to System Admin &#8594; Scheduling &amp; Events &#8594; Schedule Plans. The Schedule Plan List page displays.</p>
+<p><img src="../../images/scheduler/sched_planlist.png" width="1018" height="257" /></p>
+<p>&#160;</p>
+<p>Here you can &quot;Add&quot; new plans or &quot;Edit&quot; existing Plans. You can also turn a Schedule Plan On or Off from the list page. </p>
+<p>Click &quot;Add&quot;, the Add Schedule Plan page displays. </p>
+<p><img src="../../images/scheduler/sched_planadd.png" width="697" height="375" /></p>
+<p>Define general information about the Plan.</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr bgcolor="#EBEBEB">
+    <td width="136" valign="top" class="linesblk"><strong>Fields</strong></td>
+    <td width="309" valign="top" class="linesblk"><strong>Description</strong></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB" width="136">Schedule Plan</td>
+    <td valign="top" class="lines">A unique identifier for this Plan.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Description</td>
+    <td valign="top" class="lines">A description of the Plan.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Status</td>
+    <td valign="top" class="lines">Whether the Plan is On (running, Tasks will be created) or Off, existing events are cleared and no new events are created.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB" width="136">Schedule Ahead<br />
+      Units    </td>
+    <td valign="top" class="lines">The number, and Units such as 7 Days, ahead of the scheduled date to create the Event. See <a href="scheduler_principles.htm#SchedulerMechanics">Scheduler Mechanics</a> for more information.<br /></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Execute Ahead<br />
+    Units</td>
+    <td valign="top" class="lines">The number, and Units such as 1 Day, ahead of the scheduled date the Event can be executed. See <a href="scheduler_principles.htm#SchedulerMechanics">Scheduler Mechanics</a> for more information.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Back Fill Missed Events</td>
+    <td valign="top" class="lines">Whether or not the Scheduler should back fill  missed Events.<br />
+        <table border="0" cellspacing="5" cellpadding="2">
+          <tr bgcolor="#EBEBEB" align="left" valign="top">
+            <td class="linesblk"><b> Option</b></td>
+            <td class="linesblk"><b> Description</b></td>
+          </tr>
+          <tr align="left" valign="top">
+            <td class="lines">No</td>
+            <td class="lines">The Scheduler will not create events with an Event date prior to the current date.</td>
+          </tr>
+          <tr align="left" valign="top">
+            <td class="lines">Yes</td>
+            <td class="lines">The Scheduler will create events with Event dates in the past and the future.</td>
+          </tr>
+        </table>      </td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB"><a name="Type"></a>Type</td>
+    <td valign="top" class="lines">Choose to have the Plan Hierarchy created automatically based on a pre-defined Policy Node or  create the hierarchy manually.<br />
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr bgcolor="#EBEBEB" align="left" valign="top">
+          <td class="linesblk"><b> Option</b></td>
+          <td class="linesblk"><b> Description</b></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Scheduler (Un-Managed)</td>
+          <td class="lines">The  Node Hierarchy is created manually (no need to select a Policy Node).</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Managed</td>
+          <td class="lines">The Node Hierarchy is created automatically based on the pre-defined Policy Node Hierarchy selected. See <a href="../policies/SchedulePlanPolicy.htm">Schedule Plan Policy</a> for information about defining a Policy Node.</td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">SDC</td>
+    <td valign="top" class="lines style4">SDC is defined at the Plan Item level. SDC at the Plan level remains for backward compatibility.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Policy Node</td>
+    <td valign="top" class="lines">When &quot;Type&quot; is &quot;Managed&quot;, 
+      choose a pre-defined Node Hierarchy. Using a pre-defined Policy Node hierarchy ensures a consistent structure 
+      for Schedule Plans.
+      <p>The pre-defined hierarchy 
+        is added to the Schedule Plan. As you add Plan Items they are automatically placed in the correct level according to the predefined Plan. 
+        Node Hierarchies are defined in  <a href="../policies/SchedulePlanPolicy.htm">Schedule 
+      Plan Policy</a>. To make Policy Nodes available in the dropdown you must configure the Schedule Plan Maintenance page with the new Node.</p></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Site</td>
+    <td valign="top" class="lines">Provides a link to the Site department. The Site department calendar will always be used as the base calendar for Schedule Excludes.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB"><a name="ScheduleExcludeMode"></a>Schedule Exclude Mode</td>
+    <td valign="top" class="lines">Only applies if one or more Schedule Exclude calendars are attached to the plan. Determines when the Task should be run if the original date was excluded.
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr bgcolor="#EBEBEB" align="left" valign="top">
+          <td class="linesblk"><b> Option</b></td>
+          <td class="linesblk"><b> Description</b></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Skip the Scheduled Execution</td>
+          <td class="lines">Events that land on excluded date will not be executed.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Schedule on the prior Working Day</td>
+          <td class="lines">Events that land on excluded date will have their event date moved to the first possible non-excluded day that is before the exclude date. E.g. event date 14th Nov will be moved to 12th Nov assuming that 14th Nov and 13th Nov are excluded dates.<br />
+            <p>Note: 
+              If using Schedule on the prior working day then 
+              Schedule Ahead must be set to greater than the longest 
+            continuous exclude period. </p>
+              <p>For Example: If the longest exclude period is three (3) days then Schedule
+            Ahead should be at least four (4) days.</p>          </td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Schedule on the next Working Day</td>
+          <td class="lines">Events that land on the excluded date will have their Event Date moved to the first possible non-excluded day after the excluded date. <br />
+          For Example: A November 14th Event Date  will be moved to November 16th assuming that the 14th and 15th of November are excluded dates.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Flag the scheduled execution to be moved</td>
+          <td class="lines">Events that land on the excluded date will be flagged so that they stand out in the event calendar view. User is responsible for spotting these flagged events in the calendar and choose to either move or skip the event. To see flagged events in the calendar view you must choose &quot;Flagged&quot; or &quot;Any&quot; from Event Type dropdown.<br /></td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB"><a name="TimeZone"></a>Timezone</td>
+    <td valign="top" class="lines">Optional time zone for schedule definitions. This time zone is applied to recurrence, Start Date and Stop Date of Schedule Plan Items. If no time zone is selected then the plan defaults to the system time zone.</td>
+  </tr>
+</table>
+<p>&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ScheduleExcludes"></a>Schedule 
+        Excludes</span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Upon clicking &quot;Save&quot;, the Exclude Calendars detail displays. The &quot;Site&quot; field on the Schedule Plan maintenance page provides a link to the Site's Calendars.  The Site department calendar will always be used as the base calendar for Schedule Excludes. In addition, extra shared calendars can be added to a Schedule Plan as exclusion calendars. Select the Calendar and click &quot;Manage&quot; to manage Calendar details. </p>
+<p><img src="../../images/scheduler/sched_scheduleexclude.png" width="275" height="196" /></p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SchedulingTab"></a>Scheduling 
+        Tab </span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Upon clicking &quot;Save&quot; the Scheduling detail displays. Here you can add Folders and Plan Items to create the Schedule Plan.</p>
+<p><img src="../../images/scheduler/sched_scheduletab.png" width="922" height="130" /></p>
+<p>Initially,  in the <a href="#NodeHierarchy">Node Hierarchy</a>, you will see the top node which represents the entire Schedule Plan, in the next level, the Schedule Plan itself. Depending on the value in the &quot;Status&quot; field, the Schedule Plan icon is either Yellow (On) or Red (Off). Before you begin to define your Schedule Plan see <a href="scheduler_principles.htm#PlanItemsSourcesFoldersandPlans">Plan Items Sources Folders and Plans</a> for a discussion about organizing your Schedule Plan. </p>
+<p>&#160;</p>
+<div align="left">
+  <p><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingFolders"></a></span></span></p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Creating Folders (Un-Managed Plans)</span></h1></td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+</div>
+<p></p>
+<p>Folders help organize Plan Items within a Schedule Plan. If you would prefer to add Plan Items directly to the Plan level see <a href="#CreatingPlanItems">Creating Plan Items</a>. </p>
+<p>Folders are always added to the node you have selected in the Schedule Plan. To add a Folder, right click the Plan  to display the &quot;Add Folder&quot; option, hover over and  click &quot;Add Folder&quot;, then select from a list of options.</p>
+<p><img src="../../images/scheduler/sched_addfolder.png" width="346" height="202" /></p>
+<h3>Create Any Folder</h3>
+<p>Choose to &quot;Create Any Folder&quot;  meaning the Plan Item can be associated with any SDC<span class="style1"><span class="style4">. </span></span> You are prompted to enter a name for the Folder.</p>
+<p><img src="../../images/scheduler/sched_addanyfolder.png" width="244" height="166" /></p>
+<h3>Create a Folder Based on an SDC</h3>
+<p>When adding a folder, optionally choose to associate the Folder with an SDC (by selecting &quot;Create n Folder&quot;). Any Plan Items added within this Folder will be associated with the selected SDC. Clicking the SDC you want to associate with the Folder opens a Lookup where you can select the specific SDI as the <a href="scheduler_principles.htm#PlanItemsFoldersSourcesandPlansDefinitions">Source</a>.  As you add Plan Items within this Folder the SDC and Source (SDI) default and can not be changed.</p>
+<h4>Example</h4>
+<p>In the following example the first Folder in S Plan D was created using &quot;Create Any Folder&quot;. When you click &quot;Add&quot; to add a Plan Item within that Folder, no SDC or Source information default.</p>
+<p><img src="../../images/scheduler/sched_scheduletab2.png" width="1526" height="134" /></p>
+<p>&#160;</p>
+<p>A second Folder is created using &quot;Create Sample Point Folder&quot;. After clicking &quot;Create Sample Point Folder&quot;  you are presented with a Lookup where you can choose an SDI as the Source for this Folder.</p>
+<p><img src="../../images/scheduler/sched_addSDCfolder3.png" width="1160" height="286" /></p>
+<p>Select an SDI and click &quot;Select &amp; Return&quot;. The new Folder is created. When you click &quot;Add&quot; to add a Plan Item within the Folder, the SDC and Source default.</p>
+<p><img src="../../images/scheduler/sched_addSDCfolder2.png" width="1525" height="135" /></p>
+<p>&#160;</p>
+<div align="left">
+  <p><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingPlanItems"></a></span></span></p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3">
+        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Creating Plan Items</span> </h1>
+      </td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+</div>
+<p></p>
+<p>Whether directly added on the Plan or within a Folder the process is the same.</p>
+<p> With the Plan (or Folder) highlighted, click &quot;Add&quot;, the fields of the Plan Item display. </p>
+<p>Note: When adding Plan Items to Managed Plans you simply click &quot;Add&quot; and define the Plan Item. The Plan Item is then placed within the hierarchy according to the pre-defined Plan.</p>
+<p><img src="../../images/scheduler/sched_schedulefields.png" width="1851" height="134" /></p>
+<p>Define the details of this Plan Item.</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr bgcolor="#EBEBEB">
+    <td width="136" valign="top" class="linesblk"><strong>Fields</strong></td>
+    <td width="309" valign="top" class="linesblk"><strong>Description</strong></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Change Control Icon</td>
+    <td valign="top" class="lines">When <a href="../cmt/cmt_overview.htm">CMT</a> is enabled, an additional column indicates the Schedule Plan Item's state of control (Change Control) from the current User's perspective. See <a href="../cmt/cmt_checkoutcheckin.htm#SchedulePlans">CMT Check Out/Check In</a> for more information.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB" width="136">Description</td>
+    <td valign="top" class="lines">Description of the Plan Item.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Recurrence</td>
+    <td valign="top" class="lines">Determines the frequency of Events for this Plan Item. If this value is changed,  all Events that have not been executed will be removed and new ones created. This should be remembered if you have manually created new Events or moved existing ones (can be done in the Event Calendar). <br />
+  All rule times are defined in the Schedule Plan time zone time. <br />
+  <br /> 
+Click the lookup to open the Schedule Rule dialog. Note that as you make selections, the Schedule is stated clearly at the bottom of the dialog.<br />
+      <br />
+      <img src="../../images/scheduler/sched_schedulerule.png" width="643" height="403" />
+      <p>Choose any of the following:</p>
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr bgcolor="#EBEBEB" align="left" valign="top">
+          <td class="linesblk"><b> Frequency</b></td>
+          <td class="linesblk"><b> Description</b></td>
+          <td class="linesblk"><strong>Example</strong></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Minutely</td>
+          <td class="lines">Every n minutes.
+            <p>Be careful. Specifying a short interval could generate more Scheduled 
+              Events than you intended. For example, with Schedule Ahead =1 day, a once-per-minute 
+              rule generates 24(60) = 1440 Scheduled Events. </p></td>
+          <td class="lines">Every 10 minutes</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Hourly</td>
+          <td class="lines">Every n hours.</td>
+          <td class="lines">Every 12 hours</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Daily</td>
+          <td class="lines">Every nth day except specified days @ specified times</td>
+          <td class="lines">Every day @ 06:00,18:00<br />
+            Every day except Sat,Sun @ 06:00<br />
+            Every 3rd day @ 06:00,17:00</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Weekly</td>
+          <td class="lines">Every nth week on specified days @ specified times</td>
+          <td class="lines">Every week on Mon,Wed,Fri @ 06:00,18:00<br />
+            Every 3rd week on Tue,Fri @ 06:00,18:00</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td rowspan="2" class="lines">Monthly</td>
+          <td class="lines">By date:<br />
+            Every specified months on specified dates @ specified times<br /></td>
+          <td class="lines">Every month on 15th @ 06:00<br />
+            Every Jan,Apr,Jul,Oct on 1st,15th @ 06:00<br />
+            Every month on lastday @ 06:00</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">By week:<br />
+            Every nth week of specified months on specified days @ specified times</td>
+          <td class="lines">Every week of Jan on Mon,Wed,Fri @ 06:00<br />
+            Every other week of Jan,Feb,Mar on Mon @ 06:00</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Day Offset</td>
+          <td class="lines">On specified day offsets from the start date @ specified times</td>
+          <td class="lines">On day 1,3,5 @ 06:00</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Count</td>
+          <td class="lines">The Count option is intended to be used when implementing 
+            an Instrument Certification Schedule. See <a href="../../elims/instrumcert/instrumentcertification.htm">Instrument 
+              Certification</a> for details (particularly <a href="../../elims/instrumcert/instrumentcertification.htm#AddingaCertificationSchedule">Adding 
+                a Certification Schedule</a>). </td>
+          <td class="lines">See <a href="../../elims/instrumcert/instrumentcertification.htm#AddingaCertificationSchedule">Instrument 
+            Certification &#8594; Adding a Certification Schedule</a>.</td>
+        </tr>
+      </table>      
+      <br /></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Start Date</td>
+    <td valign="top" class="lines">The Start Date for this Plan Item.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB" width="136">Stop Date</td>
+    <td valign="top" class="lines">Optionally define a Stop date for this Plan Item.<br /></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">SDC</td>
+    <td valign="top" class="lines">Set the Source SDC of this Plan Item. &quot;Sample Point&quot; is configured as the Source OOB for process scheduling, and &quot;Instrument&quot; for Instrument Certification scheduling. In order for an SDC to be available in the drop down list the &quot;May be Scheduled Flag&quot; must be set to &quot;Yes&quot;. This can be set in <a href="../maint/sdcs.htm">SDC definition</a>. The SDC field is locked if the Plan Item is within a folder that has an SDC defined. Hover your mouse over a folder to see an SDC association.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Source</td>
+    <td valign="top" class="lines">The Source for this Plan Item. A Source might be defined as a Well from which you would take a water Sample. See the discussion <a href="scheduler_principles.htm#PlanItemsSourcesFoldersandPlans">Plan Items Sources Folders and Plans</a> for more information about Sources. <br />
+      <p>When adding a Plan Item to a Folder in which a  Source  was defined, the Source is automatically added to the Plan Item from the Folder and cannot be changed. If the selected folder does not have a Source assigned, the Source can be manually selected using the lookup after selecting an SDC.</p>
+    <p>The Source can be randomly selected when a Location, and associated Sample Points (Sources) are defined. The Sample Point Source is randomly selected as each Event is executed. See <a href="../maint/location.htm#RandomizedScheduling">Randomized Scheduling</a> for more information.</p></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Recurring Task</td>
+    <td valign="top" class="lines">The Task to perform when the Scheduled Plan Item executes. <br />
+      The list of Tasks is determined by  the SDC chosen, you are presented with Tasks associated with that SDC. For example, you might choose a Sample Point as the SDC, associated with the Sample Point SDC are tasks such as &quot;Create an SDI&quot; or &quot;Add Sample&quot;. <br />
+      See <a href="scheduler_tasks.htm">Scheduled Tasks</a> for more information 
+      about Tasks.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB">Recurring Task Details</td>
+    <td valign="top" class="lines">Depending on the Recurring Task specified, choose the details of the Task.
+      <table border="0" cellspacing="5" cellpadding="2">
+        <tr bgcolor="#EBEBEB" align="left" valign="top">
+          <td class="linesblk"><b> Recurring Task</b></td>
+          <td class="linesblk"><b> Description</b></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Create SDI</td>
+          <td class="lines">Using the Task Node define the SDI you want to create.<br />
+            <p>Click the node icon to choose a Schedule Task and node:</p>
+            <p><img src="../../images/scheduler/sched_choosetask.png" width="482" height="322" /></p>
+            <p>Click the override icon to change (override) properties for the 
+              current Schedule Task and node (see <a href="scheduler_tasks.htm">Scheduled 
+              Tasks</a> for information concerning properties):</p>
+          <p><img src="../../images/scheduler/sched_overridetask.png" width="416" height="273" /></p>
+          <br /></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td class="lines">Add Sample Using Template</td>
+          <td class="lines">Choose a Sample Template for the Sample being created by the Task. Click the &quot;Add&quot; icon to open the Manage Recurring Task Details dialog. Choose to Create a new Sample Template or select an existing Sample Template.<br />
+            <br />
+            <img src="../../images/scheduler/sched_mngrecurrtasks.png" width="322" height="165" /><br />
+            <br />
+          Click &quot;OK&quot;. Enter the number of Samples to create.</td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB"><img src="../../images/scheduler/sched_calendaricon.png" width="25" height="19" /></td>
+    <td valign="top" class="lines">Hover over the calendar icon to display information about which time zone the Events are in, the Next Scheduling Due, Last Scheduled and Scheduled to dates.</td>
+  </tr>
+  <tr>
+    <td valign="top" class="lines" bgcolor="#EBEBEB"><img src="../../images/scheduler/sched_SampleWOicon.PNG" width="52" height="23" /></td>
+    <td valign="top" class="lines">Indicates that Samples or Workorders exist for this Schedule Plan Item. You cannot delete a Schedule Plan Item having associated Samples or Workorders. Consider using <a href="#HideSchedulePlan">Hide</a> instead.</td>
+  </tr>
+</table>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MergeScheduledTesting" id="MergeScheduledTesting"></a></span> <span style="color: #000000;">Merge Scheduled Testing</span></h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Using the Sample Template &quot;Add Sample Using Template (Merge)&quot; you can schedule multiple tests and multiple timepoint frequencies. LabVantage works out how many distinct samples are required for each scheduled timepoint.
+  <br />
+For example, if you  schedule a sample to be taken hourly for 24 hours, and tests are assigned as follows:<br />
+</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr bgcolor="#EBEBEB">
+    <td><b>Test</b></td>
+    <td><b>Frequency</b></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">A</td>
+    <td>Hourly</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">B</td>
+    <td>Every 6 hours at 6:00 and 12:00</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">C</td>
+    <td> Daily at noon</td>
+  </tr>
+</table>
+<p>  All 24 scheduled samples will have test A, 4 of the samples also have test B, and  the noon sample will also have test C.</p>
+<p>Implementation is based on the templates. In this example there would be three different templates defined. The Task will take care of combining the Samples so that only one Sample will be created for each unique time point. See the <a href="scheduler_tasks.htm#AdvancedCreateSDI">Advanced Create SDI</a> Task for information about configuring this option.</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConditionalExecution" id="MergeScheduledTesting2"></a></span><span style="color: #000000;">Conditional Execution</span></h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>LabVantage supports the ability to configure Conditional Logic that can be used to switch to alternate Schedules.  </p>
+<p>For example:<br />
+  </p>
+<table width="919" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+  <tr align="left" valign="top">
+    <td width="8">&#8226;</td>
+    <td width="903">In production, when a manufacturing room is dormant, define a different schedule to be followed while the room is dormant.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td>When an excursion has occurred, often the scheduling frequency is increased to allow for tighter monitoring.</td>
+  </tr>
+</table>
+<p>See the <a href="scheduler_tasks.htm#AdvancedCreateSDI">Advanced Create SDI</a> Task for information about configuring this option.
+</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<div align="left">
+  <p><span style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ManagingaSchedulePlan"></a></span></span></p>
+  <table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Managing a Schedule Plan</span> </h1></td>
+      <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" border="0" /></a></td>
+        </tr>
+      </table></td>
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+  </table>
+</div>
+<p></p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Toolbar"></a>Toolbar</span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Use the Toolbar to Manage the Schedule Plan.</p>
+<p>&#160;<img src="../../images/scheduler/sched_schedtoolbar.png" width="933" height="35" /></p>
+<p>With the Plan Item you want to manage selected, choose to do any of the following 
+  operations below. </p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AddingorDeletingaPlanItem">Adding or Deleting a Plan Item</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Choose to add a new Plan Item, the Plan Item will be added for the currently selected Plan or Folder. </p>
+<p> Delete a Plan Item.</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CopyinganExistingPlanItem">Copying an Existing Plan Item</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Copies the selected Plan Item, the new copy  is initially set to &quot;OFF&quot;. <br />
+You will be asked if you want to share Recurring task details. Modifying shared details will change the details of both parent and copy. </p>
+<p><img src="../../images/scheduler/sched_copyplanitem.png" width="242" height="163" /><img src="../../images/scheduler/sched_foldermenuonoff.png" width="182" height="130" /></p>
+<p>Choose to &quot;Share&quot; new details, or keep the any changes &quot;Exclusive&quot; to the new Plan. </p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MovingaPlanItem" id="MovingaPlanItem">Moving a Plan Item</a></span> </h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Schedule Plan Items can be moved to a different Folder  provided the Folder to be moved from does not reference an SDI (created using &quot;Create Any Folder&quot;). </p>
+<p>Select the Plan Item you want to move and click &quot;Move&quot;. The Move Plan Item dialog displays. Select the Folder to which you want to move the Plan Item.</p>
+<p><img src="../../images/scheduler/sched_movePI.png" width="370" height="189" />&#160;</p>
+<table border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top">
+    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+    <td>&#160;</td>
+    <td class="lines"> Move is only available for Un-Managed Schedule Plans. </td>
+  </tr>
+</table>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TurningSchedulesOnorOff">Turning Schedules On or Off</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>You have several options for controlling the Schedules that are running at a given time. Choose to switch Schedules On or Off at the following levels.</p>
+<table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><span class="style2">Schedule Plan Level<br />
+    </span>At the Plan level choose &quot;On&quot; or &quot;Off&quot; in the Status field. See <a href="#CreatingaSchedulePlan">Creating Plans</a> for details. This effects the entire Plan. Any Plan Items set individually will either run or not run according to the value defined here.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Folder Level<br />
+      </strong>Choose to turn all Plan Items within a Folder On or Off.<strong> <br />
+      </strong></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Plan Item Level</strong><br />
+      Turn an individual Plan Item On or Off.</td>
+  </tr>
+</table>
+<p>Plans and Plan Items are marked with icons as either On <img src="../../images/scheduler/sched_onicon.png" width="17" height="17" /> or Off <img src="../../images/scheduler/sched_officon.png" width="17" height="18" />.</p>
+<p>Turning the Plan Item &quot;Off&quot;  removes all unexecuted Events including any that were manually moved.</p>
+<h4>Schedule Plan Level</h4>
+<p>Status field in the Add Schedule Plan or Edit Schedule Plan pages. You can change this value at any time.</p>
+<h4>Folder Level</h4>
+<p>In the Node hierarchy select the Folder you want to turn On or Off. Right click, the Folder menu displays.</p>
+<p><img src="../../images/scheduler/sched_foldermenuonoff.png" width="182" height="130" /></p>
+<p>Choose either On or Off. Folders that are &quot;On&quot; display as yellow, &quot;Off&quot; are red in the Node hierarchy.</p>
+<h4>Plan Item Level</h4>
+<p>Choose to turn off a Plan Item at any level by selecting the Plan Item (checkbox) and clicking the &quot;Turn On&quot; or &quot;Turn Off&quot; button on the Toolbar.</p>
+<p><img src="../../images/scheduler/sched_planitemonoff.png" width="423" height="114" /></p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ShowingEventsforaPlanItem">Showing Events for a Plan Item</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>Shows the Events for the selected Plan or Plan Items in either a Calendar View or a  List View.</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExecutingAdhocEvents">Executing Adhoc Events</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>You have three options for executing Events from the Calendar view. Using the &quot;Execute&quot; button choose to:</p>
+<table border="0" cellspacing="5" cellpadding="2">
+  <tr bgcolor="#EBEBEB">
+    <td><b>Option</b></td>
+    <td><b>Description</b></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">Execute Now</td>
+    <td>Immediately executes the event with the original event date, however the event will not be executed when the original execute date arrives.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">Additional execution</td>
+    <td>Creates and executes the Event immediately, a new adhoc event is added with the original event date. </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="EBEBEB">Additional execution with given event date</td>
+    <td> Creates and executes immediately a new adhoc event with a given event date.</td>
+  </tr>
+</table>
+<p>Adhoc executions are shown in the calendar with the Adhoc icon <img src="../../images/scheduler/sched_adhoceventicon.png" width="17" height="16" />.</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewingandEditingTestsAssociatedwithaPlanItem">Viewing and Editing Tests Associated with a Plan Item</a></span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>View and edit the tests associated with  the selected item(s) (applies only for items using the new task).</p>
+<p><img src="../../images/scheduler/sched_managetests.png" width="631" height="196" /><br />
+</p>
+<p>Use the many to many page to add or remove Tests for Sample. Using the lookup add new tests.</p>
+<p>&#160;</p>
+        
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="HideSchedulePlan"></a>Hide (or Show) a Schedule Plan Item</h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>If you would prefer not to delete a Schedule Plan Item you can choose to use the Hide option. While hidden, the Planitem cannot be edited and scheduling is truned off. All events for this schedule will be cleared.</p>
+<p>Select the Schedule Planitem you would like to hide and click &quot;Hide&quot;. </p>
+<p>&nbsp;</p>
+<p>You are prompted to confirm:</p>
+<p><img src="../../images/scheduler/sched_hidemessage.PNG" width="319" height="187"></p>
+<p>&#160;</p>
+<p>Clicking OK hides (<a href="../maint/activeinactivesdis.htm">deactivates</a>) the Planitem. </p>
+<p>If the user preference &quot;Show Hidden Records&quot; is enabled the hidden record shows as follows:</p>
+<p><img src="../../images/scheduler/sched_hidemessage2.PNG" width="256" height="77" border="1"></p>
+<p>&#160;</p>
+<p>To unhide the Planitem you must enable &quot;Show Hidden Records&quot;, then select the hidden record and click &quot;Show&quot;.</p>
+<p>&nbsp;</p>
+<table border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top">
+    <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+    <td>&#160;</td>
+    <td class="lines">Use of this option is dependent on whether or not the &quot;<a href="../maint/activeinactivesdis.htm">Allow activate/deactivate</a>&quot; option in the SchedulePlan SDC is enabled.</td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<p>&#160;</p>
+<div align="left">
+          <p><a name="DefiningSchedulesOutsideoftheScheduler" id="ScheduleExcludes2"></a> </p>
+          <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+              <td class="sectionrow1" />        
+              <td class="sectionrow1" />        
+            </tr>
+            <tr>
+              <td class="sectionrow2" />        
+              <td class="sectionrow2" />        
+            </tr>
+            <tr>
+              <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Defining Schedules Outside of the Scheduler</span> </h1></td>
+              <td class="sectionrow4"><table class="top">
+                  <tr>
+                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" alt="" width="11" height="11" border="0" /></a></td>
+                  </tr>
+              </table></td>
+            </tr>
+            <tr>
+              <td class="sectionrow2" />        
+              <td class="sectionrow2" />        
+            </tr>
+            <tr>
+              <td class="sectionrow1" />        
+              <td class="sectionrow1" />        
+            </tr>
+          </table>
+        </div>
+<p>Add or edit Schedule Plans for the following:&#160;</p>
+<table width="919" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+  <tr align="left" valign="top">
+    <td width="8">&#8226;</td>
+    <td width="903"><strong>Instrument Certification
+    </strong>
+    <p>Define Certification Schedules for performing regular <a href="../../elims/instrumcert/instrumentcertification.htm">Instrument Certification</a> or maintenance.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Product</strong> 
+    <p>Schedules associated with a <a href="../maint/products.htm">Product</a> (defined in the Sample Template) are displayed on the Product Maintenance page.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Location
+    </strong>
+    <p>Choose to define a Schedule Plan for a particular <a href="../maint/location.htm">Location</a>. When defining a Schedule for a Location you can choose to Randomize the Source for Scheduled Events. The Source will be Randomly selected from  a list of Sample Points associated with the Location.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td><strong>Sample Point
+    
+    </strong>
+    <p>Add, view and manage Schedule Plans associated with a <a href="../maint/samplepoint.htm">Sample Point</a>.</p></td>
+  </tr>
+</table>
+<tr valign="top">
+            <td>&#160;
+</td>
+        </tr>
+    </body>
+</html>

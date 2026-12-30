@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|Product-Specific JavaScript|QCBatch">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>qc_qcrulepopup.js</title>
+        <meta name="description" content="Specialized JavaScript function not implemented in the JavaScript Global API." />
+        <link rel="stylesheet" href="../../../css/sphsty.css" type="text/css" />
+        <script src="../../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF" text="#000000" style="margin-left: 0.5em; margin-top: 0.5em; margin-right: 0.5em">
+        <table width="99%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3"><big><font color="#FFFFFF">qcrulepopup.js for QC Batch 
+      Pages </font></big>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsUsage">Usage</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>Functions to be included in the qcrulemaint.jsp page and QCRuleMaintForm Page 
+  Type.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsLocation">Location</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <p>WEB-OPAL\pagetypes\qcbatch\scripts\qcrulepopup.js</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em"><a name="layoutjsFunctions">Functions</a>
+                    </h2>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b>All 
+      Public Functions</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0em" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#accept">accept()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#addHiddenValue">addHiddenValue( id, defaultValue, rangeRow 
+            )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#addRange">addRange( id, rangeRow, defaultValue )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#addSD">addSD( sdRow )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#cancel">cancel()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#checkRequirements">checkRequirements()</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#clearPastExtraObjectCreations">clearPastExtraObjectCreations( 
+            rangeTR, sdTR )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#expandTab_qcevalruleitemmaint1">expandTab_qcevalruleitemmaint1( 
+            expand )</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="10">&#160;</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#isTabExpanded_qcevalruleitemmaint1">isTabExpanded_qcevalruleitemmaint1()</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#qcrulemaint_dd_getDDOptions">qcrulemaint_dd_getDDOptions( 
+            arrayid )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#replaceSubstitutionWithValues">replaceSubstitutionWithValues( 
+            availableString )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#setCollapsedText_qcevalruleitemmaint1">setCollapsedText_qcevalruleitemmaint1( 
+            newtext )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#setLabelAndDescription">setLabelAndDescription( indexValue 
+            )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#setLimitName">setLimitName( value, componentType )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#setSD">setSD( value )</a>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table border="0" bgcolor="#000000" width="9" height="9" style="margin-top: 0.3em" cellspacing="0" cellpadding="0">
+                                    <tr>
+                                        <td>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td><a href="#validate">validate()</a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="10">&#160;</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">&#160; </td>
+                            <td>
+                                <p class="index1">
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="accept"></a>accept()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td height="18"></td>
+                <td height="18">Submits information added or edited in the qcrulemaint.jsp 
+      to the Element in the parent opener window, then closes the popup window.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td height="18"></td>
+                <td height="18">This function calls the validate() function before submitting.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="addHiddenValue"></a>addHiddenValue( 
+      id, defaultValue, rangeRow )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Adds hidden values for K/N/X if already given through 
+  the database.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">id</td>
+                <td>Component identifier.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">defaultValue</td>
+                <td>Default value of the component.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">rangeRow</td>
+                <td>Range Row object reference.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="addRange"></a>addRange( 
+      id, rangeRow, defaultValue )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Adds K/N/X component for the Range Row based on rule 
+  selection.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">id</td>
+                <td>Component identifier.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">rangeRow</td>
+                <td>Range Row object reference.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">defaultValue</td>
+                <td>Default value of the component.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="addSD"></a>addSD( 
+      sdRow )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Adds input=text component for the SD value entry in 
+  the SD Row.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">sdRow</td>
+                <td>SD Row object reference</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="cancel"></a>cancel()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Closes the popup window without saving any information.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="checkRequirements"></a>checkRequirements()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Performs further GUI operations based on any rule 
+  selection in the rule combo box.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="clearPastExtraObjectCreations"></a>clearPastExtraObjectCreations( 
+      rangeTR, sdTR )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Deletes all child objects of Range and SD row. All 
+  child objects are recreated based on the rule selected from the rule combo box.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">rangeTR</td>
+                <td>Range Row Object Reference </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">sdTR</td>
+                <td>SD Row Object Reference</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="expandTab_qcevalruleitemmaint1"></a>expandTab_qcevalruleitemmaint1( 
+      expand )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Expands the tab based on the value of the input parameter.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">expand</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="right">Y =</td>
+                            <td>Expands the tab.</td>
+                        </tr>
+                        <tr>
+                            <td align="right">N =</td>
+                            <td>Does not expand the tab.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="isTabExpanded_qcevalruleitemmaint1"></a>isTabExpanded_qcevalruleitemmaint1()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Expands the tab.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="qcrulemaint_dd_getDDOptions"></a>qcrulemaint_dd_getDDOptions( 
+      arrayid )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Populates the combo box with values.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">arrayid</td>
+                <td> Array name.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Array</td>
+                <td> Array object.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 2em">&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="replaceSubstitutionWithValues"></a>replaceSubstitutionWithValues( 
+      availableString )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Replaces &lt;SD&gt;, &lt;N&gt;, and &lt;K&gt; with 
+  actual values of variables.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">availableString</td>
+                <td>Strings requiring substitution for display purposes.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 2em">&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setCollapsedText_qcevalruleitemmaint1"></a>setCollapsedText_qcevalruleitemmaint1( 
+      newtext )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Sets text displayed when the tab is collapsed.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">newtext</td>
+                <td> Text displayed when the tab is collapsed.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Return</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Array</td>
+                <td> Array object.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setLabelAndDescription"></a>setLabelAndDescription( 
+      indexValue )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Sets the label and description field.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">indexValue</td>
+                <td>Selected rule index value.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setLimitName"></a>setLimitName( 
+      value, componentType )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Sets the limit name.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">value</td>
+                <td>Limit name.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">componentType</td>
+                <td>Component type (such as RadioButton or TextBox).</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="setSD"></a>setSD( 
+      value )</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Sets the SD value.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">value</td>
+                <td>SD value.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p>&#160;</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none; border-bottom: thin;  border-bottom-style: solid; border-bottom-color: #000000; border-left: none; border-right: none"><b><a name="validate"></a>validate()</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em"><b>Functionality</b>
+        </p>
+        <p style="margin-left: 2em">Validates the form inputs in qcrulemaint.jsp.</p>
+        <p style="margin-left: 1em"><b>Parameters</b>
+        </p>
+        <p style="margin-left: 2em">None.</p>
+        <p style="margin-left: 1em"><b>Returns</b>
+        </p>
+        <table style="margin-left: 2em" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><strong> Parameter</strong>
+                </td>
+                <td bgcolor="#DCDCDC"><strong>Description </strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">value</td>
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="right">true =</td>
+                            <td> All inputs are valid.</td>
+                        </tr>
+                        <tr>
+                            <td align="right">false =</td>
+                            <td>All inputs are not valid.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,278 @@
+<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+    <head><title>Portal Maint Page Types</title>
+	<meta name="description" content="Describes the properties of a Stellar Maint Page Type." />
+        <style type="text/css">
+			<!--.style2 {color: #FF0000}-->
+        </style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css">
+    
+<!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_SharedWithUsers msdt:dt="string">Halpin, Deborah</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_SharedWithUsers>
+<mso:SharedWithUsers msdt:dt="string">12;#Halpin, Deborah</mso:SharedWithUsers>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+</head>
+ <body>
+<a name="Introduction" id="Introduction"></a>
+<h1>Portal MaintStellarPageType</h1>	
+	 <p>Designing a client portal will likely include building a page that will allow data to be added or edited. In LabVantage, this is called a maintenance page (or maint for short). Maint pages are usually accessed from a list operation or a button on a dashboard. This article describes how to configure the properties of a MaintStellarPageType as a system administrator.</p>
+<a name="StellarMaintPageTypes"></a>
+<h1>Stellar Maint Page Types</h1>
+	 <p>When a Stellar page is created for use in a portal, one of six different page types can be selected. The MaintStellarPageType is one of them. The property tree for this page type can be viewed by navigating to System Admin &gt; Web Page Designer &gt; Stellar. From here, you can edit the MaintStellarPageType. The properties of this page type are described here. </p>
+     <img src="../../images/portal/maint-stellar-page-type.png" alt="MaintStellarPageType properties example."/>
+ <p>These same properties will be inherited by any page you create using this page type according to the property tree node selected when the page is created.</p>
+<h1>Anatomy of a Stellar Maint Page</h1>
+ <p>This article is designed to help you relate the properties you see in the property tree, to the interface that your end-users will experience. We begin by explaining where some items will appear on a typical portal maint page. The below example shows some features of a maint page when opened as a dialog.</p>
+ <img src="../../images/portal/maint-stellar-page-anatomy.png" alt="Anatomy of a Stellar maintenance page"/>
+ <p>As shown in <a href="#StellarMaintPageTypes">Stellar Maint Page Types</a>, editing the page type or editing a page created from this type will allow you to change the values for properties that are grouped as described in the table below.</p>
+<table border="1" cellspacing="2" cellpadding="2" summary="This table describes the property groups that can be configured for Stellar Maint pages.">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Group</p></th>
+      <th scope="col"><p>Description</p></th>
+    </tr>
+    <tr>
+      <td><p>Operations</p></td>
+      <td><p>These are buttons on a maintenance page. These are normally configured as Save or Save As Draft. Cancel is an operation that is available without additional configuration requirements. When a page is created, you can choose Single Page mode (example shown below) or Wizard mode (example shown above). When a maintenance page is configured for Wizard mode, only the last page of the wizard will show added operation buttons. The other pages of the wizard will only show Cancel, Save As Draft, and Next operations.</p></td>
+    </tr>
+    <tr>
+      <td><p>Additional Action Properties</p></td>
+      <td><p>Maintenance pages will be calling either an <a href="../../actions/sapphire/action/AddSDI.html">AddSDI</a> or <a href="../../actions/sapphire/action/EditSDI.html">EditSDI</a> action.  They may call addtional actions depending on the columns or detail elements on the page. For example, the AddSDIWorkitem action is called when adding a test to a detail row. </p><p>Any data that is added or edited on the maintenance page will pass automatically through one of these actions. Depending on the button clicked (Save or Save As Draft), you may wish to send additional action properties.</p></td>
+    </tr>
+    <tr>
+      <td><p>User Commands</p></td>
+      <td><p>Generally, the interface is directed by a mouse click or by tapping the screen. Optionally, you can configure keystrokes or voice commands.</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="GeneralSettings"></a>
+<p>&#160;</p>
+<h1>General Settings</h1>
+ <p>The first three properties you can configure are Title, Icon, SDC Id and Read Only. This table describes these properties and provides an example of how you might configure them.</p>
+ <table border="1" cellspacing="2" cellpadding="2">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Property</p></th>
+      <th scope="col"><p>Description</p></th>
+      <th scope="col"><p>Example</p></th>
+    </tr>
+    <tr>
+      <td><p>Title</p></td>
+      <td><p>Does not apply when the page opens as a dialog. In the example to the right, the title is text that will appear in the page header breadcrumb bar. This may also appear in the left-hand navigation panel if configured for such. In this example, the title is &quot;Add or Edit a Request&quot;</p></td>
+      <td rowspan="4"><p><img src="../../images/portal/maint-stellar-page-title.png" alt="Example snip of a maint page viewed by a portal user."/></p></td>
+    </tr>
+    <tr>
+      <td><p>Icon</p></td>
+      <td><p>An image that will appear to the left of the title. In this example, the icon is &quot;MDIPlusOutline&quot;.</p></td>
+    </tr>
+    <tr>
+      <td><p>SDC Id</p></td>
+      <td><p>The LabVantage system data collection that is the container for the tables and columns storing the data in the database.</p></td>
+    </tr>
+    <tr>
+      <td><p>Read Only</p></td>
+      <td><p>Default is No. Set to Yes if the page is intended to be used as a view page.</p></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<h1>Operations</h1>
+	 <p>Add operations to add buttons that can be clicked on the maintenance page. These operations can call an action or open another page. </p>
+	 <p>Example</p>
+	 <p><img src="../../images/portal/maint-stellar-page-operations.png" width="544" height="171" alt="Client portal page showing different types of operation buttons."/></p>
+	 <p>This table  describes the properties used to configure the above example.</p>
+	 <table border="1" cellspacing="2" cellpadding="2">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Property</p></th>
+      <th scope="col"><p>Description</p></th>
+      <th scope="col"><p>Example</p></th>
+    </tr>
+    <tr>
+      <td><p>Id</p></td>
+      <td><p>Identifier of this button. This will appear in the list of operations you have added.</p></td>
+      <td><p>savedraft</p></td>
+    </tr>
+	     <tr>
+	       <td><p>Type</p></td>
+	       <td><p>Choose Icon or Button. Icon operations will always appear top of the maintenance area. Buttons will appear either at the bottom area or top area depending on dialog/page size. If the page is in wizard mode, then a Full Save operation will only show on the last page of the wizard.</p></td>
+			 <td><p>Icon</p></td>
+         </tr>
+	     <tr>
+	       <td><p>Show</p></td>
+	       <td><p>Yes or No. Choose 'No' to hide the button.</p></td>
+			 <td><p>Yes</p></td>
+         </tr>
+	     <tr>
+	       <td><p>Appearance</p></td>
+	       <td><p>This group has four properties<ul>
+	         <li>Title - Text to appear on the button face</li>
+	         <li>Icon - Icon to appear on the button face when the type is icon</li>
+	         <li>Tool Tip - Text that will appear when the user hovers their mouse pointer over the button</li>
+	         <li>Color - Color for the title or icon</li>
+           </ul></p></td>
+	 <td><p>Title = Save As Draft</p></td>
+         </tr>
+	     <tr>
+	       <td height="34"><p>Function</p></td>
+	       <td><p>Choose one of four options. This can influence which Additional Action Properties are passed. A property "_savemode" with value either 'full' or 'draft' is sent to every action call. This property can be used by back-end business logic to perform different functions based on the save mode.
+	         <ul>
+	           <li>Full Save - Saves all changes to the data and closes the maintenance page. Generally passes a status through the applicabale action that signals the users of the system to initiate the next step in the lifecycle of this process.</li>
+	           <li>Save as Draft - Saves all changes to the data and closes the maintenance page. Generally passes a status through the applicable action that signals the users of the system to wait for additional data from the user before processing.</li>
+	           <li><a href="list-stellar-page-operations.htm#LaunchPage">Launch Page</a> - Navigates the user to a specified page or dialog.</li>
+	           <li>Execute Action - Immediately calls a specified action.</li>
+			   </ul>	         </p></td>
+<td><p>Save as Draft</p></td>
+    </tr>
+	     <tr>
+	       <td><p>Close After Success</p></td>
+	       <td><p>Default is Yes. This typically applies to a Save or Save as Draft operation button on a page that has been opened in dialog mode. When this button is clicked, should the information be saved and the dialog be closed? If 'No', the information will be saved but the dialog will remain on the screen.</p></td>
+	       <td><p>Yes</p></td>
+    </tr>
+	     <tr>
+	       <td><p>Page Id, Target, Dialog Title, Dialog Size, Title Icon Title Color, and Parameters</p></td>
+	       <td> <p>These properties apply when the Function is <a href="list-stellar-page-operations.htm#LaunchPage">Launch Page</a>.</p></td>
+	       <td>&nbsp;</td>
+    </tr>
+	     <tr>
+	       <td><p>Behavior</p></td>
+	       <td><p>Optionally add conditions known as behavior rules that can either hide or disable this button if certain conditions are met. For example, a button can be hidden if the page is in Read Only mode.
+			   <p>'Hidden if' will hide the button completely when the added rule is met.</p>
+			   <p>'Disable if' will show the button but it cannot be clicked.</p>
+             <ul>
+               <li>Behavior Rules - Choose a column, an operator, and a value that when matched will hide or disable the button.</li>
+               <li>And / Or - Choose And if all the conditions must be met to trigger the behavior. Choose Or if any of the conditions will do.</li>
+               <li>Page Read Only - If yes,  the behavior will be triggered if the page is in Read Only mode.</li>
+           </ul>             </p></td>
+		   <td><p>Hidden If Page Readonly = Yes</p></td>
+    </tr>
+	     <tr>
+	       <td><p>Prompt for Information and Title</p></td>
+	       <td><p>Add any fields that the user will be prompted to complete after clicking the button. These can be passed to a called page or an action.</p></td>
+	       <td>&nbsp;</td>
+    </tr>
+	     <tr>
+	       <td><p>Validation</p></td>
+	       <td><p>Yes or No. Yes allows you to prompt for confirmation that the user understands what will happen and validate that some conditions are met.
+	         <ul>
+	         <li>Confirmation Prompt - This message will appear when the operation button is clicked.</li>
+	         <li>Enable Validation - If Yes, a Groovy script can be used to check that conditions are met.</li>
+	         <li>Groovy Script - Using Groovy scripting, you can enumerate what must be done prior to executing this operation.</li>
+	         <li>Failure Message - Information returned to the user if the conditions are not met.</li>
+           </ul>	         </p></td>
+<td><p>Confirmation Prompt = This will save your request in the Draft status. You may return here when ready to perform a full save which will submit this request for acceptance.</p></td>
+         </tr>
+	     <tr>
+	       <td><p>E-Signature</p></td>
+	       <td><p>Electronic Signature options are the same as those that are available within the <a href="../wpd05/advancedtoolbarElement.htm">advanced toolbar element</a>. LabVantage does not recommend requiring electronic signature when users authenticate through SSO. When SSO is used to access the application, the Esig Required option of &quot;Requires Reason Only&quot; should be selected if recording the change reason is desired.</p>
+             <table border="1" cellspacing="0" cellpadding="2">
+               <tbody>
+                 <tr align="left" valign="top">
+                   <td bgcolor="#DCDCDC"><p><strong>Property Name</strong></p></td>
+                   <td bgcolor="#DCDCDC"><p><strong>Description</strong></p></td>
+                 </tr>
+                 <tr align="left" valign="top">
+                   <td><p>Required</p></td>
+                   <td><p>Determines electronic signature behavior. Defaults to "Not Required" if left blank.</p>
+                     <table border="1" cellspacing="0" cellpadding="2">
+                       <tbody>
+                         <tr align="left" valign="top">
+                           <td bgcolor="#DCDCDC"><p><strong>Option</strong></p></td>
+                           <td bgcolor="#DCDCDC"><p><strong>Description</strong></p></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Required</p></td>
+                           <td><p>Executes an ESig prompt including a change reason following a button onClick event.</p></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Not Required</p></td>
+                           <td><p>Electronic signature and audit reason are not enabled for this operation.</p></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Requires Reason Only</p></td>
+                           <td><p>Executes an ESig prompt following a button onClick event. However, the prompt asks for only an Audit Reason without a password.</p></td>
+                         </tr>
+                       </tbody>
+                     </table></td>
+                 </tr>
+                 <tr align="left" valign="top">
+                   <td>Reason Options</td>
+                   <td><p>Change  Reason prompt options like:
+                     </p>
+                     <table border="1" cellspacing="0" cellpadding="2">
+                       <tbody>
+                         <tr align="left" valign="top">
+                           <td bgcolor="#DCDCDC"><strong>Property Name</strong></td>
+                           <td bgcolor="#DCDCDC"><strong>Description</strong></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Required</p></td>
+                           <td><p>"Yes" will require you to enter a change reason to complete the Esig form. The default is No which allows for a change reason entry but does not require a value to be entered.</p></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Reason Type</p></td>
+                           <td><p>Change/Audit reason prompt options. Defaults to Standard Reason. This requires a selection of a reason from the list. The list of reasons is populated by the RefType. Free Text Reason also allows a list selection with the option to type any text for a change reason.</p></td>
+                         </tr>
+                         <tr align="left" valign="top">
+                           <td><p>Audit Reason Reftype</p></td>
+                           <td><p><a href="../maint/referencetypes.htm">Reference Type</a> containing the change reasons.</p></td>
+                         </tr>
+                       </tbody>
+                     </table></td>
+                 </tr>
+               </tbody>
+             </table>
+           </td>
+	       <td><p>Various options can be selected to achieve the desired result.</p></td>
+    </tr>
+	     <tr>
+	       <td><p>SDC Security</p></td>
+	       <td><p>If <a href="../../concepts/concepts_security.htm#DepartmentalSecurityandSDCAccess">Departmental Security</a> has been enabled for this SDC, you can link an operation to this button. Typical operations are list (view), edit and delete. This means that the current user would need to be granted the chosen operation for the SDC of this maintenance page in order for this button to be executed. If Departmental Security has not been fully configured for this SDC, or if the SDC Id has not been identified (above), the Department Operation droplist will be empty.</p>
+           <p>You can specify a failure message the user will observe if they have not been granted the operation required to execute this button for the department to which the selected record belongs.</p></td>
+	       <td><p>Operation = edit</p></td>
+    </tr>
+       </tbody>
+ </table>
+	 <a name="AdditionalActionProperties"></a>
+ <h1>Additional Action Properties</h1>
+	 <p>When a save button is clicked, this will call the AddSDI or EditSDI. When these actions are called you have the option of passing in additional property values. For example, a page might not prompt for a value that you would like to have saved when a button is clicked. The Save As Draft button is an example. Clicking this button should set a column value (status) to Draft. A property "_savemode" with value either 'full' or 'draft' is sent to every action call. This property can be used by back-end business logic to perform different functions based on the save mode.</p>
+	 <table border="1" cellspacing="2" cellpadding="2">
+  <caption>
+    Properties for Additional Action Properties
+  </caption>
+  <tbody>
+    <tr>
+      <th scope="col"><p>Property</p></th>
+      <th scope="col"><p>Description</p></th>
+      <th scope="col"><p>Example</p></th>
+    </tr>
+    <tr>
+      <td><p>Action</p></td>
+      <td><p>Use the droplist to choose an action that will be triggered by a Save Mode.</p></td>
+      <td><p>AddSDI</p></td>
+    </tr>
+    <tr>
+      <td><p>Save Mode</p></td>
+      <td><p>Full Save - This additional action property will be passed only when the Function of the operation is &quot;Full Save&quot;. See Function above.</p>
+        <p>Draft Save - Passes the property when the Function is Save as Draft</p>
+      <p>Both - Passes the property for both save modes.</p></td>
+      <td><p>Full Save</p></td>
+    </tr>
+    <tr>
+      <td><p>Property ID</p></td>
+      <td><p>An input property that will be passed to the action. This can be a column in the primary table that is being updated when the save button is clicked.</p></td>
+      <td><p>requeststatus</p></td>
+    </tr>
+    <tr>
+      <td><p>Property Value</p></td>
+      <td><p>Supply the value that will go to the action's input property. Be careful to use values that are expected by the application and its users.</p></td>
+      <td><p>PendingAcceptance</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="UserCommands"></a>
+  <h1>User Commands</h1>
+	 <p>Keystrokes or key combinations and voice commands can be configured to drive the application. Additional information is available in the <a href="commands.htm">Commands</a> help topic.</p>
+	</body>
+</html>

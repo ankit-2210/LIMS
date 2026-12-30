@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Object: sapphire.ajax</title>
+        <meta name="description" content="JavaScript Object for creating AJAX requests and handles AJAX responses." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <style>
+        </style>
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> <a name="Objectsapphireajax"></a></p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.ajax</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">Creates Ajax requests and handles Ajax responses.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Property</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Value</b> </td>
+                <td class="linesblk"><b>Behavior</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td rowspan="2" class="lines">defaultToPOST</td>
+                <td rowspan="2" class="lines">Boolean</td>
+                <td class="lines">false </td>
+                <td class="lines">Uses GET as the default request method.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">true</td>
+                <td class="lines">Uses POST as the default request method (this is the default 
+      value).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b><a name="sapphireajaxcallClass">callClass</a></b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Uses Ajax to call a class in LabVantage.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">classname</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the class to call.</td>
+            </tr>
+            <tr>
+                <td class="lines">callback</td>
+                <td class="lines">Function</td>
+                <td class="lines">JavaScript function called back to.</td>
+            </tr>
+            <tr>
+                <td class="lines">callproperties</td>
+                <td class="lines">Object</td>
+                <td class="lines">Properties to pass to the class.</td>
+            </tr>
+            <tr>
+                <td class="lines">post</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">To post data (rather than get), set to true. Note that post 
+      allows more request data to be sent.</td>
+            </tr>
+            <tr>
+                <td class="lines">synchronous</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> Set to true to wait for the request to return (the default 
+      is false).</td>
+            </tr>
+            <tr>
+                <td class="lines">errorCallback</td>
+                <td class="lines">String</td>
+                <td class="lines"> JavaScript function or code that is executed when an error 
+      occurs. If no errorCallback is provided, the default behavior is to show 
+      the error in the browser console, not on-screen. To show errors on-screen, 
+      define your own errorCallback function to handle the error message returning 
+      from the class.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>callService</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Uses Ajax to call an Ajax LabVantage service.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">service</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the service to call.</td>
+            </tr>
+            <tr>
+                <td class="lines">callback</td>
+                <td class="lines">Function</td>
+                <td class="lines">JavaScript function called back to.</td>
+            </tr>
+            <tr>
+                <td class="lines">callproperties</td>
+                <td class="lines">Object</td>
+                <td class="lines">Properties to pass to the class.</td>
+            </tr>
+            <tr>
+                <td class="lines">post</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">To post data (rather than get), set to true. Note that post 
+      allows more request data to be sent.</td>
+            </tr>
+            <tr>
+                <td class="lines">synchronous</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> Set to true to wait for the request to return (the default 
+      is false).</td>
+            </tr>
+            <tr>
+                <td class="lines">errorCallback</td>
+                <td class="lines">String</td>
+                <td class="lines"> JavaScript function or code that is executed when an error 
+      occurs. If no errorCallback is provided, the default behavior is to show 
+      the error in the browser console, not on-screen. To show errors on-screen, 
+      define your own errorCallback function to handle the error message returning 
+      from the service.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>callCommand</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Uses Ajax to call a LabVantage command. The call is triggered 
+  after the page has finished loading.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">command</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the command to call.</td>
+            </tr>
+            <tr>
+                <td class="lines">callback</td>
+                <td class="lines">Function</td>
+                <td class="lines">JavaScript function called back to.</td>
+            </tr>
+            <tr>
+                <td class="lines">callproperties</td>
+                <td class="lines">Object</td>
+                <td class="lines">Properties to pass to the class.</td>
+            </tr>
+            <tr>
+                <td class="lines">post</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">To post data (rather than get), set to true. Note that post 
+      allows more request data to be sent.</td>
+            </tr>
+            <tr>
+                <td class="lines">synchronous</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> Set to true to wait for the request to return (the default 
+      is false).</td>
+            </tr>
+            <tr>
+                <td class="lines">errorCallback</td>
+                <td class="lines">String</td>
+                <td class="lines"> JavaScript function or code that is executed when an error 
+      occurs. If no errorCallback is provided, the default behavior is to show 
+      the error in the browser console, not on-screen. To show errors on-screen, 
+      define your own errorCallback function to handle the error message returning 
+      from the command.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>callServiceError</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Functions as an error callback.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>callServiceHandler</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Handles the Ajax callback.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">type</td>
+                <td class="lines">Object</td>
+                <td class="lines">Type information.</td>
+            </tr>
+            <tr>
+                <td class="lines">data</td>
+                <td class="lines">Object</td>
+                <td class="lines">Returned data.</td>
+            </tr>
+            <tr>
+                <td class="lines">evt</td>
+                <td class="lines">Object</td>
+                <td class="lines">Event from which the handler was fired.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>request</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#FF0000" class="linesblk"><b><span style="color: #FFFFFF;">DEPRECATED</span></b>
+                </td>
+                <td>&#160;</td>
+                <td>Use <a href="#sapphireajaxcallClass">sapphire.ajax.callClass</a> instead.</td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Processes an Ajax request.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">requesturl</td>
+                <td class="lines">Stringt</td>
+                <td class="lines">URL of the request.</td>
+            </tr>
+            <tr>
+                <td class="lines">loadhandler</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to handle load.</td>
+            </tr>
+            <tr>
+                <td class="lines">params</td>
+                <td class="lines">Object</td>
+                <td class="lines">Parameters for Ajax request.</td>
+            </tr>
+            <tr>
+                <td class="lines">formid</td>
+                <td class="lines">String</td>
+                <td class="lines">Id of the form to submit to the request.</td>
+            </tr>
+            <tr>
+                <td class="lines">onerror</td>
+                <td class="lines">Function</td>
+                <td class="lines"> Function to call if an error occurs.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>handleResponse</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Handles the Ajax request response.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">type</td>
+                <td class="lines">Object</td>
+                <td class="lines">Type information.</td>
+            </tr>
+            <tr>
+                <td class="lines">data</td>
+                <td class="lines">Object</td>
+                <td class="lines">Returned data.</td>
+            </tr>
+            <tr>
+                <td class="lines">evt</td>
+                <td class="lines">Object</td>
+                <td class="lines">Event from which the handler was fired.</td>
+            </tr>
+            <tr>
+                <td class="lines">params</td>
+                <td class="lines">Object</td>
+                <td class="lines">Parameters that were sent to the request and have been subsequently 
+      sent back.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>handleError</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Handles the Ajax request error.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphireajaxio"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.ajax.io</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">Handles AJAX requests. Replaces Dojo.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Property</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">timeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines"> Timeout for the Ajax request (defaults to 60000 ms). After 
+      a timeout, the Ajax request is aborted.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getXMLHttpRequest</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the most suitable XMLHTTPRequest object for 
+ the browser.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">XMLHttpRequest Object.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>send</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">LabVantage Ajax functionality that replaces dojo.bind. 
+ This method prepares an Ajax request, sends it, then handles the response.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sUrl</td>
+                <td class="lines">String</td>
+                <td class="lines">URL for the Ajax request.</td>
+            </tr>
+            <tr>
+                <td class="lines">sMethod</td>
+                <td class="lines">String</td>
+                <td class="lines">Method for the Ajax request (POST or GET, defaults to POST).</td>
+            </tr>
+            <tr>
+                <td class="lines">fOnLoad</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to execute after a successful response.</td>
+            </tr>
+            <tr>
+                <td class="lines">fOnError</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function to execure after an error response.</td>
+            </tr>
+            <tr>
+                <td class="lines">oForm</td>
+                <td class="lines">Object</td>
+                <td class="lines">Form object to submit to the Ajax request.</td>
+            </tr>
+            <tr>
+                <td class="lines">lSync</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">If true, runs the request synchronously (Sjax). The default 
+      is false.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160;</p>
+        <p><a name="Objectsapphireajaxutil"></a>
+        </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.ajax.util</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">Utility methods for use in Ajax calls.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRandomString</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets a random string of characters. Used to add 
+ to a request string to refresh the cache.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">iLength</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Length of the string.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>createForm</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Creates a form object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">sURL</td>
+                <td class="lines">String</td>
+                <td class="lines">URL for the action.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">lPost</td>
+                <td class="lines">Boolean</td>
+                <td class="lines"> True if post. 
+      <p>False if get.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">oInputs</td>
+                <td class="lines">Array of Objects</td>
+                <td class="lines">Input properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">oParent</td>
+                <td class="lines">Object</td>
+                <td class="lines">Parent HTML element. Null if not used.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getTimeStamp</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an integer time stamp. This is used to pass 
+ through Ajax calls (making them unique requests), and allow analysis of request 
+ performance.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Integer.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>setInnerHTML</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Set the innerHTML attribute of an element handling 
+ any related style and script. Also evaluates any inline script.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oContainer</td>
+                <td class="lines">Object</td>
+                <td class="lines">Element into which the HTML is inserted.</td>
+            </tr>
+            <tr>
+                <td class="lines">sHtml</td>
+                <td class="lines">String</td>
+                <td class="lines">HTML content.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

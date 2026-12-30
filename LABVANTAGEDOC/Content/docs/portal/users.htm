@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Portal">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal User Maintenance</title>
+        <meta name="description" content="Explains the configuration options you have when managing portal users as a system administrator." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Portal Users</h1>
+        <p>In order to access the <a href="portal-concepts.htm">Portal</a>, you must create clients and portal users. Standard LIMS users will not be able to access the portal. These portal users are created using the Portal menu within the System Admin menus. Unlike standard LIMS users, there is no concept of role security for portal users. This concept is replaced with mananging app access for a client.</p><a name="PortalUsersListPage"></a>
+        <h1>The Portal Users List Page</h1>
+        <p>Navigate to: System Admin &gt; Portal &gt; Users</p>
+        <p>The list displays each user and offers some toolbar buttons for adding, editing or granting user access. This list will not display user <a href="user-templates.htm">templates</a>.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/portal-users.png" alt="Example of a populated portal user list page" />
+        </p>
+        <p>&#160;</p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+     Description of User Columns
+   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Column</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>User</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this user account. The system will automatically generate these IDs.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Description</p>
+                    </td>
+                    <td>
+                        <p>Full name of this user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Logon Name</p>
+                    </td>
+                    <td>
+                        <p>The user's email address is how this user will log onto the portal.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Portal Client</p>
+                    </td>
+                    <td>
+                        <p>The base client for this user. Displays the description value of this identifier.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>User Type</p>
+                    </td>
+                    <td>
+                        <p>This will be either Portal Concurrent or Portal Named user. You will assign this according to licensing allotments from LabVantage. An unlimited number of concurrent users can be created. These users may be denied access during periods of high activity. Named users are never denied access. You will be limited to having a certain number of named users per your licensing agreement with LabVantage.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Change Password Icon</p>
+                    </td>
+                    <td>
+                        <p>This column will display an icon if the force change password flag is Yes.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Inactive Icon</p>
+                    </td>
+                    <td>
+                        <p>This column will display an icon if the activeflag value is No.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Disabled Icon</p>
+                    </td>
+                    <td>
+                        <p>This column will display an icon if the user has reached their maximum number of failed logon attempts or if the account has been manually disabled.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Locale</p>
+                    </td>
+                    <td>
+                        <p>This column is typically hidden. It is shown here for the purpose of explanation. The locale can determine the use of AM/PM for times as well as the format for how dates are displayed. When a value represents a fraction, this will determine if the comma or the decimal point is used for fractions. This value is determined automatically using the same value that the user's browser has established. </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Timezone</p>
+                    </td>
+                    <td>
+                        <p>This column is typically hidden. It is populated when the user accesses the system. The value is derived from the user's browser.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Template</p>
+                    </td>
+                    <td>
+                        <p>If yes, this is not an actual user but rather a template for creating new users. Templates cannot sign into the application and do not occupy a license.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <p>Click the Add or Edit buttons to access the maintenance page described below. Other than the <strong>Manage App Access</strong> button, all operations for toolbar buttons and features are identical to those described for standard users in <a href="../maint/usersroles.htm">Users and Roles</a>.</p>
+        <h1>The User Maintenance Page</h1>
+        <p>The User maintenance page has four detail elements along the bottom. General information about the user is displayed in the top half of the page. </p>
+        <p>When adding a new user account, a template can be selected. This can insert default values for these columns which may be changed as needed.</p>
+        <p>
+            <img src="../../images/portal/user-maint.png" alt="Example of a populated user maintenance page" />
+        </p>
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+     Description of User Columns
+   </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Column</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>User</p>
+                    </td>
+                    <td>
+                        <p>Identifier of this user. These will be uniquely and automatically generated by the system.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>User Type</p>
+                    </td>
+                    <td>
+                        <p>Choose either Portal Concurrent or Portal Named user. You will assign this according to licensing allotments. Concurrent user types may be denied access to the portal when a maximum number of connections has been reached.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Authentication Type</p>
+                    </td>
+                    <td>
+                        <p>Internal or External. External users will be authenticated via LDAP.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Full Name</p>
+                    </td>
+                    <td>
+                        <p>Full name of the person.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Email</p>
+                    </td>
+                    <td>
+                        <p>Users who need to reset their password will receive a link at this address. This must be unique across all users in the system. This is also the username the person will use to sign into the portal.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Password and Confirm</p>
+                    </td>
+                    <td>
+                        <p>Used to set the password for this user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Password Expiry Date</p>
+                    </td>
+                    <td>
+                        <p>A one-time date by which the user must change the password or be locked out. After the user changes their password, this field is cleared.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Force Change Password</p>
+                    </td>
+                    <td>
+                        <p>If checked, this requires the user to change their password the next time they access the portal.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Status and Disabled Reason</p>
+                    </td>
+                    <td>
+                        <p>If the account is disabled, the reason will be populated. Only Active status will allow the user to access the portal.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Base Client</p>
+                    </td>
+                    <td>
+                        <p>The client/department that will be associated with any records created by this user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>MFA Provider</p>
+                    </td>
+                    <td>
+                        <p><a href="../security/mfa.htm">Multi-Factor Authentication provider</a> can take the system default or be set per user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Phone </p>
+                    </td>
+                    <td>
+                        <p>Optional telephone number for this user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Initials</p>
+                    </td>
+                    <td>
+                        <p>A one, two, or three letter abbreviation for this user.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Locale and Timezone</p>
+                    </td>
+                    <td>
+                        <p>These fields are typically hidden and not editable. They are set automatically when the user signs on to the system by copying the browser's settings. For more information, see <a href="../m18n.htm#LocaleandTimeZone">Locale and Time Zone</a> 
+		   in the topic <a href="../m18n.htm">Internationalization and Localization</a>.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Language</p>
+                    </td>
+                    <td>
+                        <p>Translation for values, prompts, and messages in the portal. Languages are defined in the <a href="../maint/translations.htm#TranslationMaintenancePage">Translation 
+ Maintenance Page</a>.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>After a new account is created, the belows details can be specified.</p>
+        <h1>Additional Clients</h1>
+        <p>A <a href="clients.htm">client</a> is similar to a department. A user can be a member of multiple clients. Only one client can be the base client. This could mean that the user has access to data from more than one site.</p>
+        <p>Portal Admin: This flag allows a user to access the Client Admin app assuming that this app is made accessible to this user and client portal. This Client Admin app permits the portal user to manage other portal accounts. An example of designating the user as a Portal Admin for a client is shown in the screen capture above. If a user is a portal admin for a client, that client should also be their Base Client. A user can be an admin for only one client at a time. If you attempt to make a user the admin for more than one client, a validation error will be returned upon save. </p>
+        <h1>Attachments</h1>
+        <p>This detail is primarily used for a profile picture. This image will show in the portal after the user signs in. This image may also be used in list pages to help identify the user's activities.</p>
+        <p>Attach an image and assign the class Profile Picture for this to be used as the avatar for this account. If more than one attachment is identified with the class of 'Profile Picture', the first one is used. Additional attachment options are described in the <a href="../maint/attachments.htm">Attachments</a> help topic.</p>
+        <p>
+            <img src="../../images/portal/user-attachments.png" alt="User Attachments example." /> <img src="../../images/portal/profile-picutre.png" width="173" height="157" alt="Callout of the location of the profile picture in the client portal." /></p>
+        <p>Users are allowed to change their own profile picture through the dialogue that opens when they click their picture (example above right).</p>
+        <p>The below dialogue opens for client users.</p>
+        <p>
+            <img src="../../images/portal/profile-dialogue.png" width="400" height="284" alt="Screen capture of the profile picture dialogue." />
+        </p>
+        <h1>Categories</h1>
+        <p>This detail does not currently offer any extended functionality beyond allowing an association to a category value.</p>
+        <h1>User Apps</h1>
+        <p>This is a view-only display of the portal apps to which the user has been granted access. Modifications are carried out from the <a href="#PortalUsersListPage">user list</a> page using the <strong>Manage App Access </strong>button.</p>
+        <p>
+            <img src="../../images/portal/user-apps.png" alt="Clients detail on the manage app page" />
+        </p>
+        <h1>Related Topics</h1>
+        <p><a href="manage-portal.htm">Portal Management</a>
+        </p>
+        <p><a href="clients.htm">Portal Clients</a>
+        </p>
+        <p><a href="apps.htm">Portal Apps</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

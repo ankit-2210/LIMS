@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|System Tools">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Enterprise Connector</title>
+        <meta name="description" content="Describes the LabVantage Enterprise Connector (incoming/outgoing messages, processing, reprocessing/sending, Message Types and Logs, Reference Types, Actions, XML Schema Definition, and examples)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"><a name="PRODUCT_NAME"></a>LabVantage Enterprise Connector</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#IncomingMessageProcessingandReprocessing">Incoming 
+ Message Processing and Reprocessing</a>
+                                                </p>
+                                                <p class="index2"><a href="#IncomingWebBased">Web-Based</a>
+                                                </p>
+                                                <p class="index3"><a href="#IncomingWebBasedProcessing">Processing</a>
+                                                </p>
+                                                <p class="index3"><a href="#IncomingWebBasedReprocessing">Reprocessing</a>
+                                                </p>
+                                                <p class="index2"><a href="#IncomingFileBased">File-Based</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#OutgoingMessageProcessingReprocessingandSending">Outgoing 
+ Message Processing, Reprocessing, and Sending</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingProcessing">Processing</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingReprocessing">Reprocessing</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingResending">Resending</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ProcessingandResponseStatusforIncomingMessages">Processing 
+ and Response Status for Incoming Messages</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#MessageTypesandMessageLog">Message Types and Message 
+ Log</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ReferenceTypes">ReferenceTypes</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Actions">Actions</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SECXMLSchemaDefinition">SEC 
+ XML Schema Definition</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#UsingtheSAPMsgType">Using the 
+ SAPMsgType</a>
+                                                </p>
+                                                <p class="index2"><a href="#SAPMsgTypeOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#IncomingMessageExample1">Incoming 
+ Message: Example 1</a>
+                                                </p>
+                                                <p class="index2"><a href="#IncomingMessageExample2">Incoming 
+ Message: Example 2</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingMessageExample1">Outgoing 
+ Message: Example 1</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingMessageExample2">Outgoing 
+ Message: Example 2</a>
+                                                </p>
+                                                <p class="index2"><a href="#OutgoingMessageExample3">Outgoing 
+ Message: Example 3</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">
+            Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The <a name="PRODUCT_NAME"></a>LabVantage Enterprise Connector (referred to as "SEC" due 
+ to the former product name) provides generic message processing between <a name="PRODUCT_NAME"></a>LabVantage 
+    and an external source. <a name="PRODUCT_NAME"></a>LabVantage also provides OOB components that allow 
+ SEC to interface with SAP using a default <a name="PRODUCT_NAME"></a>LabVantage XML schema.</p>
+            <p>&#160;</p>
+            <p><a name="IncomingMessageProcessingandReprocessing"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Incoming Message Processing and Reprocessing</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IncomingWebBased"></a>Web-Based</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="IncomingWebBasedProcessing"></a>Processing</b>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;margin-top: 1em;">
+                <img src="../../images/secv2/secv2synchin.jpg" width="275" height="240" />
+            </p>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><a name="PRODUCT_NAME"></a>LabVantage Web Services receive a message from an external source.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p> The processAction() operation in <a href="../webservices.htm"><a name="PRODUCT_NAME"></a>LabVantage 
+          Web Services</a> sends a Property List containing the message to the 
+          <a href="../../actions/sapphire/action/ProcessInMessage.html">ProcessInMessage</a> 
+          Action, then executes the Action.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p> The ProcessInMessage Action gets a <a href="../maint/messagetypes.htm">Message 
+ Type</a> SDI from the database. The Message Type specifies a "Process 
+ Action". This is the Action that will be executed by ProcessInMessage. 
+ The "Process Action" can be coded to do specific things based 
+ on the message. For example, a custom Action and SDC Rules can be used 
+ to perform tasks such as add Samples.</p>
+                        <p>If the external source is SAP and you want to use <a name="PRODUCT_NAME"></a>LabVantage's default 
+ XML schema definition to define the message, an OOB System Action called 
+          <a href="../../actions/sapphire/action/ProcessSECMessage.html">ProcessSECMessage</a> 
+          is provided for use as the "Process Action". Other external 
+ sources and other XML schema require that the "Process Action" 
+ be a custom Action. </p>
+                        <p> The Message Type also specifies options that can be exercised during 
+ message processing (such as logging and reprocessing messages). If the 
+ Message Type allows logging, ProcessInMessage creates a Message Log 
+ entry to store information in the Property List, along with the processing 
+ status.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>The "Process Action" is executed based on the <a href="../maint/messagetypes.htm#ProcessActionMode">Process 
+ Action Mode</a> defined by the Message Type.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>In the event of failure, an exception thrown by the "Process Action" 
+ is caught by ProcessInMessage and sent to <a name="PRODUCT_NAME"></a>LabVantage Web Services, which 
+ forwards a description of the exception back to the external source. 
+        </p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>If the ProcessAction is coded to send a response to the message, the 
+ Action sends the response back to ProcessInMessage, which sends it <a name="PRODUCT_NAME"></a>LabVantage 
+          Web Services (as a Property List), which forwards it back to the external 
+ source.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>7.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>If the Message Type allows logging of the message, a Message Log SDI 
+ in the database cuts a record containing the message id, Message Type, 
+ message (as a CLOB), status, and other information required for reprocessing 
+ the message in the event of message failure (or other reasons). </p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="IncomingWebBasedReprocessing"></a>Reprocessing</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Reprocessed messages are sent back to ProcessInAction, which sends them to 
+    <a name="PRODUCT_NAME"></a>LabVantage Web Services, which forwards them back to the external source. Note 
+ that no response can be sent to reprocessed messages because there has been 
+ no request made through <a name="PRODUCT_NAME"></a>LabVantage Web Services. In this case, the Message Type 
+ can be set to prohibit reprocessing.</p>
+            <p>If a user reprocesses a message, ProcessInMessage: </p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Gets information from the Message Log (such as the log id, 
+ the user who reprocessed it, whether or not reprocessing is allowed as 
+ defined by the Message Type, and the Property List).</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Updates the Message Log with the user doing the reprocessing 
+ and the reprocessing date.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Determines the "Process Action" defined by the 
+ Message Type, then and executes it with the Property List retrieved from 
+ the database. The "Process Action" returns a response if configured 
+ to do so.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Updates the Message Log.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Sends a response back to the source by executing a custom 
+ "Send Action" defined by the Message Type.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IncomingFileBased"></a>File-Based</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;margin-top: 1em;">
+                <img src="../../images/secv2/secv2asynchin.jpg" width="275" height="192" />
+            </p>
+            <p>File-based messages can be processed asynchronously by setting up the <a href="../../actions/sapphire/action/ProcessFiles.html">ProcessFiles</a> 
+    Action to run as a Scheduled Task, polling incoming messages contained in 
+ a file folder, then passing them to the "Process Action" (through 
+ the ProcessInMessage Action). </p>
+            <p>&#160;</p>
+            <p><a name="OutgoingMessageProcessingReprocessingandSending"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Outgoing Message Processing, Reprocessing, and Sending</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingProcessing"></a>Processing</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;margin-top: 1em;">
+                <img src="../../images/secv2/secv2out.jpg" width="300" height="184" />
+            </p>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p> A <a name="PRODUCT_NAME"></a>LabVantage event (SDC Rules, custom Actions, or button onClick()) 
+ call the <a href="../../actions/sapphire/action/ProcessOutMessage.html">ProcessOutMessage</a> 
+          Action. The event passes in a Property List containing information defined 
+ by the Message Type, plus all user-defined properties. </p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>ProcessOutMessage uses the Message Type to determine the "Process 
+ Action", then passes this information to it and executes it.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>The "Process Action" returns the message back to ProcessOutMessage. 
+ If logging is allowed, ProcessOutMessage then updates the Message Log. 
+ ProcessOutMessage manages all logging activity. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>ProcessOutMessage determines if the Message Type defines a "Send 
+ Action". If so, ProcessOutMessage executes the "Send Action", 
+ which sends the message back to the awaiting caller.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingReprocessing"></a>Reprocessing</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>If ProcessOutMessage is executed by a user reprocessed the message, ProcessOutMessage: 
+  </p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Gets information from the Message Log (such as the log id, 
+ the user who reprocessed it, and whether or not reprocessing is allowed 
+ as defined by the Message Type).</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Updates the Message Log with the user doing the reprocessing 
+ and the reprocessing date.</td>
+                </tr>
+                <tr>
+                    <td valign="top">&#160;</td>
+                    <td valign="top">Gets the Property List from the Message Log. </td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Determines the "Process Action" defined by the 
+ Message Type, then and executes it with the Property List retrieved from 
+ the database. The "Process Action" returns the message.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Updates the Message Log.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Determines if the Message Type specifies a "Send Action", 
+ if so, executes it.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingResending"></a>Resending</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>If ProcessOutMessage is executed by a user resending the message, ProcessOutMessage: 
+  </p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Gets information from the Message Log (such as the log id, 
+ the user who resent it, and whether or not resendingg is allowed as defined 
+ by the Message Type).</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Updates the Message Log with the user doing the resending 
+ and the resend date.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Gets the message from the Message Log.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Determines if the Message Type specifies a "Send Action" 
+ and, if so, executes it.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="ProcessingandResponseStatusforIncomingMessages"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Processing and Response Status for Incoming Messages</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p />
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Condition</b>
+                    </td>
+                    <td class="linesblk"><b>Processing Status</b>
+                    </td>
+                    <td class="linesblk"><b>Response Status</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Processing has not yet begun.</td>
+                    <td class="lines">Not Started</td>
+                    <td class="lines">None</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Processing is in progress.</td>
+                    <td class="lines">Processing</td>
+                    <td class="lines">None</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">"Process Action" failed.</td>
+                    <td class="lines">Error</td>
+                    <td class="lines">None</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">"Process Action" succeeded,<br />
+        but no response is intended.</td>
+                    <td class="lines">Complete</td>
+                    <td class="lines">None</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">"Process Action" succeeded,<br />
+        response message exists,<br />
+        "Send Action" succeeded.</td>
+                    <td class="lines">Complete</td>
+                    <td class="lines">Complete</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        "Process Action" succeeded,<br />
+          response message exists,<br />
+          " Send Action" put on ToDo list.
+                        <p>Not that if the Send Action is put<br />
+          on the ToDo List (asynchronous),<br />
+          it cannot return a status until<br />
+          it executes. </p></td>
+                    <td class="lines">Complete</td>
+                    <td class="lines">Complete</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">"Process Action" succeded,<br />
+        "Send Action" failed.</td>
+                    <td class="lines">Error</td>
+                    <td class="lines">Senderror</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">"Process Action" succeded,<br />
+        "Send Action" on ToDo list failed.<br /></td>
+                    <td class="lines">Complete</td>
+                    <td class="lines">Complete</td>
+                </tr>
+            </table>
+            <p />
+            <p>&#160;</p>
+            <p><a name="MessageTypesandMessageLog"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Message Types and Message Log</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDCSummary"></a>Summary</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="152" class="linesblk"><b>SDC</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="152" class="lines"> Message Type<br />
+        (LV_MessageType SDC)</td>
+                    <td class="lines">
+        Provides instructions to the ProcessInMessage Action ("Process 
+ Action" to execute, reprocessing and logging options).
+        <p>Setup Message Types using the <a href="../maint/messagetypes.htm">Message 
+ Type</a> page.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="152" class="lines"> Message Log<br />
+        (LV_MessageLog SDC)</td>
+                    <td class="lines"> Provides access to Message logs and handles reprocessing 
+ (incoming/outgoing) and resending (outgoing). 
+        <p>Access the Message Log using the <a href="../maint/messagelog.htm">Message 
+ Log</a> page.</p></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="ReferenceTypes"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Reference Types</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="112" class="lines"><b>Reference Type</b>
+                    </td>
+                    <td class="lines"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MessageClass</td>
+                    <td class="lines"> For the SEC, this defines the XML schema definition used 
+ to format the message. 
+        <p> The "SEC" Message Class is provided OOB, which is <a name="PRODUCT_NAME"></a>LabVantage's 
+ default XML schema definition.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MessageProcessStatus</td>
+                    <td class="lines"> Status of the message during processing (Processing, 
+ Complete, Waiting, Error): 
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="139" class="lines"><b>Value</b></td><td class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td width="139" class="lines">Not Started</td><td class="lines">Message processing has not yet begun.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Processing</td><td class="lines">Message is currently being processed.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Complete</td><td class="lines">Message has successfully been processed.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Waiting</td><td class="lines">If asyncronously processed, message is waiting on 
+ the ToDo List.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Error</td><td class="lines">Message has failed to process.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MessageSendStatus</td>
+                    <td class="lines">
+        Status of outgoing message that have been sent (Unsent, None, Senderror, 
+ Complete):
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="139" class="lines"><b>Value</b></td><td class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td width="139" class="lines">None</td><td class="lines">No status will be reported when sending a message.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Unsent</td><td class="lines">Message or response has not been sent.</td></tr><tr align="left" valign="top"><td width="139" class="lines">Senderror</td><td class="lines">Message has failed to send during the last attempt. 
+            </td></tr><tr align="left" valign="top"><td width="139" class="lines">Complete</td><td class="lines">Message was successfully sent.</td></tr></table></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="Actions"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Actions</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>These System Actions are used internally to achieve SEC functionality (click 
+ the links to view Action properties):</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="112" class="lines"><b>Action</b>
+                    </td>
+                    <td class="lines"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ProcessInMessage.html">ProcessInMessage</a>
+                    </td>
+                    <td class="lines">Handles incoming messaging between <a name="PRODUCT_NAME"></a>LabVantage Web Services 
+ (or ProcessFiles Action) and other <a name="PRODUCT_NAME"></a>LabVantage components.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ProcessOutMessage.html">ProcessOutMessage</a>
+                    </td>
+                    <td class="lines">Handles outgoing messaging between <a name="PRODUCT_NAME"></a>LabVantage components 
+ and <a name="PRODUCT_NAME"></a>LabVantage Web Services.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ProcessSECMessage.html">ProcessSECMessage</a>
+                    </td>
+                    <td class="lines">OOB Action used as the "Process Action" for 
+ incoming messages from SAP that are formatted to <a name="PRODUCT_NAME"></a>LabVantage's XML schema 
+ definition.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/CreateSECMessage.html">CreateSECMessage</a>
+                    </td>
+                    <td class="lines">OOB Action used as the "Process Action" for 
+ outgoing messages to SAP that are formatted to <a name="PRODUCT_NAME"></a>LabVantage's XML schema definition.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ReprocessMessage.html">ReprocessMessage</a>
+                    </td>
+                    <td class="lines">Reprocesses messages.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ResendMessage.html">Resend 
+ Message</a>
+                    </td>
+                    <td class="lines">Resends outgoing messages.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/SendMessageToFile.html">SendMessageToFile</a>
+                    </td>
+                    <td class="lines">Puts an outgoing message into a folder.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ProcessFiles.html">ProcessFiles</a>
+                    </td>
+                    <td class="lines">Conducts a number of file processing tasks.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines"><a href="../../actions/sapphire/action/ProcessFile.html">ProcessFile</a>
+                    </td>
+                    <td class="lines"> Internally called by ProcessFiles (above) for each file 
+ being processed. 
+        <p>ProcessFile contains a "readfilecontent" property to enable/disable 
+ passing of the file content to the "Process Action", and a 
+ "filecontentpropertyid" property to identify the property 
+ that holds the file content. </p></td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="SECXMLSchemaDefinition"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SEC XML Schema Definition</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>SEC.xsd is the OOB <a name="PRODUCT_NAME"></a>LabVantage SEC 
+ XML schema definition for messages exchanged by SAP and <a name="PRODUCT_NAME"></a>LabVantage. This XSD 
+ consists of two elements: header (&lt;Zheader&gt; element) and Data Blocks 
+ (&lt;ZData&gt; element).</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>header</b>
+                    </td>
+                </tr>
+            </table>
+            <p class="code1">&lt;ZSEC&gt;</p>
+            <p class="code1">&lt;Zheader&gt;</p>
+            <p class="code2">&lt;MsgName&gt;INSPECTIONLOTCREATE&lt;/MsgName&gt;</p>
+            <p class="code2">&lt;MsgID&gt;INSP_LOT_001&lt;/MsgID&gt;</p>
+            <p class="code2">&lt;MsgVersion&gt;1&lt;/MsgVersion&gt;</p>
+            <p class="code2">&lt;MsgType&gt;GEN&lt;/MsgType&gt;</p>
+            <p class="code2">&lt;MsgFlow&gt;IN&lt;/MsgFlow&gt;</p>
+            <p class="code2">&lt;MsgRefID&gt;&lt;/MsgRefID&gt;</p>
+            <p class="code2">...</p>
+            <p class="code1">&lt;/Zheader&gt;</p>
+            <p>The following XML elements of the header are significant:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="112" class="lines"><b>XML Element</b> </td>
+                    <td class="lines"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgID</td>
+                    <td class="lines">Unique identifier generated by the SAP client (for incoming 
+        messages) or <a name="PRODUCT_NAME"></a>LabVantage (for outgoing messages).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgVersion</td>
+                    <td class="lines">Version of the message.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgType</td>
+                    <td class="lines">GEN stands for GENERAL. This is the only message type 
+        currently supported.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgName</td>
+                    <td class="lines">This is identical to the identifier of the SAP Message 
+        Type.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgFlow</td>
+                    <td class="lines">Indicates the direction of the message. "IN" and "OUT" 
+        indicates that this is an Incoming or Outgoing message for <a name="PRODUCT_NAME"></a>LabVantage, 
+        respectively.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">MsgRefID</td>
+                    <td class="lines">Message tag embedded in the message.</td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Data Blocks</b>
+                    </td>
+                </tr>
+            </table>
+            <p class="code1">&lt;ZData&gt;</p>
+            <p class="code2">&lt;ParamName&gt;INSPECTIONLOTDETAILS&lt;/ParamName&gt;</p>
+            <p class="code2">&lt;Key&gt;1&lt;/Key&gt;</p>
+            <p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p>
+            <p class="code2">&lt;ZColumns&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;PRUEFLOS&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;000000004567&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">...</p>
+            <p class="code2">&lt;/ZColumns&gt;</p>
+            <p class="code2">...</p>
+            <p class="code1">&lt;/ZData&gt;</p>
+            <p>Structure of data blocks:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="112" class="lines"><b>XML Element</b>
+                    </td>
+                    <td class="lines"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">ZData</td>
+                    <td class="lines">The data component of the message consists of a series 
+ of "data blocks" represented by &lt;ZData&gt; elements.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">ParamName</td>
+                    <td class="lines">Unique identifier for each data block. Note that a single 
+ message can have several data blocks with the same ParamName.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">Key</td>
+                    <td class="lines">Unique key associated with each data block.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">Ref</td>
+                    <td class="lines">Hierarchical data is represented by the child data block 
+ having a &lt;Ref&gt; element that refers to the &lt;Key&gt; of the parent 
+ data block.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">ZColumns</td>
+                    <td class="lines">Each data block has a series of columns specified by &lt;ZColumns&gt; 
+ elements.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="112" class="lines">ZColumn</td>
+                    <td class="lines">Each &lt;ZColumn&gt; element defines &lt;ColumnKey&gt; 
+ (keyid), &lt;ColumnVal&gt; (value), and &lt;ColumnType&gt; (data type) 
+ elements.</td>
+                </tr>
+            </table>
+            <p>As mentioned in the table above, the hierarchical relationship between data 
+ is established using the Key and Ref elements. For example, if the XML message 
+ has Material and Component data blocks, the relationship between Material 
+ data and Component data is established by the Ref element in the Component 
+ block referring to the Key in the Material data block:</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <p class="code1">&lt;ZData&gt;</p>
+                        <p class="code2">&lt;ParamName&gt;COMPONENT&lt;/ParamName&gt;</p>
+                        <p class="code2">&lt;Key&gt;4&lt;/Key&gt;</p>
+                        <p class="code2"><span style="color: #FF0000;"><b>&lt;Ref&gt;1&lt;/Ref&gt;</b></span>
+                        </p>
+                        <p class="code2">&lt;ZColumns&gt;</p>
+                        <p class="code3">...</p>
+                        <p class="code2">&lt;/ZColumns&gt;</p>
+                        <p class="code2">...</p>
+                        <p class="code1">&lt;/ZData&gt;</p>
+                    </td>
+                    <td>&#160;</td>
+                    <td>
+                        <p class="code1">&lt;ZData&gt;</p>
+                        <p class="code2">&lt;ParamName&gt;MATERIAL&lt;/ParamName&gt;</p>
+                        <p class="code2"><span style="color: #FF0000;"><b>&lt;Key&gt;1&lt;/Key&gt;</b></span>
+                        </p>
+                        <p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p>
+                        <p class="code2">&lt;ZColumns&gt;</p>
+                        <p class="code3">...</p>
+                        <p class="code2">&lt;/ZColumns&gt;</p>
+                        <p class="code2">...</p>
+                        <p class="code1">&lt;/ZData&gt;</p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="UsingtheSAPMsgType"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Using the SAPMsgType</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SAPMsgTypeOverview"></a>Overview</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Incoming messages from SAP that are formatted to <a name="PRODUCT_NAME"></a>LabVantage's XML schema definition 
+ use the ProcessSECMessage Action as the "Process Action". For incoming 
+ messages, the SAPMsgType parses the message and:</p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Maps the SAP message columns to <a name="PRODUCT_NAME"></a>LabVantage data sets. Note 
+ that these are not <a name="PRODUCT_NAME"></a>LabVantage "Data Sets", which are Parameter 
+ List instances. These are simply retruned result sets.</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Map the <a name="PRODUCT_NAME"></a>LabVantage data sets to Action properties.</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Executes custom Actions that have been configured to process 
+ the messages.</td>
+                </tr>
+            </table>
+            <p>Outgoing messages to SAP that are formatted to <a name="PRODUCT_NAME"></a>LabVantage's XML schema definition 
+ use the CreateSECMessage Action as the "Process Action". For outgoing 
+ messages, the SAPMsgType parses the message and:</p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Queries <a name="PRODUCT_NAME"></a>LabVantage and builds data sets.</td>
+                </tr>
+                <tr>
+                    <td valign="top">•</td>
+                    <td valign="top">Maps the <a name="PRODUCT_NAME"></a>LabVantage data sets to SAP message columns. </td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Generates an XML formatted to <a name="PRODUCT_NAME"></a>LabVantage's XML schema definition.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IncomingMessageExample1"></a>Incoming Message Example 1</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Consider an incoming message that has data blocks for Materials that must 
+ be added to <a name="PRODUCT_NAME"></a>LabVantage.</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 1</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Define the structure of the incoming XML message (with the SAP data blocks 
+ and columns).</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> The header has the MSGNAME specified as "AddMaterial". </td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> The data corresponding to a new material is specified in 
+ a &lt;ZData&gt; element with &lt;ParamName&gt; as "Material". &#160;SAP sends 
+ the MATID and DESCRIPTION for each material that needs to be added. Note 
+ that the MATID SAP column corresponds to s_materialid in the Material 
+ SDC and DESCRIPTION corresponds to materialdesc in the Material SDC.</td>
+                </tr>
+            </table>
+            <p>This incoming SAP Message (below) must be mapped to <a name="PRODUCT_NAME"></a>LabVantage by creating 
+ a new SAP Message Type with the identifier "AddMaterial":</p>
+            <p class="code1">&lt;ZSEC&gt;</p>
+            <p class="code1">&lt;Zheader&gt;</p>
+            <p class="code2">&lt;MsgName&gt;AddMaterial&lt;/MsgName&gt;</p>
+            <p class="code2">&lt;MsgID&gt;AJY-7&lt;/MsgID&gt;</p>
+            <p class="code2">&lt;MsgVersion&gt;1&lt;/MsgVersion&gt;</p>
+            <p class="code2">&lt;MsgType&gt;GEN&lt;/MsgType&gt;</p>
+            <p class="code2">&lt;MsgFlow&gt;IN&lt;/MsgFlow&gt;</p>
+            <p class="code2">&lt;MsgRefID&gt;&lt;/MsgRefID&gt;</p>
+            <p class="code1">&lt;/Zheader&gt;</p>
+            <p class="code1">&lt;ZData&gt;</p>
+            <p class="code2">&lt;ParamName&gt;Material&lt;/ParamName&gt;</p>
+            <p class="code2">&lt;Key&gt;1&lt;/Key&gt;</p>
+            <p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p>
+            <p class="code2">&lt;ZColumns&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;MATID&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;material1&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;DESCRIPTION&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;desc1&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code2">&lt;/ZColumns&gt;</p>
+            <p class="code1">&lt;/ZData&gt;</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 2</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Select <b>System Admin → System Tools → SAP Msg Type</b>. Create 
+    a new SAP Message Type by clicking the Add button. Specify the SAP Msg Type, 
+    Type, and Direction fields as shown below. Note that SAP Msg Type is identical 
+    to the MsgName specified in the incoming message.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc01_SAPMsgType.png" width="650" height="221" />
+                    </td>
+                </tr>
+            </table>
+            <p>Select <b>System Admin → System Tools → Message Type</b>. Create a non SAP Message Type (with the same name) to process the "ProcessSECMessage" Action.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc01_SAPMsgType2.png" width="759" height="277" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 3</b>
+                    </td>
+                </tr>
+            </table>
+            <p>For each unique ParamName in the XML message, add a corresponding Query 
+ in <a name="PRODUCT_NAME"></a>LabVantage. &#160;In this example, the incoming message has a single ParamName 
+ ("Material").</p>
+            <p>Add a Query. In this example, SAP Query Id is "Materials", and the ParamName 
+    "Material" is entered in the Data Block field. Note that SAP Query Id is any 
+    identifier that is used to identify the dataset that is internally created 
+    by ProcessSECMessage from all "Material" data blocks in the incoming SAP Message.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc01_Query.png" width="1557" height="137" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 4</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Specify the mapping from the SAP columns (from the data block) to the <a name="PRODUCT_NAME"></a>LabVantage 
+    columns. Note that the "SAP Column" must correspond to the relevant ColumnKey 
+    in the XML message. Also note that "<a name="PRODUCT_NAME"></a>LabVantage 
+    Column" is any alphanumeric string that identifies the <a name="PRODUCT_NAME"></a>LabVantage 
+    columns in the subsequent configuration steps. In this example, the dataset 
+    "Materials" created by ProcessSECMessage will have the columns "materialid" 
+    and "materialdesc", which correspond to MATID and DESCRIPTION columns in the 
+    SAP Message.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc01_ColumnMap.png" width="817" height="161" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 5</b>
+                    </td>
+                </tr>
+            </table>
+            <p>The next step is to configure the Actions that do the actual processing 
+ of the message. In this example, we now configure the Action and relevant 
+ properties to "Add" the materials using the AddSDI Action. </p>
+            <p>First, add the Action "AddSDI" (Version 1) to the "Actions" 
+ section. Note the "Action Instance" number associated with this 
+ Action... select this first.<br />
+    Specify the input properties to the Action and their values. The values for 
+ the properties can be one of the following:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Hardcoded values (as in the case of "sdcid" property 
+ in the figure below).</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Values from datasets constructed from the data blocks in 
+ the incoming message. For example, materialids from dataset "Material" 
+ can be passed as keyid1 to the AddSDI action by specifying the value field 
+ as "{Material.materialid}". The syntax for this is: 
+        <p style="margin-left: 1em;"> {&lt;SAP Query Id&gt;.&lt;sapphire column 
+ id&gt;}</p><p> Do not forget the surrounding curly braces.</p></td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc01_Action.png" width="1446" height="330" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IncomingMessageExample2"></a>Incoming Message Example 2</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Consider that an incoming message contains Materials and their associated 
+ Components that must be added to <a name="PRODUCT_NAME"></a>LabVantage.</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 1</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Define the structure of the XML Message that is sent by SAP to <a name="PRODUCT_NAME"></a>LabVantage:</p>
+            <p class="code1">&lt;ZData&gt;</p>
+            <p class="code2">&lt;ParamName&gt;COMPONENT&lt;/ParamName&gt;</p>
+            <p class="code2">&lt;Key&gt;4&lt;/Key&gt;</p>
+            <p class="code2">&lt;Ref&gt;1&lt;/Ref&gt;</p>
+            <p class="code2">&lt;ZColumns&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;COMPID&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;component1&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;DESCRIPTION&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;desc1&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;QUANTITY&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;1&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;UNITS&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;ml&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code2">&lt;/ZColumns&gt;</p>
+            <p class="code1">&lt;/ZData&gt;</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 2</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Create the SAP Message Type and specify the mapping between the data blocks 
+    in incoming message and the dataset in <a name="PRODUCT_NAME"></a>LabVantage. 
+    The mapping between <a name="PRODUCT_NAME"></a>LabVantage columns and SAP 
+    columns is done as shown below. For every incoming message, the ProcessSAPMessage 
+    Action creates two datasets ("Material" and "Component"), which contain the 
+    <a name="PRODUCT_NAME"></a>LabVantage columns specified below.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc02_SAPMsgTypeColumnMap.png" width="1541" height="657" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 3</b>
+                    </td>
+                </tr>
+            </table>
+            <p>There are some situations when you must establish the relationship between 
+ data blocks using the Key and Ref fields. This is accomplished by defining 
+ a "Join".</p>
+            <p>To establish the relationship between the input Materials and Components, 
+    you could define a new dataset "MaterialComponents" by joining the "Material" 
+    and "Component" queries (see below). You can specify a join on columns configured 
+    in the queries, or use the implicit relationship between ZData blocks in the 
+    incoming message (using the Key/Ref columns) by joining the datasets as shown 
+    below.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc02_JoinRelationship.png" width="1546" height="286" />
+                    </td>
+                </tr>
+            </table>
+            <p>The columns to be added to this new dataset are defined in the Filter:</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc02_Filter.png" width="1539" height="209" />
+                    </td>
+                </tr>
+            </table>
+            <p>The newly configured MaterialComponents dataset would have the "join" of 
+    "Material" and "Component" datasets.</p>
+            <p>Suppose the incoming message has:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Tthree materials with identifiers material1, material2, 
+ and material3.</td>
+                </tr>
+                <tr>
+                    <td valign="top"> •</td>
+                    <td valign="top"> Seven components comp1, comp2,comp3, comp4 (having Ref pointing 
+ to material1); comp5 (having Ref pointing to material2); and comp6,comp7 
+ (having Ref pointing to material3).</td>
+                </tr>
+            </table>
+            <p> The "MaterialComponents" dataset would then have:</p>
+            <p class="code1">materialid=material1;material1;material1;material1;material2;material3;material3;<br />
+    materialdesc=&lt;desc1&gt;;&lt;desc1&gt;;&lt;desc1&gt;;&lt;desc1&gt;;&lt;desc2&gt;;&lt;desc3&gt;;&lt;desc3&gt;;<br />
+    componentid=comp1;comp2;comp3;comp4;comp5;comp6;comp7;<br />
+    componentdesc=&lt;desc1&gt;;&lt;desc2&gt;;&lt;desc3&gt;;&lt;desc4&gt;;&lt;desc5&gt;;&lt;desc6&gt;;&lt;desc7&gt;;<br />
+    compmaterialid=material1;material1;material1;material1;material2;material3;material3;</p>
+            <p>You can refer to the values from this new dataset in the "Action Property" 
+    values column as shown below:</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Inc02_Action.png" width="1444" height="552" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingMessageExample1"></a>Outgoing Message Example 1</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>This example creates a very simple outgoing message. All Materials from <a name="PRODUCT_NAME"></a>LabVantage 
+    are queried and the corresponding data blocks are sent to the SAP client. 
+    In particular, the s_materialid and materialdesc columns from Material SDIs 
+    are sent back to the SAP client.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/sec/SEC_Ex_Out01_SAPMsgType.png" width="1557" height="545" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 1</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Enter the SAP Msg Type details, indicating the direction as "OUT". 
+ In the case of file-based communication, the default output path for all outbound 
+ messages of this SAP Message Type, as well as the filename pattern, are configured. 
+ The filename pattern is the prefix appended to the output file name. The filename 
+ has the structure:</p>
+            <p style="margin-left: 1em;">&lt;filename pattern&gt;&lt;uuid generated by SEC&gt;.xml</p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 2</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Enter a SAP Query Id that defines the <a name="PRODUCT_NAME"></a>LabVantage data to be queried (it can 
+ be a predefined <a name="PRODUCT_NAME"></a>LabVantage Query). In this case, we choose the "All Material" 
+ Query based on the "Material" SDC. Enter the Data Block name that 
+ corresponds to ParamName in the data block sent back to the SAP client. </p>
+            <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 3</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Add Column Maps to indicate the columns from the MATERIALS query that must 
+ be sent back to the SAP Client, and their SAP Columns (the names that appear 
+ as Column Keys for each of them). Note that "<a name="PRODUCT_NAME"></a>LabVantage Column" corresponds 
+ to the database column name retrieved by the "All Materials" query.</p>
+            <p>Here is an example of the header that might be created by the outgoing message:</p>
+            <p class="code1">&lt;Zheader&gt;</p>
+            <p class="code2">&lt;MsgName&gt;MaterialOut&lt;/MsgName&gt;</p>
+            <p class="code2">&lt;MsgID&gt;ADRAE4H7uAQTSGAYPVOO&lt;/MsgID&gt;</p>
+            <p class="code2">&lt;MsgVersion&gt;1&lt;/MsgVersion&gt;</p>
+            <p class="code2">&lt;MsgType&gt;GEN&lt;/MsgType&gt;</p>
+            <p class="code2">&lt;MsgFlow&gt;OUT&lt;/MsgFlow&gt;</p>
+            <p class="code2">&lt;MsgRefID&gt;&lt;/MsgRefID&gt;</p>
+            <p class="code2">...</p>
+            <p class="code1">&lt;/Zheader&gt;</p>
+            <p>This is an example of each ZData block for a Material found in the <a name="PRODUCT_NAME"></a>LabVantage 
+    database: </p>
+            <p class="code1">&lt;ZData&gt;</p>
+            <p class="code2">&lt;ParamName&gt;MATERIAL_DATA&lt;/ParamName&gt;</p>
+            <p class="code2">&lt;Key&gt;1&lt;/Key&gt;</p>
+            <p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p>
+            <p class="code2">&lt;ZColumns&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;DESCRIPTION&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "Description1" ]]&gt;&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code3">&lt;ZColumn&gt;</p>
+            <p class="code4">&lt;ColumnKey&gt;MATID&lt;/ColumnKey&gt;</p>
+            <p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p>
+            <p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "material" ]]&gt;&lt;/ColumnVal&gt;</p>
+            <p class="code3">&lt;/ZColumn&gt;</p>
+            <p class="code2">&lt;/ZColumns&gt;</p>
+            <p class="code1">&lt;/ZData&gt;</p>
+            <p />
+            <p />
+            <p />
+  &#160;
+  <p /><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingMessageExample2"></a>Outgoing Message Example 2</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p /> The next example illustrates the use of custom SQL queries with variables. 
+    The response includes the details of a single Material identified by the input 
+    variable "matid".
+  <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out02_SAPMsgType.png" width="1554" height="521" /></td></tr></table><p /><p /><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 1</b></td></tr></table>
+  Define a new SAP Message Type with the identifier "SingleMaterialOut", 
+ and the direction set to "OUT". 
+  <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 2</b></td></tr></table><p>Define a query "SingleMaterialQuery" by clicking the Add button 
+ and entering the custom SQL query with the input variable specified in [] 
+ braces. Do not forget the quotes around the variable value. In this example, 
+ the custom sql query is:</p><p style="margin-left: 1em;">select materialdesc from s_material where s_materialid='[matid]'</p><p>The custom query retrieves the materialdesc column from the s_material table, 
+ where s_materialid corresponds to the variable [matid]. Note that the value 
+ of matid is sent as an input property to the CreateSECMessage Action.</p><p>Enter the data block as "MATERIAL", which appears as the ParamName 
+ in the data block in the outgoing message.<br /></p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 3</b></td></tr></table><p /><p>Define the variable in the Variables tab. Note that the variable can be given 
+ a hardcoded value by specifying the default value. As mentioned above, at 
+ runtime, the value for the variable is passed as an input property to the 
+ CreateSECMessage Action.</p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 4</b></td></tr></table><p /> Define the column map as shown below. Note that "<a name="PRODUCT_NAME"></a>LabVantage 
+    Column" corresponds to the database column name retrieved by "SingleMaterialQuery", 
+    i.e., "materialdesc". The column map specifies that materialdesc is referred 
+    to as "DESCRIPTION" in the data block of the outgoing message. 
+  <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out02_ColumnMap.png" width="1552" height="138" /></td></tr></table><p>Here is a sample ZData block generated by CreateSAPMessage for this SAP 
+ Message Type. Note that the call to CreateSAPMessage must include the property 
+ "matid". The value of this property is substituted into the query.</p><p class="code1">&lt;Zheader&gt;</p><p class="code2">&lt;MsgName&gt;SingleMaterialOut&lt;/MsgName&gt;</p><p class="code2">&lt;MsgID&gt;HUE7LKLTu4BF6DXOFH84&lt;/MsgID&gt;</p><p class="code2">&lt;MsgVersion&gt;1&lt;/MsgVersion&gt;</p><p class="code2">&lt;MsgType&gt;GEN&lt;/MsgType&gt;</p><p class="code2">&lt;MsgFlow&gt;OUT&lt;/MsgFlow&gt;</p><p class="code2">&lt;MsgRefID&gt;&lt;/MsgRefID&gt;</p><p class="code1">&lt;/Zheader&gt;</p><p class="code1">&lt;ZData&gt;</p><p class="code2">&lt;ParamName&gt;MATERIAL&lt;/ParamName&gt;</p><p class="code2">&lt;Key&gt;1&lt;/Key&gt;</p><p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p><p class="code2">&lt;ZColumns&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;DESCRIPTION&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "Description1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code2">&lt;/ZColumns&gt;</p><p class="code1">&lt;/ZData</p><p>&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OutgoingMessageExample3"></a>Outgoing Message: Example 3</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>This example uses the output of one query as a variable in another query. 
+ In general, this configures a SAP Message Type that retrieves a Material identified 
+ by an incoming property called "matid" (this is an input to the CreateSECMessage 
+ Action). It also retrieves information about the Components for the Material 
+ SDI.</p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 1</b></td></tr></table><p>Create a new SAP Msg Type and add the first query with SAP Query Id set 
+ to "material" and the Custom SQL set to</p><p style="margin-left: 1em;"> select s_materialid, materialdesc FROM s_material 
+    where s_materialid='[matid]'</p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 2</b></td></tr></table><p>Create another query with SAP Query Id set to "component" and 
+ the Custom SQL column defined as:</p><p style="margin-left: 1em;">select s_componentid,&#160; s_materialid, amount, 
+    unitsid FROM s_materials_component where s_materialid = '[mymaterial]'</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out03_SAPMsgType.png" width="1557" height="405" /></td></tr></table><p>Note that this query refers to a new variable "mymaterial", which is defined 
+    in the variables tab as coming from the output of the previous query. This 
+    is done by specifying the "Source SAP Query" and "Source Column" properties 
+    as shown below.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out03_Variables.png" width="1557" height="172" /></td></tr></table><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 3</b></td></tr></table><p>Configure the column map for the two data blocks:</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out03_ColumnMap.png" width="1554" height="233" /></td></tr></table><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 4</b></td></tr></table><p>These are the data blocks for MATERIAL and COMPONENT generated by the CreateSECMessage 
+ Action with the input property "matid" sent as "material1":</p><p class="code1">&lt;ZData&gt;</p><p class="code2">&lt;ParamName&gt;MATERIAL&lt;/ParamName&gt;</p><p class="code2">&lt;Key&gt;1&lt;/Key&gt;</p><p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p><p class="code2">&lt;ZColumns&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;DESCRIPTION&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "Description1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;MATID&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "material1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code2">&lt;/ZColumns&gt;</p><p class="code1">&lt;/ZData&gt;</p><p class="code1">&lt;ZData&gt;</p><p class="code2">&lt;ParamName&gt;COMPONENT&lt;/ParamName&gt;</p><p class="code2">&lt;Key&gt;2&lt;/Key&gt;</p><p class="code2">&lt;Ref&gt;&lt;/Ref&gt;</p><p class="code2">&lt;ZColumns&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;COMPID&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "component1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;QUANTITY&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;NUMBER&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "mg" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code2">&lt;/ZColumns&gt;</p><p class="code1">&lt;/ZData&gt;</p><p>&#160;</p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Step 5</b></td></tr></table><p>Note that the COMPONENT is the child data block, but does not have the &lt;Ref&gt; 
+    element set correctly. This can be achieved by configuring the "Join" as shown 
+    below.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/sec/SEC_Ex_Out03_JoinRelationship.png" width="1554" height="286" /></td></tr></table><p>This fixes the missing Ref key issue:</p><p class="code1">&lt;ZData&gt;</p><p class="code2">&lt;ParamName&gt;COMPONENT&lt;/ParamName&gt;</p><p class="code2">&lt;Key&gt;2&lt;/Key&gt;</p><p class="code2">&lt;Ref&gt;1&lt;/Ref&gt;</p><p class="code2">&lt;ZColumns&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;COMPID&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "component1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;QUANTITY&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "1" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code3">&lt;ZColumn&gt;</p><p class="code4">&lt;ColumnKey&gt;NUMBER&lt;/ColumnKey&gt;</p><p class="code4">&lt;ColumnType&gt;STRING&lt;/ColumnType&gt;</p><p class="code4">&lt;ColumnVal&gt;&lt;![CDATA[ "mg" ]]&gt;&lt;/ColumnVal&gt;</p><p class="code3">&lt;/ZColumn&gt;</p><p class="code2">&lt;/ZColumns&gt;</p><p class="code1">&lt;/ZData&gt;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></div>
+    </body>
+</html>

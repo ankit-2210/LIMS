@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Monitor Group Policy</title>
+        <meta name="description" content="Describes the Monitor Group Policy, which lets you define rules for generating Monitor Groups." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+.style2
+{
+	color: #000000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Monitor Group Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The Monitor Group Policy determines options for creating and managing <a href="../scheduler/environmentalmonitoring/EM_monitorgroups.htm">Monitor Groups</a>. Values defined here determine how Samples are grouped as they are generated. </p>
+        <p>Different sets of rules are created and associated with a Monitor Group Type. As Samples are generated, the Monitor Group Type is included with the Monitor Group to identify which set of rules were used when deciding which Samples to include in the group. The types Production, Environment and Adhoc are provided OOB. Adhoc is used for Adhoc executions of a Schedule Group.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Monitored SDCs</td>
+                    <td class="linesblk">Identifies the SDC for which you want to add Monitoring rules. Define multiple rules for a single SDC.
+      For each SDC, determine criteria for creating Monitor Groups and the 
+      timeframe during which Samples can be added.
+      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td height="18" class="lines">SDC</td><td class="lines">The SDC for which you want to define monitoring rules.</td></tr><tr align="left" valign="top"><td height="18" class="lines">Enabled</td><td class="lines">Determines whether or not the Scheduler should consider these rules when generating Samples for this SDC. Choose "Yes" to enable these rules. </td></tr><tr align="left" valign="top"><td height="109" class="lines">Match by Columns</td><td class="lines">Columns to use when filtering Samples to be included in this Monitor Group. Only SDIs meeting these requirements are included in Monitor Groups.
+            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Column</td><td class="lines">Select the column you want to use to filter Samples included in this Monitor Group.                  </td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines">A specific value to use for filtering.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Monitor Group Duration</td><td class="lines">Defines the timeframe for this Monitor Group.  </td></tr><tr align="left" valign="top"><td class="lines">Duration Units</td><td class="lines">Unit of the duration (timeframe).</td></tr><tr align="left" valign="top"><td class="lines">Duration Offset</td><td class="lines">Offset to Monitor Group frequency. </td></tr><tr align="left" valign="top"><td class="lines">Duration Offset Units</td><td class="lines">Offset unit.
+            <p>For example, if the Duration unit is a Day, and The Monitor Group Duration is 1, this will create a new Monitor Group every day.  By default the day starts at Midnight.  But if the Duration Offset was set to 7 and the Units as Hours, then the entire Monitor Group window will slide 7 hours and start every day at 7:00 AM.</p></td></tr><tr align="left" valign="top"><td class="lines">Reference Date Column</td><td class="lines">Date column for determining into which Monitor Group to put the SDI. If left empty the current date is used.</td></tr><tr align="left" valign="top"><td class="lines">Monitor Group Label</td><td class="lines">Label created to identify the Monitor Group. Uses the columns defined in Label Columns. Env [eventplan] weekly [startdt]</td></tr><tr align="left" valign="top"><td class="lines">Label Columns</td><td class="lines">Columns to use in Label token replacement.
+            <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Identifier</td><td class="lines">Identifier to use in token replacement. </td></tr><tr align="left" valign="top"><td class="lines">SDC</td><td class="lines">Table of column.</td></tr><tr align="left" valign="top"><td class="lines">Column</td><td class="lines">Column to group by.</td></tr><tr align="left" valign="top"><td class="lines">Translate</td><td class="lines">Whether or not to Translate.</td></tr><tr align="left" valign="top"><td class="lines">Date Format</td><td class="lines">Date Format Pattern. Uses Java SimpleDateFormat pattern symbols.</td></tr><tr align="left" valign="top"><td class="lines">Display Value</td><td class="lines">Display value.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Group by Columns</td><td class="lines">Only SDIs meeting these requirements are included in Monitor Groups. Add the Columns to include, and the column to group by. </td></tr><tr align="left" valign="top"><td class="lines">Monitor Group Type</td><td class="lines">Select the Monitor Group Type for which you are defining these Rules.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Monitor Group Types</td>
+                    <td class="linesblk">Define Approval properties for Monitor Groups by Monitor Group Type.
+      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Monitor Group Type</td><td class="lines">Monitor Group Type for which you are defining Approval rules.</td></tr><tr align="left" valign="top"><td class="lines">Approval Types</td><td class="lines">Approval Type for this Monitor Group Type. Approval Types are added to the Monitor Group when created. Approval Types can also be added/edited using the Monitor Group Maintenance page.</td></tr><tr align="left" valign="top"><td class="lines">Pending Release Rule</td><td class="lines">Defines when the Monitor Group should be Released.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">On Last Sample Completion</td><td class="lines"> Monitor Groups will be Released when all Samples are Completed. 
+                      <p>Use "On Last Sample Completion" when the duration of the Monitor Group is short (and you can guarantee that all scheduled Monitor Samples are present when the time period starts), then after data entry (when the last Monitor Sample in the group is completed) the Monitor Group status is automatically set to Pending Release.</p></td></tr><tr align="left" valign="top"><td class="lines">After End Date</td><td class="lines">Monitor Groups will be Released when the End Date of the timeframe (duration) is reached regardless of Sample Status. 
+                      <p>Use "After End Date" when the duration of the Monitor Group  is longer, such that monitor samples will continue to be added over time to the  monitor group.&#160; Since you cannot  guarantee whether or not more samples will be scheduled into the Monitor Group the  Monitor Group may not be released until the ending date of the Monitor Group  window.&#160; A task ChkMonitorGrpStatus will  continually look for Completed Monitor Groups (past their ending date) and  change the status to Pending Release.</p><p></p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Auto Release</td><td class="lines">Whether or not to automatically Release the Monitor Group. Choosing "Yes" automatically Releases a Monitor Group when all Samples have passed (no manual Approval is needed).
+              <p>If any Samples do not strictly pass all data, an Approval will be mandatory.</p></td></tr><tr align="left" valign="top"><td class="lines">Allow any change to Child Sample</td><td class="lines">Determines whether Sample Edit is permitted for different states.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>State</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Option</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Released Monitor Group (With Approval Types). </td><td class="lines">If Approvals have been defined, and the Monitor Group has been Released, can Child Samples be edited. Choose "Yes" or "No"</td></tr><tr align="left" valign="top"><td class="lines">Released Monitor Group (Without Approvals). </td><td class="lines">If Approvals have not been defined, and the Monitor Group has been Released, can Child Samples be edited. Choose "Yes" or "No".</td></tr><tr align="left" valign="top"><td class="lines">Rejected Monitor Group.</td><td class="lines">When the Monitor Group is Rejected. Choose "Yes 'or 'No".</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Security Department</td><td class="lines">Determines (as the Monitor Group is created) Security for the Monitor Group.
+              Define how Security should be obtained.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Option</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Copy Security Department and User</td><td class="lines">Whether or not to copy the Security Department. Choose "Yes" to copy.</td></tr><tr align="left" valign="top"><td class="lines">Copy from (Scheduler run)</td><td class="lines">From where the Security Department should be copied during a Scheduler run.
+<table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Option</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Parent SDI</td><td class="lines style2">Security Department is copied from the Schedule Plan or Schedule Group.</td></tr><tr align="left" valign="top"><td class="lines">First Monitored SDI</td><td class="lines">Security Department is copied from the First Monitored SDI (the first Sample added to the Monitor Group).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy from (AdHoc Execution of Schedule Group)</td><td class="lines">From where the Security Department should be copied during an AdHoc execution of a Scheduler Group.
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Option</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Parent SDI</td><td class="lines style2">Security Department is copied from the Schedule Plan or Schedule Group.</td></tr><tr align="left" valign="top"><td class="lines">First Monitored SDI</td><td class="lines">Security Department is copied from the First Monitored SDI (the first Sample added to the Monitor Group).</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

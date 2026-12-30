@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>ParamList Policy</title>
+        <meta name="description" content="Describes the ParamList Policy, which defines system-wide behavior of the Manage Parameter feature of Parameter Lists." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          ParamList Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The ParamList Policy defines system-wide behavior of the <a href="../maint/parameterlists.htm#ManageParameter">Manage 
+  Parameter feature of Parameter Lists</a>.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Apply Calculations To</td>
+                <td class="lines"> 
+      Specifies the mode of functionality and defines the behavior of the Managed 
+        Parameter feature:
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Mode</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Managed Parameter</td><td class="lines"> The Calculations are added to the Parameter that 
+            is selected to be managed. </td></tr><tr align="left" valign="top"><td class="lines">Replicate Parameter</td><td class="lines">A new Parameter is added and the Calculations are 
+            applied to that Parameter.</td></tr><tr align="left" valign="top"><td class="lines">Manual</td><td class="lines">The User can select whether or not to add a new Parameter 
+            for Calculations.</td></tr></tbody></table><p> "Replicate Parameter" and "Manual" modes require 
+        that you select values for "Replicate Parameter Type" and "Calculation 
+        Rule for Managed Param Type".</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Replicate Parameter Mode Properties</td>
+                <td class="lines"> Determines Replicate Parameter and Calculation behavior: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Replicate Parameter Type</td><td class="lines"> Parameter Type of the Replicate.</td></tr><tr align="left" valign="top"><td class="lines">Calculation Rule for Managed Param Type</td><td class="lines">
+            Determines the Calculation Rule. This accepts the following tokens:
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>[paramid] (ParamId of the Managed Parameter Type)</td></tr><tr align="left" valign="top"><td>•</td><td>[managedparamtype] (Parameter Type for the Managed Parameter)</td></tr><tr align="left" valign="top"><td>•</td><td> [replicateparamtype] (Parameter containing the Replicates): 
+                  <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>In "Replicate Parameter" mode, replicateparamtype 
+                        is the Replicate Parameter Type.</td></tr><tr align="left" valign="top"><td>•</td><td>In "Managed Parameter" mode, replicateparamtype 
+                        is the managedparamtype.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Are Replicate Parameter Replicates Mandatory</td><td class="lines">Determines if Replicates are marked as mandatory (the 
+            default is No).</td></tr><tr align="left" valign="top"><td class="lines">Restrict Main Param Type To</td><td class="lines">
+            Restricts the Manage Parameters dialog to a specific Parameter 
+              Type. If left blank, all Parameters not used in Calculations can 
+              be used as Managed Parameter Types.
+            </td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Automatical (sic) Calculations</td>
+                <td class="lines"> Specifies general rules for Calculations: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Show</td><td class="lines"> Determines (Yes/No) if the Calculation is visible 
+            and enabled.</td></tr><tr align="left" valign="top"><td class="lines">Parameter Type</td><td class="lines">Parameter Type for Calculation (this is a mandatory 
+            property).</td></tr><tr align="left" valign="top"><td class="lines">Tip</td><td class="lines">Tooltip for the Calculation.</td></tr><tr align="left" valign="top"><td class="lines">Limit Type</td><td class="lines">Limit Type for the Calculation Limit. All Calculations 
+            must have their own Limit Types if a Limit is to be used.</td></tr><tr align="left" valign="top"><td class="lines">Limit Operator</td><td class="lines">Operator for the Calculation Limit. Only &lt;, &gt;, 
+            &lt;=, and &gt;= are supported (in other words, Limits with only one 
+            value).</td></tr><tr align="left" valign="top"><td class="lines">Set Unit</td><td class="lines">
+            Determines if a Unit can be selected for the Calculation:
+            <p>"From List" shows a dropdown from which Units can be 
+              selected.</p><p>"Same as Managed Param Type" copies the Unit from the 
+              Managed Param Type (as a template).</p></td></tr><tr align="left" valign="top"><td class="lines">Unit</td><td class="lines">Unit for the Calculation.</td></tr><tr align="left" valign="top"><td class="lines">Calculation Rule</td><td class="lines"> 
+            Determines the Calculation Rule. This accepts the following tokens: 
+            
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>[paramid] (ParamId of the Managed Parameter Type)</td></tr><tr align="left" valign="top"><td>•</td><td>[managedparamtype] (Parameter Type for the Managed Parameter)</td></tr><tr align="left" valign="top"><td>•</td><td> [replicateparamtype] (Parameter containing the Replicates): 
+                  <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>In "Replicate Parameter" mode, replicateparamtype 
+                        is the Replicate Parameter Type.</td></tr><tr align="left" valign="top"><td>•</td><td>In "Managed Parameter" mode, replicateparamtype 
+                        is the managedparamtype.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Calculation Rule Editable</td><td class="lines">Determines if the Calculation Rule is editable (the 
+            default is No). If set to Yes, the Calculation Rule defined here is 
+            applied only as a template on creation and will not be overwritten.</td></tr><tr align="left" valign="top"><td class="lines">Data Type</td><td class="lines">Data Type for the Calculation. The default is Numeric 
+            (Calc). This can be set to any Data Type that is available in the 
+            Parameter List Maintenance page.</td></tr><tr align="left" valign="top"><td class="lines">Number of Replicates</td><td class="lines"> "Number of Replicates" determines the number 
+            of Replicates added (the default is 1).
+<p>"Same As Replicate" creates the same number of Replicates 
+              as in the Replicate Parameter.</p></td></tr><tr align="left" valign="top"><td class="lines">Mandatory Flag</td><td class="lines">Determines if the Parameter is mandatory (the default 
+            is No). This is used as a template on creation.</td></tr><tr align="left" valign="top"><td class="lines">Display Format</td><td class="lines">"Same as Managed Param Type" uses the same 
+            Display Format as the Managed Parameter Type. This is used as a template 
+            on creation.</td></tr><tr align="left" valign="top"><td class="lines">Replicate Parameter Required for Calculation<br />
+            (in Replicate Parameter Mode)</td><td class="lines">In "Replicate Parameter" mode, the selection 
+            disables the Calculation if Replicate Parameter is not in use.</td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Limits</td>
+                <td class="lines"> Defines Parameter Limits:
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Show</td><td class="lines"> Determines (Yes/No) if Limits are visible and enabled. 
+          </td></tr><tr align="left" valign="top"><td class="lines">Limit Type</td><td class="lines"> Limit Type for the Limit. The Limit Types must be 
+            unique among all Limts defined here and in Calculations.</td></tr><tr align="left" valign="top"><td class="lines">Tip</td><td class="lines">Tooltip for the Limit.</td></tr><tr align="left" valign="top"><td class="lines">Operator for Limit</td><td class="lines">Operator for the Limit. Leave empty for user selection.</td></tr><tr align="left" valign="top"><td class="lines">Apply Limit To</td><td class="lines"> Parameter Type to which the Limit applies: Managed 
+            Param Type (default), Replicate Param Type, Managed and Replicate 
+            Param Types, or Managed Replicate and Calculation Param Types. </td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

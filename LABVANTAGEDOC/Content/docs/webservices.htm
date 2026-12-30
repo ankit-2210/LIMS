@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References|Web Services">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Axis and JAX Web Services</title>
+        <meta name="description" content="Describes LabVantage Axis and JAX Web Services with examples (generating the WSDL, using WSDL2Java, calling from Java source, etc.)." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Axis and JAX Web Services</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td align="left" valign="top">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Introduction">Introduction</a> </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SapphireWS">SapphireWS</a> </p>
+                                            <p class="index2"><a href="#EnablingAjaxJAXWebServicesSapphireWS">Enabling 
+        Ajax/JAX Web Services</a>
+                                            </p>
+                                            <p class="index2"><a href="#GeneratingtheWSDLandSourceFilesforSapphireWS">Generating 
+                    the WSDL and Source Files for SapphireWS</a>
+                                            </p>
+                                            <p class="index2"><a href="#SapphireWSWebServiceOperations">SapphireWS 
+                    Web Service Operations</a>
+                                            </p>
+                                            <p class="index2"><a href="#SapphireWSExamples">SapphireWS Examples</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td align="left" valign="top">&#160;</td>
+                            <td align="left" valign="top">
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#SapphireBasicWS">SapphireBasicWS</a>
+                                            </p>
+                                            <p class="index2"><a href="#EnablingAjaxJAXWebServicesSapphireBasicWS">Enabling 
+                    Ajax/JAX Web Services</a>
+                                            </p>
+                                            <p class="index2"><a href="#GeneratingtheWSDLforSapphireBasicWS">Generating 
+                    the WSDL for SapphireBasicWS</a>
+                                            </p>
+                                            <p class="index2"><a href="#SapphireBasicWSWebServiceOperations">SapphireBasicWS 
+                    Web Service Operations</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#HTTPS">HTTPS</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Introduction"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Introduction</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The LabVantage implementation of Axis and JAX Web Services comply with the 
+  reference implementations shown below. Choose the service with the reference 
+  implementation that meets your requirements.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>LabVantage Web Service</b>
+                </td>
+                <td class="linesblk"><b>Reference Implementation</b>
+                </td>
+                <td class="linesblk"><b>Comments</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SapphireWS</td>
+                <td class="lines">Apache Axis</td>
+                <td class="lines">Axis is the Apache implementation, which often requires 
+      third-party dependencies. See <a href="http://axis.apache.org" target="_blank">axis.apache.org</a> 
+      for more information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">SapphireBasicWS</td>
+                <td class="lines">JAX-WS</td>
+                <td class="lines">JAX is part of the Oracle Java API, and supports the set 
+      of WS-I standards. See <a href="http://docs.oracle.com/javaee/6/tutorial/doc/bnayl.html" target="_blank">docs.oracle.com/javaee/6/tutorial/doc/bnayl.html</a> 
+      for more information.</td>
+            </tr>
+        </table>
+        <p>LabVantage also provides a RESTful implementation. See <a href="rest/rest.htm">LabVantage 
+  REST Web Services</a> for information.&#160;</p>
+        <p>&#160;</p>
+        <p><a name="SapphireWS"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SapphireWS</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EnablingAjaxJAXWebServicesSapphireWS"></a>Enabling 
+        Ajax/JAX Web Services</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Before proceeding, you must make certain the Ajax/JAX Web Services are enabled. 
+  Enable them if necessary by setting the Web Services → Enable property 
+  in the <a href="policies/SecurityPolicy.htm">Security Policy</a> to "Yes". 
+  Save, then restart the Application Server and the LabVantage application.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingtheWSDLandSourceFilesforSapphireWS"></a>Generating the WSDL and Source Files for SapphireWS</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>For clarity, this section uses example directory names rather than environment 
+  variables. If you want to use variables in a script, we recommend:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Directory</b>
+                </td>
+                <td class="linesblk"><b>Suggested Variable</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">C:\ear</td>
+                <td class="lines">LIB_FOLDER</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">C:\sapphirews</td>
+                <td class="lines">WDSL_FOLDER</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">C:\sapphirews\gen</td>
+                <td class="lines">CLASSES_FOLDER</td>
+            </tr>
+        </table>
+        <p>In general, these are suggested guidelines for preparing your environment:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td> Create the directory C:\ear.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> Explode labvantage.ear into C:\ear, so you have the directory structure 
+      C:\ear\labvantage.ear with all subdirectories of the EAR beneath it (APP-INF, 
+      labvantage.war, lib, META-INF, and sapphire.jar). This will provide access 
+      to the JARs that are required to generate the Service Locator and stubs: 
+      <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> axis.jar</td><td>&#160;</td><td>•</td><td>jaxrpc.jar</td></tr><tr align="left" valign="top"><td>•</td><td>commons-logging.jar</td><td>&#160;</td><td>•</td><td>wsdl4j.jar</td></tr><tr align="left" valign="top"><td>•</td><td>commons-discovery.jar</td><td>&#160;</td><td>•</td><td>junit.jar</td></tr><tr align="left" valign="top"><td>•</td><td>commons-collections.jar</td><td>&#160;</td><td>•</td><td>sapphire.jar</td></tr><tr align="left" valign="top"><td>•</td><td>commons.beanutils.jar</td><td>&#160;</td><td>&#160;</td><td>&#160;</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Create the directory C:\sapphirews.</td>
+            </tr>
+        </table>
+        <p>Generate the WSDL file as follows:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td> Open the SapphireWS WSDL by pointing the Web browser to this URL: 
+      <p style="margin-left: 1em;"> http://&lt;hostname&gt;:&lt;port&gt;/&lt;webapp&gt;/services/SapphireWS?wsdl</p><p>where &lt;hostname&gt;, &lt;port&gt;, and &lt;webapp&gt; 
+        indicate relevant values for the local machine.</p><p>You should see the WSDL rendered in the browser as shown in the example 
+        below:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr><td class="linesblk"><p class="code0"><img src="../images/webservices/wsdl.jpg" width="500" height="237" /></p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> Save the SapphireWS.wsdl in C:\sapphirews.</td>
+            </tr>
+        </table>
+        <p>Generate the Service Locator and stubs by running the example command shown 
+  below in C:\sapphirews (see <a href="http://ws.apache.org/axis/java/reference.html">http://ws.apache.org/axis/java/reference.html</a>). 
+</p>
+        <p class="code1"> &lt;path&gt;\java.exe -classpath "C:\ear\labvantage.ear\lib\*;C:\ear\labvantage.ear\sapphire.jar" 
+  org.apache.axis.wsdl.WSDL2Java -o . -a -t -v -p .\gen SapphireWS.wsdl</p>
+        <p style="margin-left: 3em">where &lt;path&gt; is the path to java.exe (in the 
+  JDK). Also note that this example assumes the location of the exploded EAR is 
+  in C:\ear\labvantage.ear.</p>
+        <p>This command generates these Java source files in C:\sapphirews\gen:</p>
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> ActionBlockTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>EmpowerMessage.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SapphireWSServiceLocator.java</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>AttachmentTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>PropertyListCollectionTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SapphireWSServiceTestCase.java</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>BaseSECMessage.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>PropertyListTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SapphireWSSoapBindingStub.java</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>DataSetColumnTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>PropertyValueTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SDIDataTransport.java</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>DataSetRowTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SapphireWS_PortType.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SDIRequestTransport.java</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>DataSetTransport.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SapphireWSService.java</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>XMLMessage.java</td>
+            </tr>
+        </table>
+        <p>You can ignore this message if it is issued: "Unable to find required 
+  classes (javax.activation.DataHandler and javax.mail.internet.MimeMultipart). 
+  Attachment support is disabled."</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SapphireWSWebServiceOperations"></a>SapphireWS Web Service Operations</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These operations provide generic calls to the LabVantage Java Public API (such 
+  as getSQLDataSet and processAction). However, they use LabVantage-specific XML 
+  structures to send/receive data to/from the Web Service. These methods  
+  allow direct object interaction with SOAP languages such as .NET. All parameters 
+  are "String" data type.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Operation</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">checkConnection</td>
+                <td class="lines"> Determines if a ConnectionId is valid. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> checkConnectionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> connectionid<br />
+                  ConnectionId (same information that is returned from method 
+                  sapphire.accessor.ConnectionProcessor.getConnectionId()).</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">checkConnectionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> checkConnectionReturn<br />
+                  Returns true if the ConnectionId is valid (othewise returns 
+                  false).</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">clearConnection</td>
+                <td class="lines">Clears a connection. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> clearConnectionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> ConnectionId<br />
+                  ConnectionId to clear.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">clearConnectionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> None.</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getConnectionId</td>
+                <td class="lines">Gets a ConnectionId. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getConnectionIdRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td>Order</td><td>Parameter</td><td>Description</td></tr><tr><td bgcolor="#EBEBEB" align="center">1</td><td bgcolor="#EBEBEB">databaseid</td><td>Identifier of the database to which you are connected.</td></tr><tr><td bgcolor="#EBEBEB" align="center">2</td><td bgcolor="#EBEBEB">userid</td><td>Identifier of the connected User.</td></tr><tr><td bgcolor="#EBEBEB" align="center">3</td><td bgcolor="#EBEBEB">password</td><td>User's password.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getConnectionIdResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getConnectionIdReturn 
+                  <p>Returns the ConnectionId.</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getPublicKey</td>
+                <td class="lines">Gets the RSA password encryption key. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getPublicKeyRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> None.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getPublicKeyResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getPublicKeyReturn 
+                  <p>RSA encryption key. This is used with the RSA algorithm to 
+                    encrypt passwords (see <a href="maint/passwordvalidation.htm#PasswordEncryption">Password 
+                    Encryption</a>).</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getSqlDataSet</td>
+                <td class="lines"> Gets a DataSet from a SQL query and returns an XML string 
+      version of the DataSet. The DataSet can be reconstructed in the client with: 
+      <p style="margin-left: 3em;"> DataSet ds = new DataSet( xml );</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getSqlDataSetRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">sql</td><td class="lines"> SQL required to populate the DataSet.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getSqlDataSetResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getSqlDataSetReturn 
+                  <p>DataSet returned as an XML string. The DataSet can be reconstructed 
+                    using: </p><p style="margin-left: 1em;">DataSet ds = new DataSet( xml );</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getVersion</td>
+                <td class="lines">Returns the LabVantage version, build, and patch numbers. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getVersionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> None.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Output Message</td><td>getVersionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getVersionReturn 
+                  <p>LabVantage version, build, and patch numbers. Example: </p><p style="margin-left: 1em;">V4.7 (Build 0209.001.01 Patch 00)</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">processAction</td>
+                <td class="lines"> Processes a request to execute an Action. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> processActionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">actionid</td><td class="lines">Identifier of the Action to be processed.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">3</td><td bgcolor="#EBEBEB" class="lines">actionversionid</td><td class="lines">Version number of the Action.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">4</td><td bgcolor="#EBEBEB" class="lines">propertyListXML</td><td class="lines"> XML string generated by method sapphire.xml.PropertyList.toXML(). 
+                        <p> Use this method to generate the string, then pass 
+                          the string into this property. </p></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">processActionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> processActionReturn 
+                  <p>Standard Action "(return)" property indicating Action success 
+                    or failure. This is set into the Property List and available 
+                    after the Action completes. </p><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Value</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" class="lines">1</td><td class="lines">The Action successfully executed.</td></tr><tr><td bgcolor="#EBEBEB" class="lines">2</td><td class="lines">The Action failed to execute.</td></tr></table></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">translateTable</td>
+                <td class="lines">Returns a Property List with translated values. 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> translateTableRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#EBEBEB" class="lines">Order</td><td bgcolor="#EBEBEB" class="lines">Parameter</td><td bgcolor="#EBEBEB" class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">languageid</td><td class="lines">Identifier of the Language SDI.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">3</td><td bgcolor="#EBEBEB" class="lines">propertyListXML</td><td class="lines"> XML string generated by method sapphire.xml.PropertyList.toXML(). 
+                        <p>Populate the Property Llist with values requiring translation, 
+                          and the property values will be set to the translated 
+                          values in the returned property list. Example:</p><p class="code1">sapphire.xml.PropertyList pl = new sapphire.xml.PropertyList();</p><p class="code1">pl.setProperty( "hello", "" );</p><p class="code1">pl.setProperty( "goodbye", "" );</p><p class="code1">String propertyListXML = pl.toXML();</p></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">translateTableResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> translateTableReturn 
+                  <p>Property List with translated values. Example: </p><p class="code1">sapphire.xml.PropertyList pl = new sapphire.xml.PropertyList( 
+                    returnedXML );</p><p class="code1">String translatedHello = pl.getProperty( "hello" 
+                    );</p></td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <p>Note that the operations above make generic calls to the LabVantage Java Public 
+  API (such as getSqlDataSet and processAction). They also use LabVantage-specific 
+  XML structures to send/receive data to/from the Web Service, i.e., XML is sent 
+  within XML. This can sometimes be inefficient, since LabVantage objects must 
+  be manually serialized to LabVantage XML structures, then deserialized in the 
+  client using the XML structure to create the objects. Note that the LabVantage 
+  propertylist and dataset XML does not use standard XML ddt or schema, and is 
+  therefore not recognized by other languages. </p>
+        <p>To provide more efficient execution, the additional methods below used Transport 
+  Beans for classes that handle entities such as for Data Sets, Property Lists, 
+  and SDI Data. These are Java Bean Wrappers for classes that are built from primitives 
+  and expose get and set properties. Each complex LabVantage API object is therefore 
+  wrapped by a primitive Java Bean and return the Java Bean objects. This means 
+  that the SOAP interface in the LabVantage Axis engine and on the .NET (or other 
+  language) client is responsible for serialization. LabVantage therefore needs 
+  not know anything about the object, so it can be used "as-is" on the client. 
+  This allows direct object interaction with SOAP languages such as .NET. For 
+  example, you can send a Property List object to the Web Service call to process 
+  an Action. With the old methods and XML structures, you would have to send a 
+  Property List XML string... which the 3rd party vendor does not know how to 
+  build. The more complex methods such as getSDIData, getSDCProperties and getDatabaseList 
+  let you use functionality available through the LabVantage Java Public API to 
+  query the database. You can therefore do things such as query SDCs for primary 
+  and detail tables from any external language, rather than having to know the 
+  exact SQL and data structure of LabVantage.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>LabVantage<br />
+      Java Public API<br />
+      Method</b>
+                </td>
+                <td class="linesblk"><b>Corresponding LabVantage<br />
+      Web Service<br />
+      Method (in private package)</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/TranslationProcessor.html" target="_blank">translateTable</a>
+                </td>
+                <td class="lines">public PropertyListTransportBean translateTable( String 
+      connectionid, String languageid, PropertyListTransportBean propertyList 
+      ) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/ConnectionProcessor.html" target="_blank">checkConnection</a>
+                </td>
+                <td class="lines">public boolean checkConnection( String connectionid ) throws 
+      SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/ConnectionProcessor.html" target="_blank">getDatabaseList</a>
+                </td>
+                <td class="lines">public String[] getDatabaseList()</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/QueryProcessor.html" target="_blank">getSqlDataSet</a>
+                </td>
+                <td class="lines">public DataSetTransportBean getSqlDataSet(String connectionId, 
+      String sql, boolean returnClobs ) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/SDCProcessor.html" target="_blank">getSDCProperties</a>
+                </td>
+                <td class="lines">public PropertyListTransportBean getSDCProperties(String 
+      connectionId, String sdcid) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/SDIProcessor.html" target="_blank">getSDIData</a>
+                </td>
+                <td class="lines">public SDIDataTransportBean getSDIData(String connectionId, 
+      SDIRequestTransportBean sdireqbean ) throws SOAPException </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/ActionProcessor.html" target="_blank">processAction</a>
+                </td>
+                <td class="lines">public PropertyListTransportBean processAction( String connectionid, 
+      String actionid, String actionversionid, PropertyListTransportBean propertyList 
+      ) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/ActionProcessor.html" target="_blank">processActionBlock</a>
+                </td>
+                <td class="lines">public ActionBlockTransportBean processActionBlock( String 
+      connectionid, ActionBlockTransportBean block) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../javadoc/sapphire/accessor/SequenceProcessor.html" target="_blank">getSequence</a>
+                </td>
+                <td class="lines">public int getSequence( String connectionid, String sdcid, 
+      String sequenceid, int startsequencenumber, int incrementby ) throws SOAPException</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>LabVantage<br />
+      Action Public<br />
+      Interface</b>
+                </td>
+                <td class="linesblk"><b>Corresponding LabVantage<br />
+      Web Service<br />
+      Method (in private package)</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../actions/sapphire/action/ProcessSECMessage.html" target="_blank">processMessage</a>
+                </td>
+                <td class="lines">processMessage( String connectionid, BaseSECMessage message, 
+      String processingMode ) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../actions/sapphire/action/GetSDIAttachment.html" target="_blank">getSDIAttachment</a>
+                </td>
+                <td class="lines">public AttachmentTransportBean getSDIAttachment( String 
+      connectionid, String sdcid, String keyid1, String keyid2, String keyid3, 
+      int attachmentNum, boolean zip ) throws SOAPException</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">editSDIAttachment</td>
+                <td class="lines"> There is no Action Public Interface in LabVantage, but 
+      the method is: 
+      <p>public void editSDIAttachment( String connectionid, String sdcid, String 
+        keyid1, String keyid2, String keyid3, int attachmentNum, AttachmentTransportBean 
+        attachment ) throws SOAPException</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../actions/sapphire/action/AddSDIAttachment.html" target="_blank">addSDIAttachment</a>
+                </td>
+                <td class="lines">The addSDIAttachment webservice call will only upload Attachments to the server. It cannot be used to create a Reference Attachment.
+		<p>public void addSDIAttachment( String connectionid, String sdcid, String keyid1, String keyid2, String keyid3, AttachmentTransportBean 
+		attachment ) throws SOAPException</p> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="../actions/sapphire/action/DeleteSDIAttachment.html" target="_blank">deleteSDIAttachment</a>
+                </td>
+                <td class="lines">public void deleteSDIAttachment( String connectionid, String 
+      sdcid, String keyid1, String keyid2, String keyid3, int attachmentNum ) 
+      throws SOAPException</td>
+            </tr>
+        </table>
+        <table class="lines" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC">
+                    <h2 style="margin-top: 0em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SapphireWSExamples">SapphireWS 
+        Examples</a></span> </h2>
+                </td>
+            </tr>
+        </table>
+        <p>The four examples described below use the SapphireWS Web Service to demonstrate 
+  various Web Service techniques. These examples assume that you know how to compile 
+  and run Java classes. Note that the declared package in each file is com.labvantage.training, 
+  so structure your environment accordingly.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Source File</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="examples/webserviceexamples/RunWebService1.java" target="_blank">RunWebService1.java</a>
+                </td>
+                <td class="lines"> This example uses the Axis client in Java to run the pre-R5.2 
+      processAction call that accepts a PropertyList XML and returns XML. The 
+      class prompts for all information required to connect to the database as 
+      shown in the console output below: 
+      <p class="code1">Enter Server: sskocypect400us<br />
+        Enter Port: 8080<br />
+        Enter Web App: sapphire<br />
+        RunWebService started...<br />
+        Web service URL = http://sskocypect400us:8080/sapphire/services/SapphireWS?wsdl<br />
+        Enter Database: lab060040jbs512<br />
+        Enter Username: lab060040jbs512<br />
+        Enter Password: lab060040jbs512<br />
+        Sent....connectionid = 'lab060040jbs512|(system)1669603006983'<br />
+        Enter Sample Description: Web Services Test Sample 001<br />
+        Sent....action<br />
+        New Sample: S-120329-00001</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="examples/webserviceexamples/RunWebService2.java" target="_blank">RunWebService2.java</a>
+                </td>
+                <td class="lines">This is similar to RunWebService2 in that it uses the Axis 
+      client in Java to run some Actions. However, this class shows how to use 
+      the more complex objects to run an Action Block. The important thing to 
+      note is that this manually generates the types and has access to the stub 
+      classes; in other words, this works if you access to sapphire.jar. If you 
+      do not have access to sapphire.jar or do not know the types, you would have 
+      to use WSDL2Java (or another utility) to generate remote stubs from the 
+      WSDL. The prompts are similar to runWebService1.java.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="examples/webserviceexamples/RunWebService3.java" target="_blank">RunWebService3.java</a>
+                </td>
+                <td class="lines">This is another basic example of using Java client Web Services 
+      to use one of the pre-R5.2 methods that accepts XML strings. Note that you 
+      must change the endpoint to the correct WSDL address and enter you own database 
+      connection details. The console output is shown below.<br /><p class="code1">Sent....connectionid = 'lab060040jbs512|(system)9979748314004'<br />
+        ret = &lt;propertylist&gt;<br />
+        &lt;property id="sampledesc" type="simple"&gt;&lt;![CDATA[Hello 
+        From WS]]&gt;&lt;/property&gt;<br />
+        &lt;property id="copies" type="simple"&gt;&lt;![CDATA[1]]&gt;&lt;/property&gt;<br />
+        &lt;property id="applylock" type="simple"&gt;&lt;![CDATA[]]&gt;&lt;/property&gt;<br />
+        &lt;property id="(return)" type="simple"&gt;&lt;![CDATA[1]]&gt;&lt;/property&gt;<br />
+        &lt;property id="sdcid" type="simple"&gt;&lt;![CDATA[Sample]]&gt;&lt;/property&gt;<br />
+        &lt;property id="newkeyid1" type="simple"&gt;&lt;![CDATA[S-120329-00003]]&gt;&lt;/property&gt;<br />
+        &lt;/propertylist&gt;<br />
+        Sent....action</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><a href="examples/webserviceexamples/RunWebService4.java" target="_blank">RunWebService4.java</a>
+                </td>
+                <td class="lines"> This is a basic example of using the client Web Services 
+      to call the latest (and more complex) methods to return a PropertyList object. 
+      This class calls getSDCProperties. Note that you must change the endpoint 
+      to the correct WSDL address and enter you own database connection details. 
+      As is the case with RunWebService2, this assumes you can access sapphire.jar 
+      (or generate stubs if you do not). The console outputs a PropertyList (which 
+      is rather lengthy, a portion of which is shown here): 
+      <p class="code1">Object sdc details...<br />
+        &lt;propertylist&gt;<br />
+        &lt;property id="keygenerationrule" type="simple"&gt;&lt;![CDATA[A;T^2^S-^;D^7^yymmdd-^today^;Q^5^00000^2^1^;]]&gt;&lt;/property&gt;<br />
+        &lt;property id="keyidusablesize" type="simple"&gt;&lt;![CDATA[20]]&gt;&lt;/property&gt;<br />
+        &lt;property id="notesflag" type="simple"&gt;&lt;![CDATA[Y]]&gt;&lt;/property&gt;<br />
+        &lt;property id="reverselinks" type="collection"&gt;<br />
+        &lt;collection&gt;<br />
+        &lt;propertylist id="BasedOnSampleId;Sample"&gt;<br />
+        &lt;property id="loadflag" type="simple"&gt;&lt;![CDATA[N]]&gt;&lt;/property&gt;</p><p class="code2">... AND SO ON UNTIL...</p><p class="code1">&lt;/propertylist&gt;</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SapphireBasicWS"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SapphireBasicWS</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EnablingAjaxJAXWebServicesSapphireBasicWS"></a>Enabling 
+        Ajax/JAX Web Services</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Before proceeding, you must make certain the Ajax/JAX Web Services are enabled. 
+  Enable them if necessary by setting the Web Services → Enable property 
+  in the <a href="policies/SecurityPolicy.htm">Security Policy</a> to "Yes". 
+  Save, then restart the Application Server and the LabVantage application.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratingtheWSDLforSapphireBasicWS"></a>Generating the WSDL for SapphireBasicWS</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Generate the WSDL file as follows:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td> Open the SapphireWS WSDL by pointing the Web browser to this URL: 
+      <p style="margin-left: 1em;"> http://&lt;hostname&gt;:&lt;port&gt;/&lt;webapp&gt;/services/SapphireBasicWS?wsdl</p><p>where &lt;hostname&gt;, &lt;port&gt;, and &lt;webapp&gt; 
+        indicate relevant values for the local machine.</p><p>The WSDL should be rendered in the browser.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> Save the WSDL in a directory of your choice.</td>
+            </tr>
+        </table>
+        <p>The JAX-WS implementation permits using SOAP to directly call the WS endpoints 
+  without any stubs.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SapphireBasicWSWebServiceOperations"></a>SapphireBasicWS Web Service Operations</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These operations are available with SapphireBasicWS. These entry point methods 
+  accept primitive types and are WS-I compliant.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Operation</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">checkConnection</td>
+                <td class="lines"> 
+      Determines if a ConnectionId is valid:
+      <p style="margin-left: 1.5em">boolean checkConnection( String connectionid ) </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> checkConnectionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> connectionid<br />
+                  ConnectionId (same information that is returned from method 
+                  sapphire.accessor.ConnectionProcessor.getConnectionId()).</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">checkConnectionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> checkConnectionReturn<br />
+                  Returns true if the ConnectionId is valid (othewise returns 
+                  false).</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">clearConnection</td>
+                <td class="lines">
+      Clears a connection.
+      <p style="margin-left: 1.5em">void clearConnection( String connectionid ) </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> clearConnectionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> ConnectionId<br />
+                  ConnectionId to clear.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">clearConnectionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> None.</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getConnectionId</td>
+                <td class="lines">
+      Gets a ConnectionId. 
+      <p style="margin-left: 1.5em">String getConnectionId( String databaseid, String userid, String password 
+        )</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getConnectionIdRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td>Order</td><td>Parameter</td><td>Description</td></tr><tr><td bgcolor="#EBEBEB" align="center">1</td><td bgcolor="#EBEBEB">databaseid</td><td>Identifier of the database to which the User is connected.</td></tr><tr><td bgcolor="#EBEBEB" align="center">2</td><td bgcolor="#EBEBEB">userid</td><td>Identifier of the connected User.</td></tr><tr><td bgcolor="#EBEBEB" align="center">3</td><td bgcolor="#EBEBEB">password</td><td>User's password.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getConnectionIdResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getConnectionIdReturn 
+                  <p>Returns the ConnectionId.</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getPublicKey</td>
+                <td class="lines">
+      Gets the RSA password encryption key.
+      <p style="margin-left: 1.5em">String getPublicKey() </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getPublicKeyRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> None.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getPublicKeyResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getPublicKeyReturn 
+                  <p>RSA encryption key. This is used with the RSA algorithm to 
+                    encrypt passwords (see <a href="maint/passwordvalidation.htm#PasswordEncryption">Password 
+                    Encryption</a>).</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getSequence</td>
+                <td class="lines"> 
+      Gets the next sequence number of an SDC.
+      <p style="margin-left: 1.5em">int getSequence( String connectionid, String sdcid, String sequenceid, 
+        int startsequencenumber, int incrementby ) </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getSequenceRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">sdcid</td><td class="lines">Identifier of the SDC.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">3</td><td bgcolor="#EBEBEB" class="lines">sequenceid</td><td class="lines">Identifier of the sequence.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">4</td><td bgcolor="#EBEBEB" class="lines">startsequencenumber</td><td class="lines"> Integer indicating the starting number 
+                        of the sequence. This is an int data type.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">5</td><td bgcolor="#EBEBEB" class="lines">incrementby</td><td class="lines">Integer by which the sequence is incremented. 
+                        This is an int data type.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getSequenceResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getSequenceReturn 
+                  <p>Returns sequence parameters.</p></td></tr></table></td></tr></table><p>&#160;</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getSqlDataSet</td>
+                <td class="lines"> 
+      Gets a DataSet from a SQL query and returns an XML string version of 
+        the DataSet. The DataSet can be reconstructed in the client with DataSet 
+        ds = new DataSet( xml );
+      <p style="margin-left: 1.5em">String getSqlDataSet( String connectionid, String sql ) </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getSqlDataSetRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">sql</td><td class="lines"> SQL required to populate the DataSet.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">getSqlDataSetResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getSqlDataSetReturn 
+                  <p>DataSet returned as an XML string. The DataSet can be reconstructed 
+                    using: </p><p style="margin-left: 1em;">DataSet ds = new DataSet( xml );</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">getVersion</td>
+                <td class="lines">
+      Returns the LabVantage version, build, and patch numbers.
+      <p style="margin-left: 1.5em">String getVersion()</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> getVersionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameter</td><td class="lines"> None.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB">Output Message</td><td>getVersionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> getVersionReturn 
+                  <p>LabVantage version, build, and patch numbers.</p></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">processAction</td>
+                <td class="lines"> 
+      Processes a request to execute an Action.
+      <p style="margin-left: 1.5em">String processAction( String connectionid, String actionid, String actionversionid, 
+        String propertyListXML )</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> processActionRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">actionid</td><td class="lines">Identifier of the Action to be processed.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">3</td><td bgcolor="#EBEBEB" class="lines">actionversionid</td><td class="lines">Version number of the Action.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">4</td><td bgcolor="#EBEBEB" class="lines">propertyListXML</td><td class="lines"> XML string generated by method sapphire.xml.PropertyList.toXML(). 
+                        <p> Use this method to generate the string, then pass 
+                          the string into this property. </p></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">processActionResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> processActionReturn 
+                  <p>Standard Action "(return)" property indicating Action success 
+                    or failure. This is set into the Property List and available 
+                    after the Action completes. </p><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Value</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" class="lines">1</td><td class="lines">The Action successfully executed.</td></tr><tr><td bgcolor="#EBEBEB" class="lines">2</td><td class="lines">The Action failed to execute.</td></tr></table></td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">processMessage</td>
+                <td class="lines">
+      Processes a LabVantage Enterprise Connector message.
+      <p style="margin-left: 1.5em">String processMessage( String connectionid, String id, String typeId, 
+        String message, String processingMode ) </p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Message</td><td class="lines"> processMessageRequest 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Input Parameters</td><td class="lines"><table style="margin-left: 0em;" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#EBEBEB"><td class="lines">Order</td><td class="lines">Parameter</td><td class="lines">Description</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">1</td><td bgcolor="#EBEBEB" class="lines">connectionid</td><td class="lines">ConnectionId. This is the same information 
+                        that is returned from method sapphire.accessor.ConnectionProcessor.getConnectionId().</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">2</td><td bgcolor="#EBEBEB" class="lines">id</td><td class="lines">Identifer of the message.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">3</td><td bgcolor="#EBEBEB" class="lines">typeId</td><td class="lines">Identifier of the message type.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">4</td><td bgcolor="#EBEBEB" class="lines">message</td><td class="lines">Content of the message.</td></tr><tr><td bgcolor="#EBEBEB" align="center" class="lines">5</td><td bgcolor="#EBEBEB" class="lines">processingMode</td><td class="lines">Specify A for asynchonous, S for synchronous, 
+                        or M for manual.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Message</td><td class="lines">processMessageResponse 
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Output Parameter</td><td class="lines"> processMessageReturn 
+                  <p>Returns message parameters.</p></td></tr></table></td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="HTTPS"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        HTTPS</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>For guidelines concerning use of Axis/Jax Web Services over HTTPS connections, 
+  see <a href="webservices_https.htm">Guidelines for Using Web Services over HTTPS</a>.&#160; 
+</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

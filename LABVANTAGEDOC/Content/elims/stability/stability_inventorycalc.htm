@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Stability">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Stability Inventory Calculation</title>
+        <meta name="description" content="Specific to Stability Module. Describes Stability Inventory Calculations to determine the number of Containers required for any single Sample Pull." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Stability Inventory Calculation</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CalculateRequiredQuantity">Calculate 
+ Required Quantity</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CalculateQuantityforDiscreteLaboratories">Calculate Quantity for Discrete Laboratories</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CalculateQuantityusingSeparateContainersRepeats"> 
+                      Calculate Quantity using Separate Containers:<br />
+                      Separate Repeats from Separate Container</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CalculateQuantityusingSeparateContainersTests">Calculate 
+ Quantity using Separate Containers:<br />
+                      Separate Tests from Separate Container</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#CalculateQuantityforDestructiveNonDestructiveTest">Calculate Quantity for Destructive/NonDestructive Test</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <td>
+            <p>If the auto-calculation option is selected in the Plan, the system automatically 
+ calculates the number of containers:</p>
+            <ul>
+                <li value="1">Required to start a Plan Condition, based on the factors listed below.</li>
+                <li value="2"> Required for each Pull Task.</li>
+            </ul>
+            <p>The Inventory Calculation determines the number of Containers required for 
+ any single Sample Pull. </p>
+            <p>Inventory calculation is controlled by these factors:</p>
+            <ul>
+                <li value="1"> Whole Container Pull vs.  Partial Pull vs. Partial Distribution</li>
+                <li value="2">Number of Repeats per Test</li>
+                <li value="3"> Required Quantity per Test Repeat including Unit Conversion</li>
+                <li value="4"> Container Size and Units</li>
+                <li value="5">Requires Separate Containers per Repeat Flag</li>
+                <li value="6"> Requires Separate Containers per Test Flag</li>
+                <li value="7"> Destructive vs. Non-Destructive Testing Flag</li>
+                <li value="8"> Container ReUse Flag</li>
+                <li value="9">Discrete Laboratories </li>
+                <li value="10">Contingent vs. Required Testing Flag</li>
+                <li value="11">Whether or not the Pull Quantity is multiplied by the Sample Count</li>
+            </ul>
+            <p>Stability supports these inventory models:</p>
+            <ol>
+                <li value="1"> Define number of Containers to pull for each individual Sample.</li>
+                <li value="2"> Define raw inventory required to pull for each individual Sample.</li>
+                <ol class="olol">
+                    <li value="1"> Supports "Partial Pulls"  and pull the specific raw amount, or</li>
+                    <li value="2"> System calculates the number of whole Containers to pull, or</li>
+                    <li value="3">System calculates the number of whole Containers to pull then distributes the required fractional amounts between different Laboratories.</li>
+                </ol>
+                <li value="3"> Define raw inventory required for the tests assigned to the 
+ Sample. The system then calculates total inventory requirements. 
+                  <ol class="olol"><li value="1"> Support "Partial Pulls" and pull the specific raw amount, 
+ or</li><li value="2"> System calculates the number of whole containers to pull, or</li><li value="3">System calculates the number of whole Containers to pull then distributes the required fractional amounts between different Laboratories.</li></ol></li>
+            </ol>
+            <p><strong>Unit Validation</strong> is performed throughout Stability and Studies.  When calculating inventory, PlanItem WorkItem Units are validated against   Container Unit only when TrackItem inventory calculation converts them to   Container Unit of the Study before the calculation. See <a href="stability_unitvalidation.htm">Stability Unit Validation</a> for more details about Unit Validation.</p>
+            <div align="left">
+                <p>&#160;</p>
+                <p><a name="CalculateRequiredQuantity"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Calculate Required Quantity</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>This determines the number of Containers required based on the total quantity.</p>
+            <p>To derive the total quantity, you must define these factors that contribute 
+ to the calculation:</p>
+            <ul>
+                <li value="1">Number of individual execution/repeat required for a Test on a Sample. 
+ "Repeat" means how many times a particular Test would be executed 
+ for a Sample. Each additional repeat causes an additional instance of the 
+ SDIWworkItem and DataSet. Each repeat of the Test requires additional Test 
+ material.</li>
+                <li value="2"> The quantity of material required to execute a single repeat of the Test.    </li>
+                <li value="3">Unit of measure associated with the Quantity.</li>
+                <li value="4">Whether or not the Pull Quantity is multiplied by the number of Samples.</li>
+            </ul>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><strong>Test </strong>
+                    </td>
+                    <td class="linesblk"><strong>Number of Repeats</strong>
+                    </td>
+                    <td class="linesblk"><strong>Quantity per Repeat</strong>
+                    </td>
+                    <td class="linesblk"><strong>Quantity Units</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">A</td>
+                    <td class="lines">1</td>
+                    <td class="lines">25</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">B</td>
+                    <td class="lines">2</td>
+                    <td class="lines">10</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">C</td>
+                    <td class="lines">3</td>
+                    <td class="lines">30</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+            </table><a name="Calculation" id="Calculation"></a>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calculation</b>
+                    </td>
+                </tr>
+            </table>
+            <p>To get the total number of Containers required for the raw inventory:</p>
+            <ol class="olol">
+                <li value="1">
+                    <p> Get the total required inventory per Test. Add all the available Tests 
+ (also considering the number of repeats for the Tests). </p>
+                    <p>Test A - 25*1 = 25</p>
+                    <p>Test B - 10*2 = 20</p>
+                    <p>Test C - 30*3 = 90</p>
+                    <p>Total Raw Quantity = 135 Tablets [25 + 20 + 90]</p>
+                </li>
+                <li value="2">
+                    <p> Calculate the number of Containers needed based on the Container size. 
+ Divide the total of 135 Tablets by Container Size.</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk"><strong>Container Size</strong>
+                            </td>
+                            <td class="linesblk"><strong>Number of Containers Needed</strong>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">25 Tablets</td>
+                            <td class="lines">6</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">50 Tablets</td>
+                            <td class="lines">3</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">100 Tablets</td>
+                            <td class="lines">2</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">200 Tablets</td>
+                            <td class="lines">1</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#EBEBEB" class="lines">500 Tablets</td>
+                            <td class="lines">1</td>
+                        </tr>
+                    </table>
+                </li>
+            </ol>
+            <p class="heading2"><strong><a name="MultiplyQuantitybySampleCount"></a>Multiply 
+    Quantity by Sample Count</strong>
+            </p>
+            <p>If the Sample Count is greater than 1, and the "Multiply Quantity by Sample Count" is Yes, the Pull Quantity (Quantity per Repeat) is multiplied by the defined number of Samples. </p>
+            <p>If, in the above example, the number of Samples is 2, and the "Multiply Quantity by Sample Count" is Yes the total quantity is calculated as follows:</p>
+            <p>Test A - 25*1 = 25</p>
+            <p>Test B - 10*2 = 20</p>
+            <p>Test C - 30*3 = 90</p>
+            <p>Total Raw Quantity = 135 Tablets [50 + 40 + 180] multiplied by 2 (Number of Samples) = 270 Tablets.</p>
+            <div align="left">
+                <p>&#160;</p>
+                <p><a name="CalculateQuantityforDiscreteLaboratories"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Calculate Quantity for Discrete Laboratories</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>This calculates the number of Containers needed for separate Laboratories 
+ (Departments).</p>
+            <p>To derive the total quantity, you must define these factors that contribute 
+ to the calculation:</p>
+            <ul>
+                <li value="1">Individual laboratories require their own aliquots.</li>
+                <li value="2"> Need separate Containers to execute Tests for each laboratory.</li>
+                <li value="3">Number of individual execution/repeat required for a Test on a Sample. 
+ "Repeat" means how many times a particular Test would be executed 
+ for a Sample. Each additional repeat causes an additional instance of the 
+ SDIWworkItem and DataSet. Each repeat of the Test requires additional Test 
+ material.</li>
+                <li value="4">The quantity of material required to execute a single repeat of the Test.    </li>
+                <li value="5">Unit of measure associated with the Quantity.</li>
+                <li value="6">Whether or not the Pull Quantity is multiplied by the number of Samples. See <a href="#MultiplyQuantitybySampleCount">Example</a>.</li>
+            </ul>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><strong>Test </strong>
+                    </td>
+                    <td class="linesblk"><strong>Laboratory</strong>
+                    </td>
+                    <td class="linesblk"><strong>Number of Repeats</strong>
+                    </td>
+                    <td class="linesblk"><strong>Quantity per Repeat</strong>
+                    </td>
+                    <td class="linesblk"><strong>Quantity Units</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">A</td>
+                    <td class="lines">Physical</td>
+                    <td class="lines">1</td>
+                    <td class="lines">25</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">B</td>
+                    <td class="lines">Physical</td>
+                    <td class="lines">2</td>
+                    <td class="lines">10</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">C</td>
+                    <td class="lines">Bio</td>
+                    <td class="lines">3</td>
+                    <td class="lines">30</td>
+                    <td class="lines">Tablets</td>
+                </tr>
+            </table><a name="Calculation" id="Calculation"></a>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calculation</b>
+                    </td>
+                </tr>
+            </table>
+            <p>To get the total number of Containers for discreate laboratories:</p>
+            <ol class="olol">
+                <li value="1">
+                    <p> Get the total required inventory for all the Tests per Laboratoty. Add 
+ all the available Tests in each of the laboratory (also considering the 
+ number of repeats for the Tests). </p>
+                    <p>Total Raw Quantity:</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk"><strong>Physical Lab</strong>
+                            </td>
+                            <td class="linesblk"><strong>Bio Lab</strong>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">
+                                <p>Test A - 25*1</p>
+                                <p>Test B - 10*2</p>
+                            </td>
+                            <td class="lines">30*3</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">45 tablets [25 + 20]</td>
+                            <td class="lines">90 tablets</td>
+                        </tr>
+                    </table>
+                </li>
+                <li value="2">
+                    <p> Calculate the number of Containers needed for discreate laboratories 
+ based on the Container size. Divide the total of 45 Tablets and 90 Tablets 
+ (for each laboratory) by Container Size.</p>
+                    <table border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td colspan="3" class="linesblk">
+                                <div align="center" style="margin-left: 13em;"><strong>Number of Containers 
+ Needed</strong>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top" bgcolor="#DCDCDC">
+                            <td class="linesblk"><strong>Container Size</strong>
+                            </td>
+                            <td class="linesblk">
+                                <p><strong> Physical</strong>
+                                </p>
+                            </td>
+                            <td class="linesblk">
+                                <p><strong> Bio</strong>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">25 Tablets</td>
+                            <td class="lines">2</td>
+                            <td class="lines">4</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">50 Tablets</td>
+                            <td class="lines">1</td>
+                            <td class="lines">2</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">100 Tablets</td>
+                            <td class="lines">1</td>
+                            <td class="lines">1</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">200 Tablets</td>
+                            <td class="lines">1</td>
+                            <td class="lines">1</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td class="lines">500 Tablets</td>
+                            <td class="lines">1</td>
+                            <td class="lines">1</td>
+                        </tr>
+                    </table>
+                </li>
+            </ol>
+            <div align="left">
+                <p>&#160;</p>
+                <p><a name="CalculateQuantityusingSeparateContainersRepeats"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Calculate Quantity using Separate Containers : Separate Repeats from 
+ Separate Container </span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p />This calculates the number of Containers needed for each repeats of the Tests, 
+ where execution of each Test repeat requires separate Containers.
+            
+          <p>To derive the total quantity, you must define these factors that contribute 
+ to the calculation:</p><ul><li value="1">All Tests are not executed from the same container. </li><li value="2">Each repeat of a particular Test must execute from separate Container.    </li><li value="3">Number of individual execution/repeat required for a Test on a Sample. 
+ Repeat means how many times a particular Test would be executed for a Sample. 
+ Each additional repeat causes an additional instance of the SDIWworkItem 
+ and DataSet. Each repeat of the Test requires additional Test material.</li><li value="4"> The quantity of material required to execute a single repeat of the Test.    </li><li value="5">Unit of measure associated with the Quantity.</li><li value="6">Whether or not the Pull Quantity is multiplied by the number of Samples. See <a href="#MultiplyQuantitybySampleCount">Example</a>.</li></ul><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Test </strong></td><td class="linesblk"><strong>Separate Containers per Repeat</strong></td><td class="linesblk"><strong>Number of Repeats</strong></td><td class="linesblk"><strong>Quantity per Repeat</strong></td><td class="linesblk"><strong>Quantity Units</strong></td></tr><tr align="left" valign="top"><td class="lines">A</td><td class="lines">Yes</td><td class="lines">1</td><td class="lines">25</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">B</td><td class="lines">Yes</td><td class="lines">2</td><td class="lines">10</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">C</td><td class="lines">Yes</td><td class="lines">3</td><td class="lines">30</td><td class="lines">Tablets</td></tr></table><a name="Calculation" id="Calculation"></a><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calculation</b></td></tr></table><p>To get the total number of Containers required for the each repeat:</p><ul><li value="1"><p> Get the total required inventory for all the repeats of all Tests. Add 
+ all the Tests in each of the repeat. </p><p>Total Raw Quantity: </p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Repeat 1</strong><p><strong>Test A, B &amp; C</strong></p></td><td class="linesblk"><strong>Repeat 2</strong><p><strong>Test B &amp; C</strong></p></td><td class="linesblk"><strong>Repeat 3</strong><p><strong>Test C</strong></p></td></tr><tr align="left" valign="top"><td class="lines">25+10+30</td><td class="lines">10+30</td><td class="lines">30</td></tr><tr align="left" valign="top"><td class="lines">65 tablets</td><td class="lines">40 tablets</td><td class="lines">30 tablets</td></tr></table></li><li value="2"><p> Calculate the number of Containers needed for each repeat based on the 
+ Container size. Divide the total of 65 Tablets, 40 Tablets and 30 Tablets 
+ (for each repeat) by Container Size.</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td colspan="4" class="linesblk"><div align="center" style="margin-left: 10em;"><strong>Number of Containers 
+ Needed</strong></div></td></tr><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Container Size</strong></td><td class="linesblk"><strong>Repeat 1</strong><p><strong>Test A, B &amp; C</strong></p></td><td class="linesblk"><strong>Repeat 2</strong><p><strong>Test B &amp; C</strong></p></td><td class="linesblk"><strong>Repeat 3</strong><p><strong>Test C</strong></p></td></tr><tr align="left" valign="top"><td class="lines">25 Tablets</td><td class="lines">3</td><td class="lines">2</td><td class="lines">2</td></tr><tr align="left" valign="top"><td class="lines">50 Tablets</td><td class="lines">2</td><td class="lines">1</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">100 Tablets</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">200 Tablets</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">500 Tablets</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr></table></li></ul><a name="CalculateQuantityusingSeparateContainersTests"></a><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Calculate Quantity using Separate Containers : Separate Tests from Separate 
+ Container </span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>This calculates the number of Containers needed for each Test, where execution 
+ of each Test requires separate Containers.</p><p>To derive the total quantity, you must define these factors that contribute 
+ to the calculation:</p><ul><li value="1">Each test must execute from separate container. </li><li value="2">Number of individual execution/repeat required for a Test on a Sample. 
+ Repeat means how many times a particular Test would be executed for a Sample. 
+ Each additional repeat causes an additional instance of the SDIWworkItem 
+ and DataSet. Each repeat of the Test requires additional Test material.</li><li value="3"> The quantity of material required to execute a single repeat of the Test.    </li><li value="4">Unit of measure associated with the Quantity.</li><li value="5">Whether or not the Pull Quantity is multiplied by the number of Samples. See <a href="#MultiplyQuantitybySampleCount">Example</a>.</li></ul><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Test </strong></td><td class="linesblk"><strong>Separate Containers per Test</strong></td><td class="linesblk"><strong>Number of Repeats</strong></td><td class="linesblk"><strong>Quantity per Repeat</strong></td><td class="linesblk"><strong>Quantity Units</strong></td></tr><tr align="left" valign="top"><td class="lines">A</td><td class="lines">Yes</td><td class="lines">1</td><td class="lines">25</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">B</td><td class="lines">Yes</td><td class="lines">2</td><td class="lines">10</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">C</td><td class="lines">Yes</td><td class="lines">3</td><td class="lines">30</td><td class="lines">Tablets</td></tr></table><a name="Calculation" id="Calculation"></a><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calculation</b></td></tr></table><p>To get the total number of Containers required for the each Test:</p><ul><li value="1"><p> Get the total required inventory for each of the Tests (also considering 
+ the number of repeats for the Tests).</p><p>Total Raw Quantity:</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Test A</strong></td><td class="linesblk"><strong>Test B</strong></td><td class="linesblk"><strong>Test C</strong></td></tr><tr align="left" valign="top"><td class="lines">25*1</td><td class="lines">10*2</td><td class="lines">30*3</td></tr><tr align="left" valign="top"><td class="lines">25 tablets</td><td class="lines">20 tablets</td><td class="lines">90 tablets</td></tr></table></li><li value="2"><p> Calculate the number of Containers needed for each Test based on the 
+ Container size. Divide the total of 25 Tablets, 20 Tablets and 90 Tablets 
+ (for each Test) by Container Size.</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td colspan="4" class="linesblk"><div align="center" style="margin-left: 10em;"><strong>Number of Containers</strong></div></td></tr><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Container Size</strong></td><td class="linesblk"><strong>Test A</strong></td><td class="linesblk"><strong>Test B</strong></td><td class="linesblk"><strong>Test C</strong></td></tr><tr align="left" valign="top"><td class="lines">25</td><td class="lines">1</td><td class="lines">1</td><td class="lines">4</td></tr><tr align="left" valign="top"><td class="lines">50</td><td class="lines">1</td><td class="lines">1</td><td class="lines">2</td></tr><tr align="left" valign="top"><td class="lines">100</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">200</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">500</td><td class="lines">1</td><td class="lines">1</td><td class="lines">1</td></tr></table></li></ul><div align="left"><p>&#160;</p><p><a name="CalculateQuantityforDestructiveNonDestructiveTest"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Calculate Quantity for Destructive/Non-Destructive Test</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table></div><p>This calculates the number of Containers needed for Tests that are Destructive 
+ or Non-Destructive in nature.</p><p>To derive the total quantity, you must define these factors that contribute 
+ to the calculation:</p><ul><li value="1">Test is Non-Destructive. Non-Destructive testing does not consume material, 
+ like Test the color of the Sample. Therefore amounts are not additive (added 
+ with the total). Non Destructive amounts are treated as minimum. This kind 
+ of Test is typically performed first.</li><li value="2">Test is Destructive. Destructive test consumes the material during testing.    </li><li value="3">Number of individual execution/repeat required for a Test on a Sample. 
+ Repeat means how many times a particular Test would be executed for a Sample. 
+ Each additional repeat causes an additional instance of the SDIWworkItem 
+ and DataSet. Each repeat of the Test requires additional Test material.</li><li value="4"> The quantity of material required to execute a single repeat of the Test.    </li><li value="5">Unit of measure associated with the Quantity.</li><li value="6">Whether or not the Pull Quantity is multiplied by the number of Samples. See <a href="#MultiplyQuantitybySampleCount">Example</a>.</li></ul><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Test </strong></td><td class="linesblk"><strong>Destructive?</strong></td><td class="linesblk"><strong>Number of Repeats</strong></td><td class="linesblk"><strong>Quantity per Repeat</strong></td><td class="linesblk"><strong>Quantity Units</strong></td></tr><tr align="left" valign="top"><td class="lines">A</td><td class="lines">No</td><td class="lines">1</td><td class="lines">25</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">B</td><td class="lines">Yes</td><td class="lines">2</td><td class="lines">10</td><td class="lines">Tablets</td></tr><tr align="left" valign="top"><td class="lines">C</td><td class="lines">Yes</td><td class="lines">3</td><td class="lines">30</td><td class="lines">Tablets</td></tr></table><a name="Calculation" id="Calculation"></a><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Calculation</b></td></tr></table><p>To get the total number of Containers required for the each type of Test:</p><ol class="olol"><li value="1"><p>Get the total required inventory per Test. Add all the available Tests 
+ (also considering the number of repeats for the Tests).</p><p>Test A - 25*1 = 25</p><p>Test B - 10*2 = 20</p><p>Test C - 30*3 = 90</p><p>Total Raw Quantity = max 110 Tablets [25*1, 10*2 + 30*3] </p><p>As the Non-Destructive Tests are performed first and it does not consumes 
+ material, the same material is used for Destructive Test later. Therefore 
+ the quantity of Non-Destructive Test (Test A - 25) is not considered for 
+ the final calculation.</p></li><li value="2"><p> Calculation of the number of containers needed based on the container 
+ size to get the total of 110 Tablets.</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><strong>Container Size</strong></td><td class="linesblk"><strong>Number of Containers</strong></td></tr><tr align="left" valign="top"><td class="lines">25</td><td class="lines">5</td></tr><tr align="left" valign="top"><td class="lines">50</td><td class="lines">3</td></tr><tr align="left" valign="top"><td class="lines">100</td><td class="lines">2</td></tr><tr align="left" valign="top"><td class="lines">200</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines">500</td><td class="lines">1</td></tr></table></li></ol><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></td>
+    </body>
+</html>

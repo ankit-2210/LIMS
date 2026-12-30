@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Formulations">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Formulation Search</title>
+        <meta name="description" content="Specific to the Formulations Module. Describes options for Searching Formulations." />
+        <link type="text/css" href="../../css/sphsty.css" rel="stylesheet" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body style="background-color: white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: rgb(255, 255, 255);">Formulation Search
+</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>Formulation Search lets you perform structured searches against all Formulations previously created across all Formulation Projects.  Specifically we are choosing Formulations that have a specific ingredient, and how much, and yielded specific sample testing results.  The Formulation Search utilizes the standard Labvantage Adhoc Query tool. See <a href="../../docs/adhocquery.htm#BuildingaQuery">Building a Query</a> for basic information about using the AdHoc Query tool.</p>
+        <p>Adhoc query typically works with a set of search criteria specified in a criteria group.  Formulation searching is used to find Formulations that match certain defined criteria for Ingredients or Samples.  You will therefore need to add these special Criteria groups,   Ingredient Group and Sample Group,  to create this sub query.</p>
+        <p>
+            <img src="../../images/elims/formulations/f_search.png" width="1080" height="406" />
+        </p>
+        <p>Clicking "Add Ingredient Group" and "Add Sample Group" adds each criteria group, into which you can drag the specific Sample and Ingredient criteria. In the above example we added an Ingredient group to find Formulations that include more than 10% of Ingredient  "A". We then added a Sample Criteria group in which we look for Formulations that produced  Samples whose pH value is between 7 and 8.</p>
+        <p>Build queries using Formulation specific options in the left pane. Choose from the following:</p>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" bgcolor="#dcdcdc" valign="top">
+                    <td class="linesblk"><strong>Search by</strong>
+                    </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Specific Formulation Information</td>
+                    <td class="lines">Search for a specific Formulation. Search by Formulation ID, Label, Status or Formulation Project. Use the Lookup to find a Project. <br /></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Totals (Aggregate Calculations)</td>
+                    <td class="lines">Search for Formulations that include specific  Aggregate Calculation Total values. Expanding the Totals option displays a list of all defined Aggregate Calculations, or type a few letters of text to narrow the list. 
+                Expand the Calculation to display Parameters for which you can specify search criteria.
+                <p><img src="../../images/elims/formulations/f_searchIngredients3.png" width="224" height="125" /></p><p>              For example:                </p><p>You could choose the "Total Cost" calculation and search for all Formulations whose "Cost" is greater than 40.</p><p> <img src="../../images/elims/formulations/f_searchtotals.png" width="490" height="64" /></p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Samples</td>
+                    <td class="lines">Search for Formulations that include specific Samples (Sample Group). Search for Samples by ID, Status, associated with a particular Batch or Stage. Use the lookup to choose a Batch or Stage.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines" bgcolor="#f5f5f5">Ingredients</td>
+                    <td class="lines">Search for Formulations containing certain Ingredients or Ingredient values. Search by a specific Raw Material Ingredient (Product), Ingredients that include a specific Stage, contain certain text in the description, or by Recipe. 
+                <p>Expanding the Recipe option displays a list of Ingredient Calculations, or type a few letters of text to narrow the list. Expand the Calculation to display Parameters for which you can specify search criteria.</p><p><img src="../../images/elims/formulations/f_searchIngredients2.png" width="169" height="66" /><br />
+                For example:</p><p> You might choose to search for Formulations that contain Ingredients that cost more than $10.<br /><img src="../../images/elims/formulations/f_searchIngredients.png" width="450" height="67" /><br /></p></td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Search Results</h2>
+        <p>
+        All qualifying Formulations are presented in the result pane.  Ultimately you would like to view and manage the Formulations meeting the defined criteria  to see the Ingredients, Stages, Equipment, Proportions, Specific Gravity, and Sample results. The ability to open any of these resulting Formulations in the Formulation Navigator is provided. Choose to view any of the Formulations displayed by selecting the Formulation and clicking "View Formulations".</p>
+        <p>
+            <img src="../../images/elims/formulations/f_searchresultsview.PNG" width="1125" height="423" />
+        </p>
+        <p>The Formulation opens in the Navigator. From the dropdown menu choose "Manage Proportions" to view the data. </p>
+        <p>
+            <img src="../../images/elims/formulations/f_searchresultsviewdata1.PNG" width="1080" height="437" />
+        </p>
+        <p>Expand the Navigator to view associated Batch and Sample data. From the dropdown menu click "View Results". </p>
+        <p>
+            <img src="../../images/elims/formulations/f_searchresultsviewdata2.PNG" width="820" height="206" />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+        </p>
+    </body>
+</html>

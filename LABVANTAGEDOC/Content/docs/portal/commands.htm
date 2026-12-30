@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal Commands</title>
+        <meta name="description" content="Describes how to configure the Stellar Portal interface for spoken commands and keyboard shortcuts." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Introduction to Stellar Commands</h1>
+        <p>Beginning in LabVantage 8.7, Stellar portals and pages support keyboard and speech control of the interface. This is designed for portal navigation, list, and maintenance page commands. Your system can use the browser built-in speech recognition available in Google Chrome or Firefox only. For this, users will need a good microphone. Data regarding usage and data privacy are subject to agreements managed by Google or Mozilla. Those organizations may use your information to improve their services. Another option is to use Azure Cognitive services. This offers Advanced speech recognition and support for many more languages and browsers. Azure Cognitive seems to respond well to various hardware configurations and can be set to not store or use the voice data or audio. Azure Cognitive will charge a fee for the use of this service.</p>
+        <p>The speech engine is built on the LabVantage Open Talk Interactive Experience (LOTtIE) framework. It features the ability to respond to and act on commands very similar to Alexa and Google Home assistants. The power of LOTTIE is that it can be configured to run any action, any query or navigate to any page passing in parameters and arguments from speech. The results can then be further used as it saves them as context.</p>
+        <p>The browser engine is currently only working in Google Chrome and Firefox over HTTPS connections. This is because it makes use of the HTML5 Speech API which is not currently active in Edge, Safari, or others. The spoken text is sent to the Google Actions SDK on the Google servers where it is processed and sent back. No user data is stored and no private information is sent. However, this activity should be accepted by users.</p>
+        <p>The Azure option requires the creation of an account. The utilization of Azure Cognitive Services and data can be kept more private.</p>
+        <h1>Portal Properties</h1>
+        <p>Spoken commands can be enabled for each <a href="manage-portal.htm">portal</a>. When enabled, some commands will be available on all pages. Other commands may be specific to the current page within an application. This section addresses how to enable or disable a speech recognition on the portal and how to configure general keyboard commands that can be used throughout the portal.</p>
+        <p>Navigate to System Admin &gt; Portal &gt; Manage Portal</p>
+        <p>Click the Properties tab at the top. For some settings, you will need to click the <strong>Show Advanced</strong> link near the top. The below properties allow you to decide if and how speech recognition will be implemented.</p>
+        <table border="0" cellspacing="0" cellpadding="0" width="100%" height="100%">
+            <tbody>
+                <tr>
+                    <td valign="top" align="left">
+                        <div>
+                            <table border="1" cellspacing="0" cellpadding="0">
+                                <tbody>
+                                    <tr id="root_0_commands_ROW" title="">
+                                        <td width="120" valign="top"><a name="KeyboardAndSpeechCommands"></a>
+                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td nowrap="">Keyboard and Speech Commands</td>
+                                                        <td align="right" />
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                        <td valign="top">
+                                            <table cellpadding="2" cellspacing="0" border="0">
+                                                <tbody>
+                                                    <tr valign="top">
+                                                        <td />
+                                                        <td>
+                                                            <table id="root_0_commands_4__PROPERTYLIST" border="1" cellspacing="0" cellpadding="0">
+                                                                <tbody>
+                                                                    <tr id="root_0_commands_4_command_ROW" title="The type of command to execute">
+                                                                        <td width="120" valign="top">
+                                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                                <tbody>
+                                                                                    <tr>
+                                                                                        <td nowrap="">Command Type</td>
+                                                                                        <td align="right" />
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                        <td valign="top">
+                                                                            <table>
+                                                                                <tr>
+                                                                                    <td width="160em">Start Listening:</td>
+                                                                                    <td>Turn on speech recognition</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td>Repeat:</td>
+                                                                                    <td>Execute the last command again</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td>Show Commands:</td>
+                                                                                    <td>Open a popup that shows what commands can be issued</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td>Launch Page:</td>
+                                                                                    <td>Navigate to another page within the current portal application</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td>Launch Application:</td>
+                                                                                    <td>Switch to a different application</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td>Log Off</td>
+                                                                                    <td>Exit the portal as the current user and return to the log on page. This command will not prompt for a confirmation.</td>
+                                                                                </tr>
+                                                                            </table>
+                                                                            <p>Launch Page and Launch Application reveal another property prompting for a page or application identifier. This can point to a specific ID. Or it can accept the user's input as the value for the page or application to be launched. For example "Go to [page]" would use [page] for the Page ID. </p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr id="root_0_commands_4_hotkey_ROW" title="Keyboard shortcut e.g. 'ctrl q' is CTRL key + q key">
+                                                                        <td width="120" valign="top">
+                                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                                <tbody>
+                                                                                    <tr>
+                                                                                        <td nowrap="">Hot Key</td>
+                                                                                        <td align="right" />
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                        <td>
+                                                                            <p>Combination of keyboard keystrokes that will invoke this command. Example: 'ctrl+shift+q' is CTRL + SHIFT + q when depressed together. Be careful not to duplicate other common hotkeys supported by your operating system such as CTRL+C which is generally expected to perform a copy to the clipboard. The keyboard characters should be expressed here in lowercase. For example, define your hotkey as 'ctrl+l' rather than 'ctrl+L'.</p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr id="root_0_commands_4_spokencommand_ROW" title="">
+                                                                        <td width="120" valign="top">
+                                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                                <tbody>
+                                                                                    <tr>
+                                                                                        <td nowrap="">Spoken Command</td>
+                                                                                        <td align="right" />
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                        <td valign="top">
+                                                                            <p>Phrase that will invoke this command. If the Activation Mode below is 'Continuous', this must be preceded by the 'Activate Word'.</p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr id="root_0_commands_4_helptext_ROW" title="">
+                                                                        <td width="120" valign="top">
+                                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                                <tbody>
+                                                                                    <tr>
+                                                                                        <td nowrap="">Help Text</td>
+                                                                                        <td align="right" />
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                        <td valign="top">
+                                                                            <p>Information that is provided in the Show Commands popup.</p>
+                                                                        </td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                    <tr id="root_0_usespeech_ROW" title="">
+                                        <td width="120" valign="top">
+                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td nowrap="">Use Speech Recognition</td>
+                                                        <td align="right" />
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                        <td valign="top">
+                                            <p>Yes or No. Yes will enable the speech engine properties below.</p>
+                                        </td>
+                                    </tr>
+                                    <tr id="root_0_lottie_ROW" title="">
+                                        <td width="120" valign="top">
+                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td nowrap="">Speech Engine</td>
+                                                        <td align="right" />
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                        <td valign="top">
+                                            <table cellpadding="0" border="1" cellspacing="0">
+                                                <tbody>
+                                                    <tr id="root_0_lottie_0_mode_ROW" title="Default is Continuous. In continuous mode the system is continuously listening for the activation word and will continue to run until deactivated. In discreet mode the system is activated, will listen for command and then deactivate. The latter mode can be used to reduce cost when using Azure services.">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Activation Mode</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Continuous or Discreet. Discreet will require that the user re-enable voice recognition prior to each new command. Continuous will listen for the activate word followed by the command.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_activate_ROW" title="Default Lottie">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Activate Word</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Word or phrase that will be used in continuous activation mode to instruct the system to prepare to receive a command. Default is LOTTIE.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_stop_ROW" title="Default Stop">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Stop Word</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Word or phrase that will command the system to cancel the current command. Default is STOP.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_recognitionengine_ROW" title="Browser means it will use the inbuilt Javascript API. This currently only is supported on Chrome and uses the Google Cloud services to process the audio. If you are logged into Chrome this engine will store and use audio as in their terms and conditions. Select Azure and enter your Azure Cognitive credentials  to use a private Azure speech processing server.">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Recognition Engine</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Browser or Azure. Browser means it will use the built-in Javascript API. This is supported on Chrome and Firefox browsers only and uses the Google Cloud services to process the audio. If you are logged into Chrome, this engine will store and use audio according to Google's terms and conditions. Select Azure and enter your Azure Cognitive credentials to use a private Azure speech processing server.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_azureapikey_ROW" title="API Key used to gain authentication to the service. Key can be obtained here: https://azure.microsoft.com/en-us/try/cognitive-services/my-apis/">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Azure API Key</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>The key you received from Azure when you established an account at <a href="https://azure.microsoft.com/en-us/free/cognitive-services/" title="Microsoft Azure Cognitive Services" target="new">https://azure.microsoft.com/en-us/free/cognitive-services/</a></p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_azureregion_ROW" title="The region associated with your API key">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Azure Region</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>The region associated with your API key</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_azuretelemetry_ROW" title="Defaults to No. Set to Yes to send usage information and store telemetry information with Azure">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Azure Telemetry</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Defaults to No. Set to Yes to send usage information and store telemetry information with Azure.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr id="root_0_lottie_0_azurevoicegender_ROW" title="The gender used for the voice synth">
+                                                        <td width="120" valign="top">
+                                                            <table width="100%" cellpadding="0" cellspacing="0">
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td nowrap="">Azure Voice Gender</td>
+                                                                        <td align="right" />
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <td valign="top">
+                                                            <p>Choose male or female to receive responses in this style of voice.</p>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <h1>Page Properties</h1>
+        <p>Stellar List and Maintenance pages include properties that allow you to add voice and keyboard commands to your pages. Some commands are included by default. These can be altered or removed.</p>
+        <p>Navigate to System Admin &gt; Web Page Designer &gt; Pages... to modify your page. Below is an example.</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/portal/page-commands.png" alt="Page properties for a list page type showing the page data options for commands." />
+        </p>
+        <p>&#160;</p>
+        <p>The property options for Hot Key, Spoken Command, and Help Text are the same as those described in <a href="#KeyboardAndSpeechCommands">Keyboard and Speech Commands</a>.</p>
+        <p>Users will be able to see these spoken and hot key commands through the question mark icon by selecting <strong>Show Commands</strong>. This will show all commands that are general-use for all pages in the portal plus any page-level commands.</p>
+        <p>
+            <img src="../../images/portal/help-menu.png" width="199" height="191" alt="Help menu" /> <img src="../../images/portal/portal-commands.png" width="329" height="190" alt="Portal and page commands" /></p>
+        <p>Command Types and Parameters specific to list and maintenance pages are described here.</p>
+        <p>&#160;</p>
+        <table border="1" cellpadding="4" cellspacing="1">
+            <caption>
+    Commands and Parameters for list and maintenance pages
+  </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">Command</th>
+                    <th scope="col">Parameters</th>
+                </tr>
+                <tr>
+                    <td>Density</td>
+                    <td>List Page states can be Compact, Comfortable, or Toggle. This is a page option that users can control to make the page data easier to read.</td>
+                </tr>
+                <tr>
+                    <td>Group Bar</td>
+                    <td>List Page Group By State can be On, Off, or Toggle. Grouping is a page option that allows columns to be grouped in the list.</td>
+                </tr>
+                <tr>
+                    <td>Open Settings Dialog</td>
+                    <td>No additional parameters. List Page settings allow users to control things like density and visibility of Quick Search.</td>
+                </tr>
+                <tr>
+                    <td>Paging</td>
+                    <td>Direction can be Next Page, Prior Page, First Page or Last Page on a list page. Allows users jump to the next, first, or last block of data.</td>
+                </tr>
+                <tr>
+                    <td>Query Block</td>
+                    <td>Accepts an index or query title. List page index will be a number like 1 for first. Titles will be specific to the queries available on the page.</td>
+                </tr>
+                <tr>
+                    <td>Quick Search</td>
+                    <td>List page quick search state can be On, Off, or Toggle. This is a page option allowing columns to be filtered by entering some text in the column header.</td>
+                </tr>
+                <tr>
+                    <td>Refresh</td>
+                    <td>Accepts no parameters. Reloads the data for this list.</td>
+                </tr>
+                <tr>
+                    <td>Set Focus</td>
+                    <td>Changes focus to Query Bar, Quick Search, Grid, or Top Operations.&#160;On a maintenance page, this shifts focus to the specified field/column.</td>
+                </tr>
+                <tr>
+                    <td>Top Operation</td>
+                    <td>Buttons in the header can be executed. These must be of the type Button and must be Operations defined on the current page.</td>
+                </tr>
+                <tr>
+                    <td>Wizard Control</td>
+                    <td>Applies to a maintenance page. Allows the wizard to advance or go back.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <h1>Related Topics</h1>
+        <p><a href="list-stellar-page-types.htm">Stellar List Page Types</a>
+        </p>
+        <p><a href="manage-portal.htm">Managing a Portal</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

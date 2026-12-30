@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Copy-Down Policy</title>
+        <meta name="description" content="Describes the Copy-Down Policy, which lets you copy items from an SDC with a primary key column to an SDC with a corresponding foreign key column." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Copy-Down Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>When SDCs are linked by foreign key, the Copy-Down Policy lets you copy items 
+  from the SDC with the primary key column to the SDC with the corresponding foreign 
+  key column. This policy can specify what items to copy such as column values, Attachments, Attributes, 
+  Departmental Security and Event Plans.</p>
+        <p>For example, assume that the Sample SDC is linked by foreign key to the Product 
+  SDC. Suppose you create a Product SDI called "Product-A" and add an 
+  Attachment to it. Each time you create a Sample that is associated with Product-A, 
+  the Policy can copy the Attachment from Product-A to the Sample. When copying 
+  column values, you can add a Sample that is associated with Product-A, and have 
+  the Policy copy column values from Product-A to the Sample. Also, if you edit 
+  the Sample and change the ProductId foreign-key value, the Policy can (depending 
+  on options selected) copy the new column values from the new Product to the 
+  Sample.</p>
+        <p>The above behavior would be described as "Inter-SDC" copying. There is a separate section in the policy for "Intra-SDC" copying. This type of copying occurs when you create a new SDI using a template, create a new SDI through the Copy mechanism, or when you create a new version of an existing SDI. These do not involve primary and foreign key relationships because the records are in the same SDC. Set your desired behavior for each SDC as chosen in the tree on the left. Default behavior for all SDCs is set at the Sapphire Custom node. The Sapphire Custom node also covers any SDCs not listed in this policy.<img src="../../images/policies/copy_down_policy.png" width="252" height="221" /></p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b>
+                    </td>
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">SDC</td>
+                    <td class="linesblk">SDC with the foreign key column (destination of the copy).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Copy From</td>
+                    <td class="linesblk"> These properties are used for Inter-SDC copy down. The selected SDC on the left identifes the 'copy to' target. The SDC with the primary key column (source 
+      of the copy) is identified on the right. 
+      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">SDC</td><td class="lines"> SDC with the primary key column (source of the copy).</td></tr><tr align="left" valign="top"><td class="lines">FK ColumnId</td><td class="lines"> This property addresses the case where there are 
+              multiple foreign key links to the same SDC. For example, assume that 
+              the Sample SDC has the foreign key column link to the Product SDC's 
+              primary key column (ProductId). If there is only one ProductId foreign 
+              key column in Sample, you do not need this property. However, if there 
+              are two foreign key columns in Sample (such as ProductId and ProductABCId), 
+              use this property to specify which of these columns identify the foreign-keyed 
+              SDI (such as Product) from which to copy values.</td></tr><tr align="left" valign="top"><td class="lines">Copy Attachments</td><td class="lines"> Determines how Attachments are copied. See <a href="../maint/attachments.htm">Attachments</a> 
+              for additional information. 
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Copy All</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Copies all Attachments based on the identifier of the 
+                              foreign key column of the SDI. In this case, specify the 
+                              "Copy All Mode" (below).</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Copy-down is performed on Attachments having an "Attachment 
+                              Class". In this case, specify "Copy Classes" 
+                              properties (below).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy All Mode</td><td class="lines"> Determines the type of copy made when "Copy 
+                      All" is set to "Yes": 
+                      <table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Editable Copy</td><td>=</td><td>Attachment is copied and editable.</td></tr><tr align="left" valign="top"><td align="right">Non Editable Copy</td><td>=</td><td>Attachment is copied but is read-only.</td></tr><tr align="left" valign="top"><td align="right">Linked Reference</td><td>=</td><td>Creates a linked reference to the original Attachment. 
+                              The link allows viewing the original Attachment in read-only 
+                              mode.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy Classes</td><td class="lines"> Determines the type of copy made when "Copy 
+                      All" is set to "No". Copies only Attachments 
+                      having an "Attachment Class": 
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Class</td><td class="lines"> Attachment Class (identifier for an Attachment 
+                              defined in the AttachmentClass Reference Type). The Attachment 
+                              Class is assigned to an SDI in the Attachment Manager 
+                              (see <a href="../maint/attachments.htm">Attachments</a>).</td></tr><tr align="left" valign="top"><td class="lines">Copy Mode</td><td class="lines"> Defines how the Attachment is copied: 
+                              <table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Do Not Copy</td><td>=</td><td>Attachment is not copied.</td></tr><tr align="left" valign="top"><td align="right">Editable Copy</td><td>=</td><td>Attachment is copied and editable.</td></tr><tr align="left" valign="top"><td align="right">Non Editable Copy</td><td>=</td><td>Attachment is copied but is read-only.</td></tr><tr align="left" valign="top"><td align="right">Linked Reference</td><td>=</td><td>Creates a linked reference to the original Attachment. 
+                                      The link allows viewing the original Attachment 
+                                      in read-only mode.</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#E0E0E0"> <b>NOTES:</b></td><td>&#160;</td><td> "Editable Copy" and "Non Editable 
+                                    Copy" modes copy all columns of the Attachment. 
+                                    <p>Making an editable copy of a "Linked Reference" 
+                                      creates a non-editable copy, since "Linked 
+                                    Reference" mode is inherently non-editable.</p></td></tr></table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy Event Plans</td><td class="lines">Yes/No enables/disables copying of Event Plans.</td></tr><tr align="left" valign="top"><td class="lines">Copy Attributes</td><td class="lines">Yes/No enables/disables copying of Attributes.</td></tr><tr align="left" valign="top"><td class="lines">Copy Column Values</td><td class="lines"> Yes/No enables/disables copying of column values. 
+              If Yes: 
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">From Column</td><td class="lines"> Column to be copied from the SDC with the primary 
+                      key column.</td></tr><tr align="left" valign="top"><td class="lines">To Column</td><td class="lines">Destination column in the SDC with the foreign 
+                      key column.</td></tr><tr align="left" valign="top"><td class="lines">Replace Null Values Only</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Copy-down occurs only if the value in the "To Column" 
+                              is null.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Copy-down occurs whether or not the value in the "To 
+                              Column" is null. If "To Column" is already 
+                              populated, it will be overwritten.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy Down Null Values</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Copies null values from "From Column" to "To 
+                              Column" and overwrites existing values in "To 
+                              Column".</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Copy-down does not occur if "From Column" 
+                              is null.</td></tr></tbody></table></td></tr></tbody></table><p>Example: To copy from ProductDesc in the Product SDC (SDC with 
+                the primary key) to the SampleDesc column in the Sample SDC (SDC 
+                with the foreign key to Product):</p><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tr align="left" valign="top"><td align="right">SDC with foreign key</td><td>=</td><td>Sample</td></tr><tr align="left" valign="top"><td align="right">SDC with primary key</td><td>=</td><td>Product</td></tr><tbody><tr align="left" valign="top"><td align="right">From Column</td><td>=</td><td>ProductDesc</td></tr><tr align="left" valign="top"><td align="right">To Column</td><td>=</td><td>SampleDesc</td></tr></tbody></table><p>If you use the AddSDI and EditSDI Actions to populate the "To 
+                Column" value, the value will not be overwritten by the Copy-Down 
+              Policy.</p></td></tr><tr align="left" valign="top"><td class="lines">Copy SDI Details</td><td class="lines"> Determines which SDI Details are copied-down from 
+              the source SDI to the target SDI: 
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Copy Data Set</td><td class="lines"> "Yes" copies Data Sets to the target 
+                      SDI. </td></tr><tr align="left" valign="top"><td class="lines">Add New Data Set Only</td><td class="lines">"Yes" copies Data Sets only if they 
+                      do not exist on the target SDI. This is relevant only if "Copy 
+                      Data Set" is "Yes".</td></tr><tr align="left" valign="top"><td class="lines">Copy Workitem</td><td class="lines">"Yes" copies Workitems to the target 
+                      SDI.</td></tr><tr align="left" valign="top"><td class="lines">Apply Workitem</td><td class="lines">"Yes" <a href="../../elims/tests/addingtests.htm#AddingVersusApplyingTests">applies 
+                      the Workitem</a> that is copied to the target SDI. This is relevant 
+                      only if "Copy Workitem" is "Yes".</td></tr><tr align="left" valign="top"><td class="lines">Copy Specification</td><td class="lines">"Yes" copies Specifications to the 
+                      target SDI.</td></tr><tr align="left" valign="top"><td class="lines">Spec Apply Flag</td><td class="lines">Determines when a Specification will be applied.
+                      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">AutoApplyFlag</td><td class="lines">Apply the Specification based on the  "AutoApplyFlag" configured in the source SDI. This is the default behavior.</td></tr><tr align="left" valign="top"><td class="lines">Never</td><td class="lines">Never apply the Specification, but copy the "AutoApplyFlag" to the target SDI.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Use Current Version</td><td class="lines">"Yes" uses the current version of 
+                      the Data Set being copied.</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#E0E0E0"> <b><a name="NoteConcerningTestsAndSpecs"></a>NOTE:</b></td><td>&#160;</td><td class="lines"> Although the CopyDownPolicy permits copying 
+                    SDI details, attempting to copy associated Tests and Specifications 
+                    may result in unwanted behavior in other areas of the system. 
+                    <p>For example, the Sample Login wizard uses the CopySDIDetail 
+                      Action, which already copies the Product's Tests and Specifications. 
+                      If a copy-down is also defined in the Policy, you would have 
+                      duplicate Tests and Specifications on new Samples.</p><p>Furthermore, Stability, Request Management, and Sampling 
+                      Plans have their own facilities to pick and choose which Tests 
+                      to add to a Sample. Using the Policy to copy-down a Test will 
+                    have adverse consequences.</p></td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Copy Security Items</td><td class="lines"> "Yes" copies the Security Set and Secondary 
+              Security Sets from the SDISecuritySet table, as well as the Security 
+              Department and Secondary Security Departments from the SDISecurityDepartment 
+              table from the source SDI to the target SDI based on whether the target 
+              SDC is SDI Security enabled for copying Security Sets, or it has Departmental 
+              Security enabled to copy the Security Departments of the source.
+  <p>The AddSDISecuritySet Action passes the OperationId and the SecuritySetId 
+    to be added to the SDI.</p></td></tr><tr align="left" valign="top"><td class="lines">Copy Masking Level</td><td class="lines">Used with Data Masking when defining Masking Levels. 
+              Setting this to "Yes" ensures the Masking Level is copied 
+              to SDIs. See <a href="../maint/data_masking.htm">Data Masking</a> 
+              for more information.</td></tr></tbody></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Intra SDC Copying</td>
+                    <td class="linesblk">This section supports copying security departments, attachments, and Specifications from a Template, copying from a prior version, and copying between two regular SDIs when using the Copy Dialog.
+      <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines"><p>From Template</p><p>&#160;</p><p>When Up Versioning</p><p>&#160;</p><p>Via Copy SDI</p><p>&#160;</p></td><td class="lines">Each of the three groupings behaves similarly and has the same properties. The only difference is the source of the copy and your ability to choose what happens for each source. Default behavior for all SDCs is set at the Sapphire Custom node.
+              <table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Copy Security Department</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Copies the Security Department of the source to the new SDI.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not copy the Department.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Copy Attachments</td><td class="lines"><p>Determines if and how Attachments are copied.</p><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Enables additional options below.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>No Attachments on the source are copied to the new SDI.</td></tr></tbody></table><p>&#160;</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Copy All</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Copies all Attachments from the source to the new SDI. Disables additional options below.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Copy-down is performed on Attachments having a matching Attachment 
+                                    Class. In this case, specify "Attachment Class" 
+                                    properties (below).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Attachment Classes</td><td class="lines"> <p>Determines the type of copy made when "Copy 
+                              All" is set to "No"</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><b>Property Name</b></td><td class="linesblk" bgcolor="#dcdcdc"><b>Description</b></td></tr><tbody><tr align="left" valign="top"><td class="lines">Class</td><td class="lines"> Attachment Class (identifier for an Attachment 
+                                      defined in the AttachmentClass Reference Type). The Attachment 
+                                      Class is assigned to an SDI in the Attachment Manager 
+                                      (see <a href="../maint/attachments.htm">Attachments</a>).</td></tr><tr align="left" valign="top"><td class="lines">Copy Mode</td><td class="lines"> Defines how the Attachment is copied:
+                                      <table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Do Not Copy</td><td>=</td><td>Attachment is not copied.</td></tr><tr align="left" valign="top"><td align="right">Editable Copy</td><td>=</td><td>Attachment is copied and editable.</td></tr><tr align="left" valign="top"><td align="right">Non Editable Copy</td><td>=</td><td>Attachment is copied but is read-only.</td></tr><tr align="left" valign="top"><td align="right">Linked Reference</td><td>=</td><td>Creates a linked reference to the original Attachment. 
+                                              The link allows viewing the original Attachment 
+                                              in read-only mode.</td></tr><tr align="left" valign="top"><td align="right">Same as Source</td><td>=</td><td>Sets the copy mode to that our the source.</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#E0E0E0"><b>NOTES:</b></td><td>&#160;</td><td>"Editable Copy" and "Non Editable 
+                                            Copy" modes copy all columns of the Attachment.
+                                            <p>Making an editable copy of a "Linked Reference" 
+                                              creates a non-editable copy, since "Linked 
+                                              Reference" mode is inherently non-editable.</p></td></tr></table></td></tr></tbody></table><p>&#160;</p></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Spec Apply Flag</td><td class="lines"><table style="margin-top: 0em;" border="0" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td align="right">Never</td><td>=</td><td>Never apply the Specification, but copy the "AutoApplyFlag" to the target SDI.</td></tr><tr align="left" valign="top"><td align="right">Use Auto Apply Flag</td><td>=</td><td>Apply the Specification based on the  "AutoApplyFlag" configured in the source SDI. This is the default behavior.</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

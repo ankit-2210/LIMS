@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Empower Connector Configuration</title>
+        <meta name="description" content="Configuration of the LabVantage Empower Connector module. Describes configuration to provide bidirectional communication between LabVantage and the Waters Empower Chromatography Data System." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Empower Connector Configuration</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p class="style1">&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#LABVANTAGEConfiguration">LabVantage Configuration</a>
+                                                </p>
+                                                <p class="index2"><a href="#PolicyOverview">Policy Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#PolicyNodes">Policy Nodes</a>
+                                                </p>
+                                                <p class="index2"><a href="#PolicyNodetoEmpowerProjectRegistration">Policy Node to Empower Project Registration</a>
+                                                </p>
+                                                <p class="index2"><a href="#DownloadConfiguration">Download Configuration</a>
+                                                </p>
+                                                <p class="index3"><a href="#DownloadQCBatchcolumntoSampleSetMethod">Download QCBatch column to SampleSetMethod</a>
+                                                </p>
+                                                <p class="index3"><a href="#DownloadSamplecolumntoSampleSetLine">Download Sample column to SampleSetLine</a>
+                                                </p>
+                                                <p class="index3"><a href="#DownloadSDIWorkitemcolumntoSampleSetLine">Download SDI Workitem column to SampleSetLine</a>
+                                                </p>
+                                                <p class="index3"><a href="#DownloadSamplesdidataitemtoSampleSetLine">Download Sample sdidataitem to SampleSetLine</a>
+                                                </p>
+                                                <p class="index3"> <a href="#DownloadSamplesdidataitemtoComponenttable">Download Sample sdidataitem to Component table</a></p>
+                                                <p class="index3"><a href="#DownloadReagentLotsdidataitemtoComponenttable">Download ReagentLot sdidataitem to Component table</a>
+                                                </p>
+                                                <p class="index3"><a href="#MappingPageConfiguration">Mapping Page Configuration</a>
+                                                </p>
+                                                <p class="index2"><a href="#UploadConfiguration">Upload Configuration</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadSampleSetfieldtoaQCBatchcolumn"> 
+                      Upload SampleSet field to a QCBatch column</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadSampleSetfieldtoaQCBatchdataitemparam"> 
+                      Upload SampleSet field to a QCBatch dataitem param</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadSampleSetLinetoaSamplecolumn"> 
+                      Upload SampleSetLine to a Sample column</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadSampleSetLinetoasdidataDatasetcolumn"> 
+                      Upload SampleSetLine to a sdidata Dataset column</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadSampleSetLinetoasdidataitemResult"> 
+                      Upload SampleSetLine to a sdidataitem Result</a>
+                                                </p>
+                                                <p class="index3"> <a href="#UploadResultfieldtoasdidataitemResult"> 
+                      Upload Result field to a sdidataitem Result</a></p>
+                                                <p class="index3"><a href="#UploadPeakfieldtoasdidataitemResult"> 
+                      Upload Peak field to a sdidataitem Result</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadPeakfieldtoasdidataitemcolumn"> 
+                      Upload Peak field to a sdidataitem column</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadPeakfieldtoanewdidataitemResult"> 
+                      Upload Peak field to a new sdidataitem Result</a>
+                                                </p>
+                                                <p class="index3"><a href="#UploadingPeakOptions">Uploading Peak Options</a>
+                                                </p>
+                                                <p class="index2"><a href="#Translation">Uploading Peak Options</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#EmpowerConfiguration">EmpowerConfiguration</a>
+                                                </p>
+                                                <p class="index2"><a href="#EmpowerCustomColumnSetup">Empower 
+                      Custom Column Setup</a>
+                                                </p>
+                                                <p class="index2"><a href="#DownloadUploadApplicationConfiguration">Download/Upload 
+                      Application Configuration</a>
+                                                </p>
+                                                <p class="index2"><a href="#SOMConfigHelper.exe">LOMConfigHelper.exe</a>
+                                                </p>
+                                                <p class="index2"><a href="#EmpowerDownloadpropsandEmpowerUploadprops">EmpowerDownload.props 
+                      and EmpowerUpload.props</a>
+                                                </p>
+                                                <p class="index2"><a href="#LABVANTAGEEventService">LabVantage 
+                      Event Service</a>
+                                                </p>
+                                                <p class="index2"><a href="#LABVANTAGEEventServicePollingProperties">LabVantage 
+                      Event Service Polling Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#DeterminingtheEmpowerConnectionProperties">Determining 
+                      the Empower Connection Properties</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#LightweightQCBatchforEmpower">Lightweight QC Batch for Empower</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="LABVANTAGEConfiguration"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        LabVantage Configuration </span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PolicyOverview">Policy Overview</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Empower policy is used to define all aspects of the Empower Connector. 
+  This includes:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Specific mappings of which columns get download to the SampleSetMethod, 
+      SampleSetLine, and to the Component table.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Specific mappings of which columns get uploaded as results to LabVantage.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Specific mappings of the expected Empower Custom Field names to the actual 
+      custom field in the project.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Other processing options for different PeakTypes.</td>
+            </tr>
+        </table>
+        <p>See also <a href="../../docs/policies/PoliciesOverview.htm">Policies</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PolicyNodes">Policy 
+        Nodes</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Empower Policy is a multi node Propertytree. In this node hierarchy you 
+  may have multiple configurations. Each would be a different PropertyTree node. 
+  These PropertyTree nodes also inherit their properties from one node to the 
+  other. So if only one property differs from one node to another, you may elect 
+  to define one node inherited from another.</p>
+        <p>The reason you can have multiple configurations are:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">1.</td>
+                <td> On large global configurations, it is likely that the global LabVantage 
+      LIMS may connect to multiple Empower systems. Given this flexibility it 
+      is likely that each system has different custom fields. Therefore the first 
+      reason for having multiple configurations to define the mappings of the 
+      expected Empower Custom Field names.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">2.</td>
+                <td> The major focus of the Policy configuration is to support different download 
+      and upload rules. Different Chromatography procedures then could require 
+      different mappings. For example:</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">a.</td>
+                <td> A Chromatography procedure could require the uploading of additional 
+      custom calculated Empower Custom Fields as Results to the LabVantage Test/Dataset 
+      records.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">&#160;</td>
+                <td width="20">b.</td>
+                <td> A Chromatography procedure could require additional information to be 
+      downloaded to the Empower Component table used in some additional Empower 
+      Custom Field calculation.</td>
+            </tr>
+        </table>
+        <p>Each Empower node configuration is given a user friendly title. This is the 
+  title that is shown in the Empower Rule dropdown on the initial page of the 
+  Download application.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PolicyNodetoEmpowerProjectRegistration">Policy Node to Empower Project Registration</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>It is common for Empower systems to rollover their Empower projects on a routine 
+  basis as they are filled up. When this happens, the new projects need to be 
+  mapped unless it is created as a child of an existing project. If the existing parent project is registered 
+  against a policy node, then the new child project need not be registered. 
+  This is because the child project will copy the same custom field configuration from the 
+  parent project.</p>
+        <p><b>Only when the child project has a different configuration will the new 
+  child project need to be registered.</b>
+        </p>
+        <p>When invoking the Download application, the system checks if the current Empower 
+  project is registered against the EmpowerPolicy. If so, the policy node will 
+  be known. If not, the system checks the immediate parent to determine if that 
+  is registered and so on. If no parent ancestor project is registered, the Download 
+  application indicates the error and aborts.</p>
+        <p>Registration is the matching of the policy node name to the project name.</p>
+        <p>To support multiple policy nodes for each project in supporting the 
+  multiple chromatography procedures described above, the project name matches 
+  the leading part of the policy node name.</p>
+        <p>The format of the policy node name includes</p>
+        <p style="margin-left: 1em">&lt;Project&gt;|&lt;Suffix&gt;</p>
+        <p>Where</p>
+        <p style="margin-left: 1em">&lt;Project&gt; matches the Empower project name, 
+</p>
+        <p style="margin-left: 1em">| is an optional delimiter when suffix is appended.</p>
+        <p style="margin-left: 1em">&lt;Suffix&gt; appended to be unique as the project 
+  name may not be unique when supporting multiple chromatography procedures.</p>
+        <p>Shown below is an example setup of the Empower Policy node
+structure</p>
+        <p>
+            <img border="0" id="Picture 4" src="../../images/empower/image016.png" alt="" />
+        </p>
+        <p>Shown are the following nodes.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Sapphire (P): Out of the Box distributed node settings to establish the 
+      default property values.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>(Custom): Configurable Node to store general settings to for project 
+      defaults for all nodes.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Dissolution, GasChromatography, HPLC: Example custom nodes for managing 
+      multiple Chromatography procedures.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Other nodes to match against different Empower projects.</td>
+            </tr>
+        </table>
+        <p>Note:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The use of site specific project roots, e.g. EastCoastDefault$Diss, or 
+      WestCoastDefault$Diss.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The use of specialized nodes for child projects e.g. EastCoastJuly2011$GC, 
+      or EastCoastAugust2011$GC.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Each node has a title property. Shown on the right hand side is the inherited 
+      title of the EastCoastDefault$Diss node.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DownloadConfiguration">Download Configuration</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The EmpowerPolicy configures what gets downloaded to the Empower Objects. The 
+  following diagram shows the different sources and targets for the download from 
+  LabVantage to Empower.</p>
+        <p>
+            <img src="../../images/empower/LabVantageEmpowerMapping.png" alt="" />
+        </p>
+        <p>The download section of the EmpowerPolicy is shown below.</p>
+        <p>
+            <img id="Picture 1" src="../../images/empower/image018.png" alt="" />
+        </p>
+        <p>Each of these PropertyLists shown above contains a collection of Column mappings. 
+  Each column mapping collection associates an Empower Column to a Download Rule.</p>
+        <p>At this point, this is best documented here by Use Case Examples. In the following 
+  sections are the following download use cases:</p>
+        <p><a href="#DownloadQCBatchcolumntoSampleSetMethod"> Download QCBatch column 
+  to SampleSetMethod</a>
+        </p>
+        <p><a href="#DownloadSDIWorkitemcolumntoSampleSetLine">Download SDI Workitem column to SampleSetLine</a>
+        </p>
+        <p><a href="#DownloadSamplecolumntoSampleSetLine"> Download Sample column to SampleSetLine</a>
+        </p>
+        <p><a href="#DownloadSamplesdidataitemtoSampleSetLine"> Download Sample sdidataitem 
+  to SampleSetLine</a>
+        </p>
+        <p><a href="#DownloadSamplesdidataitemtoComponenttable"> Download Sample sdidataitem 
+  to Component table</a>
+        </p>
+        <p><a href="#DownloadReagentLotsdidataitemtoComponenttable"> Download ReagentLot 
+  sdidataitem to Component table</a>
+        </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadQCBatchcolumntoSampleSetMethod">Download
+QCBatch column to SampleSetMethod</a></b> </td>
+            </tr>
+        </table>
+        <p>Any column from the QCBatch may be downloaded to a column in the SampleSetMethod.</p>
+        <p>Shown below is the download of the LabVantage QCMethod to the Empower SampleSetMethod.eu_QCMethodID. This example is using a <a href="#EmpowerCustomColumnSetup">custom column</a> that you would need to add to Empower.</p>
+        <p>
+            <img src="../../images/empower/image018.png" alt="" />
+        </p>
+        <p>The download rule helper is used to choose the download rule. This popup is available when you click the ellipsis button to the right of the field. <img src="../../images/empower/ellipsisblank.gif" border="2" width="14" height="14" alt="" /></p>
+        <p>
+            <img src="../../images/empower/image020.png" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadSDIWorkitemcolumntoSampleSetLine" id="DownloadSDIWorkitemcolumntoSampleSetLine">Download
+      SDI Workitem column to SampleSetLine</a></b> </td>
+            </tr>
+        </table>
+        <p>Any column from the LabVantage Workitem may be downloaded to the Empower SamleSetLine.</p>
+        <p>Shown below is the download of the Workitem's assigned analyst to a custom column added for the SampleSetLine.</p>
+        <p>
+            <img src="../../images/empower/EmpowerUnkSSLines.PNG" alt="" />
+        </p>
+        <p>The Download Rule helper is used to choose the Download rule.</p>
+        <p>
+            <img src="../../images/empower/EmpowerUnkSSLines2.PNG" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadSamplecolumntoSampleSetLine">Download
+Sample column to SampleSetLine</a></b> </td>
+            </tr>
+        </table>
+        <p>Any column from the LabVantage Sample may be downloaded to a column in the SampleSetLine.</p>
+        <p>Shown below is the download of the LIMS Sample Description to the SampleSetLine.</p>
+        <p>
+            <img src="../../images/empower/image021.png" alt="" />
+        </p>
+        <p>The Download Rule helper is used to choose the Download rule</p>
+        <p>
+            <img src="../../images/empower/image022.png" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadSamplesdidataitemtoSampleSetLine">Download
+Sample sdidataitem to SampleSetLine</a></b> </td>
+            </tr>
+        </table>
+        <p>Any sdidataitem result entered on the current Dataset for the Sample may be downloaded 
+  to a column in the SampleSetLine.</p>
+        <p>The current dataset is the dataset that is mapped to the SampleSetLine<b>.</b> 
+  In AQC mode, this is any sdidata record that is associated with the QCBatchItem. 
+  In candidate mode, this is any sdidata record in the chosen sdiworkitem (test). 
+</p>
+        <p>The sdidataitem is identified by either specifying the ParamID, or the ParamType 
+  via the helper.<b> Only replicate 1 of that dataitem is downloaded.</b></p>
+        <p>Notice that you may define separate download rules for both Standard and Unknown 
+  SampleSetLines. However, if you want the same download for both Standard and 
+  Unknown SampleSetLines, you must express it in both collections. </p>
+        <p>For the Standard SampleSetLines, there is an AQC mode, and 
+  a Candidate Mode. These can be configured independently.</p>
+        <p>In AQC mode:</p>
+        <div style="margin-left: 2em">
+            <p>You configure the download to the Standard SampleSetLine from the Standard 
+    SampleSetLine property collection shown below. Here it shows the download 
+    of the Dilution Factor result value from a  dataset to the SampleSetLine.</p>
+            <p>
+                <img src="../../images/empower/image024.png" alt="" />
+            </p>
+            <p>The Download Rule helper is used to
+choose the Download rule</p>
+            <p>
+                <img src="../../images/empower/image023.png" alt="" />
+            </p>
+            <p>&#160;</p>
+        </div>
+        <p>In Candidate mode:</p>
+        <div style="margin-left: 2em">
+            <p>There is no standard sample that will be used to map to the Inject Standard 
+    SampleSetLines. Here is an example of getting the Sample Weight from  the Consumable/Reagent Lot to the 
+    SampleSetLines. Below it shows the download from the ReagentLot parameter value for Weight.</p>
+            <p>
+                <img src="../../images/empower/image025.png" alt="" />
+            </p>
+            <p>The Download Rule helper is used to
+choose the Download rule</p>
+            <p>
+                <img src="../../images/empower/image026.png" alt="" />
+            </p>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadSamplesdidataitemtoComponenttable">Download
+Sample sdidataitem to Component table</a></b> </td>
+            </tr>
+        </table>
+        <p>Any sdidataitem result of the current dataset on the known concentration QC Sample may be downloaded 
+  to a column in the Component table. This could be done for standards, but may be done for unknown samples as well. Alternatively, the concentrations for standards could be coming from the standard's 
+  ReagentLot since it is not always common to enter results on an AQC batch prior to sending the batch to Empower. See <a href="#DownloadReagentLotsdidataitemtoComponenttable">Download 
+  Reagent Lot sdidataitem to Component table</a>.</p>
+        <p>In AQC mode, the current dataset is any sdidata record that is associated with the QCBatchItem. 
+  In Candidate mode, this is any sdidata record in the chosen sdiworkitem Test. The sdidataitem is identified by either specifying the ParamID, or the ParamType 
+  via the helper.<b> Only replicate 1 of that dataitem is downloaded.</b></p>
+        <p>Notice that you may define separate download rules for both Standard and Unknown 
+  Components. However, if you want the same download for both Standard and Unknown 
+  Components, you must express it in both collections. </p>
+        <p>Shown below is the download of the Concentration for all
+parameters of the parameter type "Standard"  to the Component table.</p>
+        <p>
+            <img src="../../images/empower/image027.png" alt="" />
+        </p>
+        <p>The Download Rule helper is used to choose the Download rule</p>
+        <p>
+            <img src="../../images/empower/image028.png" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DownloadReagentLotsdidataitemtoComponenttable">Download
+ReagentLot sdidataitem to Component table</a></b> </td>
+            </tr>
+        </table>
+        <p>The sdidata record of the ReagentLot contains the actual amounts in that ReagentLot 
+  for each of the parameters. Typically these are downloaded to the standard samples 
+  to store in the Component Table.</p>
+        <p>In AQC mode:</p>
+        <div style="margin-left: 2em">
+            <p>You configure the access to the ReagentLot's actual amounts from the Standard 
+    Component property collection as shown below.</p>
+            <p>
+                <img src="../../images/empower/image029.png" alt="" />
+            </p>
+            <p>The Download Rule helper is used to
+choose the Download rule</p>
+            <p>
+                <img src="../../images/empower/image030.PNG" alt="" />
+            </p>
+        </div>
+        <p>In Candidate mode:</p>
+        <div style="margin-left: 2em">
+            <p>Use of the ReagentLot is not via a standard sample. Therefore, you configure 
+    the access to the ReagentLot's actual amounts from the Standard Component 
+    from Reagents property collection as shown below.</p>
+            <p>
+                <img src="../../images/empower/image031.PNG" alt="" />
+            </p>
+            <p>The Download Rule helper is used to
+choose the Download rule</p>
+            <p>
+                <img src="../../images/empower/image032.PNG" alt="" />
+            </p>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="MappingPageConfiguration">Mapping Page Configuration</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>One section of the EmpowerPolicy configuration augments which columns are 
+  presented for the SampleSetLines on the DownloadMapping page.</p>
+        <p>Depending on your requirements you can specify any number of
+additional SampleSetLines to be presented.</p>
+        <p>Shown below for a Dissolution setup, shows the columns
+vessel and timepoint columns along with their presentation titles. Aditionally specify the column width.</p>
+        <p>
+            <img src="../../images/empower/image033.PNG" alt="" />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadConfiguration">Upload 
+        Configuration</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The EmpowerPolicy configures what gets uploaded to LabVantage during the result 
+  upload. The following diagram shows the different sources and targets for the 
+  upload to LabVantage from Empower.</p>
+        <p>
+            <img src="../../images/empower/EmpowerLabVantageObjectMap.png" alt="" />
+        </p>
+        <p>The upload section of the EmpowerPolicy is shown below</p>
+        <p>
+            <img src="../../images/empower/image035.PNG" alt="" />
+        </p>
+        <p>Each of these property lists contains a collection of Column mappings. 
+  Each column mapping collection associates an Empower Column to an Upload Rule.</p>
+        <p>At this point, this is best documented here by Use Case Examples. In the following 
+  sections are the following upload use cases:</p>
+        <p><a href="#UploadSampleSetfieldtoaQCBatchcolumn"> Upload SampleSet field to 
+  a QCBatch column</a>
+        </p>
+        <p><a href="#UploadSampleSetfieldtoaQCBatchdataitemparam"> Upload SampleSet field 
+  to a QCBatch dataitem param</a>
+        </p>
+        <p><a href="#UploadSampleSetLinetoaSamplecolumn"> Upload SampleSetLine to a Sample 
+  column</a>
+        </p>
+        <p><a href="#UploadSampleSetLinetoasdidataDatasetcolumn"> Upload SampleSetLine 
+  to a sdidata Dataset column</a>
+        </p>
+        <p><a href="#UploadSampleSetLinetoasdidataitemResult"> Upload SampleSetLine to 
+  a sdidataitem Result</a>
+        </p>
+        <p><a href="#UploadResultfieldtoasdidataitemResult"> Upload Result field to a 
+  sdidataitem Result</a>
+        </p>
+        <p><a href="#UploadPeakfieldtoasdidataitemResult"> Upload Peak field to a sdidataitem 
+  Result</a>
+        </p>
+        <p><a href="#UploadPeakfieldtoasdidataitemcolumn"> Upload Peak field to a sdidataitem 
+  column</a>
+        </p>
+        <p><a href="#UploadPeakfieldtoanewdidataitemResult"> Upload Peak field to a new 
+  sdidataitem Result</a>
+        </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadSampleSetfieldtoaQCBatchcolumn">Upload SampleSet field to a QCBatch 
+  column</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the SampleSet can be uploaded to a LabVantage column in
+the QCBatch.</p>
+        <p>Shown below is the upload of the Empower SystemName to the QCBatch.externalreference</p>
+        <p>
+            <img src="../../images/empower/image036.PNG" alt="" />
+        </p>
+        <p>The Upload Rule helper is used to choose the Upload rule</p>
+        <p>
+            <img src="../../images/empower/image037.PNG" alt="" />
+        </p>
+        <p>Other examples include:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading the SampleSet Start or Finish Dates to a QCBatch column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading the SampleSet SystemComments to a QCBatch column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading the SampleSet custom CDSColumnID to a custom QCBatch column.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadSampleSetfieldtoaQCBatchdataitemparam">Upload
+SampleSet field to a QCBatch dataitem param</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the SampleSet can be uploaded to a column in the QCBatch.</p>
+        <p>Shown below is the upload of the Empower Start and Finish Dates to a sdidataitem 
+  of the QCBatch.</p>
+        <p>Notice this rule indicates the ParamList and Variant to be automatically added. 
+  This should be the same as the QCBatch Param ParameterList if defined in the 
+  QCMethod. You do not want to have both a sdidata recorded added as a result 
+  of the QCMethod and this rule.</p>
+        <p>Notice this rule indicates which parameter and parameter
+type is to be added.</p>
+        <p>
+            <img src="../../images/empower/image038.PNG" alt="" />
+        </p>
+        <p>The Upload Rule helper is used to choose the Upload rule</p>
+        <p>
+            <img src="../../images/empower/image039.PNG" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadSampleSetLinetoaSamplecolumn">Upload
+SampleSetLine to a Sample column</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the SampleSetLine can be uploaded to a column of the Sample.</p>
+        <p>Shown below is the upload of the Empower SampleName to the
+LIMS Sample Description column.</p>
+        <p>One should use caution when uploading an Empower field to a
+column of the Sample, as a given sample may be downloaded for multiple
+chromatographic samplesets if and when either a sample is retested, or if it
+simply calls for two different chromatographic test methods.</p>
+        <p>Notice that you may define separate upload rules for both Standard and Unknown 
+  SampleSetLines. However, if you want the same upload for both Standard and Unknown 
+  Components, you must express it in both collections. </p>
+        <p>
+            <img src="../../images/empower/image040.PNG" alt="" />
+        </p>
+        <p>The Upload Rule helper is used to choose the Upload rule</p>
+        <p>
+            <img src="../../images/empower/image041.PNG" alt="" />
+        </p>
+        <p>Other possibilities include:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading any calculated Empower Sample field to a SampleColumn.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadSampleSetLinetoasdidataDatasetcolumn">Upload
+SampleSetLine to a sdidata Dataset column</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the SampleSetLine can be uploaded to a column of the sdidata Dataset.</p>
+        <p>Shown below is the upload of the Empower Vial to the sdidata
+Dataset column u_vial. This is a custom column that will not exist on a default installation.</p>
+        <p>Remember a single SampleSetLine equates to the context of a single QCBatchItem 
+  or of a single sdiworkitem Test object. As these items may have multiple sdidata 
+  Datasets, when updating columns of the sdidata Dataset, both datasets would 
+  have their columns updated.</p>
+        <p>Notice that you may define separate upload rules for both Standard and Unknown 
+  SampleSetLines. However, if you want the same upload for both Standard and Unknown 
+  Components, you must express it in both collections. </p>
+        <p>
+            <img src="../../images/empower/image042.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>Other examples include uploading any standard system suitability data to a sdidata column if appropriate</p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadSampleSetLinetoasdidataitemResult">Upload SampleSetLine to a sdidataitem Result</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the SampleSetLine can be uploaded to a result on the sdidata Dataset.</p>
+        <p>Shown below is the upload of the Empower Runtime to a sdidataitem result on 
+the current dataset.</p>
+        <p>The current dataset is mapped to the SampleSetLine.
+  In AQC mode, this is any sdidata record that is associated with the QCBatchItem. 
+  In Candidate mode, this is any sdidata record in the chosen sdiworkitem Test. 
+</p>
+        <p>The specified parameter and paramtype are first located on any sdidataitem 
+  of the <u>Current</u> Dataset. If found the result is simply updated. If not, 
+  then a new sdidataitem is automatically added to the first Current procedural 
+  dataset.</p>
+        <p>Notice that you may define separate upload rules for both Standard and Unknown 
+  SampleSetLines. However, if you want the same upload for both Standard and Unknown 
+  Components, you must express it in both collections. </p>
+        <p>
+            <img src="../../images/empower/image043.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>�<img src="../../images/empower/image044.PNG" alt="" /></p>
+        <p>Other examples include uploading any calculated Sample field to a sdidata result.</p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadResultfieldtoasdidataitemResult">Upload
+Result field to a sdidataitem Result</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the Empower Result object can be uploaded to a result on the sdidata 
+  Dataset.</p>
+        <p>The specified parameter and paramtype are first located on any sdidataitem 
+  of the current dataset. If found, the result is simply updated. If not, 
+  then a new sdidataitem is automatically added to the first procedural 
+  dataset.</p>
+        <p>The Result object in Empower is the analysis of an entire chromatographic trace. 
+  In addition to containing peaks, the result object very commonly has calculated 
+  custom fields in Empower. Any of these custom fields may be uploaded as results. 
+  Furthermore, the result object also has access to any of the Empower information 
+  stored at the injection, or injection channel objects. Therefore, any of this 
+   information can be uploaded here with the result 
+object.</p>
+        <p>The result object gets created for each Injection. When performing multiple 
+  injections per SampleSetLine, each injection is automatically uploaded as an 
+  additional replicate.</p>
+        <p>
+            <img src="../../images/empower/image046.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>
+            <img src="../../images/empower/image047.PNG" alt="" />
+        </p>
+        <p>Other examples include:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading the Injection DateAcquired date to the sdidata result.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>
+      Uploading any calculated Result field to a sdidata result. Examples may 
+        include:
+      <p style="margin-left: 1em">Total Impurities</p><p style="margin-left: 1em">% Impurities</p><p style="margin-left: 1em">Maximum PeakHeight</p></td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadPeakfieldtoasdidataitemResult">Upload Peak
+field to a sdidataitem Result</a></b> </td>
+            </tr>
+        </table>
+        <p>Any field of the Peak object can be uploaded to a result on the sdidata Dataset.</p>
+        <p>The result field of the Empower Peak object should be uploaded as a result 
+  of the sdidataitem.</p>
+        <p><b>This is the only map</b> that the Empower Connector requires. By default, 
+  it is assumed that the Peak's Amount column is the result field to use. Alternatively, 
+  a different field can be used.</p>
+        <p>Shown below is the upload of the Peak Amount column to the
+sdidataitem result.</p>
+        <p>The system will automatically associate PeakName to either
+the LabVantage ParamID, or Parameter Alias.</p>
+        <p>The result object gets created for each Injection. When performing multiple 
+  injections per SampleSetLine, each injection is automatically uploaded as an 
+  additional replicate.</p>
+        <p>
+            <img src="../../images/empower/image048.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>
+            <img src="../../images/empower/image049.PNG" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadPeakfieldtoasdidataitemcolumn">Upload Peak
+field to a sdidataitem column</a></b> </td>
+            </tr>
+        </table>
+        <p>Any other field of the Peak object can be uploaded to a column on the sdidataitem 
+  for the result.</p>
+        <p>This is commonly done as you may want to associate other
+Peak information like Peak Height, Width, and/or Area with the data in LIMS.</p>
+        <p>Shown below is the upload of the Units to the Entered Units column of the sdidataitem 
+  Result record.</p>
+        <p>
+            <img src="../../images/empower/image050.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>
+            <img src="../../images/empower/image051.PNG" alt="" />
+        </p>
+        <p>Other examples include:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Uploading the Height, %Area, or any other Peak field include custom fields.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Adding these Peak attributes as a separate sdidataitem record. See <a href="#UploadPeakfieldtoanewdidataitemResult">Upload Peak field to a new sdidataitem 
+      Result</a>.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="UploadPeakfieldtoanewdidataitemResult">Upload Peak
+field to a new sdidataitem Result</a></b> </td>
+            </tr>
+        </table>
+        <p>Any peak field can be uploaded to an alternate sdidataitem Result. </p>
+        <p>This is commonly done as one may want to associate other Peak information like 
+  Peak Height, Width, and/or Area with the data in LIMS. But, not as in the prior 
+  section as a user column, but as a separate sdidataitem result. The advantage 
+  of this approach is that you may now define parameter or specification limits 
+  for this additional information about the peak.</p>
+        <p>Shown below is the upload of the Peak's Area into a separate sdidataitem result.</p>
+        <p>You will need to specify the Parameter Type to store this
+Peak attribute into.</p>
+        <p>
+            <img border="0" id="63" src="../../images/empower/image052.PNG" alt="" />
+        </p>
+        <p>The upload rule helper can be used to create the upload rule. This helper is available through the ellipsis button to the right of the field.</p>
+        <p>
+            <img border="0" width="505" height="142" id="Picture 66" src="../../images/empower/image053.PNG" alt="" />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="UploadingPeakOptions">Uploading
+Peak Options</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>As part of the Upload section of the Policy you may direct the behavior of 
+  the upload with regard to different peak types.</p>
+        <p>Shown below is the Peak PropertyList of the Policy.</p>
+        <p>
+            <img src="../../images/empower/image054.PNG" alt="" />
+        </p>
+        <p>The different properties are discussed below</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"> <b>Property</b></td>
+                <td class="linesblk"> <b>Description</b></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Missing Peak Text</td>
+                <td class="lines"> 
+      When an expected peak expressed in the Processing method is not detected, 
+        it is missing.
+      <p>This property allow you to configure what should be uploaded in this 
+        case. Typically this may upload a 0 value. Alternatively, you may configure 
+    this to upload the text: Missing.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> 
+      Unknown Peaks    </td>
+                <td class="lines"> During processing often unidentified peaks are detected. 
+      As these are not matched with the Components of the Processing methods these 
+      peaks have no name. 
+      <p>These properties control how the interface should handle Unknown peaks</p><table style="margin-left: 1em;" border="1" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc"><strong> Property Name </strong></td><td bgcolor="#dcdcdc"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Save Unknown Peaks</td><td>This Yes/No property indicates if you wish to upload the 
+      unknown peaks.</td></tr><tr align="left" valign="top"><td>Unknown Peak Prefix</td><td>When uploading unknown peaks, this property is used to 
+      help name the the new sdidataitem parameter for the uploaded peak along 
+      with the Handling Rule property.</td></tr><tr align="left" valign="top"><td>Handling Rule</td><td>When uploading unknown peaks this property indicates how 
+      the new sdidataitem ParamID is named. Options include:
+              <p style="margin-left: 2em">AppendSequence: which causes a 3 digit e.g. 
+                _001 peak number to be appended to the Unknown Peak Prefix.</p><p style="margin-left: 2em">AppendRT: which causes the RetentionTime the 
+            peak is detected to be appended to the Unknown Peak Prefix.</p></td></tr><tr align="left" valign="top"><td>Unknown Peak Result Column</td><td>If uploading unknown peaks, this property indicates which 
+      column of the peak object contains the data  you want to upload. </td></tr><tr align="left" valign="top"><td>Unknown Peak Upload Rule</td><td>Rule for uploading unknown peaks.</td></tr><tr align="left" valign="top"><td>Threshold Level</td><td>Often noise can be detected as a peak. These small peaks 
+      should not be uploaded.
+              <p>This property indicates a threshold level for which if you have a value 
+            above then the peak will be uploaded.</p></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Save Unmatched Peaks</td>
+                <td class="lines"> Often the LabVantage Parameter List does not contain all 
+      the parameters matching the processing Method, or often additional named 
+      peaks are determined during reprocessing when extra peaks are detected. 
+      <p>This Yes/No property indicates if you wish to automatically create additional 
+        sdidataitems using the newly discovered peaks. When this happens, the 
+        peak name becomes the ParamID.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Handling Released Results</td>
+                <td class="lines">When re-posting results that have already been released, this property determines whether to:
+      <table style="margin-left: 1em;" border="1" cellpadding="2" cellspacing="0"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc"><strong> Property Name </strong></td><td bgcolor="#dcdcdc"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Generate an Error</td><td>An error occurs and the upload is aborted (default).</td></tr><tr align="left" valign="top"><td>Ignore</td><td>The results already released are ignored and hence untouched. The rest of the results to be uploaded proceed as expected.</td></tr><tr align="left" valign="top"><td>Override</td><td>Override any results that are already Released, EnterDataItem is called with the overridereleasedflag = "Y".</td></tr></tbody></table></td>
+            </tr>
+        </table><a name="Translation"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Translation</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If you have installed the Empower software on an operating system that does not use English, this can result in field and value identifiers that are also not English. If this is the case, create entries for each identifier that LabVantage will be sending and map it to the language values used by your Empower software. Here is an example:</p>
+        <p>
+            <img src="../../images/empower/translation.png" width="408" height="200" alt="" />
+        </p>
+        <p>Refer to the LabVantage installation guide for more information about this kind of translation.</p>
+        <p>&#160;</p>
+        <p><a name="EmpowerConfiguration"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Empower Configuration</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EmpowerCustomColumnSetup">Empower Custom Column Setup</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>To support this Empower Connector, there are a number of custom fields required 
+  to be defined in each Empower Project. The mandatory custom fields are enumerated below. These are here for verification of the setup steps that are included in the installation guide.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"> <b>Name</b></td>
+                <td class="linesblk"> <b>Field Type</b></td>
+                <td class="linesblk"> <b>Type, Width, &amp; Source</b></td>
+                <td class="linesblk"> <b>Description</b></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_PolicyNode</td>
+                <td class="lines"> SampleSet</td>
+                <td class="lines"> Text, 80, Keyboard</td>
+                <td class="lines"> During the download of a new SampleSetMethod, the user 
+      chooses a download rule, which equates to a Policy node ID. This is recorded 
+      in the SampleSet to define how the SampleSet is to be uploaded.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_LIMSQCBatchID</td>
+                <td class="lines"> SampleSet</td>
+                <td class="lines"> Text, 40, Keyboard</td>
+                <td class="lines"> During the download of a new SampleSetMethod, this records 
+      the ID of the QCBatch, either which was downloaded in AQC mode, or created 
+      in Candidate Mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_LIMSID</td>
+                <td class="lines"> Sample</td>
+                <td class="lines"> Text, 40, Keyboard</td>
+                <td class="lines"> During the download mapping, every SampleSetLine mapped 
+      records either the SampleID or the ReagentLotID for that line. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_SDCID</td>
+                <td class="lines"> Sample</td>
+                <td class="lines"> Text, 20, Keyboard</td>
+                <td class="lines"> During the download mapping, for the SampleSetLine, an 
+      indicator if the eu_LIMSID is either a Sample or ReagentLot</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_UploadFlag</td>
+                <td class="lines"> Sample</td>
+                <td class="lines"> Boolean, Keyboard</td>
+                <td class="lines"> During the download mapping, for the SampleSetLine, an 
+      indicator that the SampleSetLine is not to have its results uploaded </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_LIMSDataSetKey</td>
+                <td class="lines"> Sample</td>
+                <td class="lines"> Text, 200, Keyboard</td>
+                <td class="lines"> During the download mapping, for the SampleSetLines that 
+      are mapped, this is the link(s) to the sdidata records that are associated 
+      with this SampleSetLine.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> eu_ExcludeFlag</td>
+                <td class="lines"> Sample</td>
+                <td class="lines"> Boolean
+<p>Default=No</p><p>Translation </p><p>0=No</p><p>1=Yes</p><p>Keyboard</p></td>
+                <td class="lines"> An indicator in the Base SampleSetMethod that suggest that 
+      this Inject Samples SampleSetLine should not be mapped. Typical use is that 
+      position 1 of the SampleSetMethod may be for an Injection Blank and no sample 
+      should be mapped to this position.</td>
+            </tr>
+        </table>
+        <p>Shown above are the recommended and default field names. Recognizing that different Empower projects already 
+  have standard naming conventions, you are free to name these custom fields as 
+  you desire. In such a case, you will need to modify the EmpowerPolicy and link your custom name to the modified field names. Pay attention to the use of upper and lower case letters.</p>
+        <p>Shown below is the section from the Empower Policy that
+defines the map to the Empower custom fields.</p>
+        <p>
+            <img src="../../images/empower/image055.PNG" alt="" />
+        </p>
+        <p>In the special case of the eu_PolicyNode custom field, the name of this custom 
+  field must be expressed in the Empower Client configuration files (see <a href="#DownloadUploadApplicationConfiguration">Download/Upload Application Configuration</a>).</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DownloadUploadApplicationConfiguration">Download/Upload Application Configuration</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>All LabVantage applications including the Toolkit applications are built around 
+  the LOM. This saves all the configuration data and log files to the Application 
+  Data folder. On Windows Vista and 7 this is locates in "Program Data\LABVNTAGE\" 
+  on the root drive. On Windows 2003 server and XP this is "Documents and 
+  Settings\All Users\Application Data\LabVantage\" on the root drive.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SOMConfigHelper.exe">LOMConfigHelper.exe</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The LabVantage download and upload applications need to be configured to communicate with 
+  the LabVantage server. A helper application LOM Config Helper may be used 
+  to configure these properties (this will be installed by the LOM and will be 
+  present in the LOM installation directory). This is shown below.</p>
+        <p>
+            <img src="../../images/empower/image056.PNG" alt="" />
+        </p>
+        <p>Left to right, the following is shown</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"> <b>Property</b></td>
+                <td class="linesblk"> <b>Description</b></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Protocol</td>
+                <td class="lines"> This is the protocol to communicate to LabVantage. Typically 
+      should be "https".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Port</td>
+                <td class="lines"> This is the port to communicate to LabVantage. Typically 
+      should be "443".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Server</td>
+                <td class="lines"> This is the name of the server where LabVantage is installed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Application</td>
+                <td class="lines"> This is the name of the LabVantage application given during installation in the LabVantage Console.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> 
+      Database
+    </td>
+                <td class="lines"> If supplied, this is the database for signing onto LabVantage 
+      for both the download and upload application. If this value is blank, the user must 
+      fill in the database when these applications are launched. 
+      <p>See <a href="EmpowerConnector.htm#Authentication">Authentication</a>.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Validate button</td>
+                <td class="lines"> Used to confirm the database name entered</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Username</td>
+                <td class="lines"> If supplied, this is the username for signing onto LabVantage 
+      for either the download or upload application. If this is blank, the user must 
+      fill in the username. 
+      <p>When set to [windowsuser] the windows user name is automatically substituted.</p><p>When set to [empoweruser] the Empower user name is automatically substituted.</p><p>See <a href="EmpowerConnector.htm#Authentication">Authentication</a>.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Password</td>
+                <td class="lines"> If supplied, this is the password for signing onto LabVantage 
+      for either the download or upload application. If blank, the user must 
+      fill in the password. 
+      <p>See <a href="EmpowerConnector.htm#Authentication">Authentication</a>.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Encrypt button</td>
+                <td class="lines"> Encrypts the password when saved to the underlying configuration file. If the password is not encrypted, it will be stored as plain text.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Test button</td>
+                <td class="lines"> Checks the combination of server properties 
+      an username/password can signon to LabVantage</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Save</td>
+                <td class="lines"> Save all changes to the underlying LabVantage.props 
+      configuration file</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Cancel button</td>
+                <td class="lines"> Exit the application without saving properties.</td>
+            </tr>
+        </table>
+        <p>The application updates/creates a LabVantage.props file in
+the Application Data directory. By default every LabVantage application
+including the Empower Toolkit Applications that use the LOM use a single
+LabVantage.props property file.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EmpowerDownloadpropsandEmpowerUploadprops">EmpowerDownload.props and EmpowerUpload.props</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The EmpowerDownload.props file is used to configure the download application. 
+  The EmpowerUpload.props file is used to configure the upload application. These 
+  files contain various settings/properties that must be configured for operation.</p>
+        <p>The properties defined in these files are:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"> <b>Property</b></td>
+                <td class="linesblk"> <b>Description</b></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> PropertiesFile</td>
+                <td class="lines"> Reference to another file name that stores the connection 
+      properties that are managed by the SOMConfigHelper.exe. This can be changed 
+      if you do not wish to use the global settings.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Debug</td>
+                <td class="lines"> An indicator if you wish to enable Debug mode ("Y"or 
+      "N").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> UseConsole</td>
+                <td class="lines"> Used for debugging (writes to .NET console).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Page</td>
+                <td class="lines"> This is the URL for the startup page for the Download or 
+      Upload application.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> EmpowerLoginPrompt</td>
+                <td class="lines"> Set to Y to show the Empower Login Prompt.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> PolicyNodeColumn</td>
+                <td class="lines"> This is the name of the SampleSet custom field that contains 
+      the EmpowerPolicy node. Typically this is eu_PolicyNode.</td>
+            </tr>
+        </table>
+        <p>As mentioned above you may wish the Toolkit applications to use different LabVantage 
+  connection settings. You can do this by copying the LabVantage.props and manually 
+  modifying the settings , e.g., changing user details, and then setting the PropertiesFile 
+  setting to the name of the new file.</p>
+        <h3>Connect to Alternate LabVantage LIMS systems</h3>
+        <p>To connect the Empower connector to an alternative Labvantage LIMS system define an alternative logon properties file for the Empower Download and Empower Upload applications (such as LABVANTAGE_[project].props). </p>
+        <p>This logon props file name can include the following expressions:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Expression</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Project</td>
+                <td class="lines"> The Empower Project.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Schema</td>
+                <td class="lines"> The Empower Schema.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> System</td>
+                <td class="lines"> The Empower System.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Type</td>
+                <td class="lines"> The Empower Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">User</td>
+                <td class="lines"> The Empower User.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> PolicyNode</td>
+                <td class="lines">The LIMS policy node for the Empower Policy.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LABVANTAGEEventService">LabVantage Event Service</a></span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The LabVantage Event Service is an infrastructure for allowing listeners (e.g. 
+  listen for file system changes) and pollers (e.g. poll for instrument like balance 
+  on network) to trigger specific events on a Windows server. Is is designed to allow this kind of polling on any type of system. For the Empower Connector, this polls Empower for new signoffs and then automates the upload.</p>
+        <p>The LabVantage Event Service should be installed only on a single Empower server 
+  for each Empower configuration. If the Empower system is small with a single 
+  client then the Event Service could be installed on the single client instead.</p>
+        <table>
+            <tr align="left" valign="top">
+                <td> <img src="../../images/empower/image062.PNG" alt="" /></td>
+                <td>&#160;</td>
+                <td> When launched, the LabVantage Event Service is shown in the system tray.</td>
+            </tr>
+        </table>
+        <p>Right mouse on this icon opens a menu that can start or stop 
+  the service, modify the service configuration, or exit thus shutting down this application leaving the service running.</p>
+        <p>
+            <img border="0" width="174" height="78" id="Picture 72" src="../../images/empower/image063.jpg" alt="" />
+        </p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LABVANTAGEEventServicePollingProperties">LabVantage 
+      Event ServicePolling Properties</a></b> </td>
+            </tr>
+        </table>
+        <p>When using the Show Configuration option of the LabVantage Event Service, 
+  the following window is opened. These configurations should have been made during the installation.</p>
+        <h4>OnSignOff Event:</h4>
+        <div style="margin-left: 2em">
+            <p><b><img border="0" width="624" height="191" id="Picture 16" src="../../images/empower/image064.jpg" alt="" /></b>
+            </p>
+            <p>The signoffEvent is used when a signoff is detected by the signoff poller. 
+    Properties of this event include </p>
+            <table>
+                <tr align="left" valign="top">
+                    <td> <b>Property</b></td>
+                    <td> <b>Description</b></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td> application</td>
+                    <td> Full path and name of the application to launch. Typical applications 
+        are: 
+        <p>ArgumentLogger.exe: Used to simply test the polling by logging the 
+          arguments that are passed.</p><p>EmpowerUpload.exe: (default) Used to call the upload application to 
+          upload results to LabVantage</p></td>
+                </tr>
+            </table>
+        </div>
+        <h4>Poller:</h4>
+        <div style="margin-left: 2em">
+            <p>
+                <img border="0" width="624" height="177" id="Picture 19" src="../../images/empower/image065.jpg" alt="" />
+            </p>
+            <p>You may modify the properties of the Poller by selecting
+Pollers in the tree, and examining the properties of the SignOffPoll poller.</p>
+            <p>The signoff poller works by establishing a connection to a master project. 
+    From this master project the poller gets access to all other projects in the 
+    system.</p>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Property</b>
+                    </td>
+                    <td class="linesblk"><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        eventname
+      </td>
+                    <td class="lines"> name of event to fire when signoff found (mandatory). 
+      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        password
+      </td>
+                    <td class="lines"> Empower password (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        username
+      </td>
+                    <td class="lines"> Empower username (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        rootprojectname
+      </td>
+                    <td class="lines"> The parent project to use to get all projects (mandatory). 
+      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        schemaname
+      </td>
+                    <td class="lines"> Empower Schema Name (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        systemname
+      </td>
+                    <td class="lines"> Empower System Name (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        typename
+      </td>
+                    <td class="lines"> Empower Type Name (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        database
+      </td>
+                    <td class="lines"> Empower Database (mandatory). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        debug
+      </td>
+                    <td class="lines"> Y for debug mode and N (default) for no debug. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        policynodecolumn
+      </td>
+                    <td class="lines"> Custom sample level column that holds the policy node 
+        (defaults to eu_PolicyNode). </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        projectpollinterval
+      </td>
+                    <td class="lines"> 
+        The interval between viewing signoffs in projects. Defaults to 100 
+          (ms) and can be set to -1 to never wait between projects.
+      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        signoffsendinterval
+      </td>
+                    <td class="lines"> 
+        The interval between calling the event to send signoffs. Defaults to 
+          100 (ms) and can be set to -1 to never wait between events.
+      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        triggsignoffmask
+      </td>
+                    <td class="lines"> Mask on the signoff reason to choose which signoff will 
+        cause the upload of the results.&#160; This mask includes both the signoff 
+        number and reason exactly as shown in the Empower Signoff reason column.&#160; 
+        Possible masks include: 
+        <p>*Level 1*Approved*: Specifically on an approval on signoff level #1.</p><p>Level2*: Specifically any signoff from signoff level #2.</p><p>*Approved*: Specifically an approval from either signoff level #1 or 
+          #2.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        userfield
+      </td>
+                    <td class="lines"> Field from where the signoff poll determines the user 
+        of record.&#160; This user of record is recorded against all results as 
+        the sdidataitem.analystid.&#160; Options include: 
+        <p>SignoffUser: User executing either the triggering signoff, or&#160; 
+          the usersignoff if the Usersignoffmask property is supplied.</p><p>This will default to the SignoffUser if not supplied.</p><p>Future growth permits use if specifying alternative Result object user 
+          columns. E.g. SampleSet Acquiring User</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        usersignoffmask
+      </td>
+                    <td class="lines"> 
+        When supplied, this mask against the signoff reason is used to locate 
+          an alternate signoff to determine the user of record.&#160; This mask 
+          (similar to the triggeringsignoffmask property) includes both the signoff 
+          number an d reason exactly as shown in the Empower Signoff reason column.
+        <p>If blank the user who filled in the triggeringsignoffmask is used.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> 
+        defaultpolicynode
+      </td>
+                    <td class="lines"> Used for testing, when the policy node field is empty. 
+        Not to be used in production. </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DeterminingtheEmpowerConnectionProperties">Determining the Empower Connection Properties</a></b> </td>
+            </tr>
+        </table>
+        <p>In configuration of these signoff polling properties, you need to supply the 
+  Empower SchemaName, SystemName, TypeName and Database properties. For some, 
+  knowing what values to use here may be a challenge. As a shortcut to determine 
+  these values, you can use the Info Panel from the Download application accessed 
+  with the following steps.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">1.</td>
+                <td> Open the Download Application properties file (EmpowerDownload.props) 
+      and modify the DEBUG property to Y. During normal operation you should 
+      have this set to N to maximize performance.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">2.</td>
+                <td> Sign on to Empower using the root project you intend to use for the polling.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">3.</td>
+                <td> Launch the Download Application from the Toolkit menu.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">4.</td>
+                <td> Open the application menu by clicking the LabVantage mountains icon on the top left corner 
+      of the window.
+      <p><img src="../../images/empower/image066.PNG" alt="" /></p></td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">5.</td>
+                <td> Click the Show Info Panel menu item.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">6.</td>
+                <td> 
+      Examine the property values on the Arguments tab shown below (this tab 
+        shows arguments passed into the application).
+      <p><img src="../../images/empower/image067.PNG" alt="" /></p><p>You may map the values shown in this window to the properties required 
+        by the Signoff poller as follows:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Signoff Polling property <b>rootprojectname</b> is shown above as 
+            <b>Project</b></td></tr><tr align="left" valign="top"><td>•</td><td>Signoff Polling property <b>schemaname</b> is shown above as <b>Schema</b></td></tr><tr align="left" valign="top"><td>•</td><td>Signoff Polling property <b>systemname</b> is shown above as <b>System</b></td></tr><tr align="left" valign="top"><td>•</td><td>Signoff Polling property <b>typename</b> is shown above as <b>Type 
+            Name</b></td></tr><tr align="left" valign="top"><td>•</td><td>Signoff Polling property <b>database</b> is shown above as <b>Database 
+            Alias</b></td></tr></table><p>It is also important to note that the password in the Poller cannot be 
+        empty (in Empower it can allow you to connect with a blank password). 
+        Therefore you must enter your normal Empower password.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="LightweightQCBatchforEmpower"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Lightweight QC Batch for Empower</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>"Lightweight QC Batch" is an abbreviated <a href="../aqc/qcbatches.htm">QCBatch</a> 
+  that mirrors the position sequence of an Empower SampleSet. &#160; The term 
+  "lightweight" denotes that this QCBatch does not use a QCMethod. Therefore, 
+  no AQC calculations, evaluations, or review &#160;is required.&#160; It is used 
+  only to track the order of Samples as they were processed by Empower.</p>
+        <p>Lightweight QC Batch is used in Candidate mode (selection of samples to include 
+  in the SampleSetMethod is left to the discretion of the chromatographer), thus 
+  permitting the chromatographer to choose qualified Sample Tests to be added 
+  to the Empower SampleSetMethod. While a full QCBatch is not used in Candidate 
+  mode, the system will automatically create a QCBatch representing the generated 
+  SampleSetMethod.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

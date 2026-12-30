@@ -1,0 +1,2330 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|System Tools">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Configuration Transfer Tools (CTT)</title>
+        <meta name="description" content="Describes the Configuration Transfer Tool, which exports/imports LabVantage entities between databases." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Configuration Transfer Tools (CTT)</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExportingFeatures">Exporting Features</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExportingSDCs">Exporting SDCs</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExportingSDIs">Exporting SDIs</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#WorkingwithTransferPackages">Working 
+ with Transfer Packages</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CTTANTTasks">CTT ANT Tasks</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExportingItemsfromtheWebPageDesigner">Exporting 
+                      Items from the Web Page Designer</a> </p>
+                                                <p class="index2"><a href="#OverviewofNodeHierarchyExport">Overview 
+                      of Node Hierarchy Export</a> </p>
+                                                <p class="index2"><a href="#ExportingPages">Exporting Pages</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExportingPageTypesElementsGizmoTypesStepDefinitionsandLayouts">Exporting 
+                      Page Types, Elements, Gizmo Types, Step Definitions, and 
+                      Layouts</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExportingGizmos">Exporting Gizmos</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExportingWorkflowDefinitions">Exporting 
+          Workflow Definitions</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ImportingItems">Importing Items</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The Configuration Transfer Tool (CTT) is a set of integrated tools distributed 
+ throughout <a name="PRODUCT_NAME"></a>LabVantage:</p>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To export SDCs and SDIs... 
+        <p style="margin-left: 1em;"> Use the "Export" sidebar operation on the SDC List page and SDI List 
+ pages, respectively. For simple transfers with few RI implications (such 
+ as when transferring Actions), use this with the "Adhoc" option. 
+ For simple transfers with more complex RI considerations, (such as when 
+ transferring Protocols), use this with the "Export Script" 
+ option. Both of these options are described in <a href="#ExportingFeatures">Exporting 
+ Features</a>, <a href="#ExportingSDCs">Exporting SDCs</a>, and <a href="#ExportingSDIs">Exporting 
+ SDIs</a>.</p><p style="margin-left: 1em;"> To import data, use the Import page on the target as described in 
+          <a href="#ImportingItems">Importing Items</a>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To export anything in the database (SDCs, SDIs, tables, table columns), 
+ or export a large number of items... 
+        <p style="margin-left: 1em;"> Create a Transfer Package using System Admin 
+          → System Tools → 
+          Transfer Package, as described in <a href="#WorkingwithTransferPackages">Working 
+ with Transfer Packages</a>. This excels at transferring collections 
+ of data.</p><p style="margin-left: 1em;"> To import data, use the Import page on the target as described in 
+          <a href="#ImportingItems">Importing Items</a>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p>To export Web Page Designer items (Pages, Page Types, and Elements)...</p>
+                        <p style="margin-left: 1em;"> Use the "Export" button on the relevant List page in the Web Page 
+ Designer, as described in <a href="#ExportingItemsfromtheWebPageDesigner">Exporting 
+ Items from the Web Page Designer</a>.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> 
+        To deal with projects that require data synchronization and other procedural 
+ activities...
+        <p style="margin-left: 1em;">Develop an ANT script to run from the source 
+ system and another for the target system. Execute the scripts from System 
+ Admin → System Tools → 
+          Run Ant. If you are familiar with ANT, this is described in <a href="#CTTANTTasks">CTT ANT 
+ Tasks</a> and the <a href="cttanttasks.htm">CTT ANT Task Reference</a>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To import any exported item from the <a name="PRODUCT_NAME"></a>LabVantage interface... 
+        <p style="margin-left: 1em;">Use System Admin → System Tools 
+          → Import, as described in <a href="#ImportingItems">Importing 
+ Items</a>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To compare SDCs between two databases... 
+        <p style="margin-left: 1em;">Use the <a href="compareconfig.htm">Compare Configurations Tool</a> 
+          in System Admin → System Tools 
+          → Compare Configurations.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To modify system-wide options... 
+        <p style="margin-left: 1em;">Use the <a href="../sysconfig.htm#ConfigurationTransferOptions">System 
+ Configuration Transfer Options</a> in System Admin → 
+          System → Configuration.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="10">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+        To view events logged during the transfer...
+        <p style="margin-left: 1em;"> Use System Admin → System Tools 
+          → Transfer Log. </p></td>
+                </tr>
+            </table>
+            <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+                <tr>
+                    <td>
+                        <table width="490" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td width="67" align="center" valign="top">
+                                    <p style="margin-top: 1.5em;">
+                                        <img src="../../images/base/warnicon.jpg" width="40" height="35" />
+                                    </p>
+                                </td>
+                                <td width="423">
+                                    <p style="margin-top: 0em;margin-bottom: 0.5em;">You must export 
+ from and import to the same DBMS.</p>
+                                    <p style="margin-top: 0em;margin-bottom: 0.5em;"> For example, if 
+ you export files from an Oracle DBMS, you must import them back 
+ into Oracle. Similarly, if you export from an MS SQLServer DBMS, 
+ you must import them back into SQLServer. You can not transfer 
+ files between Oracle and SQLServer.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+                <tr>
+                    <td>
+                        <table width="490" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td width="67" align="center" valign="top">
+                                    <p style="margin-top: 0.5em;"> <img src="../../images/base/warnicon.jpg" width="40" height="35" /></p>
+                                </td>
+                                <td width="423">
+                                    <p style="margin-top: 0em;margin-bottom: 0.5em;">You must export 
+                from and import to the same LabVantage version.</p>
+                                    <p style="margin-top: 0em;margin-bottom: 0.5em;"> For example, if 
+                you export files from a LabVantage 8.0.0 database, you must import 
+                them into another LabVantage 8.0.0 database. </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+                <tr>
+                    <td>
+                        <table width="490" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td width="67" align="center" valign="top">
+                                    <p style="margin-bottom: 0.5em;">
+                                        <img src="../../images/base/warnicon.jpg" width="40" height="35" />
+                                    </p>
+                                </td>
+                                <td width="423">
+                                    <p style="margin-top: 0em;">You can export only from the local machine.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="ExportingFeatures"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Exporting Features</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Exporting is more complex than importing. When setting up an export, you 
+ specify what you want to export, how to export it, and how it will be imported. 
+ After you complete the export, you just do the import... and the export file 
+ does what you told it to do. </p>
+            <p>Here's an overview of export features, listed in the order of how complex 
+ each feature is to use (complexity is proportional to power):</p>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Export</b>
+                        </p>
+                        <p>The "Export" operation in List pages is used to export selected SDCs 
+          and SDIs. It works with an RSet containing a list of selected items. 
+          Note that exporting an SDC in a given component development mode excludes 
+          columns from different components.</p>
+                        <p>When you export an SDC, there are no options. When you export an SDI, 
+ there are two Export options... "Adhoc" and "Export Script":</p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 4em;margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="15">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td><b>Adhoc</b>
+                        <p>"Adhoc" lets you define a single set of options for exporting 
+ SDIs for an SDC (a la carte). This generates an XML file called an "Export 
+ Package", which contains data produced by the export, as well as 
+ directives concerning how the data will be imported into the target 
+ database. This is what you will be importing, i.e., the deliverable.</p>
+                        <p>Example:</p>
+                        <table style="margin-top: -0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.5em;margin-bottom: 0em;margin-left: 0.75em;">Workitem 
+ SDC</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Workitem-A; 
+ Workitem-B; Workitem-C</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Roles </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Force 
+ Update </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Sync 
+ Data Model</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Adhoc exports are good for quick, simple transfers that do not require 
+ a great deal of control over the export process. However, without adequate 
+ data model knowledge, Adhoc exports may lead to RI issues on import. 
+ For more complex exports requirring high degrees of control, Export 
+ Scripts are more suitable (below).</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td><b>Export Script</b>
+                        <p>"Export Script" lets you define multiple sets of options 
+ for exporting SDIs. This generates an XML file called an "Export 
+ Script" (also a deliverable), which contains the definition of 
+ how to export SDIs for an SDC. Unlike "Adhoc", this is reusable. 
+ For example, you can run an Export Script from a button, or in a Transfer 
+ Package (next item).</p>
+                        <p>An "Export Script" defines how a given SDI (or set of SDIs) 
+ for an SDC is exported. The set of SDIs is defined by the [export.rsetid] 
+ property. An Export Script contains a set of "Export Steps" 
+ that define the data to be exported. This data may be tables for the 
+ current SDC and/or other SDC/SDI data.</p>
+                        <p>For a given SDC, you <a href="../maint/sdcs.htm#Exports">define an Export Script 
+ in the SDC Maintenance page</a> for the relevant SDC. </p>
+                        <p>Example: </p>
+                        <table style="margin-top: -0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.5em;margin-bottom: 0em;margin-left: 0.75em;">Workitem 
+ SDC</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Script</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Full 
+ Workitem-A</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Workitem_A </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Parameter Lists in Workitem_A </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Parameters in Workitem_A </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Partial 
+ Workitem-B</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Parameters in Workitem_B</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Force 
+ Update </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Partial 
+ Workitem-C</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Specifications in Workitem_C</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+                </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Sync 
+ Data Model</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Transfer Package</b>
+                        </p>
+                        <p>A "Transfer Package" can export anything in the database, 
+ and define how to do each export. For SDIs, a Transfer Package can also 
+ run Export Scripts. Use this to transfer a large number of items.</p>
+                        <p>A "Transfer Package" defines an export for a set of data, 
+ and comprises a set of Export Steps that define the data to be exported. 
+ This data may be SDC/SDI data and/or specific tables. The data that 
+ is exported is defined in the "Transfer Steps" in the form 
+ of queries, categories, keyids and keyfiles. The Transfer Package also 
+ defines the location of the export file(s). A Transfer Package contains 
+ one or more "Transfer Steps" that define the export of an 
+ SDI and/or table.</p>
+                        <p>Example: </p>
+                        <table style="margin-top: -0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left">
+                                    <p style="margin-top: 0.5em;margin-bottom: 0em;margin-left: 0.75em;">Transfer 
+ Package </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Transfer 
+ Item 1</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Action 
+ SDC</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ KeyId1 List from AddSDI Action</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Run 
+ Export Script 007</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Transfer 
+ Item 2</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">WebPageProperty 
+ table</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ properties for WebPage-A, WebPage-B, WebPage-C</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Run 
+ Export Script 008</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Transfer 
+ Item 3</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">User 
+ SDIs having the "Tech" Role</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Departments for these Users</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left">
+                                    <p style="margin-top: 0.4em;margin-bottom: 0em;margin-left: 0.3em;">Transfer 
+ Item 4</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">SDIDataItem 
+ table</p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="center" valign="top">
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160; 
+              </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20">&#160;</td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="center">
+                                    <p style="margin-top: 0em;margin-bottom: 0em;display: block;">
+                                        <img src="../../images/base/menucorner.jpg" width="18" height="18" />
+                                    </p>
+                                </td>
+                                <td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="400" align="left">
+                                    <p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Export 
+ Transform Value and KeyId1 List</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Ant Script</b>
+                        </p>
+                        <p>Ultimately flexible, this lets you build and run an Ant script to export 
+ anything in the database. As an extension of the Transfer API, a set 
+ of <a href="cttanttasks.htm">Ant Tasks</a> is provided for use when 
+ writing the script. </p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="ExportingSDCs"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Exporting SDCs</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportSDCWizardOverview"></a>Export SDC Wizard Overview</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Click the Export operation on the SDC List. The Export Wizard guides you 
+    through the process.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/ctt/ctt_sdcexport001.png" width="603" height="172" />
+                    </td>
+                </tr>
+            </table>
+            <p><b>Wizard Flow:</b>
+            </p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>&#160;</td>
+                    <td>Review Selections</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>&#160;</td>
+                    <td>Set files options.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>3.</td>
+                    <td>&#160;</td>
+                    <td>Run export.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportSDCWizardDetail"></a>Export SDC Wizard Detail</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Review Selections</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_sdcexport002.png" width="539" height="357" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p><b>Review</b> </p>
+                        <p style="margin-left: 2em;margin-top: 0em">Review your changes before 
+          proceeding.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b><a name="SetFileOptions"></a>Set File Options</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_sdcexport003.png" width="536" height="356" />
+                                </td>
+                            </tr>
+                        </table>
+                        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><b>Option</b>
+                                </td>
+                                <td class="linesblk"><b>Description</b>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Enter the name of the export file</td>
+                                <td class="lines"> This is the name of the exported zip file. The 
+              maximum file size is set by the "Maximum Download File Size" 
+              in <a href="../sysconfig.htm#FileManagement">System Configuration 
+              → Miscellaneous Options → File Management</a>. </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Log import</td>
+                                <td class="lines">This creates a log on the target database (TransferLog 
+              table). You can define this as a system-wide setting using the <a href="../sysconfig.htm#ConfigurationTransferOptions">System 
+              Configuration Transfer Options</a>. Also, logs can be imported using 
+              the "Import Logs" option in the SiteMap.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Requires ESig . . .</td>
+                                <td class="lines">During the import, you can require an ESig operation. 
+              You can define this as a system-wide setting using the <a href="../sysconfig.htm#ConfigurationTransferOptions">System 
+              Configuration Transfer Options</a>.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Check for file modifications on 
+              import</td>
+                                <td class="lines"> Setting this option will direct the import process 
+              to check if the file has been changed. 
+              <p>Note that all files will be checked if the target database 'blocks' 
+                changed files. You can define this as a system-wide setting using 
+                the <a href="../sysconfig.htm#ConfigurationTransferOptions">System 
+                Configuration Transfer Options</a>.</p><p>Note that all files will generate a checksum element independent 
+                of this option.</p></td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Create an ANT file</td>
+                                <td class="lines">This creates an ANT file to use in an ANT import 
+              script. Essentially, the ANT file mimics the manual export process.</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b><a name="RunExport"></a>Run Export</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_sdcexport004.png" width="535" height="358" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p><b>Export Complete</b> indicates the export was successful. The file 
+          is downloaded through the browser to its specified download location.</p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="ExportingSDIs"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Exporting SDIs</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportSDIWizardOverview"></a>Export SDI Wizard Overview</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Click the Export operation on the SDI List. The Export Wizard guides you 
+    through the process.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/ctt/ctt_sdiexport001.png" width="513" height="173" />
+                    </td>
+                </tr>
+            </table>
+            <p><b>Wizard Flow:</b>
+            </p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td>&#160;</td>
+                    <td>Review Selections</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td>&#160;</td>
+                    <td>Set export options.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>3.</td>
+                    <td>&#160;</td>
+                    <td>Set file options.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>4.</td>
+                    <td>&#160;</td>
+                    <td>Run export.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportSDIWizardDetail"></a>Export SDI Wizard Detail</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Review Selections</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_sdiexport002.png" width="539" height="356" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p><b>Review</b> </p>
+                        <p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding. </p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b><a name="SDIExportOptions"></a>Set Export Options</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_sdiexport003.png" width="539" height="357" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p><b>Export Script</b> </p>
+                        <p style="margin-left: 2em;margin-top: 0em;">"Standard Export Scripts" 
+          for each SDC are defined in the relevant SDC Maintenance page's "Export 
+          Scripts" detail as shown in <a href="../maint/sdcs.htm#Exports">SDCs 
+          → Supporting Functions → Exports</a>, and you can determine 
+          the behavior of the script by examining it as shown. In general, most 
+          OOB scripts provide a basic level of export capability, although more 
+          comprehensive export is available for some SDCs. See <a href="#EnhancedSDIExportScripts">Enhanced 
+          SDI Export Scripts</a> for more information.</p>
+                        <p style="margin-left: 0em;margin-top: 0em;"><b>Adhoc Export</b>
+                        </p>
+                        <div style="margin-left: 2em">
+                            <p>
+                            </p>
+                            <p>Data are always added to the Export Package from the "primary" table. 
+            Additionally, these options are available:</p>
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                    <td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b>
+                                    </td>
+                                    <td height="10">&#160;</td>
+                                    <td class="lines" height="10"> Exporting details of SDCs does not 
+                export the referenced items themselves. The appropriate foreign 
+                keys (referenced items) must exist on the target system in order 
+                for the import to succeed. See <a href="#ExportFKrelatedtables">Export 
+                FK related tables</a> below.</td>
+                                </tr>
+                            </table>
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                    <td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b>
+                                    </td>
+                                    <td height="10">&#160;</td>
+                                    <td class="lines" height="10"> Records from the SDINote and SDIAttribute 
+                tables are automatically included.</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><b>Export Options</b>
+                                </td>
+                                <td class="linesblk"><b>Description</b>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Detail tables</td>
+                                <td class="lines">Detail tables are D-type links defined by the SDC 
+              you are exporting.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">SDIxxx detail tables</td>
+                                <td class="lines">SDI detail tables are associated with other SDCs. 
+              They are not defined in the SDC you are exporting.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB"> Roles 
+              <p>Categories</p></td>
+                                <td class="lines">Roles and Categories export data in the SDIRole 
+              and CategoryItem tables, as well as data in the parent Role and 
+              Category tables.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB"><a name="ExportFKrelatedtables"></a>FK 
+              related tables</td>
+                                <td class="lines"> 
+              Foreign key tables 
+                contain data from foreign key-related SDCs. They are F-type links 
+                defined by the SDC you are exporting.
+              <p>Foreign key exports 
+                use relationships defined in SDCLink and SDCDetailLink tables. 
+                For example, if the Param SDC is added as a foreign key link for 
+                the ParamListItems detail table, the Parameters for a Parameter 
+                List are exported when the foreign key link is set.</p></td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Security details</td>
+                                <td class="lines"> Controls whether or not these Security details 
+              are exported: 
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Security columns (securitydepartment, securityuser and securityset)</td></tr><tr align="left" valign="top"><td>•</td><td>Security SDIXXX tables (sdisecuritydepartment and sdisecurityset)</td></tr><tr align="left" valign="top"><td>•</td><td>FK links to Department, User and LV_SecuritySet</td></tr></table></td>
+                            </tr>
+                        </table>
+                        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><b>Flush Options</b>
+                                </td>
+                                <td class="linesblk"><b>Description</b>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">SDI</td>
+                                <td class="lines">Flushes the entire SDI from the target before any 
+              new records are imported.
+              <p>In order to use this option, the import must be done in the LabVantage 
+                application. The import cannot be done using a CTT Ant Task, as 
+                this option uses the DeleteSDI Action (which allows all SDC Rules 
+                associated with the delete process to be honored).</p></td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Detail tables</td>
+                                <td class="lines">Detail table records on the target system will be 
+              flushed before they are imported ensuring true synchronization.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">SDIxxx detail tables</td>
+                                <td class="lines">SDI detail table records on the target system will 
+              be flushed before they are imported.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Child SDIs</td>
+                                <td class="lines">Deletes any child SDC records that are associated 
+              with the SDI being imported.
+              <p>In order to use this option, the import must be done in the LabVantage 
+                application. The import cannot be done using a CTT Ant Task, as 
+                this option uses the DeleteSDI Action (which allows all SDC Rules 
+                associated with the delete process to be honored).</p><p>Child SDC records are identified by finding all SDCs with a foreign 
+                key link with a delete rule of "delete" back to the 
+                SDC being imported, i.e.,</p><p style="margin-left: 1em">SELECT sdcid FROM sdclink WHERE linksdcid = '[currentSDC]' AND 
+                linktype='F' AND deleteflag = 'D'</p></td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB"> Roles 
+              <p>Categories</p></td>
+                                <td class="lines">Roles and Categories records on the target system 
+              will be flushed before they are imported.</td>
+                            </tr>
+                        </table>
+                        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                                <td class="linesblk"><b>Other Options</b>
+                                </td>
+                                <td class="linesblk"><b>Description</b>
+                                </td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Force update</td>
+                                <td class="lines">
+              When importing, if 
+                an item exists on the target, this overwrites the existing entry; 
+                otherwise, it ignores the update.
+              <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b></td><td height="10">&#160;</td><td class="lines" height="10"><a name="ForceUpdateSpecs"></a>Tests 
+                    have revealed that exporting a Specification of version "Current" 
+                    with the "Force update" option set has the following effect: 
+                    <p>When you import the Specification and the existing overwritten 
+                      Specification is also "Current", the existing overwritten 
+                      Specification will be set to "Active".</p></td></tr></table></td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Force null update</td>
+                                <td class="lines">When importing, if an item exists on the target, 
+              this overwrites the existing entry only if it is NULL; otherwise, 
+              it ignores the update.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB">Exclude audit columns</td>
+                                <td class="lines">All columns are transferred unless this option is 
+              set. This excludes these columns from the export: CreateBy, CreateDt, 
+              CreateTool, ModBy, ModDt, ModTool, AuditSequence, 
+              and TraceLogId.</td>
+                            </tr>
+                            <tr align="left" valign="top" bgcolor="#FFFFFF">
+                                <td class="lines" bgcolor="#EBEBEB"><a name="Syncdatamodel">Sync data model</a>
+                                </td>
+                                <td class="lines">
+              When importing, this 
+                also transfers the data model for the SDC, thus synchronizing 
+                the target with the source. Note that updating the target tables 
+                results in a subsequent increase in import time.
+              <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b></td><td height="10">&#160;</td><td class="lines" height="10"><a name="PreventRecursiveExports"></a>To 
+                    prevent recursive exports, the export mechanism checks if 
+                    data has already been exported in the current export package. 
+                    This means that the same SDI will not appear more than once 
+                    in the same export file. <br />
+                    However, exercise caution when trying to export the same SDI 
+                    with varying levels of detail (such as first with primary 
+                    only, then next with detail tables). In this case, the second 
+                    export will not occur.</td></tr></table></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Set File Options</b> </p>
+                        <p>These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Run Export</b> </p>
+                        <p>This is the <a href="#RunExport">same as SDC exports</a>.</p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="EnhancedSDIExportScripts"></a>Enhanced 
+          SDI Export Scripts</span> </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>An ongoing effort is underway to provide more comprehensive export of SDIs, 
+    especially when they can be associated with many other SDIs. The Export Scripts 
+    for the SDCs listed below currently provide enhanced export capability:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>SDC</b>
+                    </td>
+                    <td class="linesblk"><b>Associated SDIs that are also exported:</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top" bgcolor="#FFFFFF">
+                    <td class="lines" bgcolor="#EBEBEB">Workitem</td>
+                    <td class="lines">Parameter Lists (WorkItemItem), Specifications (WorkItemItem), 
+        Workflows (SDIWorkflowRule), Forms (SDIFormRule), referenced Workitem 
+        Groups (WorkItemItem), and Child Test Methods.</td>
+                </tr>
+                <tr align="left" valign="top" bgcolor="#FFFFFF">
+                    <td class="lines" bgcolor="#EBEBEB">ProtocolSDC</td>
+                    <td class="lines">Product and Plan.</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="WorkingwithTransferPackages"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Working with Transfer Packages</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TransferPackageOverview"></a>Transfer Package Overview</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>A "Transfer Package" defines an export for a set of data, and comprises 
+ a set of Export Steps that define the data to be exported. This data may be 
+ SDC/SDI data and/or specific tables. The data that is exported is defined 
+ in the "Transfer Steps" in the form of queries, categories, keyids 
+ and keyfiles. The Transfer Package also defines the location of the export 
+ file(s).</p>
+            <p>You can use "Transfer Package Properties" to generalize your Transfer 
+ Package. Embed them in your Transfer Package by enclosing them in square brackets, 
+ e.g., [export.dir]. They will be evaluated when the transfer package is executed.</p>
+            <p>You can use these properties like variables and modify them when a Transfer 
+ Package is run. These properties cannot include or reference other properties.</p>
+            <p>A Transfer Package contains one or more "Transfer Steps" that define 
+ the export of an SDI and/or table. SDI and table exports assume a default 
+ filename unless explicitly defined. Transfer Steps define export and import 
+ order... this is significant when RI considerations are involved.</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="TransferPackageProcedures"></a>Transfer Package Procedures</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Create Transfer Package</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_transferpackage001.png" width="531" height="154" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p>Create a Transfer Package using <b>System Admin → System Tools 
+          → Transfer Package → Add</b>.</p>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Specify Transfer Steps</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_transferpackage002.png" width="786" height="368" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">&#160; </td>
+                    <td width="20">&#160;</td>
+                    <td> After saving the Transfer Package, the detail lets you add the "Transfer 
+        Steps":
+<p style="margin-bottom: 0em;"><b>Add Property</b> </p><p style="margin-left: 1em;margin-top: 0em;">Specify a Property Id and 
+          Value.</p><table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="5" bgcolor="#FFFFFF"><tr><td> <img src="../../images/ctt/ctt_transferpackage003.png" width="169" height="207" /></td></tr></table><p style="margin-bottom: 0em;"><b>Add SDI</b> </p><p style="margin-left: 1em;margin-top: 0em;">This defines SDI exports.</p><table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="5" bgcolor="#FFFFFF"><tr><td><img src="../../images/ctt/ctt_transferpackage004.png" width="672" height="508" /></td></tr></table><p style="margin-left: 1em;">Specify the SDC Id, Filename, and one of 
+          the following "Export criteria":</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="lines"><b>Export Criteria</b></td><td class="lines"><b>Description</b></td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB">By Keyid</td><td class="lines">List of SDI Key Ids.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB">By Category</td><td class="lines">Category associated with each SDI.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB">By Query</td><td class="lines">Explicit query with from, where and order by clauses.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB">By RSet</td><td class="lines">This is applicable only to export scripts and is 
+              not used in this interface.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB">Key File</td><td class="lines">Text file containing a list of SDI Key Ids.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Export Options</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB"> Export Script 
+              <p>Adhoc</p></td><td class="lines">The Export Options are the same as the <a href="#SDIExportOptions">SDI 
+              Export Options</a>.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Import Options</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="lines" bgcolor="#EBEBEB"> Standard Keys 
+              <p>Alternate Keys</p></td><td class="lines"> 
+              These options determine which key columns are used during the 
+                import for determining whether inserts or updates are performed.
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>"Standard Keys" performs inserts/updates on the 
+                    standard set of key columns as provided OOB.</td></tr><tr align="left" valign="top"><td>•</td><td> "Alternate Keys" performs inserts/updates on 
+                    an alternate set of key columns, which you select using the 
+                    dropdown. This option is intended to be used on SDCs that 
+                    have automatically-generated keys and an alternate set of 
+                    columns that uniquely identify any given record.</td></tr></table></td></tr></table><p style="margin-bottom: 0em;"><b>Add Table</b> </p><p style="margin-left: 1em;margin-top: 0em;">This defines table exports. 
+          Specify the Table Id and SQL statement:</p><table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="5" bgcolor="#FFFFFF"><tr><td> <img src="../../images/ctt/ctt_transferpackage005.png" width="538" height="356" /><p style="margin-bottom: 0em;"><b>Add Column</b> </p><p style="margin-left: 1em;">You can add a column only to a table 
+                or an SDI. The options are the same as the <a href="#SDIExportOptions">SDI 
+                Export Options</a>.</p><table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="5" bgcolor="#FFFFFF"><tr><td> <img src="../../images/ctt/ctt_transferpackage006.png" width="269" height="266" /></td></tr></table><p style="margin-bottom: 0em;"><b>Edit and Edit Script</b> </p><p style="margin-left: 1em;">"Edit" lets you edits the dialogs shown 
+                above. "Edit Script" lets you edit the XML.</p><p style="margin-bottom: 0em;"><b>Order Buttons</b> </p><p style="margin-left: 1em;">The up-arrow and down-arrow let you 
+                order the Transfer Steps. Remember that since Transfer Steps define 
+                export and import order, be aware of possible RI considerations.</p></td></tr></table></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;">
+                <tr align="left" valign="top">
+                    <td width="20">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <p><b>Run the Transfer Package</b> </p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_transferpackage007.png" width="528" height="175" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p>The "Run Transfer" button runs the export defined by the Transfer Package. 
+          The resulting wizard lets you review and update property values.</p>
+                        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <img src="../../images/ctt/ctt_transferpackage008.png" width="537" height="355" />
+                                </td>
+                            </tr>
+                        </table>
+                        <p>The file options are the <a href="#SetFileOptions">same options as 
+          SDC exports</a>.</p>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="CTTANTTasks"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          CTT ANT Tasks</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>This option provides the most power for defining exports, and is ideal for 
+    projects where a structured, repeatable process is required.</p>
+            <p>CTT ANT Tasks extend the standard ANT library of tasks. These scripts can 
+ be run from within <a name="PRODUCT_NAME"></a>LabVantage. Export wizards generate ANT scripts that can 
+ be combined into larger scripts. An added benefit is that these can be good 
+ learning aids.</p>
+            <p>Develop one ANT script to run from the source system, and another for the 
+ target system.</p>
+            <p><a name="PRODUCT_NAME"></a>LabVantage provides a wizard-driven utility to run ANT, accessible through 
+ System Admin → System Tools → 
+    Run Ant.<br /></p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ANTCustomTasksReference"></a>Reference</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>For a description of CTT ANT Tasks, see the <a href="cttanttasks.htm">CTT 
+ ANT Task Reference</a>.</p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="ExportingItemsfromtheWebPageDesigner"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Exporting Items from the Web Page Designer</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OverviewofNodeHierarchyExport"></a>Overview of Node Hierarchy Export</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p> As an example, exporting a Page produces 
+ the following results:</p>
+  When exporting items from the Web Page Designer, the export files retain node 
+ hierarchies. For example, exporting a Page produces the following results: 
+  <table style="margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0"><b>Exported Item</b></td><td>&#160;</td><td bgcolor="#C0C0C0"><b>Exported Files</b></td></tr><tr align="left" valign="top" height="2"><td /><td /><td /></tr><tr align="left" valign="top"><td><img src="../../images/propmerge/SampleMaintTree.jpg" width="218" height="194" /></td><td>&#160;</td><td><p><img src="../../images/propmerge/SampleMaintExportFiles.jpg" width="374" height="176" /></p></td></tr></table><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2" width="606"><tr align="left" valign="top"><td bgcolor="#C0C0C0"><b>Collapsed Structure of SampleMaintExport.xml</b></td></tr><tr align="left" valign="top" height="2"><td /></tr><tr align="left" valign="top"><td><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>All Nodes in Page Hierarchy Exported</b></td></tr></table><p>&lt;exportpackage&gt;</p><p style="margin-left: 2em;">&lt;sdi sdcid="WebPage"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpage"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpageproperty"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpagepropertytree"&gt;</p><p style="margin-left: 2em;">&lt;/sdi&gt;</p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="Generic" 
+ exists="merge" notexists="add"&gt;</p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="MaintenanceForm" 
+ exists="merge" notexists="add"&gt;</p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="advancedtoolbar" 
+ exists="merge" notexists="add"&gt;</p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="maint" 
+ exists="merge" notexists="add"&gt;</p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="templateselector" 
+ exists="merge" notexists="add"&gt;</p><p>&lt;/exportpackage&gt;</p><table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>No Nodes Exported</b></td></tr></table><p>&lt;exportpackage&gt;</p><p style="margin-left: 2em;">&lt;sdi sdcid="WebPage"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpage"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpageproperty"&gt;</p><p style="margin-left: 4em;">&lt;table tableid="webpagepropertytree"&gt;</p><p style="margin-left: 2em;">&lt;/sdi&gt;</p><p>&lt;/exportpackage&gt;</p></td></tr></table><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td>&#160;</td><td class="linesblk"><b>Expanded Structure of SampleMaintExport.xml with 
+        All Nodes in Page Hierarchy Exported</b><p>The numbers at the left segregate sections of the code.</p></td></tr><tr align="left" valign="top"><td>&#160;</td><td class="lines">&lt;exportpackage&gt;</td></tr><tr align="left" valign="top"><td class="linesblk"><b>1.</b></td><td class="lines"><p style="margin-left: 2em;"><b>COMMENT: SDC definition</b></p><p style="margin-left: 2em;">&lt;sdi sdcid="WebPage"&gt;</p></td></tr><tr align="left" valign="top"><td class="linesblk"><b>2.</b></td><td class="lines"><p style="margin-left: 4em;"><b>COMMENT: WebPage table definition</b></p><p style="margin-left: 4em;">&lt;table tableid="webpage"&gt;</p><p style="margin-left: 6em;">&lt;tabledef tableid="webpage"&gt;</p><p style="margin-left: 8em;"><b>COMMENT: One column definition exists 
+          for each column in the table. Column "webpageid" shown for example.</b></p><p style="margin-left: 8em;">&lt;coldef columnid="webpageid" datatype="C" 
+          pkflag="Y" nnflag="Y" columnlength="20" columntype="S" /&gt;</p><p style="margin-left: 6em;">&lt;/tabledef&gt;</p><p style="margin-left: 6em;">&lt;row forceupdate="Y"&gt;</p><p style="margin-left: 8em;"><b>COMMENT: One column value exists for each 
+          column in the table. Column "webpageid" with value "Sample Maint" shown 
+          for example.</b></p><p style="margin-left: 8em;">&lt;col name="webpageid" forceupdate="Y"&gt;SampleMaint&lt;/col&gt; 
+        </p><p style="margin-left: 6em;">&lt;/row&gt;</p><p style="margin-left: 4em;">&lt;/table&gt;</p></td></tr><tr align="left" valign="top"><td class="linesblk"><b>3.</b></td><td class="lines"><p style="margin-left: 4em;"><b>COMMENT: WebPageProperty table definition</b></p><p style="margin-left: 4em;">&lt;table tableid="webpageproperty"&gt;</p><p style="margin-left: 6em;">&lt;tabledef tableid="webpageproperty"&gt;</p><p style="margin-left: 8em;">&lt;coldef columnid="webpageid" datatype="C" 
+          pkflag="Y" nnflag="Y" columnlength="20" columntype="S" /&gt; <br />
+          &lt;coldef columnid="propertyid" datatype="C" pkflag="Y" nnflag="Y" 
+          columnlength="80" columntype="S" /&gt; <br />
+          &lt;coldef columnid="propertyvalue" datatype="C" pkflag="N" nnflag="N" 
+          columnlength="4000" columntype="S" /&gt;</p><p style="margin-left: 6em;">&lt;/tabledef&gt;</p><p style="margin-left: 4em;">&lt;/table&gt;</p></td></tr><tr align="left" valign="top"><td class="linesblk"><b>4.</b></td><td class="lines"><p style="margin-left: 4em;"><b>COMMENT: WebPagePropertyTree table definition</b></p><p style="margin-left: 4em;">&lt;table tableid="webpagepropertytree"&gt;</p><p style="margin-left: 6em;">&lt;tabledef tableid="webpagepropertytree"&gt;</p><p style="margin-left: 8em;">&lt;coldef columnid="webpageid" datatype="C" 
+          pkflag="Y" nnflag="Y" columnlength="20" columntype="S" /&gt; <br />
+          &lt;coldef columnid="propertytreeid" datatype="C" pkflag="Y" nnflag="Y" 
+          columnlength="20" columntype="S" /&gt; <br />
+          &lt;coldef columnid="elementid" datatype="C" pkflag="Y" nnflag="Y" columnlength="80" 
+          columntype="S" /&gt; <br />
+          &lt;coldef columnid="valuetree" datatype="T" pkflag="N" nnflag="N" columnlength="0" 
+          columntype="S" /&gt; <br />
+          &lt;coldef columnid="extendnodeid" datatype="C" pkflag="N" nnflag="N" 
+          columnlength="80" columntype="S" /&gt; <br />
+          &lt;coldef columnid="usersequence" datatype="N" pkflag="N" nnflag="N" 
+          columnlength="0" columntype="S" /&gt;</p><p style="margin-left: 6em;"> &lt;/tabledef&gt;</p><p style="margin-left: 6em;">&lt;row&gt;</p><p style="margin-left: 8em;"><b>COMMENT: One row exists for each propertytreeid 
+          (Generic, MaintenanceForm, advancedtoolbar, maint, and templateselector). 
+          "Maintenance Form " shown as an example.</b></p><p style="margin-left: 8em;">&lt;col name="webpageid"&gt;SampleMaint&lt;/col&gt; 
+          <br />
+          &lt;col name="propertytreeid"&gt;MaintenanceForm&lt;/col&gt; <br />
+          &lt;col name="elementid"&gt;pagedata&lt;/col&gt; <br />
+          &lt;col name="valuetree"&gt;[webpagepropertytree/SampleMaint_MaintenanceForm_pagedata_valuetree.xml]&lt;/col&gt; 
+          <br />
+          &lt;col name="extendnodeid"&gt;EditPage&lt;/col&gt; <br />
+          &lt;col name="usersequence"&gt;2&lt;/col&gt;</p><p style="margin-left: 6em;">&lt;/row&gt;</p><p style="margin-left: 4em;">&lt;/table&gt;</p></td></tr><tr align="left" valign="top"><td class="linesblk"><b>5.</b></td><td class="lines"><p style="margin-left: 2em;"><b>COMMENT: If you export all nodes in the 
+          Page hierarchy, there will be one definition for each propertytree. 
+          "MaintenanceForm" shown as an example. </b></p><p style="margin-left: 2em;">&lt;propertytree propertytreeid="MaintenanceForm" 
+          exists="merge" notexists="add"&gt;</p><p style="margin-left: 4em;">&lt;nodelist&gt;</p><p style="margin-left: 6em;"><b>COMMENT: One definition for each node. 
+          Edit Page shown as an example.</b></p><p style="margin-left: 6em;">&lt;node nodeid="EditPage" collapseancestor="false" 
+          includeancestor="true" includedescendsnts="false" extendsnodeid="EnterpriseLIMS" 
+          locked="false" exists="merge" notexists="add"&gt;</p><p style="margin-left: 8em;">&lt;propertylist exists="replace" notexists="add"&gt;</p><p style="margin-left: 10em;"><b>COMMENT: One definition for each property 
+          in propertylist. "Includes" shown as an example.</b></p><p style="margin-left: 10em;">&lt;property id="includes" type="collection"&gt;</p><p style="margin-left: 12em;">&lt;collection /&gt;</p><p style="margin-left: 10em;">&lt;/property&gt;</p><p style="margin-left: 8em;">&lt;/propertylist&gt;</p><p style="margin-left: 6em;">&lt;/node&gt;</p><p style="margin-left: 4em;">&lt;/nodelist&gt;</p><p style="margin-left: 2em;">&lt;/propertytree&gt;</p></td></tr><tr align="left" valign="top"><td>&#160;</td><td class="lines">&lt;/exportpackage&gt;</td></tr></table><p>As another example, a full export on an Element (all nodes) outputs a defnitiontree 
+ file (containing the definition of each Property List), and a valuetree file 
+ (containing the definitions for each node, similar to section 5 above). The 
+ file containing all nodes (maintexportfull.xml in the example below) contains 
+ the definition and value for each row in the PropertyTree table.</p><table style="margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#C0C0C0"><b>Exported Item</b></td><td>&#160;</td><td bgcolor="#C0C0C0"><b>Exported Files</b></td></tr><tr align="left" valign="top" height="2"><td /><td /><td /></tr><tr align="left" valign="top"><td><img src="../../images/propmerge/SampleMaintElementTree.jpg" width="193" height="110" /></td><td>&#160;</td><td><p><img src="../../images/propmerge/SampleElementExportFiles01.jpg" width="188" height="113" /></p></td></tr></table><p>As you would expect, exporting only the "CustomMaintElement" node 
+ would result in a single XML file containing the values for that node, again 
+ similar to section 5 above</p><p>In addition to these examples, each of the many export options (described 
+    below) generates files that supply the level of detail required to import 
+    the file.&#160;</p><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportingPages"></a>Exporting Pages</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Click the Export button on the Page List.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_pageexport001.png" width="783" height="151" /></td></tr></table><p> The Export Wizard guides you through the process.</p><p><b>Wizard Flow:</b></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>&#160;</td><td>Review Selections.</td></tr><tr align="left" valign="top"><td>2.</td><td>&#160;</td><td>Set export options.</td></tr><tr align="left" valign="top"><td>3.</td><td>&#160;</td><td>Set file options.</td></tr><tr align="left" valign="top"><td>4.</td><td>&#160;</td><td>Run export.</td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td><p><b>Review Selections</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_pageexport002.png" width="538" height="357" /></td></tr></table><p><b>Review</b></p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td><p><b><a name="WPDExportOptions"></a>Set Export Options</b></p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><p><img src="../../images/ctt/ctt_pageexport003.png" width="538" height="357" /></p><p>When "Export Page Type, Element and Layout nodes heirarchies 
+                (Notes)" is checked the following additional options are 
+                available.</p><p><img src="../../images/ctt/ctt_pageexport004.png" width="537" height="355" /></p></td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160; </td><td><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> If the item (Element, Page Type 
+              or Layout) exists on the target system do you want to: 
+              <p>&#160;</p></td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> This determines treatment of 
+              Property Lists defining Elements, Page Types, and Layouts associated 
+              with the Page: 
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the node without making modifications to it 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the target node and discard any modifications made 
+                    there 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.&#160;</p></td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export Roles and Export Categories</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">Exporting Roles or Categories 
+              exports the link from the Page to the Roles and Categories, not 
+              the Roles and Categories themselves. The import will succeed only 
+              if the source Roles and Categories exist on the target system. If 
+              you are unsure whether the Roles and Categories exist on the target 
+              system, do not choose either of these options.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export PageType, Element and Layout 
+              node hierarchies</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"><p>When checked, exports all nodes as shown in the example SampleMaintExport.xml 
+                above. This also offers these override options:</p><p>If an Element, Page Type, or Layout node exists on the target 
+                system do you want to:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the node without making modifications to it 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the target node and discard any modifications made 
+                    there 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.&#160;</p></td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#FFFFFF">Do not export the Generic Layout 
+              (sitemap)</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">In general, you will not want 
+              to modify the entire sitemap of the target system when importing 
+              a page. Leaving this option checked will ensure that any Generic 
+              Layout nodes do not get exported.</td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td><p><b>Set File Options</b> </p><p>These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td><p><b>Run Export</b> </p><p>This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportingPageTypesElementsGizmoTypesStepDefinitionsandLayouts"></a>Exporting 
+          Page Types, Elements, Gizmo Types, Step Definitions, and Layouts</span> 
+          (Collectively known as Property Trees)</h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Click the Export button on the relevant List page.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport001.png" width="607" height="139" /></td></tr></table><p> The Export Wizard guides you through the process.</p><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td><p><b>Review Selections</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport002.png" width="538" height="355" /></td></tr></table><p><b>Review</b></p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td><p><b>Choose Export Type:</b></p><p><img src="../../images/ctt/ctt_ptemlyexport003.png" width="539" height="357" /></p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160; </td><td width="20"><table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#DCDCDC"><span style="color: #000000"><b>a.</b></span></td></tr></table></td><td><p><b>Full</b> </p><p>This will export the PropertyTree including all nodes and the definition. 
+          If the Property Tree already exists on the target system, you have the 
+          following options:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> (Custom) nodes and nodes you 
+              have created will get Replaced on the target.<br />
+              All other nodes will get added only if they are missing.</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> All customizations on the source 
+              system will be replicated on the target system but the OOB Product 
+              properties on the target system will be left intact. This is the 
+              preferred option, particularly when transferring between potentially 
+              different versions of the product so as not to destroy the integrity 
+              of the target system.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Replace all target nodes</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">This will replace the entire node 
+              hierarchy on the target system, including all OOB Product properties.</td></tr></table><p><b>Review</b> </p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding. </p><p><b>Set File Options</b></p><p style="margin-left: 2em;margin-top: 0em;">These are the <a href="#SetFileOptions">same 
+          options as SDC exports</a>.</p><p><b>Run Export</b></p><p style="margin-left: 2em;margin-top: 0em;">This is the <a href="#RunExport">same 
+          as SDC exports</a>.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160;</td><td width="20"><table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#DCDCDC"><span style="color: #000000"><b>b.</b></span></td></tr></table></td><td><p><strong>Definition</strong></p><p>This will export only the property definition of the Property Tree. 
+          This is useful when a new property has been added to the definition 
+          that needs to be transferred to a target system, but where pproperty 
+          values themselves need not be transferred.</p><p><b>Review</b> </p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+        proceeding. </p><p><b>Set File Options</b></p><p style="margin-left: 2em;margin-top: 0em;">These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p><p><b>Run Export</b></p><p style="margin-left: 2em;margin-top: 0em;">This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr><tr align="left" valign="top"><td width="20">&#160; </td><td width="20"><table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#DCDCDC"><span style="color: #000000"><b>c.</b></span></td></tr></table></td><td><p><b>Nodes:</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport004.png" width="538" height="356" /></td></tr></table><p>By default, only (Custom) nodes and nodes that you have created yourself 
+          will be replaced on the target system. All Product nodes on the target 
+          system will be left intact.</p><p>The alternative strategy is to apply either of the following two options 
+          to ALL nodes that you select:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> Ignore the node without making 
+              modifications to it</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> All nodes in the target item 
+              remain unchanged.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Replace the target node and discard 
+              any modifications made there</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">All nodes in the exported items 
+              replace all of the target's nodes.</td></tr></table></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p style="margin-left: 0em;margin-top: 0em;"><b>Choose the nodes to export:</b></p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport005.png" width="536" height="357" /></td></tr></table></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p><b>Set File Options</b></p><p style="margin-left: 2em;margin-top: 0em;">These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p><b>Run Export</b></p><p style="margin-left: 2em;margin-top: 0em;">This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160; </td><td width="20"><table style="margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#DCDCDC"><span style="color: #000000"><b>d.</b></span></td></tr></table></td><td><p><b>For Property Exports:</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport006.png" width="538" height="355" /></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> If a property exists on the target 
+              system do you want to:</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> 
+              This determines what happens when the exported Property and target 
+                Property have the same identifier:
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the target property 
+                    <p style="margin-left: 1em"> Leave the target Property unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the target property 
+                    <p style="margin-left: 1em">Replace the target Property with 
+                      the exported Property.&#160;</p></td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p style="margin-left: 0em;margin-top: 0em;"><b>Choose the Properties 
+          to export:</b></p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_ptemlyexport007.png" width="538" height="354" /></td></tr></table></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p><b>Set File Options</b></p><p style="margin-left: 2em;margin-top: 0em;">These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p></td></tr><tr align="left" valign="top"><td width="20">&#160;</td><td width="20">&#160;</td><td><p><b>Run Export</b></p><p style="margin-left: 2em;margin-top: 0em;">This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportingGizmos"></a>Exporting 
+          Gizmos</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Click the Export button on the Gizmo List page.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_gizmoexport_001.png" width="761" height="205" /></td></tr></table><p> The Export Wizard guides you through the process.</p><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td><p><b>Review Selections</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_gizmoexport_002.png" width="542" height="362" /></td></tr></table><p><b>Review</b></p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td><p><b><a name="GizmoExportOptions"></a>Set Export Options</b></p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><p><img src="../../images/ctt/ctt_gizmoexport_003.png" width="542" height="362" /></p><p>When "Export Gizmo Node Dependencies" is checked the 
+                following additional options are available.</p><p><img src="../../images/ctt/ctt_gizmoexport_004.png" width="542" height="362" /></p></td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160; </td><td><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> If the Gizmo (GizmoDef) exists 
+              on the target system do you want to: 
+              <p>&#160;</p></td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> This determines treatment of 
+              the Gizmo definitions: 
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the GizmoDef without making modifications to its 
+                    definition 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the GizmoDef with the new definition 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.&#160;</p></td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export Roles and Export Categories</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">Exporting Roles or Categories 
+              exports the link from the Gizmo, not the Roles and Categories themselves. 
+              The import will succeed only if the source Roles and Categories 
+              exist on the target system. If you are unsure whether the Roles 
+              and Categories exist on the target system, do not choose either 
+              of these options.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export Gizmo Node Dependencies</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> 
+              When checked, exports all nodes as shown in the example SampleMaintExport.xml 
+                above. This also offers these override options:
+              <p>If an Gizmo node exists on the target system do you want to:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the node without making modifications to it. 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the target node with the new definition 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.</p><p style="margin-left: 1em">Note that this option replaces 
+                      all referenced Gizmo nodes on the target system for the 
+                      selected Gizmos. If this is not what you want to do, export 
+                      nodes individually using the Gizmo Types property tree export 
+                      wizard as shown in <a href="#ExportingPageTypesElementsGizmoTypesStepDefinitionsandLayouts">Exporting 
+                      Page Types, Elements, Gizmo Types, Step Definitions, and Layouts</a>.</p></td></tr></table></td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td><p><b>Set File Options</b> </p><p>These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td><p><b>Run Export</b> </p><p>This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExportingWorkflowDefinitions"></a>Exporting 
+          Workflow Definitions</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Click the Export button on the Workflow Definitions List page.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_workflowdefexport_001.png" width="599" height="178" /></td></tr></table><p> The Export Wizard guides you through the process.</p><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td><p><b>Review Selections</b> </p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_workflowdefexport_002.png" width="542" height="362" /></td></tr></table><p><b>Review</b></p><p style="margin-left: 2em;margin-top: 0em;">Review your changes before 
+          proceeding.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td><p><b><a name="GizmoExportOptions"></a>Set Export Options</b></p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><p><img src="../../images/ctt/ctt_workflowdefexport_003.png" width="542" height="362" /></p><p>When "Export Task Defs" is checked the following additional 
+                options are available.</p><p><img src="../../images/ctt/ctt_workflowdefexport_004.png" width="542" height="362" /></p><p>When "Export StepDef Node Dependencies" is checked 
+                the following additional options are available.</p><p><img src="../../images/ctt/ctt_workflowdefexport_005.png" width="542" height="362" /></p></td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20">&#160; </td><td><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> If the WorkflowDef exists on 
+              the target system do you want to:</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> This determines treatment of 
+              the Workflow definitions: 
+              <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the WorkflowDef without making modifications to 
+                    its definition 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the WorkflowDef with the new definition 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.&#160;</p></td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export Roles and Export Categories</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF">Exporting Roles or Categories 
+              exports the link from the Gizmo, not the Roles and Categories themselves. 
+              The import will succeed only if the source Roles and Categories 
+              exist on the target system. If you are unsure whether the Roles 
+              and Categories exist on the target system, do not choose either 
+              of these options.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB"> Export Task Defs</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> Tasks may take some of their 
+              properties from Step Definitions. When checked, this takes all node 
+              hierarchies from the referenced Step Definitions as well. This also 
+              offers these override options:
+<table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the TaskDef without making modifications to its 
+                    definition 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the TaskDef with the new definition 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.&#160;</p></td></tr></table></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Option</b></td><td class="lines" bgcolor="#EBEBEB">Export StepDef Node Dependencies</td></tr><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="lines" bgcolor="#FFFFFF"> Tasks may take some of their 
+              properties from Step Definitions. When checked, this takes all node 
+              hierarchies from the referenced Step Definitions as well. This also 
+              offers these override options: 
+              <p>If an StepDef node exists on the target system do you want to:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Ignore the node without making modifications to it. 
+                    <p style="margin-left: 1em"> All nodes in the target item 
+                      remain unchanged.</p></td></tr><tr align="left" valign="top"><td>•</td><td> Replace the target node with the new definition 
+                    <p style="margin-left: 1em">All nodes in the exported items 
+                      replace all of the target's nodes.</p><p style="margin-left: 1em">Note that this option replaces 
+                      all referenced StepDef nodes on the target system for the 
+                      selected Workflows. If this is not what you want to do, 
+                      export nodes individually using the Step Definition property 
+                      tree export wizard as shown in <a href="#ExportingPageTypesElementsGizmoTypesStepDefinitionsandLayouts">Exporting 
+                      Page Types, Elements, Gizmo Types, Step Definitions, and 
+                      Layouts</a>.</p></td></tr></table></td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td><p><b>Set File Options</b> </p><p>These are the <a href="#SetFileOptions">same options as SDC exports</a>.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td></tr></table></td><td><p><b>Run Export</b> </p><p>This is the <a href="#RunExport">same as SDC exports</a>.</p></td></tr></table><p>&#160;</p><div align="left"><p><a name="ImportingItems"></a> </p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Importing Items</span> </h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table></div><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Principles"></a>Import Wizard Overview</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><p>Regardless of what you exported, all imports are done through System Admin 
+    → System Tools → Import.</p><p><b>Wizard Flow:</b></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>&#160;</td><td>Choose file.</td></tr><tr align="left" valign="top"><td>2.</td><td>&#160;</td><td>Parse file.</td></tr><tr align="left" valign="top"><td>3.</td><td>&#160;</td><td>Run import.</td></tr></table><table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2"><tr height="27"><td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ImportWizardDetail"></a>Import Wizard Detail</span></h2></td><td class="subsectionrow2">&#160; </td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span></td></tr></table></td><td><p><b>Choose File</b> </p><table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td align="left" valign="top"><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_001.png" width="685" height="321" /></td></tr></table></td><td width="10"></td><td align="left" valign="top"><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_002.png" width="685" height="322" /></td></tr></table></td></tr></table><table style="margin-left: 1.5em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk" bgcolor="#DCDCDC" width="170"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Specify format of input file</td><td class="lines" bgcolor="#FFFFFF"> Format of the import file: 
+              <table style="margin-left: 1.5em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Format</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">CMT</td><td class="lines" bgcolor="#FFFFFF">ZIP file generated by <a href="../cmt/cmt_transfer.htm">CMT Transfer</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">CTT</td><td class="lines" bgcolor="#FFFFFF">XML or ZIP file (zip contents 
+                    are automatically extracted).</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Data File</td><td class="lines" bgcolor="#FFFFFF">Imports a file for use as 
+                    a <a href="../datafile/datafiledef.htm">Data File Definition</a>.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Choose the file to import</td><td class="lines" bgcolor="#FFFFFF">Client-side file to import (zip 
+              contents are automatically extracted). The maximum file size is 
+              set by the "Maximum Upload File Size" in <a href="../sysconfig.htm#FileManagement">System 
+              Configuration → Miscellaneous Options → File Management</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Commit scope<br />
+              (CTT only)</td><td class="lines" bgcolor="#FFFFFF"> Determines when data found in 
+              the import file are committed. In general, the broader the commit 
+              scope, the larger the transaction. However, a broader commit scope 
+              reduces the need for correct SDI ordering (for RI). 
+              <table style="margin-left: 1.5em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Scope</b></td><td class="linesblk"><b>Commits data...</b></td><td class="linesblk"><b>Comments</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Row</td><td class="lines" bgcolor="#FFFFFF">After each row.</td><td class="lines" bgcolor="#FFFFFF"> This is slow, but it is 
+                    useful for finding RI errors.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Table</td><td class="lines" bgcolor="#FFFFFF">After each table.</td><td class="lines" bgcolor="#FFFFFF">This assumes the correct 
+                    order of tables for RI.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">SDI</td><td class="lines" bgcolor="#FFFFFF">After each SDI block.</td><td class="lines" bgcolor="#FFFFFF">This assumes the correct 
+                    order of SDIs for RI.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">File</td><td class="lines" bgcolor="#FFFFFF">After each file.</td><td class="lines" bgcolor="#FFFFFF">This assumes the correct 
+                    order of files for RI, but this can lead to large transactions.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Import</td><td class="lines" bgcolor="#FFFFFF">At the end of all imports.</td><td class="lines" bgcolor="#FFFFFF">There is no assumption of 
+                    order, but this can lead to very large transactions.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Verbose log<br />
+              (CTT only)</td><td class="lines" bgcolor="#FFFFFF">Maximizes log contents.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Ignore missing Objects<br />
+              (CTT only)</td><td class="lines" bgcolor="#FFFFFF">Allow imports with unrecognized 
+              objects (such as additional columns not in the target database) 
+              to be imported without error. This is applicable only when the <a href="#Syncdatamodel">Sync 
+              data model</a> export option is not selected.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Ignore sequence checks<br />
+              (CTT only)</td><td class="lines" bgcolor="#FFFFFF">Ignores the implicit sequence 
+              checks and corrections/updates that are made in the target database 
+              to avoid clashes between sequence values found in the import data 
+              and existing sequence values in the target database. 
+              <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b></td><td height="10">&#160;</td><td class="lines" height="10">Use this option at your own risk. 
+                    Sequence values being imported may clash with existing sequences 
+                    in the target database, either immediately or in the future.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Regenerate Keys<br />
+              (CTT only)</td><td class="lines" bgcolor="#FFFFFF"> When importing SDIs that have 
+              <a href="../maint/sdcs.htm#KeyGeneration">Automatically-Generated 
+              Keys</a>, this option updates the imported SDI key to match the 
+              current sequence in the target database. 
+              <p>For example, if you import Sample S-090415-00001, this option 
+                has the following effect:</p><table style="margin-left: 1.5em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines" align="right">Option not 
+                    set:</td><td class="lines" bgcolor="#FFFFFF">If S-090415-00001 is not 
+                    found in the target database, it will be inserted. If found, 
+                    the imported key will be updated according to the forceupdate 
+                    and forcenullupdate settings specified for the export (see 
+                    <a href="#SDIExportOptions">Set Export Options</a>).</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines" align="right">Option set:</td><td class="lines" bgcolor="#FFFFFF">If the latest Sample in 
+                    the target database is S-090415-00011, the imported key is 
+                    updated to S-090415-00012.</td></tr></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#FFFFFF"><td class="linesblk" height="10" bgcolor="#DCDCDC"><b>NOTE:</b></td><td height="10">&#160;</td><td class="lines" height="10">The SDIData, SDIDataItem, SDIWorkItem, 
+                    and SDINote tables (which are imported with surrogate key 
+                    sequences) are automatically protected against a clash in 
+                    the target's sequence numbers. All incoming records with a 
+                    sequence are given the next sequence from the import database.</td></tr></table></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Select Message Type<br />
+              (Data File only)</td><td class="lines" bgcolor="#FFFFFF">Message Type for the imported 
+              file.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Process the file asynchronously<br />
+              (Data File only) </td><td class="lines" bgcolor="#FFFFFF"> By default, "Process the 
+              file asynchronously" is unchecked and "Validate only" 
+              is disabled. Clicking "Next" after uploading the file 
+              advances to the next step in the wizard.
+<p>Checking "Process the file asynchronously" adds the 
+                import to the ToDo List for asynchronous processing immediately 
+                after clicking "Next". All subsequent wizard steps are 
+                skipped.</p><p>When "Process the file asynchronously" is checked, 
+                the "Validate Only" option is enabled (below).</p></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Validate only<br />
+              (Data File only) </td><td class="lines" bgcolor="#FFFFFF"> When "Process the file asynchronously" 
+              is checked, checking "Validate only" only validates the 
+              file and does not actually run the processing rules for the file.</td></tr></table></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span></td></tr></table></td><td><p><b>Parse File</b> </p><table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td align="left" valign="top"><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_003_715x305.png" style="width: 715;height: 305;" /></td></tr></table></td><td width="10"></td><td align="left" valign="top"><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_004.png" width="540" height="135" /></td></tr></table></td></tr></table><p><b>For CTT Imports (left):</b></p><p style="margin-left: 1em">Enter notes for the log if desired. An import 
+          analysis is shown.</p><p><b>For Data File Imports (right):</b></p><p style="margin-left: 1em">The preview page is displayed if "Process the file asynchronously" 
+          is not checked. The wizard starts a validation check on the file synchronously. 
+          The validation check is set to run for 30 seconds. If the file to too 
+          large, the validation check returns a partial validation log.</p><p style="margin-left: 1em">A list of validation errors/warnings is displayed 
+          in the next page. In case only warnings appear, the "Next" 
+          button is enabled and you can proceed with processing by clicking "Next". 
+          You can optionally process asynchronously at this point.</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_004a.png" width="677" height="173" /></td></tr></table><p style="margin-left: 1em">If validation errors exist, the wizard prohibits 
+          processing. Only a "Finish" button is displayed.</p></td></tr></table><table border="0" cellspacing="0" cellpadding="2" style="margin-left: 0em;margin-top: 0em;margin-bottom: 0em;"><tr align="left" valign="top"><td width="20"><table border="0" cellspacing="0" cellpadding="2"><tr><td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td></tr></table></td><td><p><b>Run Import</b></p><table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td align="left" valign="top"><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_005.png" width="403" height="284" /></td></tr></table></td></tr></table></td><td width="10"></td><td align="left" valign="top"><table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/ctt/ctt_sdcimport_006.png" width="753" height="389" /></td></tr></table></td></tr></table><p>CTT Import is above left. Data File Import is above right. For Data 
+          Files, the Process Log is displayed when processing synchronously.</p></td></tr></table><table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-top: 0.5em;"><tr><td><table width="490" border="0" cellspacing="0" cellpadding="0"><tr><td width="67" align="center" valign="top"><p style="margin-top: 2em;"> <img src="../../images/base/warnicon.jpg" width="40" height="35" /></p></td><td width="423"> 
+              During an import, the CTT does not remove these SDI details from 
+                the target database if they did not exist on the exported database:
+              <table style="margin-top: 0.2em;margin-left: 1em;margin-bottom: 0.5em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>D-type links (such as ParamListItem).</td></tr><tr align="left" valign="top"><td>•</td><td>Reverse foreign-key links where the child is an SDC.</td></tr></table></td></tr></table></td></tr></table><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></div>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

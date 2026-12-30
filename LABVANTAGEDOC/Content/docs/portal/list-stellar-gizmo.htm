@@ -1,0 +1,519 @@
+<html>
+    <head><title>ListStellarGizmo</title>
+	<meta name="description" content="Describes how to configure the list gizmo for Stellar Portal dashboard pages using the ListStellarGizmo properties." />
+        <style type="text/css">
+			<!--.style2 {color: #FF0000}-->
+        </style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css">
+    </head>
+ <body>
+<a name="Introduction" id="Introduction"></a>
+<h1>Introduction to ListStellarGizmo</h1>	
+   <p>One of the page types available for inclusion in a client portal is the <a href="dashboard-stellar-page-type.htm">DashboardStellarPageType</a>. When a dashboard page is configured, you can include lists on the dashboard that display client data in columns and rows. The ListStellarGizmo is used to configure the default properties for these dashboard elements.</p>
+<a name="Example"></a>
+<h1>Example of a List Stellar Gizmo on a Dashboard</h1>
+ <p>This is an example of a List Stellar Gizmo populated with some data on a dashboard.</p>
+	 <p><img src="../../images/portal/liststellargizmo.png" alt="Example of a list Stellar gizmo on a dashboard page"/></p>
+<h1>ListStellarGizmo Properties</h1>	 
+<p>Navigate to System Admin &gt; Web Page Designer &gt; Stellar... and edit the ListStellarGizmo.</p>
+<p>The properties may be grouped into one of five collections. Editing a dashboard page  or editing this object will allow you to change the values for properties that are grouped as described in the table below. Some properties are not grouped. These will be described in the General Settings section. Those that are grouped are described in the subsequent sections.</p>
+<table border="1" cellspacing="2" cellpadding="2" summary="This table describes the property groups that can be configured for Stellar List pages.">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Group</p></th>
+      <th scope="col"><p>Description</p></th>
+    </tr>
+    <tr>
+      <td><p>Columns</p></td>
+      <td><p>The columns with their column headers that will contain data that is represented in the rows of this list gizmo.</p></td>
+    </tr>
+    <tr>
+      <td><p>Sorting</p></td>
+      <td><p>Options for allowing the user to click the column header and have the data sorted in the list.</p></td>
+    </tr>
+    <tr>
+      <td><p>Paging</p></td>
+      <td><p>Options for presenting the paging buttons in the bottom right area of the list.</p></td>
+    </tr>
+    <tr>
+      <td><p>More Action</p></td>
+      <td><p>Configuration of the hyperlink in the bottom left of the list. In the above example, this is shown as SEE ALL DRAFT REQUESTS</p></td>
+    </tr>
+    <tr>
+      <td><p>Row Operations</p></td>
+      <td><p>Each row can have one or more buttons allowing the user to navigate to a view or edit page as appropriate.</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="GeneralSettings"></a>
+<h1>General Settings</h1>
+<p>The first three properties you see are SDC, Datasource, and Title. The tables below describe these properties and provide an example of how you might configure them.</p>
+<table border="1" cellspacing="2" cellpadding="2">
+  <tbody>
+    <tr>
+      <th scope="col"><p>Property</p></th>
+      <th scope="col"><p>Description</p></th>
+      <th scope="col"><p>Example</p></th>
+    </tr>
+    <tr>
+      <td><p>SDC</p></td>
+      <td><p>System Data Collection. Choose the collection that holds the data for display in this list.  The rows in the list come from the Request SDC in this example.</p></td>
+      <td><p>Request</p></td>
+    </tr>
+    <tr>
+      <td height="64"><p>Datasource</p></td>
+      <td><p>Dashboards display data in gizmos by way of a datasource. This datasource and gizmo must both be added to a dashboard page. List gizmos must use an SDIListStellarDataSource.</p></td>
+	  <td><p>requestlistdatasource</p></td>
+    </tr>
+    <tr>
+      <td><p>Title</p></td>
+      <td><p>Identifier of this gizmo within the dashboard page</p></td>
+		<td><p>Requests</p></td>
+    </tr>
+    <tr>
+      <td><p>No Rows Text</p></td>
+      <td><p>Text string to be displayed when the datasource has no values to display.</p></td>
+      <td><p>No rows found</p></td>
+    </tr>
+    <tr>
+      <td><p>Selection Parameter</p></td>
+      <td><p>Creates a substitution variable that can be passed into another gizmo, such as a Chart Gizmo, for use as a input parameter to a datasource. This value is set when a row is clicked in the list.</p></td>
+      <td><p>selectedrequest</p></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<h1>Column Properties</h1>
+<p>These properties allow you to control how the data is displayed.</p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Column Source Type</p></td>
+      <td><p>Select an option: 
+        <ul>
+          <li>Primary or FK Column - Primary or foreign key column. A primary column will exist in the primary table of the SDC for this element. A foreign key column will exist in a table that has a column with a foreign key relationship established back to the primary table of the SDC for this element. By choosing this option, you will be able to select a column from the droplist for 'Primary Column Id' (the next property)</li>
+          <li>Nested SQL - Nested structured query language. A SQL statement that retrieves a value, which could be an aggregate value, from any table provided that there can be a relationship established back to one of the columns in the primary table.</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr valign="top" title="Only appears when Column Source Type is <b>Primary or FK Column</b>">
+      <td nowrap="" bgcolor="wheat"><p>Primary Column Id</p></td>
+      <td><p>Applies when the Column Source Type is <b>Primary or FK Column.</b> Offers a lookup of different columns that can be used to show data from the database.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Nested SQL (Must include primary table)</p></td>
+      <td><p>Applies when the Column Source is Nested SQL. This query must include a column from the primary table of the SDC for this element. Enter a SQL statement that returns a single value from the database.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Id / Alias (Do Not Change)</p></td>
+      <td><p>Displays when the Primary Column ID is chosen or is automatically assigned when the Nested SQL is entered. If no value appears, you can assign one. An alias value must be unique across all pages</p></td>
+    </tr>
+    <tr valign="top" title="Defaults to yes. Set to No to stop rendering the column.">
+      <td nowrap="" bgcolor="wheat"><p>Retrieve</p></td>
+      <td><p>Yes or No. Default is No. When set to No, this column is excluded from the query issued against the database.</p></td>
+    </tr>
+    <tr valign="top" title="Defaults to Yes. Set to No to hide column by default, but allow it to be shown when available.">
+      <td nowrap="" bgcolor="wheat"><p>Show</p></td>
+      <td><p>Yes or No. If set to No, this column cannot be viewed in the dashboard.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Title</p></td>
+      <td><p>Text to display as the column header. Different column titles (such as abbreviations) can be shown for desktop verses mobile mode.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Sortable</p></td>
+      <td><p>Yes or No. Yes allows the user to click the column header and have the data sorted by the data in this column.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Ref Type Id</p></td>
+      <td><p>Presents a drop-list of <a href="../maint/referencetypes.htm" title="Reference Type help topic">Reference Types</a> that have been defined in the system. If a Reference Type has icons defined for a set value, that icon can be displayed in place of the value. This assumes the Render Mode is set to Icon (below).</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Display Values</p></td>
+      <td><p>Retrieved values can be replaced with a display value. Separate each with a semicolon. For example, if the column contains the value "Pending Acceptance", you might want that shortened to "Pending". In such a case, you would enter Pending Acceptance=Pending. This must be an exact match. Partial strings and wild-cards cannot be used.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Render Properties</p></td>
+      <td><p>Because this is an extensive topic, it has a separate section in this article. See <a href="#RenderProperties">Render Properties</a>.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Translate Value</p></td>
+      <td><p>Select Yes or No. Yes will use the translation table to display the value in the user's language preference such as French, German, or others. See <a href="../maint/translations.htm">Translations</a>.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor="wheat"><p>Date Format</p></td>
+      <td><p>If this column displays dates or clock times, choose one of six options. This will be a one or two letter code. For date only, choose a one letter code. For date and time, choose a two letter code. Use "S" for short or "M" for medium. The first letter formats the date. The second letter formats the time. The droplist shows examples of the syntax that will be used according to the chosen code.</p></td>
+    </tr>
+  </tbody>
+</table>
+<a name="RenderProperties"></a>
+<h1>Render Properties</h1>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Mode</p></td>
+      <td><p>Select one of seven options. Your selection may reveal additional properties that relate to the mode.
+        <ul>
+          <li>Regular – Nothing special (default). All other rendering properties are hidden.</li>
+          <li>Avatar – Usually a person's profile picture.Could be a product's image. Reveals three other properties including Show As, Shape, and Text Color.</li>
+          <li>Dual Column – Concatenated values. Reveals Secondary Text and Inverted properties.</li>
+          <li>ProgressBar – A line with a portion coloredshowing a number amount out of a target. Reveals seven other properties.</li>
+          <li>Styled Text – Control size, bolding or italics when a condition is met. Allows you to set Display Rules.</li>
+          <li>Icon – Reveals a Show As property that controls additional options.</li>
+          <li>Chip – Textual values highlighted with a color and fill</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="No" bgcolor=""><p>Display Rules and Other Properties</p></td>
+      <td><p>For a more detailed breakdown of how these properties are applied to include examples, please see <a href="list-stellar-element.htm#RenderProperties">List Element Rendering Properties</a>.</p>
+		  <br />
+	    <table border="1">
+        <tbody>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Value (*=Default)</p></td>
+            <td><p>Enter a textual value. When a render mode supports a display rule, the first thing to decide is what values will trigger the render color, fill, or other style properties to apply. The rules will be processed until the first matching value is found. If no match is found, no formatting is applied. You might consider placing the asterisk (*) wildcard at the end of the list as a catch-all.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Color</p></td>
+            <td><p>Offers a lookup for specifying a hexadecimal HTML color code or or making a theme color classification choice.</p></td>
+          </tr>
+          <tr>
+            <td nowrap="" bgcolor=""><p>Fill</p></td>
+            <td><p>Select Yes or No. Yes applies the color as a background color when the display mode is Chip.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Width</p></td>
+            <td><p>Applies when the render mode is Chip. Sets the minimum width in pixels. If no width is set, each chip is sized according to the text width.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Show As</p></td>
+            <td><p>When the render mode is avatar, this can utilize an image that is attached to the displayed data (this SDI). Or, the avatar can be an image attached to a different data item (different SDI). In avatar mode, you will also choose the SDC Id of a different SDI when appropriate.</p>
+              <p>When the render mode is icon, this property allows you to select Ref Type, Exists, or Rules
+              <ul>
+                <li>Ref Type - The icon to be displayed is matched to a value found in the Ref Type ID specified above. </li>
+                <li>Exists - If any value exists in this column, an icon is displayed</li>
+                <li>Rules - Use value matching to determine which icon to display</li>
+              </ul>
+              </p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>SDC Id</p></td>
+            <td><p>When the render mode is avatar and the Show As is set to Attachment on different SDI, use this property to leverage a foreign key relationship with another SDC that has an attachment with an image to display.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Key Id1, Id2, Id3</p></td>
+            <td><p>When the render mode is avatar and the Show As is set to Attachment on different SDI, use this property to identify the primary key column in the primary table for the element's SDC. In some cases, you could be using a primary key that uses more than one column to generate the unique index. Key Id2 and Id3 are optional when this is not the case.. </p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Attachment Class</p></td>
+            <td><p>When the render mode is avatar, each record in a table could be assigned more than one attachment. Choose the attachment class that matches the class assigned to the image to be used as the avatar.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Shape</p></td>
+            <td><p>Choose Circular, Square, or Rounded. This will apply one of these three crop styles to the image or text.</p></td>
+          </tr>
+          <tr valign="top" title="Color of text when no image is shown">
+            <td nowrap="" bgcolor=""><p>Text Color</p></td>
+            <td><p>Applies when the mode is avatar and the Show As is text. Avatar mode can display text instead of an image. When the text is displayed, a color can be assigned.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Max Value (Fixed)</p></td>
+            <td><p>Applies when the mode is progress bar. You can optionally enter a maximum value or use a value that is computed by another column. To use a fixed maximum value, enter a number here. Progress will be computed as a percentage of the maximum.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Max Value (Column)</p></td>
+            <td><p>Applies when the mode is progress bar. You can either enter a fixed value above, or use a computed value from another column for the maximum. Progress will be calculated as a percentage of the maximum.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Show Empty as Zero</p></td>
+            <td><p>Yes or No. Applies when the mode is progress bar. If a number is not computed, should this be represented as zero? If Yes, zero progress is displayed in the bar.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Hide if Zero</p></td>
+            <td><p>Yes or No. Yes will show no progress bar when there is zero progress.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Show Value</p></td>
+            <td><p>Applies when mode is Progress Bar. Choose Yes, No, or As Percentage.
+            <ul>
+              <li>Yes - shows the raw value from this column on the bar</li>
+              <li>No - shows the progress bar only with no numbers on the bar</li>
+              <li>As Percentage - show the computed percentage complete out of 100%. For example, if the Max Value is 50 and this column returns a value of 40, the column will display 80% on the progress bar</li>
+            </ul>
+              </p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Max Width</p></td>
+            <td><p>Applies when the mode is progress bar. Sets the maximum width in pixels for the progress bar.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Icon</p></td>
+            <td><p>The icon to display when the Show As property is Exists.</p></td>
+          </tr>
+          <tr valign="top" title="Use [columnid] syntax to create secondary text line">
+            <td nowrap="" bgcolor=""><p>Secondary Text</p></td>
+            <td><p>Applies when the mode is dual column.                  This text will display in addition to the primary column data. This could be another column in the same table. For example, you might want to see Created By and Created Date as a dual column rather than as two separate columns. In that case, the primary column could be createby with the Secondary Text being [createdt]. Translation Context: See <a href="../maint/translations.htm#ContextTranslation">Context Translations</a>.</p></td>
+          </tr>
+          <tr valign="top" title="">
+            <td nowrap="" bgcolor=""><p>Inverted</p></td>
+            <td><p>Applies when the mode is dual column. Yes or No. When Yes, the Secondary Text is displayed first and bolded as the more prominent information. The Primary column is displayed on a second line in the same column.</p></td>
+          </tr>
+        </tbody>
+      </table></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<h1>Sorting</h1>
+<p>Allowing sorting will give the user more options for how the data is displayed.
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Enable User Sorting</p></td>
+      <td><p>Select Single Column or Multiple Columns. Default is Single.
+        <ul>
+          <li>None - Sorting on this column is not allowed.</li>
+          <li>Single Column - Users can click a column header to sort data by the values in that column. Subsequent clicks on other columns will clear the prior sort and sort the list using the next column.</li>
+          <li>Multiple Columns - Like Single Column except subsequent clicks on other columns will sort by the first column clicked first then the second column clicked second.</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td nowrap="" bgcolor=""><p>Default Sort Order</p></td>
+      <td><p>Column ID - Offers a lookup of columns that can be used for the default sort. Users have the option to clear this sort or use a different column for sorting.</p>
+        <p>Direction - Choose Ascending or Descending. Ascending will sort numbers in the order of 1, 2, 3, ... Descending will sort numbers in the order 3, 2, 1, ...</p></td>
+    </tr>
+  </tbody>
+</table></p>
+<h1>Paging</h1>
+<p>These settings determine what happens when there are more rows returned by a query than can reasonably be shown on a web page.
+<table cellpadding="0" border="1" cellspacing="0">
+  <tbody>
+    <tr id="root_0_paging_0_enablepaging_ROW" title="">
+      <td valign="top"><p>Enable Paging</p></td>
+      <td valign="top"><p>Select Yes or No. If No, the remaining properties in this section are disabled and hidden. Select Yes or No. If No, the remaining properties in this section are <span data-comment-hotspot="chrc1623841664631" data-comment-content="[{'userId':'0322fe5659724c5d89dc3df82030d34f','datetime':'2021-06-16T11:08:16.950Z','text':'The paging numbers and buttons are hidden but the paging area still shows as it is also used to home the More action.'}]">disabled and hidden</span>. The paging area remains visible to portal end-users even with paging disabled. This area also contains a '<a href="#More">More</a>' hyperlink (properties below).</p></td>
+    </tr>
+    <tr id="root_0_paging_0_pagesizes_ROW" title="Comma separated list of page sizes to decide the number of visible rows on screen. First value is used for initial loading. Defaults to 100.">
+      <td valign="top"><p>Page Sizes</p></td>
+      <td valign="top"><p>Enter a comma delimited set of numbers. The user will be allowed to select one of these numbers to show that number of rows on a page. Example: 50, 100. The first number will be the default. If no value is entered here, the default is 100.</p></td>
+    </tr>
+    <tr id="root_0_paging_0_showpreviousnext_ROW" title="">
+      <td valign="top"><p>Show Previous Next Buttons</p></td>
+      <td valign="top"><p>Select Yes or No. If No, this will hide these buttons from the paging area.</p></td>
+    </tr>
+    <tr id="root_0_paging_0_buttoncount_ROW" title="">
+      <td valign="top"><p>Number of Pages Visible</p></td>
+      <td valign="top"><p>Enter a number. This will be the maximum number of clickable page numbers in the paging area.</p></td>
+    </tr>
+  </tbody>
+</table></p>
+<a name="More"></a>
+<h1>More Action</h1>
+<p>As shown in the <a href="#Example">example</a>, you may choose to include a link from the dashboard list gizmo to another page within your application. The properties for this More Action collection allow you to identify the Title, Page ID, and Page Parameters for this link. This link will appear in the lower left of this list gizmo.</p>
+<table border="1" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr>
+      <td valign="top"><p>Title</p></td>
+      <td valign="top"><p>Text to appear for this link</p></td>
+    </tr>
+    <tr>
+      <td valign="top"><p>Page Id</p></td>
+      <td valign="top"><p>The identifier of the page that will open when the link is clicked.</p></td>
+    </tr>
+    <tr>
+      <td valign="top"><p>Page Parameters</p></td>
+      <td valign="top"><p>Any parameters that will be passed to the page being called by this link. For example, you may desire to set readonly to Yes.
+        <ul>
+          <li>Id - Identifier of the parameter</li>
+          <li>Value - Value for this parameter</li>
+      </ul></p></td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+<h1>Row Operations</h1>
+<p>Row operations appear as buttons that are in line with each row.
+<table id="root_0_operations_1__PROPERTYLIST" border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr id="root_0_operations_1_id_ROW" title="">
+      <td nowrap=""><p>Id</p></td>
+      <td><p>Identifier of this row operation</p></td>
+    </tr>
+    <tr>
+      <td><p>Show</p></td>
+      <td><p>Set to No to hide this button row operation. If you wish to conditionally set visibility for a row operation based on a rule, then use behaviors below.</p></td>
+    </tr>
+    <tr>
+      <td nowrap=""><p>Appearance</p></td>
+      <td><table width="100%" cellpadding="0" cellspacing="0">
+        <tbody>
+          <tr>
+            <td nowrap=""><p>Title</p></td>
+            <td><p>Title for this operation</p></td>
+          </tr>
+          <tr>
+            <td nowrap=""><p>Icon</p></td>
+            <td><p>Image to be used as a clickable button for this operation within the row.</p></td>
+          </tr>
+          <tr>
+            <td nowrap=""><p>Tool Tip</p></td>
+            <td><p>Text that will appear when the user hovers their mouse pointer over the icon.</p></td>
+          </tr>
+          <tr>
+            <td nowrap=""><p>Color</p></td>
+            <td><p>Color for the icon. Use of theme classes is recommended.</p></td>
+          </tr>
+        </tbody>
+      </table></td>
+    </tr>
+    <tr>
+      <td nowrap=""><p>Function</p></td>
+      <td><p>Choose Launch Page or Execute Action. If using Launch Page, specify the Page Id below. Else, specify the Action.</p></td>
+    </tr>
+  </tbody>
+</table></p>
+<h2>Function = Launch Page</h2>
+<p>These properties apply when your operation function is Launch Page
+<table class="linesblk">
+  <tbody>
+    <tr valign="top" title="">
+      <td class="linesblk" bgcolor="wheat"><p>Page Id</p></td>
+      <td class="linesblk"><p>Offers a drop list of web pages that are registered within LabVantage as the target page to launch.</p></td>
+    </tr>
+    <tr valign="top" title="">
+      <td class="linesblk" bgcolor="wheat"><p>Target</p></td>
+      <td class="linesblk"><p>Select Page or Dialog. Page will navigate to the target page. Dialog will superimpose the page over the current page. When the target page is closed, the user is returned to the calling page.</p></td>
+    </tr>
+  </tbody>
+</table>
+</p>
+<h3>Function = Launch Page and Target = Page</h3>
+<p>These properties apply when the Function is set to Launch Page and the Target is set to Page
+<table id="root_0_operations_0__PROPERTYLIST" border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr id="root_0_operations_0_parameters_ROW" title="">
+      <td width="120" nowrap="" bgcolor="wheat"><p>Parameters</p></td>
+      <td><p>Click the Add button to include page load parameters such as mode = view.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Behavior</p></td>
+      <td><p>Applies when the Type is Row.    
+        <p>Hidden If will hide the button using the Behavior Rules. Disabled If will show the button but deactivate it. </p>
+        <p>And / Or - If you add more than one Behavior Rule, these will be applied  in either an And or an Or fashion.</p>
+        <p>Behavior Rules: If a rule is matched, the button will either be hidden or disabled</p>
+        <ul>
+          <li>Column ID - Enter a column that exists in the list element</li>
+          <li>Operator - Select a comparison from the list. Example: Greater Than</li>
+          <li>Value - Enter the value to which the column value will be compared</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Prompt for Information</p></td>
+      <td><p>Allows for fields to be defined as input to be passed into the target page
+        <ul>
+          <li>Id - Identifier of the field</li>
+          <li>Title - Title that will be the field label</li>
+          <li>Default Value - Supply a value if desired</li>
+          <li>Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+          <li>Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Validation</p></td>
+      <td><p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p></td>
+    </tr>
+  </tbody>
+</table>
+</p>
+<h3>Function = Launch Page and Target = Dialog</h3>
+<p>These properties apply when the Function is set to Launch Page and the Target is set to Dialog
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr title="">
+      <td width="120" nowrap="" bgcolor="wheat"><p>Dialog Title</p></td>
+      <td><p>Text that will appear in the title bar of the dialog frame that will open.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Dialog Size</p></td>
+      <td><p>When the dialog opens, it can either take up the full screen, take up most of the screen thus showing only a portion of the calling page behind it, or be automatically sized to the content of the dialog.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Title Icon</p></td>
+      <td><p>Image that will appear next to the title in the title bar of the resulting dialog frame. </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Title Color</p></td>
+      <td><p>Background color for the title bar.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Parameters and Behavior</p></td>
+      <td> <p>Same as described in the previous section.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Prompt for Information</p></td>
+      <td><p>Allows for fields to be defined as input to be passed into the target page
+        <ul>
+          <li>Id - Identifier of the field</li>
+          <li>Title - Title that will be the field label</li>
+          <li>Default Value - Supply a value if desired</li>
+          <li>Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+          <li>Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Validation</p></td>
+      <td><p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p></td>
+    </tr>
+  </tbody>
+</table>
+</p>
+<h2>Function = Execute Action</h2>
+<p>These properties apply when the Function is Execute Action</p>
+<table border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr title="">
+      <td width="120" nowrap="" bgcolor="wheat"><p>Behavior</p></td>
+      <td><p>Applies when the Type is Row.    
+        <p>Hidden If will hide the button using the Behavior Rules. Disabled If will show the button but deactivate it. </p>
+        <p>And / Or - If you add more than one Behavior Rule, these will be applied  in either an And or an Or fashion.</p>
+        <p>Behavior Rules: If a rule is matched, the button will either be hidden or disabled</p>
+        <ul>
+          <li>Column ID - Enter a column that exists in the list element</li>
+          <li>Operator - Select a comparison from the list. Example: Greater Than</li>
+          <li>Value - Enter the value to which the column value will be compared</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Prompt for Information</p></td>
+      <td><p>Allows for fields to be defined as input to be passed into the target page
+        <ul>
+          <li>Id - Identifier of the field</li>
+          <li>Title - Title that will be the field label</li>
+          <li>Default Value - Supply a value if desired</li>
+          <li>Editor Style - Choose a predefined <a href="../editorstyles/EditorStyles.htm">Editor Style</a></li>
+          <li>Help Text - Statement about the field that will appear when the user hovers their pointer over the field</li>
+        </ul>
+        </p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Action Block</p></td>
+      <td><p>Click <strong>Edit Action Block</strong> to invoke the <a href="../actionblock/actionblock.htm">Action Block Editor</a>.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>Validation</p></td>
+      <td><p>If validation is enabled, you can add a confirmation message and validation rules that must be met before the button will execute.</p></td>
+    </tr>
+    <tr title="">
+      <td nowrap="" bgcolor="wheat"><p>E-signature</p></td>
+      <td><p>See <a href="../../concepts/concepts_auditing.htm#EsigPromptExamples" title="Concepts of Auditing">ESig Prompt Examples</a> for a description of the options.</p></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

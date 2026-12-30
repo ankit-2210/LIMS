@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>SDC Maintenance</title>
+        <meta name="description" content="Shows how to use the SDC Maintenance page to manage and maintain SDC primary information (security/update options, definition options), SDC table information (tables, columns, column properties, links, key generation, indexes), and supporting functions (Categories, exports, SDC Operations)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style1
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          SDCs</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#Purpose">Purpose</a>
+                                                </p>
+                                                <p class="index2"><a href="#Concepts">Concepts</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDCPrimary">SDC Primary</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDC">SDC</a>
+                                                </p>
+                                                <p class="index2"><a href="#SecurityUpdateOptions">Security/Update 
+ Options</a>
+                                                </p>
+                                                <p class="index2"><a href="#DefinitionOptions">Definition 
+ Options</a>
+                                                </p>
+                                                <p class="index2"><a href="#Notes">Notes</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1">
+                                                <p class="index1"><a href="#SDCTableMaintenance">SDC Table 
+ Maintenance</a>
+                                                </p>
+                                                <p class="index2"><a href="#Tables">Tables</a>
+                                                </p>
+                                                <p class="index2"><a href="#Columns">Columns</a>
+                                                </p>
+                                                <p class="index2"><a href="#ColumnProperties">Column Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#Links">Links</a>
+                                                </p>
+                                                <p class="index3"><a href="#LinkTypes">Link Types</a>
+                                                </p>
+                                                <p class="index3"><a href="#LinkingProcedures">Linking Procedures</a>
+                                                </p>
+                                                <p class="index2"><a href="#KeyGeneration">Key Generation</a>
+                                                </p>
+                                                <p class="index2"><a href="#Indexes">Indexes</a>
+                                                </p>
+                                            </td>
+                                            <td width="15" class="index1">&#160;</td>
+                                            <td width="15" class="index1">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1">
+                                                <p class="index1"><a href="#SupportingFunctions">Supporting 
+ Functions</a>
+                                                </p>
+                                                <p class="index2"><a href="#Categories">Categories</a>
+                                                </p>
+                                                <p class="index2"><a href="#Exports">Exports</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDCOperations">Operations</a>
+                                                </p>
+                                                <p>&#160;</p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Purpose"></a>Purpose</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Manage and maintain:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>SDC primary information such as naming conventions, security, auditing, 
+ and behavioral attributes.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>SDC primary and detail tables.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>SDC column maintenance to the level of extended properties, links, and 
+ indexes.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>SDC support functions such as export definitions and Departmental Security 
+ operations.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Concepts"></a>Concepts</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_sdcs.htm">Concepts of SDCs, SDIs, and 
+        Reference Types</a> </td>
+                    <td width="10">&#160;</td>
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_versions.htm">Concepts of Versioning</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_paramlists.htm">Concepts of Parameter 
+        Lists</a> </td>
+                    <td>&#160;</td>
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_auditing.htm">Concepts of Auditing</a>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_specifications.htm">Concepts of Specifications</a>
+                    </td>
+                    <td>&#160;</td>
+                    <td>•</td>
+                    <td>&#160;<a href="../../base/refer.htm">Naming Restrictions and Syntax 
+        Standards</a></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td><a href="../../concepts/concepts_security.htm">Concepts of LabVantage 
+        Security</a> </td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="SDCPrimary"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SDC Primary</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p> The SDC tab group manages SDC primary information such as naming conventions, 
+ security, auditing, and behavioral attributes. </p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDC"></a>SDC</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint001.png" width="714" height="221" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">SDC</td>
+                    <td class="lines">Identifier of the SDC (see <a href="../../base/refer.htm#SDCNamingConvention">Naming 
+        Restrictions</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Type</td>
+                    <td class="lines">Type of SDC (see <a href="../../concepts/concepts_sdcs.htm">Concepts 
+        of SDCs, SDIs, and Reference Types</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Table</td>
+                    <td class="lines">Primary database table for the SDC (see <a href="../../concepts/concepts_sdcs.htm">Concepts 
+        of SDCs, SDIs, and Reference Types</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines">Text description of the SDC that appears on the SDC List 
+        page.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Singular</td>
+                    <td class="lines">Name used by the interface to refer to a single SDI.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Plural</td>
+                    <td class="lines">Name used by the interface to refer to multiple SDIs.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Versioned</td>
+                    <td class="lines">When checked, indicates that this is a versioned SDC (see 
+        <a href="../../concepts/concepts_versions.htm">Concepts of Versioning</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Usable Key Size</td>
+                    <td class="lines"> Maximum character length of all SDI primary keys (SDI 
+        KeyId1, KeyId2, and KeyId3): 
+        <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Maximum</td><td>=</td><td>40</td></tr><tr align="left" valign="top"><td align="right">Default</td><td>=</td><td>20</td></tr></table><p>Primary key fields (and foreign key fields linked to them) adjust to 
+          this size on SDI Maintenance pages.</p><p>Also see <a href="../../base/refer.htm#SDCNamingConvention">Naming 
+          Restrictions</a>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Version Approval Type</td>
+                    <td class="lines">Specifies the Approval Type that will be used to conduct 
+        the Approval (see <a href="../../concepts/concepts_versions.htm#SDIApprovalWithEffectiveDate">Concepts 
+        of SDI Versioning and Approval → SDI Approval With Effective Date</a>).</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SecurityUpdateOptions"></a>Security/Update Options</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint002.png" width="668" height="153" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Option</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><a name="SDCAccessControl"></a>Access 
+        Control</td>
+                    <td class="lines"> Lets you apply Role-Level Access or Departmental Security 
+        (see <a href="../../concepts/concepts_security.htm">Concepts of LabVantage 
+        Security</a>): 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Open Role</td><td class="lines"> If you do not give any Roles access to the SDI, 
+              LabVantage assumes that there is no intent to restrict the SDC. 
+              Accordingly, all Users will have access to all existing and newly-created 
+              SDIs in the SDC. </td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Restrictive Role</td><td class="lines">If you do not give any Roles access to the SDI, 
+              you will not be able to access any existing or new SDIs in the SDC.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Departmental</td><td class="lines">Implements <a href="../../concepts/concepts_security.htm#DepartmentalSecurityandSDCAccess">Departmental 
+              Security</a> for the SDC.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">SDI Security</td><td class="lines">Implements <a href="../../concepts/concepts_security.htm#SDISecurity">SDI 
+              Security</a> for the SDC. This displays an option to select a "Default 
+              Security Set" to use for the SDC.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Not Implemented</td><td class="lines">Disables Role-Level Access control for the SDC.</td></tr></table><p>This specialized option is available only for the DataSet SDC:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Departmental and Honor Primary</td><td class="lines">See <a href="../../concepts/concepts_security.htm#DeptSecurityforDataSetsandSDIWorkitems">Departmental 
+              Security for Data Sets and SDIWorkitems (Tests)</a>.</td></tr></table><p>These specialized options are available only for the SDIWorkitem SDC:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines"> Honor Workitem</td><td class="lines"> See <a href="../../concepts/concepts_security.htm#DeptSecurityforDataSetsandSDIWorkitems">Departmental 
+              Security for Data Sets and SDIWorkitems (Tests)</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Honor Workitem and Primary</td><td class="lines">See <a href="../../concepts/concepts_security.htm#DeptSecurityforDataSetsandSDIWorkitems">Departmental 
+              Security for Data Sets and SDIWorkitems (Tests)</a>.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Chain of Custody</td>
+                    <td class="lines">Establishes and documents ownership and location of an 
+        SDI, providing the ability to create a chain for all SDIs in that SDC.&#160; 
+        <p>Custodian is an SDC to which you can add Custodians (SDIs) that will 
+          accept and relinquish custody within the COC.&#160; When you accept 
+          custody of an SDI, you must identify both yourself and the Custodian 
+          from whom you received the SDI.&#160; When you relinquish custody, you 
+          must identify both yourself and the Custodian to whom you are transferring 
+          the SDI.&#160; You can also require that Custodians enter a password 
+          prior to accepting or relinquishing custody.&#160; For each transfer 
+          of custody, there is only one relinquisher and one acceptor.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"> Audit Method 
+        <p style="margin-top: 1em;">Audit Prompt Options</p><p style="margin-top: 1em;">Reason Reference Type</p></td>
+                    <td class="lines"> Records all changes made to each SDI (see <a href="../../concepts/concepts_auditing.htm">Concepts 
+        of Auditing</a>). 
+        <p>Although these properties are honored by all pages, the preferred method 
+          is to configure ESig options for the page.</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Audit Reason</b></td><td class="linesblk"><b>Functionality</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">None</td><td class="lines">Disables Auditing.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Background</td><td class="lines">Automatically and continuously records changes.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Prompt</td><td class="lines">Records changes only after prompting you.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Prompt with Password</td><td class="lines">Records changes only after you enter a password.</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="152" class="linesblk"><b>Audit Prompt Options</b></td><td width="1100" class="linesblk"><b></b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Standard Reason Required</td><td width="1100" class="lines">You must choose a Standard Reason for 
+              the change. Standard Reasons are Reference Types. You must therefore 
+              choose a Reference Type from the "Reason Reference Type" drop-list 
+              (or create your own).</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Free Text Reason Required</td><td width="1100" class="lines">You must enter a Reason (in your own 
+              words) for the change.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Standard Reason Optional</td><td width="1100" class="lines">Allows (but does not require) you to 
+              choose a Standard Reason for the change.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Optional Reason</td><td width="1100" class="lines">Allows (but does not require) you to 
+              enter a Reason (in your own words) for the change.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Free Text or Optional 
+              Reason</td><td width="1100" class="lines">Allows (but does not require) you to 
+              either enter a Reason in your own words or choose a Standard Reason.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" width="152" class="lines">Text or Reason</td><td width="1100" class="lines">You must either enter a Reason in your 
+              own words or choose a Standard Reason.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><a name="SDCChangeControl"></a>Change Control</td>
+                    <td class="lines">Determines whether or not this SDC will be under <a href="../cmt/cmt_overview.htm">Change Control</a> when Change Control is enabled.
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Option</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">No</td><td class="lines">This SDC is not under Change Control.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Under Parent Change Control</td><td class="lines">This SDC depends on its parent to track changes. For example, when changes are made to Product Variants listed on a Product SDI only the Product (parent) is checked out. A Change Log is generated for the Product only.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Yes</td><td class="lines">Turn Change Control on for this SDC (when Change Control is enabled in the <a href="../cmt/cmt_configuringcmt.htm">CMT Policy</a>).</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Template Only</td><td class="lines">Only Template SDIs are under  Change Control for this SDC. In cases such as Samples you might not want to control and track each change made to individual Sample SDIs. However, you would want to track changes made to a Sample Template.            </td></tr></table></td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DefinitionOptions"></a>Definition Options</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint003.png" width="488" height="303" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Option to Allow...</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Adhoc Searching</td>
+                    <td class="lines">Makes SDC searchable. This used when creating <a href="../adhocquery.htm">Adhoc 
+        Queries</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Aliases</td>
+                    <td class="lines"> Identifies an SDI by one or more names ("aliases") other 
+        than the SDI Id. Example: 
+        <table style="margin-left: 1em;" width="200" border="0" cellspacing="0" cellpadding="2"><tr><td width="44" align="right" valign="top">SDI:</td><td width="148" align="left" valign="top"> User</td></tr><tr><td width="44" align="right" valign="top">SDIId:</td><td width="148" align="left" valign="top"> JDrake</td></tr></table><table style="margin-left: 1em;" width="300" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td class="linesblk"><b>Alias Type</b></td><td class="linesblk"><b>Name</b></td></tr><tr><td class="lines">Formal</td><td class="lines">John Drake, M.D., F.A.C.S.</td></tr><tr><td class="lines">Colloquial</td><td class="lines">J.D.</td></tr><tr><td class="lines">Correspondence</td><td class="lines">J. Drake, M.D.</td></tr></table><p>Aliases are defined by a Reference Type called "Alias Type", for which 
+          you enter one or more classifications (arbitrary names) that could define 
+          an alias. For example, if you are creating aliases for Users and Customers, 
+          a User classification could be Colloquial (see example above), while 
+          a Customer classification could be Formal.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Activate/Deactivate</td>
+                    <td class="lines">Allows SDIs to be declared as "Active" (in use) 
+        or "Inactive" (no longer in use). See <a href="activeinactivesdis.htm">Active 
+        and Inactive SDIs</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Attachments</td>
+                    <td class="lines">Allows file Attachments to be added to SDIs.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Attributes</td>
+                    <td class="lines">Allows Attributes to be added to SDIs (see <a href="../attributes/Attributes.htm">Attributes</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Categories</td>
+                    <td class="lines"> See <a href="#Categories">Categories</a> below.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Contacts</td>
+                    <td class="lines">A Contact is a business or person defined by an Address 
+        SDI, which contains personal contact and mailing address information for 
+        a Contact. This option allows associating a Contact with SDIs.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Coordinates</td>
+                    <td class="lines">Allows use of the <a href="mapinterface.htm">Map Interface</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Data Entry</td>
+                    <td class="lines"> Allows addition of Data Sets to SDIs. You must do this 
+        in order to enter data for the SDIs. 
+        <p>See <a href="../../concepts/concepts_paramlists.htm">Concepts of Parameter 
+          Lists</a> for information concerning Data Sets.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Notes</td>
+                    <td class="lines">Allows adding a textarea for notes regarding the SDI.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Specifications</td>
+                    <td class="lines">Allows Specifications to be added to SDIs (see <a href="../../concepts/concepts_specifications.htm">Concepts 
+        of Specifications</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow Templates</td>
+                    <td class="lines"> Allows creation of SDI Templates. 
+        <p>An SDI Template is a copy of an SDI and all information associated 
+          with it. For example, an SDI Template made from this Sample would include 
+          the associated Data Sets and Specifications:</p><table style="margin-top: -0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" align="left"><p style="margin-top: 0.5em;margin-bottom: 0em;margin-left: 0.75em;">Sample-001</p></td></tr></table><table style="margin-top: 0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="70" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Data 
+                Sets </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table><table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Metals;1;2;1;1</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table><table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menuvert_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menucorner_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Polymers;1;3;1;1</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table><table style="margin-top: -0.15em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menucorner_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="100" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Specifications</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table><table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menutee_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Process;1;2</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table><table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="0"><tr align="center" valign="top"><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;              </p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="20"><p style="margin-top: 0em;margin-bottom: 0em;display: block;">&#160;</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0em;margin-bottom: 0em;display: block;"><img src="../../images/base/menucorner_18x22.jpg" style="width: 18;height: 22;" /></p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="18" align="left"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">Production;1;2</p></td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="14">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="22">&#160;</td><td style="padding-top: 0;padding-right: 0;padding-bottom: 0;padding-left: 0;" height="22" width="6"><p style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.3em;">&#160;</p></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Allow WorkItems</td>
+                    <td class="lines">Allows WorkItems to be associated with SDIs (see <a href="../../elims/tests/addingtests.htm">Adding 
+        and Maintaining Tests</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Can be Masked?</td>
+                    <td class="lines">Allows the SDC to be masked (see <a href="data_masking.htm">Data 
+        Masking</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Can be Planned?</td>
+                    <td class="lines">Makes the SDI Plannable (see <a href="../wap/WAPIntroduction.htm">Introduction 
+        to Work Assignment and Planning</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Contains Sensitive Data?</td>
+                    <td class="lines">Indicates that the SDC contains sensitive information 
+        (see <a href="data_masking.htm">Data Masking</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">May Be Scheduled</td>
+                    <td class="lines">Allows SDIs to be used as Sources for Plan Items in the 
+        <a href="../scheduler/scheduler_principles.htm"> Scheduler</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Support UUID?</td>
+                    <td class="lines">When checked, a UUID (universally unique identifier) must be generated for any SDI Exported using the Configuration Management Transfer Tool (CMT) (See <a href="../cmt/cmt_transfer.htm#MatchingGeneratingUUIDs">CMT Transfer</a>). </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Notes"></a>Notes</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Text area to accommodate a lengthy description of the SDC.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint004.png" width="596" height="166" />
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1.4em;">&#160;</p>
+            <p><a name="SDCTableMaintenance"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SDC Table Maintenance</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The Tables tab group is a detail element that lets you manage and maintain 
+ SDC primary and detail tables. Column maintenance is also provided down to 
+ the level of extended properties, links, and indexes.</p>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Tables"></a>Tables</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The Tables tab shows all SDC tables. Clicking a table highlights it, shows 
+    the table name in the tab,&#160;and populates the other tabs with details 
+    for that table.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint005.png" width="1334" height="200" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Table</td>
+                    <td class="lines">Table defined within the SDC. This shows detail tables 
+        (LinkType = D in the SDCLink table) and many to many tables (LinkType 
+        = M in the SDCLink table).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Relation</td>
+                    <td class="lines">Relationship of the table to the primary table.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Parent</td>
+                    <td class="lines">Parent table of the detail table.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Type</td>
+                    <td class="lines">Type of SDC (see <a href="../../concepts/concepts_sdcs.htm">Concepts 
+        of SDCs, SDIs, and Reference Types</a>).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Link Id</td>
+                    <td class="lines">Value of the LinkId column in the SDCLink table.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Table Label</td>
+                    <td class="lines">When displayed in an <a href="../cmt/cmt_snapshots.htm">SDI Snapshot</a> use this label to identify this SDC table.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Item Display Format</td>
+                    <td class="lines">When displaying table data in an SDI Snapshot, use this format for column titles. 
+        See <a href="../cmt/cmt_configuringcmt.htm">Configuring CMT</a> for more information.      </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Button</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"> Add </td>
+                    <td class="lines">Adds a new detail table: 
+        <table style="margin-left: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>OK forces a save of all SDC changes.</td><td width="15">&#160;</td><td>•</td><td>The system provides the parent table keys automatically.</td></tr><tr align="left" valign="top"><td>•</td><td>New tables have the default SDC detail table columns defined. 
+            </td><td width="15">&#160;</td><td>•</td><td>You must add any detail table keys required to make each row unique.</td></tr></table><table width="200" border="1"><tr><td><img src="../../images/maint/sdcmaint006.png" width="435" height="300" /></td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Remove</td>
+                    <td class="lines">Deletes the selected detail tables: 
+        <table style="margin-left: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>You cannot delete System detail tables.</td><td width="15">&#160;</td><td>•</td><td>As is the case with adding tables, OK forces a save of all SDC 
+              changes.</td></tr><tr align="left" valign="top"><td>•</td><td> You cannot delete the Primary table.</td><td width="15">&#160;</td><td>&#160;</td><td>&#160;</td></tr></table><p style="margin-left: 1em;">&#160;</p><table width="200" border="1"><tr><td><img src="../../images/maint/sdcmaint007.png" width="769" height="208" /></td></tr></table></td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Columns"></a>Columns</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>For the currently selected table in the Table tab, the Columns tab shows 
+    all columns along with their types, lengths and link status. </p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint008.png" width="996" height="215" />
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>For System and Core columns, only the Description column can be modified.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> For user-defined columns, the Length column can be modified.</td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Column Name</td>
+                    <td class="lines">Prior to choosing a name (identifier) for an SDC column, 
+        see the <a href="../../base/refer.htm#SDIColumns">SDI Column Naming Restrictions</a> 
+        in the topic <a href="../../base/refer.htm">Standards and References</a>. 
+      </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Description</td>
+                    <td class="lines">Text description of the column data.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Data Type</td>
+                    <td class="lines"> Defines the data storage format: 
+        <table style="margin-left: 1em" border="0" cellspacing="2" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Data Type</b> </td><td class="linesblk"><b>Description</b> </td></tr><tr align="left" valign="top"><td class="lines">Character</td><td class="lines">Character string.
+              <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> Under certain circumstances, when a field has no value but the database column cannot be empty, a character string is stored as '(null)'. This can happen when multi-keyed SDCs have columns for keyid2 and keyid3 but these columns are not used.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines"> Number 
+              <p>Decimal</p></td><td class="lines"> These LabVantage Data Types correspond to the following 
+              numeric data types defined by the DBMS in use: 
+              <table style="margin-left: 1em" border="0" cellspacing="2" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>LabVantage Data Type</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Oracle Data Type</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>SQL Server Data Type</b></td></tr><tr align="left" valign="top"><td class="lines">Number</td><td class="lines">Defines an integer.</td><td class="lines">NUMBER</td><td class="lines">NUMERIC(18,0)</td></tr><tr align="left" valign="top"><td class="lines">Decimal</td><td class="lines">Defines a real number.</td><td class="lines">NUMBER</td><td class="lines">NUMERIC(28,10)</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Date</td><td class="lines">Date/time values.</td></tr><tr align="left" valign="top"><td class="lines">BLOB</td><td class="lines">Binary Large Object (unstructured binary data).</td></tr><tr align="left" valign="top"><td class="lines">CLOB</td><td class="lines">Character Large Object (character set data).</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Length</td>
+                    <td class="lines">Number of characters in the varchar string. When adding 
+        columns, you can increase length if your database allows such an operation.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"> <img src="../../images/maint/sdcmaint008a.png" width="34" height="34" /></td>
+                    <td class="lines">Indicates that column is linked to another SDC or a Reference 
+        Type.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"> <img src="../../images/maint/sdcmaint008b.png" width="34" height="34" /></td>
+                    <td class="lines"> Indicates that the column can be linked to another SDC 
+        or a Reference Type, but is not currently linked. 
+        <p> Click this icon to add a foreign key link for the column.</p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Button</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Add</td>
+                    <td class="lines">Adds a new user-defined column.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Remove</td>
+                    <td class="lines"> Deletes selected columns. 
+        <p>Only user-defined columns can be deleted.</p></td>
+                </tr>
+            </table>
+            <table>
+                <tr valign="top">
+                    <td>
+                        <img src="../../images/base/warnicon.jpg" alt="Warning icon" width="40" height="35" />
+                    </td>
+                    <td>
+                        <p>For Oracle databases, adding or removing columns from tables can require an application server software restart. If you do not restart, this can result in no longer being able to make further changes to the SDC to include adding data.</p>
+                        <p>Please see <a href="addingremovingcolumns.htm" title="Help Topic for Adding or Removing Columns in an Oracle Database">Adding or Removing Columns in an Oracle Database</a></p>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ColumnProperties"></a>Column Properties</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Some SDC columns have "extended properties" (meaning you can modify them). 
+    You can change them here. These properties are held in the SysColumnProperties 
+    table. </p>
+            <table width="200" border="1">
+                <tr>
+                    <td>
+                        <div align="center">
+                            <img src="../../images/maint/sdcmaint009.png" width="769" height="221" />
+                        </div>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Column Name</td>
+                    <td class="lines">Identifier of the column.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Key Generation</td>
+                    <td class="lines"> Click the ellipsis button to open the <a href="#KeyGeneration">Key 
+        Generation</a> feature to automatically assign identifiers to new SDIs. 
+        <p>Key columns can have a key generation rule defined using the same key 
+          generation editor available for the primary table.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Time Zone Independent</td>
+                    <td class="lines"> Some Date columns can be formatted as "Date-with-Time" 
+        or "Date-Only". "Date-Only Columns" are referred to here as "Time Zone 
+        Independent". Choose "Yes" for "Date-Only", "No" for "Date-with-Time". 
+        <p>Timezone-independent date columns are not translated when rendering 
+          dates in a browser from a server in a different time zone.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Searchable</td>
+                    <td class="lines">Makes the column searchable. This is used when creating 
+        <a href="../adhocquery.htm">Adhoc Queries</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Default Editor Style</td>
+                    <td class="lines"><a href="../editorstyles/EditorStyles.htm">Editor Style</a> 
+        used to render data for this column.&#160;</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Links"></a>Links</span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The Links tab shows links for the columns of the currently selected table 
+    in the Table tab. This lets you create links to other SDCs and Reference Types.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint010.png" width="1240" height="203" />
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Field</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Link Type</td>
+                    <td class="lines"> Defines the set of columns that are enabled in each row. 
+        <p>See <a href="#LinkTypes">Link Types</a> for descriptions.</p><p>Notes:</p><table style="margin-left: 1em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Link Ids are automatically created.</td></tr><tr align="left" valign="top"><td>•</td><td> Two columns can be defined in a foreign key kink (typically the 
+              identifier and the version).</td></tr><tr align="left" valign="top"><td>•</td><td>Many to many links can be defined only on the primary table of 
+              the SDC.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"> Link Col 1 
+        <p style="margin-top: 1em;">Link Col 2</p><p style="margin-top: 1em;">Linked SDC</p><p style="margin-top: 1em;">Linked RefType</p></td>
+                    <td class="lines">Used to create links. See <a href="#LinkingProcedures">Linking 
+        Procedure</a> for instructions.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Link Table</td>
+                    <td class="lines">The link table is not editable. It is defined by the system.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><a name="DeleteRule">Delete Rule</a>
+                    </td>
+                    <td class="lines"> Defines behavior when the parent SDC of the&#160;foreign 
+        key link is deleted. 
+        <p>In the example screen above, the Param SDC is linked to the ParamList 
+          SDC. If a Param SDI is deleted and it exists in a ParamList, the Delete 
+          Rule comes into play:</p><table style="margin-left: 1em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>"Block" will prevent the Param delete. </td></tr><tr align="left" valign="top"><td>•</td><td> "Delete" will delete the ParamLists where the Param occurs. </td></tr><tr align="left" valign="top"><td>•</td><td>"Null Out" will null out the column value in the ParamList table 
+              where the Param occurs. An error is thrown if this column is a key 
+              column.</td></tr><tr align="left" valign="top"><td>•</td><td>"Default" is equivalent to "Null Out" for backward-compatibility.</td></tr></table></td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.3em;"><strong><a name="LinkTypes"></a>Link Types</strong>
+                        </h2>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Foreign Key Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p>This is a one-to-many relationship, linking the foreign key column to all 
+ SDIs in the SDC with the primary key.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example SDC Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;">
+                <img src="../../images/base/sdc_link01.jpg" width="441" height="215" />
+            </p>
+            <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td>Create an SDC called Worker. Add a column called Profession.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Link the Profession column to another SDC called Occupation. Create 
+ the Occupation SDIs Accountant, Engineer, and Physician. The Worker's 
+ Profession can now be any one of these SDIs.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>Add an SDI called Jim to the Worker SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>d.</td>
+                    <td>Jim is now linked to all Occupation SDIs.&#160;Since the Profession 
+ column is linked to the Occupation SDC, available values for Jim's Profession 
+ are Accountant, Engineer, and Physician.</td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Reference 
+ Link and Reference Validated Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p>Both of these link an SDC column to a Reference Type. Both allow selection 
+ of a value defined by the Reference Type. The difference:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Reference Link lets you select values defined by a Reference Type, or 
+ enter any other value.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Reference Validated Link lets you select only values defined by a Reference 
+ Type. </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example Reference Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;">
+                <img src="../../images/base/sdc_link02.jpg" width="433" height="182" />
+            </p>
+            <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td>Create an SDC called Worker. Add a column called Profession.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Link the Profession column to a Reference Type called Occupation. In 
+ the Reference Type, define the values Accountant, Engineer, and Physician. 
+ The Worker's Profession can now be any one of these values. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>Add an SDI called Jim to the Worker SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>d.</td>
+                    <td> Jim is now linked to all values defined by the Reference Type.&#160; 
+ Since the Profession column is linked to the Reference Type, available 
+ values for Jim's Profession are Accountant, Engineer, and Physician. </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Many-to-Many Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p>A Many-to-Many Link links all SDIs in an SDC to all SDIs in another SDC.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example Many-to-Many Link</b>
+                    </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;">
+                <img src="../../images/base/sdc_link03.jpg" width="564" height="293" />
+            </p>
+            <p style="margin-left: 1em;">Suppose you want to assign three Workers to three 
+ Facilities.&#160; A Many-to-Many Link can accomplish this by associating one 
+ Worker with multiple Facilities, and one Facility with multiple Workers.&#160; 
+ LabVantage automatically generates the composite table that makes the association 
+ possible. </p>
+            <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td>Create an SDC called Worker. Add three SDIs called Jim, Bob, and Mary.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> Create an SDC called Facility. Add three SDIs called New York, London, 
+ and Shanghai.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>In the Worker SDC, link the WorkerId column to the Facility SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>d.</td>
+                    <td> In the Facility SDC, link the Facility Id column to the Worker SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>e.</td>
+                    <td>Each Worker SDI is now linked to all three Facility SDIs, and each Facility 
+ SDI is now linked to all three Worker SDIs. For example, all Facilities 
+ are associated with Mary, and the Shanghai facility is associated with 
+ all three Workers.</td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.3em;"><strong><a name="LinkingProcedures"></a>Linking 
+ Procedures</strong>
+                        </h2>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Foreign 
+ Key Link (single foreign-key column) </b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>a.</td>
+                <td>For the <b>Link Type</b>, choose <b>Foreign Key</b>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>b.</td>
+                <td>For the <b>Link Col 1</b>, choose the (foreign key) column to be linked 
+      to the SDC with the primary key.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>c.</td>
+                <td>For the <strong>Linked SDC</strong>, choose the SDC to which the (foreign 
+      key) column will be linked.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>d.</td>
+                <td>Choose the <a href="#DeleteRule">Delete Rule</a> for the link.</td>
+            </tr>
+        </table>
+        <div align="left">
+        </div>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Foreign 
+ Key Link (dual foreign-key columns) </b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>a.</td>
+                <td>For the <b>Link Type</b>, choose <b>Foreign Key</b>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>b.</td>
+                <td>For the <b>Link Col 1</b>, choose the first (foreign key) column to be 
+      linked to one of the primary keys in the SDC to which you are linking.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>c.</td>
+                <td>For the <b>Link Col 2</b>, choose the second (foreign key) column to be 
+      linked to the other primary key in the SDC to which you are linking.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>d.</td>
+                <td>For the <strong>Linked SDC</strong>, choose the SDC to which the (foreign 
+      key) columns will be linked.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>e.</td>
+                <td>Choose the <a href="#DeleteRule">Delete Rule</a> for the link.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Many-to-Many 
+ Link </b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>a.</td>
+                <td>For the Link Type, choose <b>Many to Many</b>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>b.</td>
+                <td>For the <strong>Linked SDC</strong>, choose the SDC to which the current 
+      SDC will be linked.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Reference 
+ Link</b> and<b><br />
+      Reference (Validated) Link</b></td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>a.</td>
+                <td>For the <b>Link Type</b>, choose <b>Reference</b> or <b>Reference (Validated)</b>, 
+      as applicable.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>b.</td>
+                <td> For the <strong>Link Col 1</strong>, choose the column to be linked to 
+      the Reference Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>c.</td>
+                <td>For the Reference Type, choose the <strong>Reference Type</strong> to 
+      which the link is to be made.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="KeyGeneration"></a>Key Generation</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <div align="left">
+            <p>When Auto Key Generation is selected, the Key Generation feature automatically 
+    assigns the identifier (primary key) to each new SDI. Access "Key Generation" 
+    from the "Column Properties". Use the following information to specify 
+    the sequence of characters used to generate the key.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../../images/maint/sdcmaint011.png" width="864" height="392" />
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;">Segments</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>A <strong>Segment</strong> defines rules for generating the key.&#160; In 
+ general, you can:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Use a single Segment to define a single key.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Append multiple Segments to define portions of a single key. In this 
+ case, the key consists of all Segments from top to bottom.&#160;</td>
+                </tr>
+            </table>
+            <p>Click <strong>Add</strong> to create a Segment.&#160; To change their order, 
+ select a Segment, then use the up and down arrows.</p>
+            <table border="0" cellpadding="0" cellspacing="0" class="content">
+                <tr>
+                    <td>
+                        <h2 style="margin-top: 0.5em;">Segment Types</h2>
+                    </td>
+                </tr>
+            </table>
+            <p>A Segment Type defines the key's data type and display format, as well as 
+ the numeric sequence used to generate the key. The following definitions and 
+ examples show their use.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example Segments</b>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="1" width="650">
+                <tr bgcolor="#DCDCDC">
+                    <td align="center" class="lines"><strong>#</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Segment<br />
+        Type</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Column</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Format</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Pad<br />
+        With</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Max<br />
+        Length</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Base on<br />
+        Segment #</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Starting<br />
+        Sequence #</strong>
+                    </td>
+                    <td align="center" class="lines"><strong>Test Data</strong>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" class="lines">1</td>
+                    <td align="center" class="lines">Text</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">widget</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                </tr>
+                <tr>
+                    <td align="center" class="lines">2</td>
+                    <td align="center" class="lines">Sequence</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">333#</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">0</td>
+                    <td align="center" class="lines">1</td>
+                    <td align="center" class="lines">&#160;</td>
+                </tr>
+                <tr>
+                    <td align="center" class="lines">3</td>
+                    <td align="center" class="lines">String Column</td>
+                    <td align="center" class="lines">chemical</td>
+                    <td align="center" class="lines">First n Char</td>
+                    <td align="center" class="lines">_</td>
+                    <td align="center" class="lines">5</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                </tr>
+                <tr>
+                    <td align="center" class="lines">4</td>
+                    <td align="center" class="lines">Date Column</td>
+                    <td align="center" class="lines">createdt</td>
+                    <td align="center" class="lines">yymmdd</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">5</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                </tr>
+                <tr>
+                    <td align="center" class="lines">5</td>
+                    <td align="center" class="lines">Numb Column</td>
+                    <td align="center" class="lines">auditseq</td>
+                    <td align="center" class="lines">change#</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">5</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                    <td align="center" class="lines">&#160;</td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Segment Type</b> </td>
+                    <td class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Text</td>
+                    <td class="lines"> Generates a character string.&#160; Enter a series of 
+        contiguous characters for the <strong>Format</strong>. 
+        <p>In the example above, the Segment would appear as <strong>widget</strong>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Sequence</td>
+                    <td class="lines"> Generates a sequentially-incremented character set. This 
+        uses the <b>#</b> (automatically generated <b>Segment Number</b>), which 
+        you use to identify the order of the Segments. Here are two examples. 
+        <p style="margin-top: 1em;margin-bottom: 0em;">If you want to define the 
+          entire sequence independent of any other Segment:</p><table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>a.</td><td>For the <strong>Format</strong>, enter a series of contiguous 
+              characters, then enter a <strong>#</strong> (pound sign) where you 
+              want the sequentially-incremented number to appear in the character 
+              string.</td></tr><tr align="left" valign="top"><td>b.</td><td> Enter 0 (zero) for the <strong>Base on Segment Number</strong>.&#160;</td></tr><tr align="left" valign="top"><td>c.</td><td>For the <strong>Starting Sequence #</strong>, enter the first 
+              number in the sequence that will appear in place of the pound sign.</td></tr></table><p style="margin-left: 1em;">In the example above, the Segment would appear 
+          for each SDI as the sequence <strong>3331, 3332, 3333, . . . , 333n</strong>.</p><p style="margin-top: 1em;margin-bottom: 0em;">If you want to define the 
+          sequence based on another Segment:</p><table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>a.</td><td>For the <strong>Format</strong>, enter a <strong>#</strong> (pound 
+              sign).</td></tr><tr align="left" valign="top"><td>b.</td><td> For the <strong>Base on Segment #</strong>, enter the Segment 
+              Number containing the Segment that will preface the sequentially-incremented 
+              number represented by the pound sign.&#160;</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">String Column</td>
+                    <td class="lines"> Generates a portion of the column identifier specified 
+        by <strong>Column</strong>: 
+        <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>a.</td><td>Choose the <strong>Column</strong> you wish to use as the Segment.</td></tr><tr align="left" valign="top"><td>b.</td><td> For the <strong>Format</strong>, choose whether to use the <strong>First 
+              n</strong> or <strong>Last n</strong> <strong>Characters</strong> 
+              from the Column.&#160; If you wish to insert another character before 
+              or after the Segment, enter it for the <b>Pad With</b>.</td></tr></table><p>In the example above, the Segment would appear as <strong>chem_</strong>.&#160; 
+          The First n Characters were chem because, with the underscore, the Maximum 
+          Length of 5 characters was reached.&#160; If you specified the Last 
+          n Characters, the Segment would appear as <strong>_ical</strong>.</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines"><a name="DateColumn">Date Column</a>
+                    </td>
+                    <td class="lines"> Generates a date specified by <b>Column</b>: 
+        <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>a.</td><td>Choose the <strong>Column</strong> (containing date information) 
+              that will appear as the Segment.</td></tr><tr align="left" valign="top"><td>b.</td><td> For the <strong>Format</strong>, choose the date format.</td></tr></table><p>For Date Columns, you can also define a key that indicates the day 
+          of the year. The example below generates a key sequence of S-001 through 
+          S-nnn, where nnn is the last day of the year (such as S-001 for 01-Jan 
+          through S-365 for 31-Dec in a non-leap year).</p><table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/maint/sdcmaint011a.png" width="793" height="101" /></td></tr></table><p>Note that:</p><table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td><b>Format</b> must be <b>doy</b>.</td></tr><tr align="left" valign="top"><td>•</td><td><b>Target Length</b> indicates the string length.</td></tr><tr align="left" valign="top"><td>•</td><td><b>Pad With</b> inserts the padding character for the Target Length.</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Number Column</td>
+                    <td class="lines"> Generates a sequentially-incremented character set, with 
+        the sequence number extracted from the <strong>Column</strong>: 
+        <table style="margin-left: 1em;margin-top: 0.2em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>a.</td><td>Choose the <b>Column</b> from which the sequentially-incremented 
+              number will be extracted.</td></tr><tr align="left" valign="top"><td>b.</td><td> For the <strong>Format</strong>, enter a series of contiguous 
+              characters, then enter a <strong>#</strong> (pound sign) where you 
+              want the sequentially-incremented number to appear in the character 
+              string.</td></tr></table><p>In the example above, the Segment would appear for each SDI as <strong>change(auditseqn)</strong>, 
+          where (auditseqn) is the current Audit Sequence number from the <strong>auditseq</strong> 
+          column<strong>.</strong></p></td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AdditionalControls"></a>Additional Controls</b>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Max Length</td>
+                    <td class="lines"> Maximum number of characters in the Segment. This is 
+        available only if String, Date, or Number columns are part of the segment.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="lines">Test</td>
+                    <td class="lines">You can see how your key will appear by entering a text 
+        string in the input field, then clicking the <b>Test</b> button.</td>
+                </tr>
+            </table>
+            <div align="left">
+                <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5" width="600">
+                    <tr align="left" valign="top">
+                        <td width="42" bgcolor="#DCDCDC" class="linesblk">
+                            <p><b>NOTE:</b>
+                            </p>
+                        </td>
+                        <td width="500" class="lines">
+                            <p>If you create an Automatic Key Generation sequence that is based 
+ on more than one column, the key will contain the contents of each 
+ column specified in each segment.</p>
+                            <p>For example, consider a Sample SDC with two user-added columns.&#160; 
+ One column has an SDC Link to the Company SDC, while the other column 
+ has an SDC Link to the Material SDC.&#160; You could generate a sequence 
+ based on both the Company and Material columns.&#160; Suppose the 
+ Company SDIs are:</p>
+                            <p style="margin-left: 1em;"> COMPA, COMPB</p>
+                            <p> ...and the Material SDIs are:</p>
+                            <p style="margin-left: 1em;"> MATA, MATB&#160;</p>
+                            <p> Your sequence could then be:</p>
+                            <p style="margin-left: 1em;"> S_COMPA_MATA_001, S_COMPA_MATA_002, S_COMPA_MATB_001,<br />
+            S_COMPB_MATB_001, S_COMPB_MATA_001</p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Indexes"></a>Indexes</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Indexes tab shows the indexes of the currently selected table in the "Tables" 
+  tab. Indexes deleted that are defined as part of the LabVantage installation 
+  will be recreated during an upgrade.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/sdcmaint012.png" width="616" height="227" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="42" bgcolor="#DCDCDC" class="linesblk">
+                    <p><b>NOTE:</b> </p>
+                </td>
+                <td width="1000" class="lines">
+                    <p>If using a SQL Server DBMS, be advised that support for unique indexes 
+        in SQL Server has historically resulted in the re-routing of all unique 
+        indexes to non-unique indexes. The primary difficulty is that SQL Server 
+        treats (null) as empty string values as part of the uniqueness, thus necessitating 
+        the indexed column to be NOT NULL.</p>
+                    <p>To resolve these issues, creation of unique indexes in SQL Server is 
+        supported in the "Indexes" detail tab. The behavior of unique 
+        index creation is described below:</p>
+                    <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When a new LabVantage installation is performed, OOB indexes that 
+            are unique are created as unique (such as SDIKeyId indexes in SDIData 
+            and SDIDataItem).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When a LabVantage upgrade is performed, existing indexes that are 
+            unique OOB but have been created as non-unique in the previous (pre-upgrade) 
+            LabVantage installation are left as non-unique (such as SDIKeyId indexes 
+            in SDIData and SDIDataItem).</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> In the "Indexes" detail tab: 
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>When adding a unique index to a table containing no data, 
+                  the index is created as unique.</td></tr><tr align="left" valign="top"><td>•</td><td>When adding a unique index to a table containing data but 
+                  the column to be indexed is not populated in any row, the index 
+                  is created as unique.</td></tr><tr align="left" valign="top"><td>•</td><td>When adding a unique index to a table containing data but 
+                  the column to be indexed is populated with unique data, the 
+                  index is created as unique.</td></tr><tr align="left" valign="top"><td>•</td><td>When adding a unique index to a table containing data but 
+                  the column to be indexed is populated with non-unique data, 
+                  the index is created as non-unique.</td></tr></table></td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>When adding a SysConfig record of PropertyId = 'UniqueIndexAction' 
+            with propertyvalue = 'E', then adding a unique index to a table containing 
+            data but the column to be indexed is populated with non-unique data, 
+            an error is thrown due to attempting to create a unique index when 
+            non-unique data exists. Otherwise, it will continue to create the 
+            index as non-unique.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SupportingFunctions"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Supporting Functions</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Categories"></a>Categories</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Categories are logical groups within the SDC. Each Category can contain related 
+  SDIs.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/sdcmaint013.png" width="768" height="171" />
+                </td>
+            </tr>
+        </table>
+        <p>For example, Samples allocated for test, research, and production can be arranged 
+ like this:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>SDC</b> </td>
+                <td class="linesblk"><b>Categories</b> </td>
+                <td class="linesblk"><b>SDIs</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td rowspan="3" bgcolor="#EBEBEB" class="lines">Sample</td>
+                <td bgcolor="#EBEBEB" class="lines">Test</td>
+                <td class="lines">S-070207-00001<br />
+      S-070207-00002<br />
+      S-070207-00003 </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Research</td>
+                <td class="lines">S-070110-00001<br />
+      S-070120-00005<br />
+      S-070207-00009</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Production</td>
+                <td class="lines">S-070114-00002<br />
+      S-070201-00004<br />
+      S-070205-00007</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Exports"></a>Exports</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The "Exports" detail defines the "Standard Export Script" 
+  that is offered when exporting SDIs using the Configuration Transfer Tools (see 
+  <a href="../ctt/ctt.htm#SDIExportOptions">Configuration Transfer Tools → 
+  Exporting SDIs → Export SDI Wizard Detail → Set Export Options</a>). 
+  Core and System SDCs provide a non-editable script. An editable script is automatically 
+  generated for User SDCs, and can be modified using "Edit Export Script".</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/sdcmaint014.png" width="997" height="465" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDCOperations"></a>Operations</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The defines SDC Operations for Departmental Security (see <a href="../../concepts/concepts_security.htm">Concepts 
+  of LabVantage Security</a>). </p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/maint/sdcmaint015.png" width="758" height="135" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p> &#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

@@ -1,0 +1,2152 @@
+<html>
+    <head><title>Reports and Execute Reports</title>
+	<meta name="description" content="Describes using the Report and Execute Report pages to register Reports, define parameters (arguments), execute Reports, with information regarding enhanced reporting interfaces, extended BO functionality, and Controlled Reports." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" /></head>
+ <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a> </h1>
+        <table class="pageheader">
+          <tr>
+            <td class="pageheadercolor"><h1>
+                <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> Reports and Execute Reports</span></big> </p>
+            </h1></td>
+          </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    
+              <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#Overview">Overview</a> </p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#Reports">Reports</a> </p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#ExecuteReports">Execute Reports</a> 
+                    </p>
+                    <p class="index2"><a href="#RunReport">Run Report</a> </p>
+                    <p class="index2"><a href="#AboutReportParameters">About Report 
+                      Parameters</a> </p>
+                    <p class="index2"><a href="#OOBReports">Example Reports</a></p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td>
+                    <p class="index1"><a href="#ListPageIntegrationofJasperReports">List 
+                      Page Integration of Jasper Reports</a></p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td>
+                    <p class="index1"><a href="#UsingJaspersoftStudiowithLabVantage">Using 
+                      Jaspersoft Studio with LabVantage</a></p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#BusinessObjectsReportRegistration">Business 
+                      Objects Report Registration</a> </p>
+                    <p class="index2"><a href="#RegisteringReports">Registering 
+                      Reports</a> </p>
+                    <p class="index2"><a href="#ViewingReportsthroughtheURL">Viewing 
+                      Reports through the URL</a></p>
+                    <p class="index2"><a href="#ConnectionTest">Connection Test</a> 
+                    </p>
+                  </td>
+                </tr>
+              </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    
+              <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td class="index1"> 
+                    <p class="index1"><a href="#ControlledReports">Controlled 
+                      Reports</a> </p>
+                    <p class="index2"><a href="#ControlledReportsOverview">Overview</a> 
+                    </p>
+                    <p class="index2"><a href="#ControlledReportsMechanics">Mechanics</a> 
+                    </p>
+                    <p class="index2"><a href="#ControlledReportsPages">Pages</a> 
+                    </p>
+                    <p class="index2"><a href="#CreatingaControlledReport">Creating 
+                      a Controlled Report</a> </p>
+                    <p class="index2"><a href="#GeneratinganEvent">Generating 
+                      an Event</a> </p>
+                    <p class="index2"><a href="#ViewinganEvent">Viewing an Event</a> 
+                    </p>
+                    <p class="index2"><a href="#ViewingaListofEvents">Viewing 
+                      a List of Events</a> </p>
+                    <p class="index2"><a href="#ReportGenerationChecks">Report 
+                      Generation Checks</a> </p>
+                  </td>
+                </tr>
+                <tr align="left" valign="top">
+                  <td><table class="squarebullet">
+                    <tr>
+                      <td />                
+                    </tr>
+                  </table></td>
+                  <td><p class="index1"><a href="#AdhocQueryReports">AdhocQuery 
+                    Reports</a></p></td>
+                </tr>
+                <tr align="left" valign="top"> 
+                  <td width="15"> 
+                    <table class="squarebullet">
+                      <tr> 
+                        <td /> 
+                      </tr>
+                    </table>
+                  </td>
+                  <td> 
+                    <p class="index1"><a href="#EmbeddedJasperReports">Embedded Jasper Reports</a> </p>
+                  </td>
+                </tr>
+              </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+</tr>
+            </table>
+        </div>
+<div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            
+  <p>This topic covers two variants of Report List and Maintenance pages that 
+    are provided with LabVantage:</p>
+        </div>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                
+    <td><a href="#Reports">Reports</a> (System Admin &#8594; Reporting &#8594; 
+      Reports) lets you register new Reports and define parameters (arguments).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                
+    <td><a href="#ExecuteReports">Execute Reports</a> (LIMS &#8594; Reports &#8594; 
+      Execute Reports) lets you run reports.</td>
+            </tr>
+        </table>
+        
+<p>This topic concentrates on the operation and use of the LabVantage Reporting 
+  interfaces. As provided, LabVantage uses TIBCO Jasper Reports to generate 
+  Reports. Please see <a href="#ExecuteReports">Execute Reports</a> and <a href="#ListPageIntegrationofJasperReports">List 
+  Page Integration of Jasper Reports</a>. Accordingly, the topic <a href="reports_studio.htm">Using 
+  Jaspersoft Studio with LabVantage</a> is also provided to assist in generating 
+  custom Jasper Reports. This covers operations such as:</p>
+<table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>Installing Jaspersoft Studio</td>
+    <td width="10">&#160;</td>
+    <td>&#8226;</td>
+    <td>Using the Wizard to Create a New Report</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>Creating a Data Adapter</td>
+    <td>&#160;</td>
+    <td>&#8226;</td>
+    <td>PDF/A Support for Jasper Reports</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>Configuring a Project</td>
+    <td>&#160;</td>
+    <td>&#8226;</td>
+    <td>Using Unicode in Jasper Reports</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>Importing LabVantage Templates into your Library</td>
+    <td>&#160;</td>
+    <td>&#8226;</td>
+    <td>Rich Text Support in Jasper Reports</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>Importing LabVantage OOB Reports into a Project</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+</table>
+<p>For a broad overview of LabVantage Reporting features, see <a href="../../concepts/concepts_reporting.htm">Concepts 
+  of Reporting</a>. Supported versions of reporting software are specified in 
+  the &quot;Installation Requirements&quot; section of the LabVantage Installation 
+  Documentation.</p>
+<p>&#160;</p>
+<p><a name="Reports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        
+<p>Access the Report Maintenance page through the Report List page. There are 
+  several "Report List" pages. The example below is the SapphireReportList page 
+  at System Admin &#8594; Reporting &#8594; Reports:</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportListPage_001.png" width="1608" height="231" alt="" /></td>
+  </tr>
+</table>
+<p>The Report Maintenance page lets you register new Reports and define parameters 
+  (arguments):</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportMaintPage_001.png" width="1381" height="631" alt="" /></td>
+  </tr>
+</table>
+<p>Fields of the "Report" element:</p>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td bgcolor="#DCDCDC" class="linesblk"><b>Field</b> </td>
+    <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Report</td>
+    <td class="lines">Identifier of the Report.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Type</td>
+    <td class="lines"><p>Manufacturer of the reporting engine used to generate the 
+      source file: Jasper Reports, Talend, Java, or Business Objects.</p>
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top">
+          <td bgcolor="#DCDCDC" width="100" class="linesblk"><b>Type</b></td>
+          <td bgcolor="#DCDCDC" width="300" class="linesblk"><b>Choose if you 
+            want to...</b></td>
+        </tr>
+        <tr align="left" valign="top">
+          <td width="100" class="lines">Jasper</td>
+          <td width="300" class="lines">Upload a single Jaspersoft report design. This can be either a JRMXL file or a JASPER file.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td width="100" class="lines">BOXI</td>
+          <td width="300" class="lines">Upload a report design file that you have designed in Business Objects. This requires that you have set your BO settings in your <a href="../sysconfig.htm#BusinessObjectsOptions" title="Navigate to the GUI Policy Help Topic">System Configuration</a> or individually in a user's profile.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td width="100" class="lines">Java</td>
+          <td width="300" class="lines">Upload a JAR file. This code needs to be compiled outside of LabVantage. The code will be dynamically loaded when the report is run. This will be accomplished as an attachment to the Report. Alternatively, place your code in the classpath of your server. An additional &quot;Report Libraries&quot; detail is available after save. An example of a Java report can be found in the example embedded in the JavaDoc of the BaseJavaReport.java</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td width="100" class="lines">Talend</td>
+          <td width="300" class="lines">Similar to the Java option, upload a library of files that you have developed using the Talend ETL design tool. This could be one or more JAR files exported as a Job from the <a href="../sdms/talend.htm">Talend</a> Studio designer.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td width="100" class="lines">Embedded Jasper</td>
+          <td class="lines">Similar to the Java option, upload a ZIP file that contains a set of files. In the Location field (below) identify the file that is the 'main' report. The other files in your ZIP could be subreports, images, icons, or other items exported from Jaspersoft Studio.</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Description</td>
+    <td class="lines">Description of Report content.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Version</td>
+    <td class="lines">Version number of the Report.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Version Status</td>
+    <td class="lines">Version Status of the Report.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines"><a name="ReportLocation">Location</a></td>
+    <td class="lines"> <p>Applicable when the Type is set to Jasper, <a href="#EmbeddedJasperReports">Embedded Jasper</a>, or BOXI. This opens a lookup that lets you choose the allowed file type (according to policy) for Jasper Reports or BO. When the Type is set to &quot;Embedded Jasper&quot;, the Location is no longer a lookup. In this case, enter the name and extension of the file that is the 'main' report in the ZIP that you will attach using the &quot;Report Libraries&quot; detail tab (available after a Save).</p>
+      <p>As provided, the lookup is configured to browse &quot;client-side&quot; (providing access to files residing on the local machine). As described below, it can also be configured to browse &quot;server-side&quot;. This would provide access to files residing on the machine hosting the application server. The lookup mechanism involves the File Location Policy and the maint Element for the Report Maintenance page:
+      </p>
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td><table class="squarebullet">
+            <tr>
+              <td />          
+            </tr>
+          </table></td>
+          <td>In the <a href="../policies/FileLocationPolicy.htm">File Location 
+            Policy</a>, the &quot;File Location&quot; property for the &quot;ReportLookUp 
+            &#8594; Custom&quot; node is set to [applicationhome]/reports.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td><table class="squarebullet">
+            <tr>
+              <td />          
+            </tr>
+          </table></td>
+          <td> In the <a href="../wpd05/maintElement.htm">maint Element</a> for 
+            the Report Maintenance page, the &quot;Columns &#8594; Lookup URL 
+            &#8594; HRef&quot; property for the &quot;Location&quot; column uses 
+            the reportLookup JavaScript method to open the lookup: 
+            <p style="margin-left: 1em">reportLookup(fieldid, report_root, reporttype, locationpolicy, 
+              subdir, accessServerReport)</p>
+            <p>The &quot;subdir&quot; parameter lets you specify the subfolder 
+              under [applicationhome]/reports. In the OOB configuration, subdir 
+              is set to &quot;Custom&quot;, so files will be saved under [applicationhome]/reports/Custom:</p>
+            <p style="margin-left: 1em">JavaScript:reportLookup('pr0_librarydir','','pr0_reporttypeflag_radio','ReportLookUp',<font color="#FF0000">'Custom'</font>)</p>
+            <p>You can also pass in a multilevel subfolder (such as &quot;Custom/Uploads&quot;). 
+              Note that this allows subfolders to be created only in the root 
+              of the &quot;File Location&quot; upload folder configured in the 
+              File Location Policy.</p>
+            <p>The lookup can also be configured for server-side browse (LabVantage 
+              8.3 behavior) by setting the &quot;accessServerReport&quot; parameter 
+              to &quot;Y&quot;. The default (if not specified) is &quot;N&quot; 
+              (client-side browse). The following example shows this method configured 
+              for a &quot;Custom&quot; subfolder with server-side browse enabled, 
+              both indicated by red text:</p>
+            <p style="margin-left: 1em">JavaScript:reportLookup('pr0_librarydir','','pr0_reporttypeflag_radio','ReportLookUp',<font color="#FF0000">'Custom'</font>,<font color="#FF0000">'Y'</font>).</p>
+      </td>
+        </tr>
+      </table>
+      <p>After you select your jrxml file, the &quot;Location&quot; is shown (assuming 
+        the &quot;Custom&quot; subdirectory in the OOB configuration) as Custom/ReportName.jrxml 
+        and saved in APPLICATION_HOME\reports\Custom. If the file already exists 
+        in the upload path, it is not overwritten; rather, it is automatically 
+        renamed using a numerical suffix (ReportNamennn.jrxml, where nnn = 001 
+    through 00n).</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines">Java Object Name (including package)</td>
+    <td class="lines">
+      <p>Applicable when the Type is Java or Talend.</p>
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+      <tr align="left" valign="top">
+        <td bgcolor="#DCDCDC" width="100" class="linesblk"><b>Type</b></td>
+        <td bgcolor="#DCDCDC" width="300" class="linesblk"><b>Example</b></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td width="100" class="lines">Java</td>
+        <td width="300" class="lines"><p>The &quot;java object name&quot; is stored in the report.objectname column.  &quot;Report Libraries&quot; tab includes all the dependant jars for this java report. Alternatively, you can store the JAR file in the classpath on your application server.</p>
+          <p>Example: sapphire.report.QCBatchRunFile</p></td>
+      </tr>
+      <tr align="left" valign="top">
+        <td width="100" class="lines">Talend</td>
+        <td width="300" class="lines"><p>A Job has been <a href="../sdms/talend.htm">exported from Talend</a>. </p>
+          <p>Example: project_name.job_name_0_1.Class</p>
+          <p>labvantage.instrument_run_file_0_1.Instrument_Run_File</p></td>
+      </tr>
+    </table><p>"Default Output Format" and "Add PDF Watermark" are not supported for Java/Talend report types.</p>
+    <table border="0" cellspacing="0" cellpadding="2">
+      <tr align="left" valign="top">
+        <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td>
+        <td>&#160;</td>
+        <td class="lines">Dynamic loading of a class file in a JAR could require that you adjust your <a href="../policies/SecurityPolicy.htm">Security Policy</a> to allow this. See the &quot;Java Based Attachments&quot; properties in this policy for allowing JAR files on reports.</td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines">
+      Default Output Format
+      <p>Alternate Output Format</p>    </td>
+    <td class="lines">These determine the output formats that will be available 
+      when the Report is run (see <a href="#RunReport">Run Report</a>). If neither 
+      is specified, all supported formats are available. If a &quot;Default&quot; 
+      is specified, that will the selected format when the Report Execution dialog 
+      opens. If an &quot;Alternate&quot; is specified, it will also be available 
+      in addition to the default.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines">SDCID</td>
+    <td class="lines">This determines the Report definitions used for different SDCs.  The Reports popup dialog (when running new Reports) uses this field to filter the compatible Reports for this SDC in the dropdown.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Generate Report Event</td>
+    <td class="lines"> This is used to generate Controlled Reports. Setting this 
+      to Yes generates the events specified in the Report Event element. See <a href="#ControlledReports">Controlled 
+      Reports</a> below.</td>
+  </tr>
+</table>
+ 
+<p>Fields of the "Report Parameters" element:</p>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td bgcolor="#DCDCDC" class="linesblk"><b>Field</b> </td>
+    <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Param</td>
+    <td class="lines">Identifier of the parameter.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Param Name in Report</td>
+    <td class="lines">Name of the parameter as it appears in the report.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Required</td>
+    <td class="lines">When checked, the parameter is a required input.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">title</td>
+    <td class="lines">title of the parameter as it appears in the report.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Type</td>
+    <td class="lines"> Determines how the value of the parameter is entered in 
+      the prompt: 
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#DCDCDC" width="100" class="linesblk"><b>Type</b></td>
+          <td bgcolor="#DCDCDC" width="300" class="linesblk"><b>Choose if you 
+            want to...</b></td>
+          <td bgcolor="#DCDCDC" width="200" class="linesblk"><b>Comments</b></td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">String</td>
+          <td width="300" class="lines">Enter a non-numeric text value.</td>
+          <td width="200" class="lines">Passed to a Jasper report without quotes.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Number</td>
+          <td width="300" class="lines">Enter a numeric value.</td>
+          <td width="200" class="lines">&#160;</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Date</td>
+          <td width="300" class="lines">Choose a date/time value (renders a calendar).</td>
+          <td width="200" class="lines">Passed to a Jasper report without quotes, 
+            and in the Application Server's locale format.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Date Only</td>
+          <td width="300" class="lines">Specify Date without Time.</td>
+          <td width="200" class="lines">Passed as a date. Dates with no time are always represented as midnight. For example, 'today' is [date] 00:00:00</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">SDC</td>
+          <td width="300" class="lines">Enter the identifier of an SDI. Use the "Param From SDC" field to qualify which SDC to use.</td>
+          <td width="200" class="lines">Frequently, a lookup page is leveraged to assist in choosing the primary key value from the SDC in question. Enter this lookup page URL in the "Look Up URL" field.&#160;</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">SDC DropDown</td>
+          <td width="300" class="lines"> Choose from a dropdown list of SDIs. If a description is available, the dropdown will show the description while passing the primary key value. If the SDI has no description, the identifier is shown in the dropdown.</td>
+          <td width="200" class="lines">Passed to a Jasper report without quotes.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">SQL DropDown</td>
+          <td width="300" class="lines">Use a query to create a list of values for selection in a dropdown. If a description is available, the dropdown will show the description while passing the primary key value. If the SDI has no description, the identifier is shown in the dropdown.</td>
+          <td width="200" class="lines">Enter your SQL statement in the &quot;Param From SQL&quot; field. This will be pure database SQL. Example:<br />
+            select departmentid from department where workareatype = 'Analytical' order by 1</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">SQL DropDown Combo</td>
+          <td width="300" class="lines">Use a query to create a list of values for selection in a dropdown. This type of list will only return the identifier and will not show a description.</td>
+          <td width="200" class="lines">Enter your SQL statement in the &quot;Param From SQL&quot; field. This will be pure database SQL. Example:<br />
+select departmentid from department where workareatype = 'Analytical' order by 1</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Ref Type</td>
+          <td width="300" class="lines">Choose from a dropdown list of Reference 
+            Type values.</td>
+          <td width="200" class="lines">Use the 'Ref Type' field to identify the reference type.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Multiple List</td>
+          <td width="300" class="lines"> Select from a list of parameter values. 
+            For example, for the keyid1 param, the param name in the report is 
+            SAPPHIRE_KEYID1List. If your SQL is &quot;select s_sampleid from s_sample&quot;, 
+            running the Report returns the multiple list, which (in this example) 
+            would be the list of Sample KeyId1 values.</td>
+          <td width="200" class="lines">Passed to a Jasper report as a string 
+            of multiple values with delimiting apostrophes and comma separators 
+            (such as 'asdf','asdf','asdf'). The Jasper parameter must be defined 
+            to accept a multi list, expressed by defining the parameter syntax 
+            in the query using an exclamation point, i.e., $P!{PARAMNAME}&#160;</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td width="100" class="lines">Hidden</td>
+          <td width="300" class="lines">Make the parameter a hidden field.</td>
+          <td width="200" class="lines">&#160;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">RefType</td>
+    <td class="lines">If the Type is a Reference Type, choose the Reference Type.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Param from SDC</td>
+    <td class="lines">If the Type is an SDC, choose the SDC. </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Lookup URL</td>
+    <td class="lines">URL for the page used to choose the parameter value.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Param from SQL</td>
+    <td class="lines">If the Type is SQL, enter the SQL statement. </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td class="lines">Default Value</td>
+    <td class="lines">Default value for the parameter.</td>
+  </tr>
+</table>
+        
+<p><a name="JasperParameters"></a>At runtime for any Jasper report, LabVantage will automatically pass the below parameters to the report engine. You may use them in your report design as query criteria, parameter values to be printed, or simply as variables for conditional formatting. If you design a new report using a LabVantage template, these parameters will be defined for you to use as required.</p>
+        
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top" bgcolor="#DCDCDC"> 
+    <td class="linesblk"><b>System Parameter</b> </td>
+    <td class="linesblk"><b>Description</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_ReportRoot</td>
+    <td class="lines">This is the starting point for all subdirectories on the application server where the report definitions can be found. LabVantage Home, Applicaiton Home, and Applicaiton Name are defined during the installation. The default Report Root is LABVANTAGE_HOME\APPLICATION_HOME\[application_name]\reports.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_ReportPath</td>
+    <td class="lines">Path to the jrxml or jasper file on the Application Server. The report uses this parameter to locate 
+      referenced images in any subdirectories.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_ReportName</td>
+    <td class="lines">Name of the report file when uploaded. This is taken from 
+      the OBJECTNAME column when you registered the report in LIMS.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines"> SAPPHIRE_ReportID 
+      <p style="margin-top: 1em;">SAPPHIRE_ReportVersion</p>    </td>
+    <td class="lines">Key Ids of the Report SDI. The Version number is used in 
+      the footer of the standard reports.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_ReportTitle</td>
+    <td class="lines">Value for &quot;Description&quot; provided when you registered the report in LabVantage</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_RSETID</td>
+    <td class="lines">RSet Id passed to the report. It is expected that the report's 
+      SQL will join against records in the RSetItems table to locate SDIs to report. Using an RSet ID may be required when you have more than 256 characters to pass for KeyID1</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_KeyID1List</td>
+    <td class="lines"><p>The textual value(s) of the primary key(s) for items selected on a list page in LabVantage. In production, reports should use the RSet ID if it is expected that users will want the results of a query on a list page to be printed on a report. This parameter is limited to holding 255 characters.  For example, if a user selects the values John, Mary, and Richard on a list page, the SAPPHIRE_KeyID1List value will be:</p>
+    <p>'John', 'Mary', 'Richard'</p></td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_KEYID1</td>
+    <td class="lines"><p>The textual value of the primary key for a record selected from a list page.</p>    </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_SDCID</td>
+    <td class="lines">SDC Id for the passed-in KEYID1 or RSETID. This will be the SDCID of the calling List Page.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines"> SAPPHIRE_KEYID2 
+      <p style="margin-top: 1em;">SAPPHIRE_KEYID3</p>    </td>
+    <td class="lines">Additional parts of the KEYID for muti-keyed SDCs.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_CurrentUser</td>
+    <td class="lines">sysuserid of the current user.</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_DatabaseName</td>
+    <td class="lines">Database connection name for the database executing the 
+      report.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_REPORTEVENTID</td>
+    <td class="lines"><p>Identifier of the report event. This is generated by LabVantage at runtime when the report has event tracking enabled (below). This will be a combination of the Base Report Event ID and the Event Version. </p>
+      <p>Example: 1000000-1</p>
+      where the event number is 1000000 and this is the first time this report was run for this KEYID1</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_BASEREPORTEVENTID</td>
+    <td class="lines">Report Event number. This number does not include the version. See Report Event ID for the unique identifier.</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_REPORTEVENTVERSIONID</td>
+    <td class="lines">The Report Event version. This will start at one and increment when a user re-executes the report for the same KEYID1. 
+      <p>For example, when a Report is created with a Report Event id of &quot;1000451-1&quot; then BASEREPORTEVENTID will be &quot;1000451&quot; and REPORTEVENTVERSIONID will be &quot;1&quot;.
+    </p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_PRIORREPORTEVENTID</td>
+    <td class="lines"><p>Identifies the Report Event ID which is the parent to this version of the report execution. </p>
+    <p>Example: 1000451-1 will be the Prior Report Event ID for 1000451-2</p>
+    <p>This happens when event version 2 replaces version 1.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SAPPHIRE_CONNECTIONID</td>
+    <td class="lines"><p>This parameter is automatically supplied by LabVantage when a user executes the report from within the application. The LabVantage JasperReportScriptlet allows you to call the getAttachment method. This method will either render the image for picture type attachments or render a thumbnail for document attachments. Images are converted to byte data. That data is then interpreted by the report as an image and displayed. A SAPPHIRE_CONNECTIONID is required when calling the getAttachment method. This will require 6 input parameters. These are sdcid, keyid1, keyid2, keyid3, attachmentNum, and connectonId. </p>
+      <p>Here is an example: $P{REPORT_SCRIPTLET}.getAttachment($F{SDCID}, $F{KEYID1}, $F{KEYID2}, $F{KEYID3}, $F{ATTACHMENTNUM}, $P{SAPPHIRE_CONNECTIONID})</p>
+    <p>Using the above as an image expression assumes that you have fields and parameters for these on your report. It also assumes that thumbnails have been generated for your attachments when you upload these to LabVantage.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td bgcolor="#EBEBEB" class="lines">SUBREPORT_DIR</td>
+    <td class="lines">This is not a system generated value. However, you may find it in some of the example reports supplied with your installation.&#160; It is useful to define this in your report then re-use it when referring to subreports within the main report. For example, you might set SUBREPORT_DIR to "/subreports/" then simply refer to $P{SUBREPORT_DIR} + "mysubreport.jasper" within the report.</td>
+  </tr>
+</table>
+        
+<p>&#160;</p>
+<p><a name="ExecuteReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Execute Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RunReport"></a>Run 
+ Report</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        
+<p>&quot;Run Report&quot; executes the selected Report from the Report List page (System Admin &#8594; Reporting &#8594; Reports). </p>
+<p>Some standard reports require parameters to be passed through. Examples of required parameters are KEYID1, RSETID, and SDCID. If LabVantage detects that your report accepts an RSETID parameter, LabVantage will require you to supply these. The report engine will return an error message if you do not give a required value. The SDCId and KeyId1 are always passed when you launch the report from a list page. 
+  These Reports cannot be run from Report List page (ReportExecList) because it does not pass 
+ an appropriate SDI or SDC into the Report parameters.</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportRun_001.png" width="1613" height="160" alt="" /></td>
+  </tr>
+</table>
+<p>First, select a Report that does not expect an RSETID. </p>
+<p>After selecting the Report, click "Run Report". This opens this "Report Execution" 
+  dialog offering options for output file location, file format and arguments 
+  to be satisfied in the Report.</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportOptions_001.png" width="1275" height="453" alt="" /></td>
+  </tr>
+</table>
+<p>A &quot;Report Argument&quot; example is shown above for the Sample Detail 
+  Report, which requires the SDI KeyId1 of the Sample to be input as an argument.</p>
+<p> Output Format for Jasper can be &quot;PDF&quot;, &quot;XLSX&quot;, &quot;XLS&quot;, &quot;DOCX&quot;, &quot;DOC&quot;, &quot;CSV&quot;, &quot;RTF&quot;, &quot;HTML&quot;. For Business Objects it can be &quot;PDF&quot;, &quot;XLS&quot;, or &quot;HTML&quot;. This depends on the  Default and Alternate output format properties configured when you registered the report. If you require a PDF/A 
+  compliant format, see <a href="reports_studio.htm#PDFASupportforJasperReports">PDF/A Support for Jasper 
+  Reports</a>.</p>
+<p>&quot;Output To&quot; determines the destination of the generated Report:</p>
+<table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2" >
+  <tr bgcolor="#DCDCDC"> 
+    <td valign="top" class="linesblk"><b>Option</b></td>
+    <td valign="top" class="linesblk"><b>Description</b></td>
+  </tr>
+  <tr> 
+    <td valign="top" class="lines">View on local window</td>
+    <td valign="top" class="lines"> If the &quot;Output Format&quot; is &quot;PDF&quot;, 
+      the Report opens in a dialog window as shown in the example below. &quot;XLSX&quot;, 
+      &quot;DOCX&quot;, and &quot;CSV&quot; stores the generated file in the browser's 
+      download location. 
+      <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+        <tr> 
+          <td><img src="../../images/reports/ReportPDF_001.png" width="392" height="329" alt="" /></td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+  <tr> 
+    <td valign="top" class="lines">Print to Printer</td>
+    <td valign="top" class="lines">Choose a Printer from the dropdown, choose 
+      the Report Arguments (if required), then click "Run Report". The Report 
+      is printed on the destination Printer.</td>
+  </tr>
+  <tr> 
+    <td valign="top" class="lines">Email to Address</td>
+    <td valign="top" class="lines">Provide the email address to which the Report 
+      will be mailed. The default filename for Reports is reportid_[currentuser]_[currentdatetime] 
+      (such as SampleDetail_ss_Jul-24-2017-10-50-45.xlsx). You can also provide 
+      your own name in the "File Name" field. When specifying a filename, you 
+      can use the tokens [currentuser], [currentdate], and [currentdatetime]. 
+      You can also use [param1] and [param2] to indicate the value of parameters 
+      (arguments). Example: [currentuser]_[currentdatetime]_[param1]_report. </td>
+  </tr>
+  <tr> 
+    <td valign="top" class="lines"> File Name to Export</td>
+    <td valign="top" class="lines">The Report will be saved on the local machine. 
+      Specify the File Name.</td>
+  </tr>
+</table>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AboutReportParameters"></a>About Report Parameters</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Note that to run a Report, you must specify any required "Report Parameters" 
+ (arguments). If Report Parameter "A" depends on Report Parameter "B", 
+ choosing "A" automatically populates "B". To support this 
+ "cascading population", write your query in the Report Maintenance 
+ page using this example as a guideleine:</p>
+        
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top">
+                
+    <td class="lines">param1</td>
+                <td class="lines">select s_sampletypeid from s_sampletype</td>
+            </tr>
+            <tr align="left" valign="top">
+                
+    <td class="lines">param2</td>
+                <td class="lines">select s_sampleid from s_sample where sampletypeid='[param1]'</td>
+            </tr>
+        </table>
+        
+<p>Here's how this example appears in the Report Maintenance page:</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportParameters_001.png" width="863" height="333" alt="" /></td>
+  </tr>
+</table>
+<p />
+        <p>Since this example indicates that param2 is dependent on param1, choosing the 
+ value of param1 populates param2. This feature is intended to be compatible 
+ with pre-LabVantage R5.1 (DM0502) Report pages.</p>
+        
+<p>Here's how Report Parameter selection appears:</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportParameters_002.png" width="554" height="98" alt="" /></td>
+  </tr>
+</table>
+<p>Note that the dropdown for param2 is empty. This is because param1 has not 
+  been chosen. If you choose a value for param1, the param2 dropdown of param2 
+  will be populated based on the value chosen for param1.</p>
+        
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportParameters_003.png" width="554" height="208" alt="" /></td>
+  </tr>
+</table>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="OOBReports"></a>Example Reports </span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>LabVantage supplies 38 example reports with your installation. These are using the included Jasper reports engine. You may modify the report definitions found in LABVANTAGE_HOME\applications\APPLICATION_HOME\reports\OOB on your LabVantage server. Please see <a href="reports_studio.htm">Using 
+ Jaspersoft Studio with LabVantage</a></p>
+<p>&#160;</p>
+<p><a name="ListPageIntegrationofJasperReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        List Page Integration of Jasper Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        
+<p>Use the Button operations to convert the contents of a List page into a PDF 
+  or Excel report, and view one of these reports from the List page. The resulting 
+  *.jasper and *.jrxml files are stored in LABVANTAGE_HOME\applications\APPLICATION_HOME\reports\generated.</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportRunFromListPage.png" width="995" height="262" alt="" /></td>
+  </tr>
+</table>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#C0C0C0">
+                <td><b>Operation</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB"> View as PDF </td>
+                
+    <td> Converts the List page columns into a PDF and opens Acrobat: 
+      <p style="margin-left: 1em;"><img src="../../images/reports/ReportJasperPDF.png" width="633" height="199" alt="" /></p>
+    </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">View as Excel</td>
+                
+    <td> Exports the List page columns to a spreadsheet and opens Excel:
+      <p style="margin-left: 1em;"><img src="../../images/reports/ReportJasperExcel.png" width="658" height="90" alt="" /></p>
+    </td>
+  </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB">Choose Report</td>
+                
+    <td> Prompts for the report to open, then opens the selected report: 
+      <p style="margin-left: 1em;"><img src="../../images/reports/ReportJasperChoose.png" width="670" height="48" alt="" /></p>
+    </td>
+            </tr>
+        </table>
+        
+<p>Custom Report buttons can be added to an SDI List page by defining them in 
+  the &quot;Buttons &#8594; Standard Button Properties&quot; collection of the 
+  <a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar Element</a> for 
+  the List page. The output format is defined by the &quot;displaytype&quot; rc 
+  attribute of the &quot;Link URL&quot; property, e.g.,</p>
+<table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>rc?command=viewreport&amp;displaytype=xlsx</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td>&#8226;</td>
+    <td>rc?command=viewreport&amp;displaytype=docx</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td>rc?command=viewreport&amp;displaytype=csv</td>
+  </tr>
+</table>
+<p>Optionally, choose to leave off the displaytype when the Report defines its default type.</p>
+<p>&#160;</p>
+<p><a name="UsingJaspersoftStudiowithLabVantage"></a> </p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td class="sectionrow1" /> 
+    <td class="sectionrow1" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow2" /> 
+    <td class="sectionrow2" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow3"> 
+      <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Using Jaspersoft Studio with LabVantage</span> </h1>
+    </td>
+    <td class="sectionrow4"> 
+      <table class="top">
+        <tr> 
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> 
+            <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr> 
+    <td class="sectionrow2" /> 
+    <td class="sectionrow2" /> 
+  </tr>
+  <tr> 
+    <td class="sectionrow1" /> 
+    <td class="sectionrow1" /> 
+  </tr>
+</table>
+<p>For an example configuration of Jaspersoft Studio for use with the LabVantage 
+  application, plus other information to assist in generating custom Jasper Reports, 
+  see <a href="reports_studio.htm">Using Jaspersoft Studio with LabVantage</a>.</p>
+<p>&#160;</p>
+<p><a name="BusinessObjectsReportRegistration"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Business Objects Report Registration</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RegisteringReports"></a>Registering 
+ Reports</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        
+<p>As explained in <a href="../../concepts/concepts_reporting.htm">Concepts of 
+  Reporting</a>, LabVantage recognizes a Report only if you register it. During 
+  registration, LabVantage presents a lookup of Reports configured in the repository. 
+  After you specify a root folder in which all Reports will be stored, all Reports 
+  below this folder are shown in a Lookup page. You then choose a Report to register. 
+  After selecting the report, LabVantage looks in the BO repository to determine 
+  its parameters (arguments) and displays them in the &quot;Report Parameters&quot; 
+  detail. You then specify how LabVantage prompts for these values (including 
+  the Data Type). Options include dropdowns, SDC lookups, string entry, and dates. 
+  All of this is used during runtime execution of the report.</p>
+<table width="700" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;" class="linesblk">
+            <tr>
+                <td>
+                    <table width="700" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 0.8em;">
+                                    <img src="../../images/base/warnicon.jpg" width="40" height="35" alt="" />
+                                </p>
+                            </td>
+                            <td><a name="defaultpagesize"></a>
+                                <p>If the total number of items in the Business Objects root folder 
+ (folders, reports, other files) exceeds the value defined by the 
+ Business Objects "defaultpagesize" property, you will 
+ experience these problems:</p>
+                                <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                                    <tr align="left" valign="top">
+                                        <td>&#8226;</td>
+                                        <td>The path of the report may be incorrectly rendered while registering 
+ the report.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>&#8226;</td>
+                                        <td>Some reports may exist the searched folder but are not rendered 
+ in the LabVantage Lookup page.</td>
+                                    </tr>
+                                </table>
+                                <p>To resolve this, increase the value defined by the "defaultpagesize" 
+ property. Typically, you would set this to be greater than the number 
+ of items in the Business Objects root folder.</p>
+                                <p> This property is in the Business Objects file "dsws.properties", 
+ which is located in</p>
+                                <p style="margin-left: 1em;"> &lt;BO root&gt;\Tomcat\webapps\dswsbobje\WEB-INF\classes</p>
+                                <p style="margin-left: 1em;">where &lt;BO root&gt; is the Business 
+ Objects root folder, e.g., C:\Program Files\Business Objects.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewingReportsthroughtheURL"></a>Viewing 
+ Reports through the URL</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ViewingURLOverview"></a>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <p>Any registered report can be executed and viewed through the URL</p>
+        
+<font color="#FF0000"></font> 
+<p class="code1">http://hostname:8080/<s><b></b></s>labvantage/rc?command=viewreport&amp;reportid=SampleDetail&amp;displaytype=pdf<s><b></b></s></p>
+<p>Note that &quot;displaytype&quot; can also be &quot;xls&quot; or &quot;html&quot;.</p>
+<p>Based on the registered prompts, LabVantage solicits information from the user. 
+  Below is a representative prompt page with a Sample Template dropdown.</p>
+<table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+  <tr> 
+    <td><img src="../../images/reports/ReportViewURL.png" width="362" height="177" alt="" /></td>
+  </tr>
+</table>
+<p> Other prompt options can be chosen, such as SDC lookups and dropdowns. The 
+  report is executed after prompts have been answered and the user clicks OK. 
+  After executing the report, the corresponding file is returned from the BOServer 
+  and presented using the BO native viewer. Below is the PDF viewer showing report 
+  results.</p>
+        
+<p> <img src="../../images/reports/boview02.jpg" width="494" height="323" alt="" /></p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SuppressingPrompts"></a>Suppressing Prompts</b>
+                </td>
+            </tr>
+        </table>
+        <p>To suppress any prompts generated by a Report:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td> Add this parameter to the viewreport Request Controller command:
+<p class="code1">&amp;mode=submitarg</p><p>This indicates that an argument is being submitted in the URL and the 
+ prompt page should be bypassed.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> Pass the arguments into the URL using the ParamNameIn Report string as 
+ the parameter.
+      <p>The parameter defined in the param column of the Report registration 
+        should be passed in (not the param name in the Report). LabVantage should 
+        then find the parameter name and substitute that during the call to BO. 
+        This provides a more descriptive definition of the parameters better than 
+        Business Object's prompts.</p>
+    </td>
+            </tr>
+        </table>
+        
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27"> 
+    <td class="subsectionrow1"> 
+      <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ConnectionTest"></a>Connection 
+        Test</span> </h2>
+    </td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>The <a href="../sysconfig.htm#UserOptions">System Configuration User Options</a> 
+  (System Admin &#8594; System Configuration) contain a"Test Connection" button 
+  that establishes a connection to the BO server and tests the BO-LabVantage connection 
+  and configuration.</p>
+<p>&#160;</p>
+        <p><a name="ControlledReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Controlled Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ControlledReportsOverview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>"Controlled Reports" refers to a process that generates a unique 
+ event whenever a report is:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td>Printed</td>
+                <td width="10">&#160;</td>
+                <td>&#8226;</td>
+                <td>Exported to a file</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td>Emailed</td>
+                <td width="10">&#160;</td>
+                <td>&#8226;</td>
+                <td>Viewed</td>
+            </tr>
+        </table>
+        <p>The event records:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top">
+            <td>&#8226;</td>
+            <td>The user who triggered it.</td>
+            <td width="10">&#160;</td>
+            <td>&#8226;</td>
+            <td>What happened as a result of the event.</td>
+          </tr>
+          <tr align="left" valign="top">
+            <td>&#8226;</td>
+            <td>When it was triggered.</td>
+            <td width="10">&#160;</td>
+            <td>&#8226;</td>
+            <td>The SDIs recorded in the report.</td>
+          </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+          <tr align="left" valign="top">
+            <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+            <td>&#160;</td>
+            <td class="lines"> The ReportEvent records each and every execution of a Report marked as a Controlled Report.  Each execution gets a unique id and may require confirmation.  The full traceability to this report output is maintained by recording who and when it was reported, along with who Confirmed the report, and when.  A copy of the report itself is stored in this table.</td>
+          </tr>
+        </table>
+        
+<p>The Reports button (available on select list pages) opens the Report History 
+  Events dialog. This shows the details of Controlled Report Events.<img src="../../images/reports/ControlledReport_006.png" width="1380" height="252" alt="" /></p>
+<p>See <a href="#ButtonOperations">Button Operations</a> for information about 
+  the operations available in this dialog.</p>
+ <p>In general, this feature works for both Jasper and Business Objects reports. 
+ However, the two differ in how the Controlled Report engine finds paramnames 
+ (arguments) and fieldnames corresponding to SDC and SDI keys. This is described 
+ in <a href="#PassingSDCstoReports">Passing SDCs to Reports</a>.<br /></p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ControlledReportsMechanics"></a>Mechanics</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Generating a Controlled Report creates a unique event for a ReportId, and populates 
+ these columns in the Report table:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Column</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ControlledFlag</td>
+                <td>Indicates whether or not this is a Controlled Report.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">GenViewEventFlag</td>
+                <td>Specifies whether or not to generate an event when a Report is viewed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">GenReprintEventFlag</td>
+                <td>Specifies whether or not to generate an event when a Report is reprinted.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">GenSdilogFlag</td>
+                <td>Indicates that sdcid and keyid1list have been passed into the Report. 
+ If so, the next four columns apply.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportedSDC</td>
+                <td>SDC for the SDI being reported.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Keyid1Value<br />
+      Keyid2Value<br />
+      Keyid3Value </td>
+                <td>Values of the SDI KeyId1, KeyId2, and KeyId3.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">InitialDisposition</td>
+                <td>This value is used to populate the Disposition column (in the ReportEvent 
+ table) when the first event is triggered for a report.</td>
+            </tr>
+        </table>
+        <p> The ReportEvent table holds events:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Column</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportEventId (PK)</td>
+                <td>Identifier for the Report event.This is automatically generated, but it 
+ uses the SequenceProcessor class to generate the AutoKey (rather than the 
+ SDI AutoKey generator).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportId (FK)</td>
+                <td>Not null.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportVersionId (FK)</td>
+                <td>Not null.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">CreateBy</td>
+                <td> LabVantage user who created the event.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">CreateDt</td>
+                <td> Date/time the event was created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ModBy</td>
+                <td> LabVantage user who last modified the event.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ModDt</td>
+                <td> Date/time the event was last modified.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReviewBy</td>
+                <td> LabVantage user who reviewed (confirmed or rejected) the event.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReviewDt</td>
+                <td> Date/time the event was reviewed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">EventType</td>
+                <td> Type of event.Can be view, print, email, export, reprint.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">DisplayType</td>
+                <td> How the report is displayed (pdf, excel, html).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ParentEventId</td>
+                <td> If the event is reprint, reprint is considered the child event. ParentEventId 
+ is the identifier of the parent event (the event that previously printed 
+ the report).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportPrint</td>
+                <td> Format for the printed Report (blob, pdf, excel, html, jasperprint).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Disposition</td>
+                <td> Reference Type indicating the condition of the event (confirmed, rejected, 
+ pending).</td>
+            </tr>
+        </table>
+        <p>NOTE: Like the <a href="../../actions/sapphire/action/GenerateReport.html">GenerateReport 
+ Action</a> properties, this table also contains columns to specify Report destination 
+ (such as printerid, emailtolist, filename).</p>
+ <p>The ReportEventItem table holds:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Column</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportEventId</td>
+                <td>Identifier for the Report event.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ReportEventItemId</td>
+                <td>Identifier for the Report event item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ItemSDCId</td>
+                <td>SDC for the SDI being reported.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">ItemKeyId1<br />
+      ItemKeyId2<br />
+      ItemKeyId3</td>
+                <td>Values of the SDI KeyId1, KeyId2, and KeyId3.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ControlledReportsPages"></a>Pages</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>These pages support maintenance of Controlled Reports. Both are described in 
+ the example following this section.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#C0C0C0"><b>Page</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Based on Page Type...</b>
+                </td>
+                <td bgcolor="#C0C0C0"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Report Event List</td>
+                <td>SDI Maintenance List</td>
+                <td>Lists events. 
+                  View this page from the Reports 
+                  tramline (shows all events) or an instance list page (shows the Report Events for the selected instances).
+                  <p>As with all List pages, use it to search for and confirm 
+              events, e.g., "search for all unconfirmed events". </p></td>
+          </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#E0E0E0">Report Event View</td>
+                <td>ReportEventView</td>
+                <td>Lists events, along with the SDIs associated with each event. This uses 
+ a <a href="../wpd05/dataviewElement.htm">dataview Element</a> to show all 
+ report events for selected SDIs (initially grouped by SDI). Columns are 
+ configurable. Inputs are SDCId, KeyId1, KeyId2, KeyId3. </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaControlledReport"></a>Creating a Controlled Report</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An example of how to create a Controlled Report:</p>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>Go to System Admin &#8594; Reporting &#8594; Reports.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    
+      <p>The Report List page opens.&#160; Select one of the OOB Jasper Reports 
+        (this example uses SampleDetail), then click Edit.</p>
+      <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+        <tr> 
+          <td><img src="../../images/reports/ControlledReport_001.png" width="1145" height="194" alt="" /></td>
+        </tr>
+      </table>
+      
+    </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>The Edit Report page opens:</p>
+      <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+        <tr> 
+          <td><img src="../../images/reports/ControlledReport_002.png" width="783" height="406" alt="" /></td>
+        </tr>
+      </table>
+      <p> These are the fields applicable to Controlled Reports:</p>
+                    <p style="margin-left: 1em;">In the Report detail:</p>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#C0C0C0"><b>Field</b>                            </td>
+                            <td bgcolor="#C0C0C0"><b>Description</b>                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                          <td bgcolor="#E0E0E0">Generate Report Event</td>
+                          <td>Generates the events specified in the Report Event detail (next 
+ item below).</td>
+                        </tr>
+                    </table>
+      <p style="margin-left: 1em;">In the Report Event detail:</p>
+                    <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td bgcolor="#C0C0C0"><b>Field</b>                            </td>
+                            <td bgcolor="#C0C0C0"><b>Description</b>                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0">Auto Report Confirmation</td>
+                            <td>When the event is first triggered for a Report, sets the status 
+ of the event to "Confirmed". When not automatically Confirmed the confirmation must be done manually.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                          <td bgcolor="#E0E0E0">Add Watermark</td>
+                          <td>When printing Controlled Reports with the &quot;Auto Report Confirmation&quot; field set to &quot;No&quot; and the &quot;Add Watermark&quot; field set to &quot;Yes&quot;, the &quot;Pending Confirmation&quot; watermark is added in the background of the Report.</td>
+                      </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0">Generate View Event</td>
+                            <td>Generates an event when the View button is clicked for a Report.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0">Generate Reprint Event</td>
+                            <td>Generates an event when the Redo Event button is clicked for a Report.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0">Log SDI Reported</td>
+                            <td>This is an optional feature to be chosen only if you have passed 
+ an SDC and its keys into the Report.&#160; If so, specify the next four 
+ values, and read <a href="#PassingSDCstoReports">Passing SDCs to Reports</a> below.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0" height="16">SDCID Value</td>
+                            <td height="16">SDC for the SDI being reported. Choose the subset of the Reports for a given SDCID using the Reports Dialog.</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td bgcolor="#E0E0E0">KeyId1 Value<br />
+            KeyId2 Value<br />
+            KeyId3 Value</td>
+                            <td>Values of the SDI KeyId1, KeyId2, and KeyId3.</td>
+                        </tr>
+                    </table>
+<table border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="PassingSDCstoReports"></a>Passing SDCs to Reports</b>
+                            </td>
+                        </tr>
+                    </table>
+                    <p>When passing in SDCId, KeyId1, KeyId2, and KeyId3:</p>
+                    <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                        <tr align="left" valign="top">
+                            <td width="20">
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><b>a.</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p>If the Report is populated by an SDI List page, the List page automatically 
+ passes in [sdcid] and [keyid1,2,3].</p>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                        <tr align="left" valign="top">
+                            <td width="20">
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><b>b.</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                
+            <p>If you pass in a variable, functionality differs between Jasper 
+              and Business Objects (BO).&#160; For example, if you pass in [mydepartment] 
+              to hold the KeyId1 value of a Department SDC, the report is checked 
+              to see if there is a paramname (argument) called &quot;mydepartment&quot;:</p>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                        <tr align="left" valign="top">
+                            <td width="20">&#160; </td>
+                            <td width="20">
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><b>(1)</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p>Jasper and BO:&#160; If there is, it will get the value of the paramname.</p>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+                        <tr align="left" valign="top">
+                            <td width="20">&#160; </td>
+                            <td width="20">
+                                <table border="0" cellspacing="0" cellpadding="2">
+                                    <tr>
+                                        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#C0C0C0"><b>(2)</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p>Jasper only:&#160; If not, the report is checked to see if there is 
+ a fieldname called mydepartment.&#160; If there is, it will get the value 
+ of the fieldname.</p>
+                                <p>For this to work, the sapphire.report.JasperReportScriptlet class 
+ (or its subclass) must be registered as the "scriptlet class" 
+ for the report.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example</b>
+                </td>
+            </tr>
+        </table>
+        
+<p>Here is an example using one of the OOB Jasper Reports (Sample Detail).&#160; 
+  Set and save these values, then go to the next section &quot;Generating an Event&quot;.&#160; 
+</p>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr align="left" valign="top"> 
+    <td bgcolor="#C0C0C0"><b>Field</b> </td>
+    <td bgcolor="#C0C0C0"><b>Value</b> </td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#E0E0E0">Generate Report Event</td>
+    <td>Yes</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#E0E0E0">Generate View Event</td>
+    <td>Yes</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#E0E0E0">Generate Reprint Event</td>
+    <td>Yes</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#E0E0E0">Log SDI Reported</td>
+    <td>No</td>
+  </tr>
+  <tr align="left" valign="top"> 
+    <td bgcolor="#E0E0E0" height="16">SDCID Value<br />
+      KeyId1 Value<br />
+      KeyId2 Value<br />
+      KeyId3 Value</td>
+    <td height="16">None (leave these blank).&#160; We will be populating the 
+      Report from an SDI List page, so we do not need to specify the SDI (as described 
+      in <a href="#PassingSDCstoReports">Passing SDCs to Reports</a> above).</td>
+  </tr>
+</table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GeneratinganEvent"></a>Generating an Event</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An example of how to generate an event:</p>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    
+      <p>Go to LIMS &#8594; Samples &#8594; Manage.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>The Sample List page opens. Select a Sample, then click Print Sample 
+        Detail (Other Tasks Menu):</p>
+      <table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+        <tr> 
+          <td><img src="../../images/reports/ControlledReport_003.png" width="1132" height="209" alt="" /></td>
+        </tr>
+      </table>
+      
+    </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            
+          <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span> 
+          </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    
+      <p>When the PDF opens, a "View&quot; event has been generated:</p>
+                    
+      <p><img src="../../images/reports/ControlledReport_004.png" width="617" height="860" alt="" /></p>
+                    
+      </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            
+          <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span> 
+          </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p>Close the PDF.</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewinganEvent"></a>Viewing an Event</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An example of how to view an event:</p>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>In the Sample List page, click Reports:</p>
+                    
+      <p><img src="../../images/reports/ControlledReport_005.png" width="1178" height="251" alt="" /></p>
+              </td>
+          </tr>
+        </table>
+        
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>                            </td>
+                        </tr>
+                    </table>                </td>
+                <td>
+                    
+      <p>The Report History Events page opens, showing the event:</p>
+                    
+      <p><img src="../../images/reports/ControlledReport_006.png" width="1380" height="252" alt="" /></p>
+                  
+      <p><a name="ButtonOperations"></a>Button operations:</p>
+                    
+      <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+        <tr align="left" valign="top"> 
+          <td bgcolor="#C0C0C0"><b>Button</b> </td>
+          <td bgcolor="#C0C0C0"><b>Functionality</b> </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0">Create New Report</td>
+          <td>Lets you create a new Report. From the dropdown list choose the 
+            Report to create. Reports available in the dropdown list are determined 
+            by the selected SDIs SDCID value. Reports having the same SDCID field 
+            in the Report Maintenance page are displayed.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0">View</td>
+          <td>Provides a detailed view of the Report Event.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td height="62" bgcolor="#E0E0E0">Confirm</td>
+          <td>Lets you manually Confirm the Report. Confirming the Report could 
+            either determine that the content is correct (a means of signing the 
+            Report) or simply confirm that the Report printed correctly. 
+            <p>This Opens an ESig.&#160; If you OK the ESig, the Disposition changes 
+              to Confirmed and the Pending Confirmation Watermark is removed (the 
+              stored copy of the Report for this event does not contain the watermark). 
+              The Report can be officially printed.</p>
+          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0">Reject</td>
+          <td>Opens an ESig.&#160; If you OK the ESig, the Disposition changes 
+            to Rejected.</td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0">ReGenerate Report</td>
+          <td>Regenerates the selected Report. ReGenerating a Report reruns the 
+            Report with the same input parameters and creates a new Report Event 
+            entry. The status of the previous Report Event becomes &quot;Replaced&quot;. 
+            The new Report Event references the previous Event in the &quot;Replaces 
+            ID&quot; column. A new version of the Report is stored and the version 
+            number in the ReportID is incremented by 1. 
+            <p><img src="../../images/reports/ControlledReport_006b.PNG" width="710" height="62" alt="" /></p>
+            <p>The replaced Report is listed in the footer of replacement CofA 
+              Reports.</p>
+            <p><img src="../../images/reports/ControlledReport_006c.PNG" width="673" height="74" alt="" /></p>
+          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0">Reset to Pending</td>
+          <td>This is used if the Report was incorrectly Confirmed or Rejected, 
+            lets you reset the status back to &quot;Pending&quot;. 
+            <p>Opens an ESig.&#160; If you OK the ESig, the Status changes to 
+              &quot;Pending&quot;. You can only reset &quot;Confirmed&quot; or 
+              &quot;Rejected&quot; reports. </p>
+          </td>
+        </tr>
+        <tr align="left" valign="top"> 
+          <td bgcolor="#E0E0E0"><img src="../../images/reports/pdficon.PNG" width="28" height="26" alt="" /></td>
+          <td>To view the generated report, click the Report Icon within the list.</td>
+        </tr>
+        <tr align="left" valign="top">
+          <td bgcolor="#E0E0E0">Refresh</td>
+          <td> The Report Event may not appear, as the system cannot always know 
+            when a Report Event has been created. In such cases, clicking the 
+            &quot;Refresh&quot; button refreshes the dialog and shows the new 
+            Report Event.
+<table border="0" cellspacing="0" cellpadding="2">
+              <tr align="left" valign="top"> 
+                <td bgcolor="#DCDCDC" class="linesblk"> <b>NOTE:</b></td>
+                <td>&#160;</td>
+                <td class="lines">The &quot;Refresh&quot; button is available 
+                  in LabVantage 8.4.1 and higher LabVantage 8.4.x Maintenance 
+                  Releases.</td>
+              </tr>
+            </table>
+            
+          </td>
+        </tr>
+      </table>
+    </td>
+            </tr>
+        </table>
+ <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ViewingaListofEvents"></a>Viewing a List of Events</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>An example of how to view a list of events:</p>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    
+      <p>Go to LIMS &#8594; Reports &#8594; Report Events.</p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>The Report History List page opens, showing ReportEventIds:</p>
+                    
+      <p><img src="../../images/reports/ControlledReport_007.png" width="1338" height="244" alt="" /></p>
+              </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+            <tr align="left" valign="top">
+                <td width="20">
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                
+    <td> 
+      <p>View, Confirm, Reject, ReGenerate Report and Reset To Pending work the same as in the Report Event 
+        View page (shown in <a href="#ViewinganEvent">Viewing an Event</a>). </p>
+              </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ReportGenerationChecks"></a>Report Generation Checks</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If you attempt to generate a Controlled Report for a KeyId that is already 
+ associated with a Report Event you are prompted with a warning to the effect 
+ that the Controlled Report already exists. </p>
+        <p><span style="margin-left: 1em;"><img src="../../images/reports/ControlledReport_008.png" width="268" height="196" alt="" /></span></p>
+        <table border="0" cellpadding="2" cellspacing="5" style="margin-left: 1em;">
+          <tr align="left" valign="top">
+            <td bgcolor="#C0C0C0"><b>Button</b> </td>
+            <td bgcolor="#C0C0C0"><b>Functionality</b> </td>
+          </tr>
+          <tr align="left" valign="top">
+            <td bgcolor="#E0E0E0">View Prior Report</td>
+            <td> Shows the previously generated Report</td>
+          </tr>
+          <tr align="left" valign="top">
+            <td bgcolor="#E0E0E0">Print New Report</td>
+            <td>Regenerates the Report and displays it.
+            The Report ID Version is incremented  by 1  each 
+            time the Report is regenerated.   When viewing the Report History Events dialog, the Report ID includes the Version number and the &quot;Replaces ID&quot; column indicates the prior Report (previous version).
+            <p><img src="../../images/reports/ControlledReport_008c.png" width="815" height="226" alt="" /> </p></td>
+          </tr>
+        </table>
+        <p>&#160;</p>
+<p><a name="AdhocQueryReports"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Adhoc Query Reports</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Adhoc Query Reports forward you to an Adhoc Query page. See <a href="../adhocquery.htm">Adhoc 
+ Queries</a> for details concerning functionality and use.</p>
+        
+     <p>&#160;</p>
+<a name="EmbeddedJasperReports"></a>
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr>
+    <td class="sectionrow1" />            
+    <td class="sectionrow1" />            
+  </tr>
+  <tr>
+    <td class="sectionrow2" />            
+    <td class="sectionrow2" />            
+  </tr>
+  <tr>
+    <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Embedded Jasper Reports</span> </h1></td>
+    <td class="sectionrow4"><table class="top">
+      <tr>
+        <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td class="sectionrow2" />            
+    <td class="sectionrow2" />            
+  </tr>
+  <tr>
+    <td class="sectionrow1" />            
+    <td class="sectionrow1" />            
+  </tr>
+</table>
+<p>Embedded Jasper Reports are available when the report you want to register is not a self-contained singular file. An alternative to this approach is to use remote desktop or a file share to upload your files when available. If the report references a sub-report, image, or other external file, use the below steps to package these into a ZIP file for uploading through the Report Libraries detail.</p>
+<p>&#160;</p>
+<ol>
+  <li type="1">Open your report in Jaspersoft Studio<br />
+    <br />
+    <img border="1" style="solid" src="../../images/reports/open_studio_report.png" width="622" height="327" alt="" /> <br />
+  </li>
+  <li type="1">Right-click the report in the navigation tree and select Export.<br />
+    <br />
+    <img border="1" style="solid" src="../../images/reports/export.png"  alt="" /> <br /></li>
+  <li type="1">Select Archive File and click Next.<br />
+    <br />
+    <img border="1" style="solid" src="../../images/reports/export2.png"  alt="" /> <br /></li>
+  <li type="1">Make sure the main report is selected.<br />
+    <br />
+    <img border="1" style="solid" src="../../images/reports/export3.png"  alt="" /> <br /></li>
+  <li type="1">Find and tick to select any other files such as sub-reports, images, and others.&#160;&#160;</li>
+  <li type="1">Set a name and browse to a location where you want to export your archive file. Set the other options as shown above.</li>
+  <li type="1">When ready, click the Finish button.</li>
+  <li type="1">Verify that your files are present in the ZIP including any subdirectory files such as images.</li>
+  <li type="1">Register your report in LabVantage as shown above. Using the Embedded Jasper type, provide the main report name in the location field.<br />
+      <br />
+        <p><img  border="1" style="solid" alt="" src="../../images/reports/embedded1.png"></p>
+      <br />
+  </li>
+  <li type="1">After save, the Report Libraries tab is exposed allowing you to upload your ZIP file as shown below.<br />
+    <br />
+      <p><img src="../../images/reports/embedded2.png" width="477" height="206" border="1" style="solid" alt="" /></p>
+    <br />
+  </li>
+  <li type="1">At the runtime, the system will do the following if the report type is &quot;Embedded Jasper"...</li>
+  <ol> <li type="1">Create a folder with reportid under the [applicationhome]/reports  folder</li>
+       <li type="1">Extract the zip into the folder created above</li>
+       <li type="1">Set the actual location of the main report</li>
+       <li type="1">Compile the  report if using a .jrxml file and it has been changed since the last run or if a .jasper does not exist</li>
+       <li type="1">If you change the zip attachment in the report definition, the system  will clear the extracted folder and at runtime, extract it again</li>
+ </ol>
+</ol>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

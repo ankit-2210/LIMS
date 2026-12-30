@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|AQC|QC Methods">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>QC Calculations</title>
+        <meta name="description" content="Specific to AQC Module. Describes the Blank Corrected, Expected Recovery, IUPAC Recovery Method, and Expected Concentration calculations." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          QC Calculations</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td>
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Overview">Overview</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#BlankCorrected">Blank Corrected</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ExpectedRecovery">Expected Recovery</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#IUPACRecoveryMethod">IUPAC Recovery Method</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ExpectedConcentrationMethod">Expected Concentration 
+ Method</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#Difference">%Difference</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Recovery">%Recovery</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#RPD">RPD</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview" id="Overview"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Overview</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>QC Calculations are automatic calculations performed on the various Samples of the QCBatch.  These calculations automatically add additional dataitems per Parameter on the different Samples.  These additional dataitems are often used for evaluation. </p>
+            <p>Calculations might include:</p>
+            <table width="919" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Calculations  within a single QC Sample such as a RPD, Relative Percent Difference between the observed value and a nominal expected value.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="8">•</td>
+                    <td width="903">Calculation between successive linked QCSamples such as a Spike QC Sample, and the Sample that was spiked.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>A calculation that accesses the true value as defined in the Consumable Lot that is referenced from the QCSampleType.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Calculations across the group of Unknown Samples such as a blank subtraction that takes a blank value and subtracts off from other Samples near the blank.</td>
+                </tr>
+            </table>
+            <p>The Calculations to be performed are defined in the Calculation Action field (on the QC Method in the <a href="qcmethods.htm#DefineQCMethodSampleTypes">QC Method Sample Type tab</a>) for each QC Method Sample Type.</p>
+            <p>Behind each calculation is an action.  This action is executed during Batch creation.  The action is responsible for internally adding additional data items for each of the parameters that are present in the Test Methods/Parameter Lists as well as defining the Labvantage calculation syntax that will be executed during data entry.</p>
+            <p>These additional dataitems can be viewed in the standard data entry page shown here.</p>
+            <p>
+                <img src="../../images/elims/aqc/QCCalc1.png" width="1148" height="226" />
+            </p>
+            <p>QC Calculations are performed real time, during data entry.</p>
+            <p>Along with the values entered during data entry (in the yellow colored fields) additional parameter values are used to perform the calculations. These values can be defined in the <a href="qcmethods.htm#QCSampleType">QC Method</a> or by associated <a href="../reagents/reagents_reagentlots.htm#ReagentParams">Consumable Lots</a>.</p>
+            <p>The following sections describe each of the QC Calculations provided and any additional parameters needed.</p>
+            <p>&#160;</p>
+            <p><a name="BlankCorrected"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Blank Corrected</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <td>
+            <p>Subtracts the Blank's data value from the value of other Samples. Some definitions 
+ are in order:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> A "Bracket Parent" is a Blank that has Unknown Samples and/or 
+ QC Samples below it.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> A "Blank Bracket" defines a group of Unknown and/or QC Samples 
+ beginning immediately below the Bracket Parent and ending at the next 
+ Blank. </td>
+                </tr>
+            </table>
+            <p>Blank Correction is done on Samples in the Blank Bracket that have the same 
+ Data Sets as the Bracket Parent.</p>
+            <p>In the example below:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Samples in positions 4 through 7 have the same Data Sets as position 
+ 3. Blank Correction subtracts position 3's value from Samples in positions 
+ 4 through 7.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Samples in positions 9 and 10 have the same Data Sets as position 8. 
+ Blank Correction subtracts position 8's value from Samples in positions 
+ 9 and 10. </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>Position</b>
+                    </td>
+                    <td bgcolor="#DCDCDC" class="linesblk"><b>QC Sample Type</b>
+                    </td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>1</td>
+                    <td>Unknown</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>2</td>
+                    <td>Control</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td rowspan="4" style="border-right-style: solid;border-right-width: 1px;border-right-color: #000000;">
+                        <p style="margin-top: 3.3em;margin-bottom: 0em;"> Blank Bracket -&gt;</p>
+                    </td>
+                    <td class="lines">3</td>
+                    <td class="lines">Blank</td>
+                    <td>&lt;- Bracket Parent</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">4</td>
+                    <td class="lines">Duplicate</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">5</td>
+                    <td class="lines">Spike</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">6</td>
+                    <td class="lines">Unknown</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>7</td>
+                    <td>Blank</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td rowspan="3" style="border-right-style: solid;border-right-width: 1px;border-right-color: #000000;">
+                        <p style="margin-top: 2.3em;margin-bottom: 0em;"> Blank Bracket -&gt;</p>
+                    </td>
+                    <td class="lines">8</td>
+                    <td class="lines">Blank</td>
+                    <td>&lt;- Bracket Parent</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">9</td>
+                    <td class="lines">Unknown</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">10</td>
+                    <td class="lines">Duplicate</td>
+                    <td>&#160;</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines"> Rc = Ro <span style="font-family: Symbol;">*</span> Rb 
+        <p style="margin-left: 1em;">where</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Rc is the corrected concentration</td></tr><tr align="left" valign="top"><td>•</td><td> Ro is the uncorrected original concentration</td></tr><tr align="left" valign="top"><td>•</td><td>Rb is the concentration of the Blank</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC Sample Type</a>
+                    </td>
+                    <td class="lines">Unknown, Control, Duplicate, Spike</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Data Item Generated</td>
+                    <td class="lines">Automatically adds a Data Item to each Sample (with an 
+ Evaluate Param Type of "Blank Corrected") in the Blank Bracket.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcblanksub.htm">QCCalcBlankSubtract</a>
+                    </td>
+                </tr>
+            </table>
+            <p>Results of Blank Correction:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>1.</td>
+                    <td> Mean/average is derived from all Replicates of a Data Item in a Bracket 
+ Parent.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>2.</td>
+                    <td> Value of the derived mean is subtracted from the value of all matching 
+ Data Items in the Samples within the Blank Bracket.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>3.</td>
+                    <td>Blank Corrected Data Item is added to all Samples within the Blank Bracket 
+ for which Blank Correction is done. A difference value is also provided.</td>
+                </tr>
+            </table>
+            <p>Following Blank Correction, the Blank Corrected values are considered "base 
+ values". Other QC Calculations (RPD, %Difference, %Recovery, Expected 
+ Recovery) are done on the Blank Corrected values. </p>
+            <p>Here is an example of this evaluation during data entry:</p>
+            <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk" colspan="5"><b>Sample 001</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Type</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Replicate</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Entered Value</b>
+                    </td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>1</td>
+                    <td class="lines" align="right">30</td>
+                    <td style="border-left-style: solid;border-left-width: 1px;border-left-color: #000000;" rowspan="3">
+                        <p style="margin-top: 2.3em;margin-bottom: 0em;">&lt;- Average/mean is 
+          derived from all Replicates of a Data Item for a Blank.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>2</td>
+                    <td class="lines" align="right">10</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>3</td>
+                    <td class="lines" align="right">24</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>1</td>
+                    <td align="right">9</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>2</td>
+                    <td align="right">10</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>3</td>
+                    <td align="right">11</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>Average</td>
+                    <td>1</td>
+                    <td class="lines" align="right">21.333333</td>
+                    <td style="border-left-style: solid;border-left-width: 1px;border-left-color: #000000;">&lt;- 
+        Automatically derived average/mean value of the Data Item.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Z</td>
+                    <td>Average</td>
+                    <td>1</td>
+                    <td align="right">10</td>
+                    <td>&#160;</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#EBEBEB">
+                    <td colspan="6" class="linesblk"><b>Sample 
+ 002</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Type</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Replicate</b>
+                    </td>
+                    <td bgcolor="#EBEBEB" class="linesblk"><b>Entered Value</b>
+                    </td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>1</td>
+                    <td class="lines" align="right">90</td>
+                    <td style="border-left-style: solid;border-left-width: 1px;border-left-color: #000000;" rowspan="3">
+                        <p style="margin-top: 2.3em;margin-bottom: 0em;">&lt;- Values of Data 
+          Item Replicates before Blank Correction.</p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>2</td>
+                    <td class="lines" align="right">10</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Ca</td>
+                    <td>Standard</td>
+                    <td>3</td>
+                    <td class="lines" align="right">20</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>1</td>
+                    <td align="right">4</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>2</td>
+                    <td align="right">3</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>Z</td>
+                    <td>Standard</td>
+                    <td>3</td>
+                    <td align="right">6</td>
+                    <td>&#160;</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td>&#160;</td>
+                    <td align="right">&#160;</td>
+                    <td>Blank Corrected values of Replicates:</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td rowspan="3" align="right" style="border-right-style: solid;border-right-width: 1px;border-right-color: #000000;">When 
+ Blank Correction<br />
+        is done for a Standard<br />
+        Data Item, BlankCorrected<br />
+        Data Item is added.</td>
+                    <td>Ca</td>
+                    <td>BlankCorrected</td>
+                    <td>1</td>
+                    <td class="lines" align="right">69</td>
+                    <td style="border-left-style: solid;border-left-width: 1px;border-left-color: #000000;" rowspan="3">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="3" cellpadding="2">
+                            <tr align="center" valign="top">
+                                <td align="right">90 - 21</td>
+                                <td>=</td>
+                                <td align="left">69</td>
+                            </tr>
+                            <tr align="center" valign="top">
+                                <td align="right">10 - 21</td>
+                                <td>=</td>
+                                <td align="left">-11</td>
+                            </tr>
+                            <tr align="center" valign="top">
+                                <td align="right">20 - 21</td>
+                                <td>=</td>
+                                <td align="left">-1</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>BlankCorrected</td>
+                    <td>2</td>
+                    <td align="right" class="lines">-11</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>Ca</td>
+                    <td>BlankCorrected</td>
+                    <td>3</td>
+                    <td align="right" class="lines">-1</td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>No additional Parameters are needed.</p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="ExpectedRecovery"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Expected Recovery</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Expected Recovery is calculated from the concentration of the spiking solution, 
+ and volumes of the Spike and Unknown Sample.</p>
+            <p>Additional information associated with the Spike QC Sample Type (spiking 
+ and Sample volumes, actual concentrations of different parameters) are used 
+ in this calculation.</p>
+            <p>Expected Recovery accesses the source Sample identified by the "LinkTo" 
+ property of the QC Sample Type. This calculation executes when the Data Set 
+ in the "LinkedTo" Sample is modified. </p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">E</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">v 
+ (C - U)</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">V + v</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> E is the Expected Recovery</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> v is the volume of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>V is the volume of the Unknown Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>C is the concentration of the parameter</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>U is the concentration of the Unknown Sample</td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>x</td>
+                                <td>=</td>
+                                <td> Measured Difference in Concentration</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>&#160;</td>
+                                <td>=</td>
+                                <td>SPV - U</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> SPV is the value of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> U is the concentration of the Unknown Sample</td>
+                            </tr>
+                        </table>
+                        <p>%R = <a href="#Recovery">Percent Recovery</a></p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Spike</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Spike with an Evaluate Param Type of "ExpectedRecovery".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcspikeprecov.htm">QCCalcSpikePRecovery</a>
+                    </td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>Add  the following Parameters when the QCCalcSpikePRecovery calculation is used.</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="1038" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td width="228" class="linesblk"><strong>Parameter Type</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines"> In the QC Method, <a href="qcmethods.htm#DefineQCMethodSampleTypes">QC Sample Type</a> tab, add a "Concentration" Parameter and value for    each Parameter to be tested.
+<p>Or,</p><p>You can use  the Consumables module to obtain  these parameter values by defining the following:</p><p>In the <a href="../reagents/reagents_reagenttypes.htm">Consumable Type</a>,  reference the associated Parameter List in the Consumable Params field. As Consumable Lots are added for this Consumable Type actual values must be defined for these Parameters in the <a href="../reagents/reagents_reagentlots.htm#ReagentParams">Consumable Params</a> detail. These values are then used by the QCCalcSpikePRecovery calculation.</p></td>
+                    <td class="lines">Concentration</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">In the QC Method,  add the Sample Spike Volume Parameter.</td>
+                    <td class="lines">Standard</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">In the QC Method, QC Sample Type tab, add the Sample Volume Parameter.</td>
+                    <td class="lines">Standard</td>
+                </tr>
+            </table>
+            <p>See <a href="qcmethods.htm#DefineAdditionalParametersandValues">QC Methods  → Define Additional Parameters</a> for more information about defining these Parameters. </p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="IUPACRecoveryMethod"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            IUPAC Recovery Method</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Alternative to <a href="#ExpectedRecovery">Expected Recovery</a>.</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">E</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">v 
+              <span style="font-family: Symbol;">*</span> C</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">V + v</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> E is the Expected Recovery</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> v is the volume of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>V is the volume of the Unknown Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>C is the concentration of the parameter</td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>x</td>
+                                <td>=</td>
+                                <td> Measured Difference in Concentration</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>&#160;</td>
+                                <td>
+                                    <p style="margin-top: 1em;">=</p>
+                                </td>
+                                <td>
+                                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                        <tr align="left">
+                                            <td valign="top">
+                                                <p style="margin-top: 1em;">SPV</p>
+                                            </td>
+                                            <td valign="top">
+                                                <p style="margin-top: 1em;">-</p>
+                                            </td>
+                                            <td valign="top">
+                                                <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                                    <tr align="left">
+                                                        <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">U 
+                          <span style="font-family: Symbol;">*</span> V</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center" valign="top">V + v</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> SPV is the value of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> U is the concentration of the Unknown Sample</td>
+                            </tr>
+                        </table>
+                        <p>%R = <a href="#Recovery">Percent Recovery</a></p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Spike</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Spike with an Evaluate Param Type of "ExpectedRecovery".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcspikeiupacmeth.htm">QCCalcSpikeIUPACMeth</a>
+                    </td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>Add  the following Parameters for the QCCalcSpikeIUPACMeth calculation</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><strong>Parameter Type</strong>
+                    </td>
+                    <td class="linesblk"><strong>Value</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Define one Parameter for each of the Parameters  to be tested.</td>
+                    <td class="lines">Concentration</td>
+                    <td rowspan="3" class="lines">Define the actual values for each.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Spike Volume</td>
+                    <td class="lines">Standard</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Sample Volume</td>
+                    <td class="lines">Standard</td>
+                </tr>
+            </table>
+            <p>See <a href="qcmethods.htm#DefineAdditionalParametersandValues">QC Methods 
+    → Define Additional Parameters</a> for more information about defining 
+    these Parameters. </p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="ExpectedConcentrationMethod"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            Expected Concentration Method</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Alternative to <a href="#ExpectedRecovery">Expected Recovery</a>. </p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">E</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">v 
+              <span style="font-family: Symbol;">*</span> C</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">V + v</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> E is the Expected Recovery</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> v is the volume of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>V is the volume of the Unknown Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>C is the concentration of the parameter</td>
+                            </tr>
+                        </table>
+                        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>x</td>
+                                <td>=</td>
+                                <td> Measured Difference in Concentration</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>&#160;</td>
+                                <td>
+                                    <p style="margin-top: 1em;">=</p>
+                                </td>
+                                <td>
+                                    <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                                        <tr align="left">
+                                            <td valign="top">
+                                                <p style="margin-top: 1em;">SPV - U</p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> SPV is the value of the Spike Sample</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> U is the concentration of the Unknown Sample</td>
+                            </tr>
+                        </table>
+                        <p>%R = <a href="#Recovery">Percent Recovery</a></p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Spike</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Spike with an Evaluate Param Type of "ExpectedRecovery".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcspikeconcmeth.htm">QCCalcSpikeConcMeth</a>
+                    </td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>Add  the following Parameters for the QCCalcSpikeConcMeth calculation</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><strong>Parameter Type</strong>
+                    </td>
+                    <td class="linesblk"><strong>Value</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Define one Parameter for each of the Parameters  to be tested.</td>
+                    <td class="lines">Concentration</td>
+                    <td rowspan="3" class="lines">Define the actual values for each.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Spike Volume</td>
+                    <td class="lines">Standard</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Sample Volume</td>
+                    <td class="lines">Standard</td>
+                </tr>
+            </table>
+            <p>See <a href="qcmethods.htm#DefineAdditionalParametersandValues">QC Methods 
+    → Define Additional Parameters</a> for more information about defining 
+    these Parameters. </p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="Difference"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            % Difference</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Calculates percent difference between the recorded and actual value of a Control 
+ Sample.</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">P</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">100 
+ (R <span style="font-family: Symbol;">*</span> T)</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">T</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> P is the percent difference between the recorded and actual value.</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> R is the actual result</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td>T is the expected result</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Control</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Control with an Evaluate Param Type of "%Difference".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcctrldiff.htm">QCCalcCtrlDifference</a>
+                    </td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>Add  the following Parameters for the QCCalcCtrlDifference calculation</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><strong>Parameter Type</strong>
+                    </td>
+                    <td class="linesblk"><strong>Value</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Define one Parameter for each of the Parameters to be tested.</td>
+                    <td class="lines">Concentration</td>
+                    <td class="lines">Define the actual values for each.</td>
+                </tr>
+            </table>
+            <p>See <a href="qcmethods.htm#DefineAdditionalParametersandValues">QC Methods 
+    → Define Additional Parameters</a> for more information about defining 
+    these Parameters. </p>
+            <p>&#160; </p>
+            <div align="left">
+                <p><a name="Recovery"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            % Recovery</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Compares actual to Expected Recovery values of spiked and unspiked Samples.</p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">%R</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">100</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">x</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">E</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> %R is the percent recovery</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> x is the mean of the actual recovery</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> E is the Expected Recovery: 
+              <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> For Spikes, this is calculated by the Expected Recovery 
+ calculation.</td></tr><tr align="left" valign="top"><td>•</td><td> For Controls, this is the actual concentration from the 
+ Parameter information of the QC Sample Type.</td></tr></table></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Control, Spike</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Control or Spike with an Evaluate Param Type of "%Recovery".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcctrlprecovery.htm">QCCalcCtrlPRecovery</a> 
+        and <a href="../../act/r4/aqc_qccalcspikeprecov.htm">QCCalcSpikePRecovery</a></td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>Add  the following Parameters for the QCCalcSpikePRecovery calculation</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td class="linesblk"><b>Parameters</b>
+                    </td>
+                    <td class="linesblk"><strong>Parameter Type</strong>
+                    </td>
+                    <td class="linesblk"><strong>Value</strong>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Define one Parameter for each of the Parameters  to be tested.</td>
+                    <td class="lines">Concentration</td>
+                    <td rowspan="3" class="lines">Define the actual values for each.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Spike Volume (Spike Percent Recovery only)</td>
+                    <td class="lines">Standard</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">Sample Volume (Spike Percent Recovery only)</td>
+                    <td class="lines">Standard</td>
+                </tr>
+            </table>
+            <p>See <a href="qcmethods.htm#DefineAdditionalParametersandValues">QC Methods 
+    → Define Additional Parameters</a> for more information about defining 
+    these Parameters. </p>
+            <p>&#160;</p>
+            <div align="left">
+                <p><a name="RPD"></a>
+                </p>
+                <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow3">
+                            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+            RPD</span>
+                            </h1>
+                        </td>
+                        <td class="sectionrow4">
+                            <table class="top">
+                                <tr>
+                                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="sectionrow2" />
+                        <td class="sectionrow2" />
+                    </tr>
+                    <tr>
+                        <td class="sectionrow1" />
+                        <td class="sectionrow1" />
+                    </tr>
+                </table>
+            </div>
+            <p>Checks the difference between two results. This calculation accesses the 
+ "Link To" Sample defined by the QC Sample Type. The calculation 
+ executes when the linked Data Set is modified. </p>
+            <table border="0" cellpadding="2" cellspacing="5">
+                <tr align="left" valign="top">
+                    <td width="150" bgcolor="#F5F5F5" class="lines">Formula</td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-bottom: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left">
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">RPD</p>
+                                </td>
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;"> =</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td rowspan="2" valign="top">
+                                    <p style="margin-top: 0.75em;margin-bottom: 0em;">(100)&#160;(2)</p>
+                                </td>
+                                <td rowspan="2" valign="top" />
+                                <td valign="top" style="border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #000000;">|R1 
+              <span style="font-family: Symbol;">*</span> R2|</td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">R1 + R2</td>
+                            </tr>
+                        </table>
+                        <p style="margin-left: 1em;">where</p>
+                        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> RPD is the relative percent difference</td>
+                            </tr>
+                            <tr align="left" valign="top">
+                                <td>•</td>
+                                <td> R1 and R2 are the Sample and Duplicate results</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines"><a href="qcmethods.htm#DefineQCMethodSampleTypes">QC 
+ Sample Type</a>
+                    </td>
+                    <td class="lines">Duplicate</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">DataItem Generated</td>
+                    <td class="lines">Automatically adds a Data Item for each Parameter of 
+ the Duplicate with an Evaluate Param Type of "RPD".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Action Executed</td>
+                    <td class="lines"><a href="../../act/r4/aqc_qccalcrpd.htm">QCCalcRPD</a>
+                    </td>
+                </tr>
+            </table>
+            <h2>Additional Parameters</h2>
+            <p>No additional Parameters are needed.</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+            <p>&#160;</p>
+        </td>
+    </body>
+</html>

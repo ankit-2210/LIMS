@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>NWA Policy</title>
+        <meta name="description" content="Describes the NWA Policy, which determines access and file details regarding NWA Quality Analyst Web Server." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          NWA Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The NWA Policy determines access and file details regarding NWA Quality Analyst 
+  Web Server.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">NWA Server Configuration</td>
+                <td class="lines"> Defines QAWS access information: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">QAWS Server Name</td><td class="lines"> Hostname or IP address of the machine on which QAWS 
+            is installed.</td></tr><tr align="left" valign="top"><td class="lines">QAWS Port Number</td><td class="lines">Port number associated with the QAWS Server.</td></tr><tr align="left" valign="top"><td class="lines">Page Server Location</td><td class="lines">Folder associated with the Page Server.</td></tr><tr align="left" valign="top"><td class="lines">Page Server Port Number</td><td class="lines">Port number associated with the Page Server.</td></tr></tbody></table><p>If these properties are not defined (left blank), an error is generated 
+        ("No server properties defined").</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Attachments</td>
+                <td class="lines"> Defines details of Attachments that are downloaded for 
+      every NWA analysis: 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Download NWA Analyses Folder</td><td class="lines"> Folder on the machine hosting the application server 
+            where all .DAT/.NWG files downloaded from the NWA Page Server are 
+            saved as "Reference" Attachments for each NWA Analysis.</td></tr><tr align="left" valign="top"><td class="lines">Download Files</td><td class="lines"> Determines the following for each file downloaded 
+            from NWA: 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Filename</td><td class="lines"> This can be considered as a "rule" 
+                  for describing the name of the file to be downloaded. The "rule" 
+                  is defined using the parameters [reference] and [reporteventid]. 
+                  These parameters are substituted to identify unique files for 
+                  each analysis.</td></tr><tr align="left" valign="top"><td class="lines">Description</td><td class="lines">Text description of the file.</td></tr><tr align="left" valign="top"><td class="lines">Save As CSV</td><td class="lines">This applies only to .DAT files. "Yes" 
+                  converts the .DAT file format to a comma-separated file. Such 
+                  a CSV file can then be opened and viewed from the client using 
+                  Excel.</td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

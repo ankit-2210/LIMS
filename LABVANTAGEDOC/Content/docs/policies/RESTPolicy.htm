@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>REST Policy</title>
+        <meta name="description" content="Describes the REST Policy, which defines execution and processing options for REST Web Services." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          RESTPolicy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The RESTPolicy defines execution and processing options for <a href="../rest/rest.htm">LabVantage 
+  REST Web Services</a>.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Property</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">System Resources</td>
+                <td class="lines"> Determines the behavior of fundamental system-level resources 
+      that are exposed in the REST API. 
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Root Resources</td><td class="lines"> Determines the behavior of resources defined at the 
+            root of the "rest" Web application. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">REST API (GET)</td><td class="lines"> Determines the behavior of the built-in REST 
+                  API documentation. 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"> Determines if the built-in REST API documentation 
+                        is accessible through the URL or Help link: 
+                        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>REST API documentation can be accessed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>REST API documentation cannot be accessed. This 
+                              is the default.</td></tr></table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Connection Resources</td><td class="lines"> Determines the behavior of resources relevant to 
+            Connections. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Get a Connection (POST)</td><td class="lines"> Determines if a ConnectionId can be created 
+                  by issuing a POST /rest/connections request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>ConnectionId can be created.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>ConnectionId cannot be created. This is the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Check a Connection (GET)</td><td class="lines"> Determines if a ConnectionId can be checked 
+                  for validity by issuing a GET /rest/connections/{connectionid} 
+                  request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>ConnectionId can be checked.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>ConnectionId cannot be checked. This is the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Ping a Connection (PUT)</td><td class="lines"> Determines if a ConnectionId can be pinged 
+                  by issuing a PUT /rest/connections/{connectionid} request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>ConnectionId can be pinged.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>ConnectionId cannot be pinged. This is the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Clear a Connection (DELETE)</td><td class="lines"> Determines if a ConnectionId can be cleared 
+                  by issuing a DELETE /rest/connections/{connectionid} request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>ConnectionId can be cleared.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>ConnectionId cannot be cleared. This is the default.</td></tr></table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Action Resources</td><td class="lines"> Determines the behavior of resources relevant to 
+            Actions. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Get Actions (GET)</td><td class="lines"> Determines if Actions that can be used in the 
+                  REST API are returned by issuing a GET /rest/actions request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>A list of Actions can be returned.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>A list of Actions cannot be returned. This is 
+                              the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Execute Action Block (POST)</td><td class="lines"> Determines if an Action Block can be executed 
+                  by issuing a POST /rest/actions request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Action Block can be executed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Action Block cannot be executed. This is the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Get Action (GET)</td><td class="lines"> Determines if properties for a specified Action 
+                  can be returned by issuing a GET /rest/actions/{actionid} request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Action properties can be returned.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Action properties cannot be returned. This is 
+                              the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Execute Action (POST)</td><td class="lines"> Determines if a specified Action can be executed 
+                  by issuing a POST /rest/actions/{actionid} request: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Action can be executed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Action cannot be executed. This is the default.</td></tr></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Permitted Actions (if enabled)</td><td class="lines"><p>If Get or Execute Action(s) are enabled above, this allows you to limit access to a specified list of actions or to only those actions permitted by role when making a REST call. The default is "Full" meaning all actions are permitted.</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Full</td><td>=</td><td>Provides unrestricted access to all Actions defined through 
+                        the LabVantage System Action Public Interfaces.</td></tr><tr align="left" valign="top"><td align="right">Restricted</td><td>=</td><td>Allows only the Actions specified by "Restricted Actions" 
+                        (below) to be called and processed.</td></tr><tr align="left" valign="top"><td align="right">Defined By Roles</td><td>=</td><td>Allows only the Actions allowed by the User's Role Level Access 
+                        to be called and processed. To use this option, you must grant 
+                        the desired Role-Level Access to each required Action using 
+                        the "Manage Roles" button on the <a href="../maint/actions.htm#ActionListPage">Action 
+                          List Page</a>.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Restricted Actions</td><td class="lines">Actions that can be called and processed if "Permitted Actions" (above) is "Restricted":<br /><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                            Description</span></td></tr><tr align="left" valign="top"><td class="lines">actionid</td><td class="lines">Identifier of an Action that can be called and processed.</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">SDC Resources</td>
+                <td class="lines"> Defines SDC endpoints.
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Resource</td><td class="lines">Unique name for the resource within the RESTPolicy.</td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"> Determines if SDC data can be accessed by issuing 
+            a request at the /rest/sdc/ level: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>SDC data can be accessed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>SDC data cannot be accessed. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Type</td><td class="lines">
+            Type of resource to which the SDC endpoint applies:
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Type</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines"> Primary Resource 
+                  <p>Sub Resource</p><p>Reverse FK Sub Resource</p></td><td class="lines">See <a href="../rest/rest.htm#Terminology">LabVantage 
+                  REST Web Services → Terminology</a>. </td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">SDC</td><td class="lines"> SDC (if "Type" is "Primary Resource") 
+            or foreign-key (if "Type" is "Reverse FK Sub Resource"). 
+            This is not applicable if "Type" is "Sub Resource". 
+          </td></tr><tr align="left" valign="top"><td class="lines">Path</td><td class="lines"> URL segment that is used to access the resource. 
+            For example: 
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>A Primary Resource could have a path of /rest/sdc/samples.</td></tr><tr align="left" valign="top"><td>•</td><td>A Sub Resource could have a path of /rest/sdc/samples/S1/dataitems.</td></tr><tr align="left" valign="top"><td>•</td><td>A Reverse FK Sub Resource could have a path of /rest/sdc/batches/B1/samples.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Dataset Name</td><td class="lines">Internal dataset name (such as dataitem, dataset, 
+            sdiworkitem, etc.) that is used in the SDIRequest calls. This is applicable 
+            only if "Type" is "Sub Resource".</td></tr><tr align="left" valign="top"><td class="lines">Resource Root Methods</td><td class="lines"> Defines rules used for requests made to the Resource 
+            Root.
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+                  NOTE:</span></td><td class="lines"> 
+                  The properties exposed depend on the "Method" defined:
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Method</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Properties Exposed</span></td></tr><tr align="left" valign="top"><td class="lines">GET</td><td class="lines">"Method" and "Enabled" 
+                        only. </td></tr><tr align="left" valign="top"><td class="lines">POST</td><td class="lines">All except "Method Qualifier".</td></tr><tr align="left" valign="top"><td class="lines">PUT</td><td class="lines">All.</td></tr></tbody></table><p>The DELETE method is not supported in Resource Root requests.</p></td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Method</td><td class="lines"> Method executed: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Method</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Resource Type</span></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines" rowspan="2"> GET</td><td class="lines">Primary Resource</td><td class="lines"> Retrieves data from the primary table 
+                        of the SDC using a standard LabVantage Query or a list 
+                        of SDIs. The request returns a JSON object containing 
+                        a collection/array of primary data. The columns returned 
+                        are defined in the Resource Columns (GET) property below, 
+                        but can be modified with the "fields" Query 
+                        parameter described below. These Query parameters can 
+                        be used: 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">queryid</td><td class="lines">Defines a standard LabVantage Query 
+                              for the SDC (mutually exclusive with the use of 
+                              keyid1 and filter). Example: /rest/sdc/samples?queryid=TodaysSamples.</td></tr><tr align="left" valign="top"><td class="lines">param1..paramn</td><td class="lines">Defines values for each of the parameters 
+                              of the Query (used with queryid). Example: /rest/sdc/samples?queryid=ByProject&amp;param1=ProjA.</td></tr><tr align="left" valign="top"><td class="lines">keyid1</td><td class="lines">Defines a semicolon-separated list 
+                              of keyid1 values for the SDC (mutually exclusive 
+                              with the use of queryid and filter). Example: /rest/sdc/samples?keyid1=S1;S2;S3.</td></tr><tr align="left" valign="top"><td class="lines">keyid2</td><td class="lines">Defines a semicolon-separated list 
+                              of keyid2 values for the SDC (used with keyid1 and 
+                              mutually exclusive with the use of queryid and filter). 
+                              Example: /rest/sdc/specs?keyid1=SpecA&amp;keyid2=1.</td></tr><tr align="left" valign="top"><td class="lines">keyid3</td><td class="lines">Defines a semicolon-separated list 
+                              of keyid3 values for the SDC (used with keyid1 and 
+                              mutually exclusive with the use of queryid and filter). 
+                              Example: /rest/sdc/paramlists?keyid1=Alkali Metals&amp;keyid2=1&amp;keyid3=1.</td></tr><tr align="left" valign="top"><td class="lines">queries=Y</td><td class="lines">Returns a list of Queries and their 
+                              arguments as defined by the Policy.</td></tr><tr align="left" valign="top"><td class="lines">fields</td><td class="lines">Defines the set of fields to be 
+                              shown in the collection of data returned. Example: 
+                              /rest/sdc/samples?queryid=TodaysSamples&amp;fields=(s_sampleid, 
+                              sampledesc).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Sub Resource</td><td class="lines"> Retrieves data from the appropriate detail 
+                        table of the SDC, which may be filtered using the "filter" 
+                        Query parameter. The request returns a JSON object containing 
+                        a collection/array of detail data. The columns returned 
+                        are defined in the Resource Columns (GET) property below, 
+                        but can be modified with the "fields" Query 
+                        parameter below. These Query parameters can be used: 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">filter</td><td class="lines">Defines a comma-separated list of 
+                              filter clauses to filter detail records returned. 
+                              Example: /rest/sdc/samples/S1/tests?filter=(workitemstatus=Initial).</td></tr><tr align="left" valign="top"><td class="lines">fields</td><td class="lines">Defines the set of fields to be 
+                              shown in the collection of data returned. Example: 
+                              /rest/sdc/samples/S1/tests? fields=(workitemid, 
+                              workitemstatus).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">POST</td><td class="lines">Any</td><td class="lines">Sends data to the server to add a Primary 
+                        Resource or Sub Resource, and returns a JSON object containing 
+                        a collection/array of the resource data created along 
+                        with a definition of the Action call made. No Query parameters 
+                        can be used.</td></tr><tr align="left" valign="top"><td class="lines">PUT</td><td class="lines">Any</td><td class="lines"> Sends data to the server to update a 
+                        Primary Resource or Sub Resource. When PUTting data to 
+                        the Resource Root, the PUT data must contain a collection 
+                        of keys and data values identified with the resource path 
+                        for the resource that requires modification. Multiple 
+                        PUT methods can be added to the Resource Root request 
+                        to define a set of potential actions that can be performed 
+                        on a resource. The following Query parameter can be used: 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">action</td><td class="lines">Method qualifier for the method 
+                              (PUT) that defines which PUT method Action should 
+                              be executed.</td></tr></tbody></table></td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Method Qualifier</td><td class="lines">Defines the value for the action query parameter 
+                  (such as "edit"). This is applicable only if "Method" 
+                  is PUT. Qualifiers are generally used only where there is more 
+                  than one PUT method action defined for a Resource or Sub Resource. 
+                  For example, a PUT on a Sample Workitem Sub Resource could be 
+                  to edit or cancel it, in which case the action could be used 
+                  to differentiate between the two. </td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines"> Determines if the request method can be executed: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Method can be executed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Method cannot be executed. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">SDC Operation</td><td class="lines"><a href="../maint/sdcs.htm#SDCOperations">SDC 
+                  Operation</a> associated with the "Action" (below) 
+                  that is executed.</td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">LabVantage Action that processes the data sent 
+                  to the server.</td></tr><tr align="left" valign="top"><td class="lines">Properties</td><td class="lines"> Input properties that are required to execute 
+                  the "Action" (above). 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Property</td><td class="lines">Identifier of the property (as defined 
+                        in the <a href="../../actions/index.html">LabVantage System 
+                        Action Public Interfaces</a>).</td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines">Value of the property. Depending on your 
+                        requirements, this can be a value token, a default value, 
+                        or it can be left blank.</td></tr><tr align="left" valign="top"><td class="lines">Mandatory</td><td class="lines">Determines if a value must exist for the 
+                        property before the Action is executed.</td></tr><tr align="left" valign="top"><td class="lines">Allow Override</td><td class="lines">Determines if a default value can be overridden 
+                        with a post value.</td></tr><tr align="left" valign="top"><td class="lines">Ignore Tokens</td><td class="lines">Determines if token processing should 
+                        be ignored. In other words, if the actual value of the 
+                        property should contain [token] values, token processing 
+                        should be ignored.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Restricted Properties</td><td class="lines"> Determines if the set of properties defined 
+                  for the Action are the only properties that may be set, regardless 
+                  of what was posted: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes (Ignore)</td><td>=</td><td>Ignore properties that are not defined by the Policy.</td></tr><tr align="left" valign="top"><td align="right">Yes (Error)</td><td>=</td><td>Generate an error if any properties are not defined 
+                        by the Policy.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Allow properties that are not defined by the Policy.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Enforce Data Masking</td><td class="lines">Applies Data Masking logic defined by the Masking 
+                  Policy. See <a href="../maint/data_masking.htm">Data Masking</a> 
+                  for information regarding the Masking Policy configuration.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Resource Id Methods</td><td class="lines"> 
+            Defines rules used for requests made to the Resource Id.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="linesblk"><span style="font-weight: bold;"> 
+                  NOTE:</span></td><td class="lines"> The properties exposed depend on the "Method" 
+                  defined: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Method</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Properties Exposed</span></td></tr><tr align="left" valign="top"><td class="lines">GET</td><td class="lines">"Method" and "Enabled" 
+                        only. </td></tr><tr align="left" valign="top"><td class="lines">DELETE</td><td class="lines">All except "Method Qualifier".</td></tr><tr align="left" valign="top"><td class="lines">PUT</td><td class="lines">All.</td></tr></tbody></table><p>The POST method is not supported in Resource Id requests.</p></td></tr></tbody></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Method</td><td class="lines"> Method executed: 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Method</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Resource Type</span></td><td bgcolor="#dcdcdc" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines" rowspan="2"> GET</td><td class="lines">Primary Resource</td><td class="lines"> Retrieves a specific record from the 
+                        primary table of the SDC using the supplied SDC keys (semicolon-separated). 
+                        The request returns a JSON object containing a collection/array 
+                        of primary data. The columns returned are defined in the 
+                        Resource Columns (GET) section of the Policy, but can 
+                        be modified with the "fields" Query parameter 
+                        below. This Query parameter can be used: 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">fields</td><td class="lines">Defines the set of fields to be 
+                              shown in the collection of data returned. Example: 
+                              /rest/sdc/samples/S1?fields=(s_sampleid, sampledesc).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Sub Resource</td><td class="lines"> Retrieves data from the appropriate detail 
+                        table of the SDC filtered by the supplied Sub Resource 
+                        keys (semicolon-separated). The request returns a JSON 
+                        object containing a collection/array of detail data. The 
+                        columns returned are defined in the Resource Columns (GET) 
+                        property below, but can be modified with the "fields" 
+                        Query parameter below. These Query parameters can be used: 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">fields</td><td class="lines">Defines the set of fields to be 
+                              shown in the collection of data returned. Example: 
+                              /rest/sdc/samples/S1/tests/MoistureAnalysis? fields=(workitemid, 
+                              workitemstatus).</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">PUT</td><td class="lines">Any</td><td class="lines"> Sends data to the server to update a 
+                        single Primary Resource record or Sub Resource detail 
+                        record. The PUT data contains a single set of data values 
+                        that require modification. Multiple PUT methods can be 
+                        added to the Resource Id to define a set of potential 
+                        actions that can be performed on a resource. 
+                        <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Query Parameter</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                              Description</span></td></tr><tr align="left" valign="top"><td class="lines">action</td><td class="lines">Method qualifier for the method 
+                              (PUT) that defines which PUT method Action should 
+                              be executed.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">DELETE</td><td class="lines">Any</td><td class="lines">Sends a request to the server to remove 
+                        a Primary Resource or Sub Resource. Note that the actual 
+                        effect on the record is determined by the Action defined. 
+                        It returns a JSON object with status information, along 
+                        with a definition of the Action call made. No Query parameters 
+                        can be used.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Method Qualifier</td><td class="lines">Defines the value for the action query parameter 
+                  (such as "edit"). This is applicable only if "Method" 
+                  is PUT. Qualifiers are generally used only where there is more 
+                  than one PUT method action defined for a Resource or Sub Resource. 
+                  For example, a PUT on a Sample Workitem Sub Resource could be 
+                  to edit or cancel it, in which case the action could be used 
+                  to differentiate between the two.</td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Determines if the request method can be executed: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Method can be executed.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Method cannot be executed. This is the default.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">SDC Operation</td><td class="lines"><a href="../maint/sdcs.htm#SDCOperations">SDC 
+                  Operation</a> associated with the "Action" (below) 
+                  that is executed.</td></tr><tr align="left" valign="top"><td class="lines">Action</td><td class="lines">LabVantage Action that processes the data sent 
+                  to the server.</td></tr><tr align="left" valign="top"><td class="lines">Properties</td><td class="lines"> Input properties that are required to execute 
+                  the "Action" (above). 
+                  <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Property</td><td class="lines">Identifier of the property (as defined 
+                        in the <a href="../../actions/index.html">LabVantage System 
+                        Action Public Interfaces</a>).</td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines">Value of the property. Depending on your 
+                        requirements, this can be a value token, a default value, 
+                        or it can be left blank.</td></tr><tr align="left" valign="top"><td class="lines">Mandatory</td><td class="lines">Determines if a value must exist for the 
+                        property before the Action is executed.</td></tr><tr align="left" valign="top"><td class="lines">Allow Override</td><td class="lines">Determines if a default value can be overridden 
+                        with a post value.</td></tr><tr align="left" valign="top"><td class="lines">Ignore Tokens</td><td class="lines">Determines if token processing should 
+                        be ignored. In other words, if the actual value of the 
+                        property should contain [token] values, token processing 
+                        should be ignored.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Restricted Properties</td><td class="lines">Determines if the set of properties defined 
+                  for the Action are the only properties that may be set, regardless 
+                  of what was posted: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes (Ignore)</td><td>=</td><td>Ignore properties that are not defined by the Policy.</td></tr><tr align="left" valign="top"><td align="right">Yes (Error)</td><td>=</td><td>Generate an error if any properties are not defined 
+                        by the Policy.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Allow properties that are not defined by the Policy.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Enforce Data Masking</td><td class="lines">Applies Data Masking logic defined by the Masking 
+                  Policy. See <a href="../maint/data_masking.htm">Data Masking</a> 
+                  for information regarding the Masking Policy configuration.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Restrictive Where</td><td class="lines"> This property is exposed only if "Type" 
+            is "Primary Resource". "Restrictive Where" allows 
+            a Primary resource (SDC) to be sub-classed. This means that the Policy 
+            can restrict the types of Primary Resource that are exposed through 
+            the API. For example, adding a restrictive where clause of "sampletypeid='QC'" 
+            to the samples resource means that the resource will have access to 
+            only the Samples with a Sample Type of "QC". In this case, 
+            it might be appropriate to modify the resource path to qcsamples using 
+            a request such as /rest/sdc/qcsamples?queryid=TodaysSamples.
+            <p>Note that the restrictive where clause applies to PUT and DELETE 
+              as well as GET. Therefore, a PUT method would be able to update 
+              only items that comply with the restrictive where. For example, 
+              PUT /rest/sdc/qcsamples/S1 will be successful only if S1 is a QC 
+              Sample. POSTing/creating cannot enforce this restriction, but the 
+              Action properties for the POST can force the appropriate column 
+              values into the resource record.</p></td></tr><tr align="left" valign="top"><td class="lines">Resource Columns (GET)</td><td class="lines"> 
+            Defines the set of columns that are returned when a resource is 
+              requested.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Column</td><td class="lines">Column returned when a resource is requested.</td></tr><tr align="left" valign="top"><td class="lines">Summary Column</td><td class="lines">When a Sub Resource is requested, only these 
+                  "Summary Columns" of the parent Primary Resource will 
+                  be shown.</td></tr><tr align="left" valign="top"><td class="lines">Enabled</td><td class="lines">Determines if the column is returned when a 
+                  resource is requested: 
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes</td><td>=</td><td>Column is returned.</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Column is not returned.</td></tr></table></td></tr></tbody></table><p>If the default resource columns are not what is required, the "fields" 
+              query parameter can be used to explicitly define the set of columns 
+              required. The use of the "fields" query parameter is qualified 
+              by the "Restricted Columns" property below.</p></td></tr><tr align="left" valign="top"><td class="lines">Restricted Columns</td><td class="lines"> This is used to qualify the "fields" query 
+            parameter when it is used in conjunction with the Resource Columns 
+            property above.
+<table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Yes (Ignore)</td><td>=</td><td>Ignore fields that are outside of the set specified in "Resource 
+                  Columns". Any attempt to get a value from a column that is not listed will result in no value being returned.&#160;</td></tr><tr align="left" valign="top"><td align="right">Yes (Error)</td><td>=</td><td>Generate an error if an attempt is made to retrieve values from columns that are not listed in "Resource Columns".</td></tr><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not restrict access exclusively to the columns identified in "Resource Columns". This does not mean that all columns are automatically retrieved by a get request. Desired columns outside of this set will need to be specifically requested.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines"> Root Resource Queries
+<p><font color="#FF0000"></font></p></td><td class="lines"> This property is exposed only if "Type" 
+            is "Primary Resource". "Root Resource Queries" 
+            defines a set of LabVantage Queries that can be used in primary root 
+            resource query requests such as /rest/sdc/samples?queryid=TodaysSamples. 
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Show Queries</td><td class="lines">
+                  These options are provided for exposing queries:
+                  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">No</td><td>=</td><td>Does not list any Queries and prevents the use of the 
+                        queryid query parameter.</td></tr><tr align="left" valign="top"><td align="right">All</td><td>=</td><td>Lists all Queries available for the Primary Resource 
+                        SDC. Any query can be used.</td></tr><tr align="left" valign="top"><td align="right">By Category</td><td>=</td><td>Lists and allows only the Queries of the specified Category.</td></tr><tr align="left" valign="top"><td align="right">List</td><td>=</td><td>Lists and allows only the Queries defined in the Policy.</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Queries</td><td class="lines"> Specifies the primary root resource query:
+<table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                        Description</span></td></tr><tr align="left" valign="top"><td class="lines">Query</td><td class="lines">LabVantage Query to use as the primary 
+                        root resource query.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines">Category</td><td class="lines">Category associated with the Query.</td></tr></tbody></table></td></tr><tr align="left" valign="top"><td class="lines"> 
+            Sub Resources
+            <p><font color="#FF0000"></font></p></td><td class="lines"> 
+            This property is exposed only if "Type" is "Primary 
+              Resource". This defines a set of Sub Resources for the Primary 
+              Resource. Only these resources will be exposed in the REST API. 
+              A Primary Sub Resource collection simply references other resources 
+              defined in the SDC resources collection.
+            <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+                  Description</span></td></tr><tr align="left" valign="top"><td class="lines">Resource</td><td class="lines">Sub Resource to expose in the REST API.</td></tr></tbody></table></td></tr></tbody></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;&#160;</p>
+        <table class="linesblk" width="505" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+            <tr>
+                <td>
+                    <table width="490" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 1.5em;">
+                                    <img src="../../images/base/warnicon.jpg" width="40" height="35" />
+                                </p>
+                            </td>
+                            <td width="423">
+                                <p style="margin-top: 0em;margin-bottom: 0.5em;">Please be aware that numeric values found to be "null" (empty) are shown as -999999999.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

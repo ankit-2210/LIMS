@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="API References">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LABVANTAGE M18N Support</title>
+        <meta name="description" content="Describes M18N (Multinationalization) support (Unicode, Locale, Time Zone, Translation) and provides coding considerations to ensure M18N compliance." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"><a name="PRODUCT_NAME"></a>LabVantage M18N Support</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#UnicodeCharacterSupport">Unicode 
+ Character Support</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#LocaleandTimeZone">Locale and Time 
+ Zone</a>
+                                            </p>
+                                            <p class="index2"><a href="#LocaleandTimeZoneUser">User</a>
+                                            </p>
+                                            <p class="index2"><a href="#DateandTimeFormats">Date and Time 
+ Formats</a>
+                                            </p>
+                                            <p class="index2"><a href="#LocaleandTimeZoneDatabase">Database</a>
+                                            </p>
+                                            <p class="index3"><a href="#LocaleandTimeZoneDatabaseAboutDatabaseTime">About 
+ Database Time</a>
+                                            </p>
+                                            <p class="index3"><a href="#LocaleandTimeZoneDatabaseAbsoluteversusRelativeDates">Absolute 
+ versus Relative Dates</a>
+                                            </p>
+                                            <p class="index2"><a href="#DateOnlyColumns">Date-Only Columns</a>
+                                            </p>
+                                            <p class="index2"><a href="#LocaleandTimeZoneActionsandPublicAPIs">Actions 
+ and Public APIs</a>
+                                            </p>
+                                            <p class="index3"><a href="#LocaleandTimeZoneActionsandPublicAPIsActions">Actions</a>
+                                            </p>
+                                            <p class="index3"><a href="#LocaleandTimeZoneActionsandPublicAPIsThesapphirePackages">The 
+ sapphire.* Packages</a>
+                                            </p>
+                                            <p class="index3"><a href="#LocaleandTimeZoneActionsandPublicAPIsJavaScript">JavaScript</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1">
+                                            <p class="index1"><a href="#Translation">Translation</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1"><a href="#UpgradeConsiderations">Upgrade Considerations</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td class="index1">
+                                            <p class="index1"><a href="#CodingConsiderations">Coding Considerations</a>
+                                            </p>
+                                            <p class="index2"><a href="#CodingConsiderationsGuidelines">Guidelines</a>
+                                            </p>
+                                            <p class="index2"><a href="#CodingConsiderationsEnsuringM18NCompliance">Ensuring 
+ an M18N-compliant Implementation</a>
+                                            </p>
+                                            <p class="index2"><a href="#CodingConsiderationsTestingM18NCompliance">Testing 
+ an M18N-compliant Implementation</a>
+                                            </p>
+                                            <p class="index2"><a href="#CodingConsiderationsPitfallsPratfallsandExamples">Pitfalls, 
+ Pratfalls, and Examples</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>This topic summarizes <a name="PRODUCT_NAME"></a>LabVantage support for M18N (Multinationalization). <a name="PRODUCT_NAME"></a>LabVantage 
+  provides user-specific language, time zone, and date/time/number formatting across 
+ multiple locales.</p>
+        <p>&#160;</p>
+        <p><a name="UnicodeCharacterSupport"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Unicode Character Support</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><a name="PRODUCT_NAME"></a>LabVantage provides the following support for the UTF-8 encoded Unicode character 
+ set (8-bit Unicode character encoding according to the Unicode Transformation 
+ Format-8 standard):</p>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td><b>Area of Functionality</b>
+                </td>
+                <td><b>Description of Support</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><a name="PRODUCT_NAME"></a>LabVantage Data Model</td>
+                <td>Uses character length as the column width, regardless of database encoding.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td><a href="wpd01.htm">Web Page Designer</a>
+                </td>
+                <td> All <a name="PRODUCT_NAME"></a>LabVantage Page Types, Elements, Layouts, and their Properties use 
+ UTF-8 encoding.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Security and <a href="sysconfig.htm">System Configuration</a></td>
+                <td>All of these tools use UTF-8 encoding.</td>
+            </tr>
+        </table>
+        <p> UTF-8 encoding is defined in:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> ISO 10646-1:2000 Annex D </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>IETF RFC 3629</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Section 3.9 of the Unicode 4.0 standard</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="LocaleandTimeZone"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Locale and Time Zone</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LocaleandTimeZoneUser"></a>User</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Each user can specify his locale and time zone in the <a href="maint/usersroles.htm">User 
+ Maintenance Page</a>. When these are specified, each user sees retrieved data 
+ formatted in the locale defined by his local machine, with time adjusted to 
+ the time zone defined by his local machine (and shown in the header of the Layout 
+ that hosts <a name="PRODUCT_NAME"></a>LabVantage pages). Exceptions to this are that the Application Server's 
+ time is shown:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When defining a Schedule Rule inIn the <a href="scheduler/scheduler_principles.htm">Scheduler</a>. 
+      Application Server time is displayed if <a name="PRODUCT_NAME"></a>LabVantage 
+      detects that the user's local machine differs from that of the Application 
+      Server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When date fields are explicitly marked as not requiring a time zone adjustment. 
+ By default, these columns show only the date. If mistakenly overridden in 
+ a configuration, these fields would always show the time as 0:00.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When specifying the start and stop times for a recurring Task in the <a href="maint/tasks.htm">Task 
+ Maintenance page</a>.</td>
+            </tr>
+        </table>
+        <p> If a user's time zone is not specified in the <a href="maint/usersroles.htm">User 
+ Maintenance Page</a>, <a name="PRODUCT_NAME"></a>LabVantage uses the Application Server's time. This has 
+ been established as the default to maintain backward compatibility (prior to 
+ V3.4/R4.3, the Application Server specified locale and time zone for all users).</p>
+        <p><a name="PRODUCT_NAME"></a>LabVantage provides a choice of all locales and time zones supported by Java (java.util.* 
+ and java.text.*).</p>
+        <p>When locale is set in the <a href="maint/usersroles.htm">User Maintenance 
+ Page</a>, all Web Page Designer Layouts, Page Types, and Elements show date 
+ and time according to the user's locale and time zone settings. Specifically, 
+ the following areas are sensitive to the user's locale and time zone:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> 
+      Number and Date data types in all Page Types. This includes queries (and 
+ their arguments) executed in Web pages.
+      <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr><td><b>NOTE:</b></td><td>Data Entry Page Types differ subtly in that number/date/time format 
+ is defined by the Parameter List (in the ParamListItem detail table).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="wpd05/listElement.htm">List Element</a> sorting. The sorting 
+ occurs after any language translation has been done.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="wpd05/maintElement.htm#MaintElementValidation">Maint Element client-side 
+ Validation</a>, i.e., the Validation feature dynamically generates a JavaScript 
+ regular expression.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DateandTimeFormats"></a>Date and Time Formats</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The <a href="policies/DateFormatPolicy.htm">Date Format Policy</a> lets you 
+  define system-wide date and time formats.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LocaleandTimeZoneDatabase"></a>Database</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p class="breakaft" />
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocaleandTimeZoneDatabaseAboutDatabaseTime"></a>About Database Time</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2" style="margin-left: 0.5em;margin-top: 0.5em;">
+                <tr>
+                    <td>
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td width="67" align="center" valign="top">
+                                    <p style="margin-top: 0em;">
+                                        <img src="../images/base/warnicon.jpg" width="40" height="35" />
+                                    </p>
+                                </td>
+                                <td>
+                                    <p style="margin-top: 0em; margin-right: 1em">The Database and Application Server 
+                must be in the same time zone.</p>
+                                    <p style="margin-top: 0em; margin-right: 1em">Database time and Application Server 
+                time must be synchronized.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>The <a name="PRODUCT_NAME"></a>LabVantage database API calls use the database 
+    time (via the built-in SYSDATE function), since the database cannot determine 
+    the Application Server's time zone. Since <a name="PRODUCT_NAME"></a>LabVantage 
+    requires that the database time zone be set to the Application Server's time 
+    zone, the two will always be synchronized.</p>
+            <p>Dates can be forced or overridden in audit triggers. However, it is impossible 
+ to determine if a SQL statement might happen to contain a SYSDATE that would 
+ get the database time rather than the Application Server time.</p>
+            <p>The locale of the database machine can be set as you wish. Unless otherwise 
+ required, we recommend setting the database locale to that of the Application 
+ Server.</p>
+            <p>In the Connection table, the <b>timezoneoffset</b> column specifies the offset 
+ between the user's client and the Application Server. When a user logs in, timezoneoffset 
+ is specified as a number with units of minutes. This is useful to handle adjustments 
+ such as U.S. Daylight Savings Time.</p>
+            <p>Database date/time format is independent of <a name="PRODUCT_NAME"></a>LabVantage's locale-sensitivity. 
+ Remember that date and number are stored in the database as an object... not 
+ a string. The database has its own internal format for these. Interfaces such 
+ as SQLPlus format it for display purposes.</p>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocaleandTimeZoneDatabaseAbsoluteversusRelativeDates"></a>Absolute versus Relative Dates</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>Date-type Query arguments passed to queries are converted to the Application 
+ Server's locale and time zone, even though the user inputs reflect his locale 
+ and time zone. Accordingly, if a user enters an absolute date in response to 
+ a date-related query, it will be the same for all users. The requirement here 
+ is that the pattern used in the to_date function must be consistent with the 
+ Application Server's locale: to_date('[startdate]', 'mm/dd/yy hh:mi:ss am').</p>
+            <p>On the other hand, if a user enters a relative date, this could be different 
+ for users in different time zones. <a name="PRODUCT_NAME"></a>LabVantage provides two variables and the 
+    <span class="code0">userdate</span> function to convert the user's time zone 
+ to that of the Application Server:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="15">
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> 
+        To convert Application Server time zone (a persisted column date) to 
+ a user's time zone:
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>DBMS</b></td><td>&#160;</td><td bgcolor="#DCDCDC"><b>Function Syntax</b></td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB"><b>Oracle</b></td><td /><td class="code0">lv_rset.userdate ('[%connectionid%]', &lt;columnname&gt;)</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB"><b>MS SQL Server</b></td><td /><td class="code0">sapphire.lv_rset_userdate ('[%connectionid%]', createdt)</td></tr></table><p>The <span class="code0">[%connectionid%]</span> variable passes the 
+ connectionid to the RSet routine.</p><p>Note that MS SQL Server owners must specify the database owner. SQL 
+ Server functions are normally created as dbo, so that no owner is required. 
+ However, when owned by dbo, it cannot access a table not owned as dbo 
+ without qualifying the table as owner.table, i.e., hard-code the owner 
+ in the function. Although a function exists to return the session user, 
+ you can not dynamically build the owner.table query. SQL Server does 
+ not allow you to execute the call to do dynamic SQL from within a function 
+ (unless you've written it into a .dll). This means that you can define 
+ queries using this function (you know your owner name), but <a name="PRODUCT_NAME"></a>LabVantage 
+          can not provide standardized queries that include this function (we 
+ do not know your owner name).</p></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>
+                        <table class="squarebullet">
+                            <tr>
+                                <td />
+                            </tr>
+                        </table>
+                    </td>
+                    <td> To convert Application Server date to a user's time zone, use the <span class="code0">[%usersysdate%]</span> 
+        variable. This returns the equivalent of a sysdate constant but in terms 
+ of the user's local time zone.</td>
+                </tr>
+            </table>
+            <p><b>Example 1:</b>
+            </p>
+            <p style="margin-left: 1em;">To retrieve today's Samples:</p>
+            <p class="code1" style="margin-top: 0em;">lv_rset.userdate('[%connectionid%]', 
+ createdt) &gt;= trunc([%usersysdate%])<br />
+    and lv_rset.userdate('[%connectionid%]', createdt) &lt; trunc([%usersysdate%] 
+ + 1)</p>
+            <p><b>Example 2:</b>
+            </p>
+            <p style="margin-left: 1em;">The <span class="code0">lv_rset.userdate</span> function can be utilized 
+ in a query WHERE clause for adjusting a date column value (in the context 
+ of the query) to the user's session. You supply the connectionid and column. 
+ For example:</p>
+            <p class="code1">querywhere = 'lv_rset.userdate (''[%connectionid%]'', createdt) 
+ = trunc (sysdate)'</p>
+            <p style="margin-left: 1em;">means created "today", as defined by the user's time zone.</p>
+            <p><a name="PRODUCT_NAME"></a>LabVantage's relative date format is a Java Regular Expression.</p>
+        </div>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DateOnlyColumns"></a>Date-Only Columns</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>"Date-only columns" display date without time:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td><b>Date</b>
+                </td>
+                <td><b>Date-Only</b>
+                </td>
+            </tr>
+            <tr>
+                <td>10/30/07 1:22:00 PM</td>
+                <td>10/30/07</td>
+            </tr>
+        </table>
+        <p>Consider an entry such as "birthdate". If viewed from a user located 
+ west of the time zone that entered the birthdate, this would display the previous 
+ day.... unless you specify it as a date-only column.</p>
+        <p>Date-only columns are not adjusted to the user's time zone. This facilitates 
+ issues regarding presentation, persistence, and querying.</p>
+        <p>Here is a summary of date-only column implementation:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Date-only columns are available for use wherever dates are used.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>By default, the <a href="wpd05/maintElement.htm">maint</a> and <a href="wpd05/linkedsdimaintElement.htm">linkedsdimaint</a> 
+      Elements use the date-only column format.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> All <a name="PRODUCT_NAME"></a>LabVantage Core Elements and Actions support date-only columns... meaning 
+ they know to display the date column in date-only format without time zone 
+ adjustments. The Actions assume the inputs are in the Application Server's 
+ time zone, not the user's time zone).</td>
+            </tr>
+        </table>
+        <p>Internally, date-only columns persist in a Date (date with time) column, but 
+ the time is set to 0:0:0.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LocaleandTimeZoneActionsandPublicAPIs"></a>Actions and Public APIs</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p />
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocaleandTimeZoneActionsandPublicAPIsActions"></a>Actions</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">Action input properties are locale-sensitive.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocaleandTimeZoneActionsandPublicAPIsThesapphirePackages"></a>The sapphire.* Packages</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>The sapphire.* packages contain classes that support M18N by converting database 
+ format. However, if you use your own SQL query, use a prepared statement with 
+ a bind variable. The JDBC driver will then handle it.</p>
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td><b>Class</b>
+                    </td>
+                    <td><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td><a href="../javadoc/sapphire/util/ConnectionInfo.html">sapphire.util.ConnectionInfo</a>
+                    </td>
+                    <td> An instance of the ConnectionInfo object contains the user's locale 
+ and time zone (pass it into the DataSet constructor). This can be applied 
+ to Actions, Web pages, and standalone Java clients.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td><a href="../javadoc/sapphire/util/DataSet.html">sapphire.util.DataSet</a>
+                    </td>
+                    <td>Pass a ConnectionInfo instance into the DataSet constructor, then call 
+ the getValue and setValue methods (sets/gets number into/from the DataSet 
+ object). Example usage: passing a Date object into a Calendar object. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td><a href="../javadoc/sapphire/accessor/QueryProcessor.html">sapphire.accessor.QueryProcessor</a>
+                        <br /><a href="../javadoc/sapphire/accessor/SDIProcessor.html">sapphire.accessor.SDIProcessor</a>
+                    </td>
+                    <td> The returned DataSet is locale- and time zone-sensitive. For example, 
+ data returned by the QueryProcessor.getSqlDataSet() method is locale-and 
+ time zone-sensitive: 
+        <p style="margin-top: 0.2em;" class="code1"> QueryProcessor qp.getSqlDataSet()</p></td>
+                </tr>
+            </table>
+            <p>These handle date formatting issues:</p>
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td><b>Class/Method</b>
+                    </td>
+                    <td><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td><a href="../javadoc/sapphire/util/DataSet.html">sapphire.util.DataSet.getValue</a>
+                    </td>
+                    <td rowspan="2">See <a href="policies/DateFormatPolicy.htm">Date Format 
+        Policy</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td><a href="../javadoc/sapphire/util/M18NUtil.html">sapphire.util.M18NUtil</a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="LocaleandTimeZoneActionsandPublicAPIsJavaScript"></a>JavaScript</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p><a name="PRODUCT_NAME"></a>LabVantage built-in client-side JavaScript validation routines are locale-sensitive.</p>
+            <p><a name="PRODUCT_NAME"></a>LabVantage provides the following JavaScript variables for custom validation 
+ functions:</p>
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td><b>Variable</b>
+                    </td>
+                    <td><b>Description</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>decimalSeparator</td>
+                    <td>Numeric delimiter for decimals</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>groupingSeparator</td>
+                    <td>Text delimiter for strings</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>sapdateformat</td>
+                    <td><a name="PRODUCT_NAME"></a>LabVantage Date Format</td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="Translation"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Translation</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p class="breakaft" />
+        <p><a name="PRODUCT_NAME"></a>LabVantage provides functionality to create and translate languages, with translation 
+ applied directly to data. For example, a Parameter List's data details can be 
+ defined in one language, but presented to the user in his own language during 
+ data entry.</p>
+        <p>For the entire <a name="PRODUCT_NAME"></a>LabVantage application, you can:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Define a new language (by adding a Language SDI)</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Add, translate, edit, and search for text strings in the language</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">These features are described in the <a href="maint/translations.htm">Translation</a> 
+  page.</p>
+        <p>For the Web Page Designer Layouts, Page Types, and Elements, you can translate 
+ text of:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Property values</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Column names</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">This is described in the <a href="wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> section of the <a href="wpd02.htm">Web Page Designer Properties 
+ Overview</a>.</p>
+        <p>Also see the <a href="wpd05/gwtdataentrygridElement.htm">gwtdataentrygrid Element</a> 
+  for <a href="wpd05/gwtdataentrygridElement.htm#Translation">specialized translation 
+ functionality available in GWT Data Entry pages</a>.</p>
+        <p>&#160;</p>
+        <p><a name="UpgradeConsiderations"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Upgrade Considerations</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Only the purely out-of-the-box R4 Enterprise LIMS can assign locale and time zone 
+ after upgrading from V3.4/R4.4 or earlier.</p>
+        <p><a name="PRODUCT_NAME"></a>LabVantage M18N support is backward-compatible, in that an upgraded system will 
+ have no locale or time zone associated with users (the default is the Application 
+ Server's settings). Accordingly, everything should behave as before the upgrade.</p>
+        <p> However, in custom implementations, you can not assign locale and time zone 
+ to users after upgrading. In order to work with user-specific locale and time zone 
+ profiles, changes must be made for certain kind of queries, custom Actions and 
+ custom JSPs on a per-case basis, i.e., you must analyze the system and determine 
+ whether M18N implementation is feasible based on the scope of the changes, retesting 
+ requirements, and potential benefits.</p>
+        <p>&#160;</p>
+        <p><a name="CodingConsiderations"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Coding Considerations</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p class="breakaft" />
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="CodingConsiderationsGuidelines"></a>Guidelines</b>
+                </td>
+            </tr>
+        </table>
+        <p>A summary and other tidbits for page developers:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Every <a name="PRODUCT_NAME"></a>LabVantage JSP, Action, and SDC Rule is executed on behalf of a connection 
+ with a connectionid. The connectionid is associated with a user. The user 
+ is associated with his own locale/time zone (unless defaulted to the Application 
+ Server's locale/time zone).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Your code does not need to handle locale/time zone issues if you use <a name="PRODUCT_NAME"></a>LabVantage's 
+ locale- and time zone-sensitive tools. For example, if your custom Action 
+ takes inputs from data entry and passes them to a System Action, all issues 
+ are automatically handled for you. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Web Page Designer Elements always present date and number fields formatted 
+ according to the user's locale and time zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a name="PRODUCT_NAME"></a>LabVantage always assumes the date and number type of Action inputs is 
+ formatted according to the user's locale and time zone, regardless of 
+ where that call is coming from. In other words, regardless of if an Action 
+ is called from a JSP, the public API, or a stand-alone Java application, 
+ the Application Server knows where the call came from, so it appropriately 
+ formats the user's locale and time zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> If a JSP adds an Action to the ToDo List, the database stores the locale 
+ and time zone of the user who added it to the ToDo List. 
+      <p>If an Action is added to the ToDo List, the database stores the Application 
+ Server's time. 
+    </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Use objects whenever you can (the JDBC driver will then handle it). Format 
+ to a string only when absolutely necessary.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Format data immediately before presenting it to the user.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="CodingConsiderationsEnsuringM18NCompliance"></a>Ensuring an M18N-compliant Implementation</b>
+                </td>
+            </tr>
+        </table>
+        <p>A check list to ensure M18N compliance:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Properly specify queries when using absolute and relative dates (as shown 
+ in <a href="#LocaleandTimeZoneDatabase">Database</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Note that Action inputs are formatted according to the calling connection's 
+ locale and time zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If rendering data using a custom JSP, ensure data rendered to the user 
+ are formatted using his locale and time zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Client-side JavaScript validations must take user's locale into account.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Validate entered strings before passing them to the Application Server.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Convert any inputs/outputs to/from a 3rd-party API to <a name="PRODUCT_NAME"></a>LabVantage's locale-sensitive 
+ format.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="CodingConsiderationsTestingM18NCompliance"></a>Testing an M18N-compliant Implementation</b>
+                </td>
+            </tr>
+        </table>
+        <p>A check list for testing your implementation:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Deploy the application to an Application Server set to the customer's 
+ locale. This has to be agreed upon well before starting the project. It 
+ would be best if you can develop the implementation using the same server 
+ locale. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Set up at least two users with different locales and time zones. One user 
+ utilizes "," as decimal separator, the other uses ".". 
+ You can mix and match locales and time zones. Also use this technique to 
+ test background tasks executed using a connection associated with users 
+ utilizing different locales and time zones.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Testing more than two different locales does not significantly help detect 
+ problems.</td>
+            </tr>
+        </table>
+        <p class="breakaft" />
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="CodingConsiderationsPitfallsPratfallsandExamples"></a>Pitfalls, Pratfalls, and Examples</b>
+                </td>
+            </tr>
+        </table>
+        <p>Here are four examples of bad practice, good practice, and proper implementation:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td> Consider the following bad coding practice. It's bad practice because 
+ java.util.HashMap is not locale-sensitive. This is written strictly for 
+ a US locale: 
+      <p class="code1">double estimate = (Double.parseDouble(estFinalActivity) 
+ * (newFermHr)) / (Float.parseFloat(fermDays) * 24);<br />
+        // limits the precision of the estimate to 2 decimal places<br />
+        double newEstimate = rint(estimate, 2);<br />
+        //Sets up and executes AddSDI Action<br />
+        HashMap hm = new HashMap();<br />
+        hm.put("sdcid", "Ferm_Details");<br />
+        hm.put("estimate", String.valueOf(newEstimate));//this is the 
+ pratfall <br />
+        hm.put("ferm_masterid", keyId);<br />
+        ab.setAction("addSDI" + i, "AddSDI", "1", 
+ hm);</p><p>To make this locale-sensitive, use connectionInfo to provide the "estimate" 
+ value (an instance of the connectionInto object contains connection information 
+ for the user):</p><p class="code1">hm.put("estimate", sapphire.util.FormatUtil.getInstance( 
+ connectionInfo ).format( new BigDecimal( newEstimate ) ) );</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td> Here's a code snippet showing another bad coding practice... the first 
+ line of code is hardcoded for US locale. This will not work for a user in 
+ Cucamonga: 
+      <p style="margin-top: 0.5em;" class="code1">SimpleDateFormat format = new 
+ SimpleDateFormat("MM/dd/yy hh:mm:ss aaa");<br />
+        String getSamplingDate = df1.format(sdf.parse(samplingStart));//samplingStart 
+ from user input<br />
+        Date date1 = format.parse(samplingStart);<br />
+        Calendar c = Calendar.getInstance();<br />
+        c.setTime(date1);<br />
+        Date dt1 = c.getTime();</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td> The next example attempts to use JavaScript to calculate a date range 
+ from user input (assume that a hidden iframe will calculate and populate 
+ the field). 
+      <p class="code1">function calculateSum( fieldAid, fieldBid, sumfieldid ) 
+ {</p><p class="code2">fieldA = document.getElementById( fieldAid );</p><p class="code2">fieldB = document.getElementById( fieldBid );</p><p class="code2">fieldSum = document.getElementById( sumfieldid );</p><p class="code1">if ( fieldA.value.length &gt; 0 &amp;&amp; fieldB.value.length 
+ &gt; 0 ) {</p><p class="code2">numA = fieldA.value.replace( decimalSeparator, '.' );</p><p class="code2">numB = fieldB.value.replace( decimalSeparator, '.' );</p><p class="code2">sum = new Number( numA ) + new Number( numB );</p><p class="code2">//skipped need to feature out precision</p><p class="code2">sum = sum.toFixed( 2 );</p><p class="code2">//format back</p><p class="code2">fieldSum.value = new String(sum).replace( '.', decimalSeparator 
+ );</p><p class="code2">}</p><p class="code1">}</p><p>The problem here is that a round-trip to the Application Server is required 
+ to convert locale and time zone. This is far too complex to code in a JavaScript 
+ function.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+      Here's a slightly more advanced example with two date fields... one from 
+ user input, the other from a calculation based on the user input. When 
+ the user chooses a request date, the due date is automatically populated 
+ with request date plus 7 days and 8 hours:
+      <p style="margin-left: 1em;"><img src="../images/base/M18N01.png" alt="Example of a Request with a calculated due date" width="641" height="161" /></p><p>The JavaScript (client-side):</p><p class="code1">document.write( "&lt;div style=\"display:none\" 
+ id=\"validationDiv\"&gt;&lt;/div&gt;" );</p><p class="code1">function calculateDueDate( requestDate, dueDateFieldId 
+ ) {</p><p class="code2">//document.getElementById( dueDateFieldId ).value = requestDate;<br />
+        //If you tried the previous line, you would have to add 7 days and 8 hours, 
+ then consider that the user's locale and time zone be properly formatted. 
+ This is too complex for JavaScript... it has to go server-side...<br />
+        document.getElementById( dueDateFieldId ).className = 'ValidationFail';<br />
+        src = 'rc?command=file&amp;file=CalculateDate.jsp&amp;requestDate=' + 
+ requestDate + '&amp;dueDateFieldId=' + dueDateFieldId;<br />
+        //The adventurous could also use AJAX here.<br />
+        document.getElementById( "validationDiv" ).innerHTML = "&lt;iframe 
+ style=\"display:none\" id=\"validationFrame\" src=\"" 
+ + src + "\"&gt;&lt;/iframe&gt;";</p><p /><p>The JSP (server-side):</p><p class="code1">&lt;sapphire:page&gt;</p><p class="code2">&lt;% //Construct locale timezone DataSet object<br />
+        ConnectionProcessor cp = pageinfo.getConnectionProcessor();<br />
+        DataSet ds = new DataSet( cp.getConnectionInfo( cp.getConnectionid() ) 
+ );<br />
+        //parse input field into calendar object<br />
+        ds.addColumn( "date", DataSet.DATE );<br />
+        ds.addRow();<br />
+        ds.setValue( 0, "date", request.getParameter( "requestDate" 
+ ) );<br />
+        Calendar newDate = ds.getCalendar( 0, "date" );<br />
+        //calculate duedt<br />
+        newDate.add( Calendar.DATE, 7 );<br />
+        newDate.add( Calendar.HOUR, 8 );<br />
+        ds.setDate( 0, "date", newDate );<br />
+        //render duedt to input field with correct locale and timezone<br />
+        out.print( "&lt;script&gt;parent.document.getElementById('pr0_duedt').value 
+ = '" + ds.getValue( 0, "date" ) + "';" );<br />
+        out.print( "\nparent.document.getElementById('pr0_duedt').className 
+ = ''" );<br />
+        out.print( "&lt;/script&gt;");<br />
+        %&gt;</p><p class="code1">&lt;/sapphire:page&gt;</p><p>A user with Hindi locale and Asia/Calcutta time zone will then see this:</p><p /><p style="margin-left: 1em;"><img src="../images/base/M18N02.png" width="641" height="161" /></p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

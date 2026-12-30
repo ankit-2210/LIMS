@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>AddArrayContent Action</title>
+        <!-- Generated with DocFlex/Javadoc 1.4.8 on Tue Oct 26 11:25:31 EDT 2021 -->
+        <style TYPE="text/css">A:link
+{
+	font-size: 8pt;
+	text-decoration: underline;
+	color: #0000FF;
+}
+
+.p1
+{
+	padding: 1.7pt 2.8pt 1.7pt 2.8pt;
+	background-color: black;
+	border: 1px solid black;
+}
+
+.p2
+{
+	margin: 10pt 0pt 0pt 10pt;
+}
+
+.p3
+{
+	margin: 0pt;
+}
+
+.p4
+{
+	margin-left: 10pt;
+}
+
+.p5
+{
+	margin-top: 19.8pt;
+	padding: 1.7pt;
+	background-color: black;
+	border: 1px solid #666666;
+}
+
+.p6
+{
+	margin: 10pt 2pt 0pt 2pt;
+	padding-left: 2pt;
+	background-color: #FFFFFF;
+	border-bottom: 1px solid black;
+}
+
+.p7
+{
+	margin: 4pt 0pt 0pt 10pt;
+}
+
+.p8
+{
+	margin-top: 1.4pt;
+}
+
+.p9
+{
+	margin-top: 30pt;
+	padding-top: 2pt;
+	border-top: 1px solid #808080;
+}
+
+.f1
+{
+	font-family: "Arial", sans-serif;
+	font-size: 10pt;
+	font-style: normal;
+	font-weight: normal;
+	text-decoration: none;
+	color: black;
+}
+
+.f2
+{
+	font-size: 12pt;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+
+.f3
+{
+	font-size: 8pt;
+	font-weight: bold;
+}
+
+.f4
+{
+	font-size: 8pt;
+}
+
+.f5
+{
+	font-size: 10pt;
+	font-weight: bold;
+	color: #FFFFFF;
+	background-color: black;
+}
+
+.f6
+{
+	font-size: 9pt;
+	font-weight: bold;
+	text-decoration: none;
+	color: black;
+	background-color: #FFFFFF;
+}
+
+.f7
+{
+	font-family: "Verdana", sans-serif;
+	font-size: 7pt;
+	color: black;
+}
+
+</style>
+        <script src="../../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body>
+        <div CLASS="f1">
+            <div CLASS="p1"><span CLASS="f2">AddArrayContent</span>
+            </div>
+            <div CLASS="p2"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Allows the caller to add Array Content to either a specified ArrayItem (belonging to a specified zone) or ArrayZone.
+
+ If the level specified is "item", arrayitemcontent records are created for the LV_ArrayItem SDIs identified.
+
+ If the level specified is "zone", arrayzonecontent records are updated for the LV_ArrayZone SDI identified.
+
+ Note that when the contents are added, the totalvolume/concentration on the LV_ArrayItem SDI are not automatically by this action, it needs to be done explicitly using EditArrayItem action.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p5"><span CLASS="f5">Input Properties</span>
+            </div><a NAME="PROPERTY_ARRAYID"><div CLASS="p6"><span CLASS="f6">arrayid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Identifier of the array to add content at item or zone level</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_LEVEL"><div CLASS="p6"><span CLASS="f6">level</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Indicates whether the content is to be added at "item" level or "zone" level. If level is specified as "item", arrayitemid needs to be specified.
+ Otherwise, if level is specified as "zone" - the zone name needs to be provided as well.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ZONE"><div CLASS="p6"><span CLASS="f6">zone</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the name of to the zone to associate the content with.  Note that zone identification needs to be specified even for item level content.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ARRAYITEMID"><div CLASS="p6"><span CLASS="f6">arrayitemid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the list of arrayitemids to attach the content to,  mandatory when  level = 'item' and arayitemlabel is not specified.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ARRAYITEMLABEL"><div CLASS="p6"><span CLASS="f6">arrayitemlabel</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the  list of arrayitemlabel to identify the arrayitem to attach the content to, mandatory when  level = 'item' and arrayitemid is not specified</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENT"><div CLASS="p6"><span CLASS="f6">content</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the list of contentitems as Unknown/Control/Treatment/Transfer in case of item level loading or
+ Control/Treatment/Operation/MasterMix in case of zone level loading</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENTSDCID"><div CLASS="p6"><span CLASS="f6">contentsdcid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the content sdcids corresponding to contentitem - when loading Samples, the contentsdcid is specified as "Sample" .
+ When loading reagents, it is specified as "TrackItemSDC". If loading treatment sdi's it is specified as "LV_Treatment"</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENTKEYID1"><div CLASS="p6"><span CLASS="f6">contentkeyid1</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the content keyid1. Based on contentsdcid specified, it either is a sampleid, trackitemid, or treatmentid</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENTKEYID2"><div CLASS="p6"><span CLASS="f6">contentkeyid2</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the content keyid2</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENTKEYID3"><div CLASS="p6"><span CLASS="f6">contentkeyid3</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the content keyid3</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_PARENTARRAYITEMID"><div CLASS="p6"><span CLASS="f6">parentarrayitemid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the parent arrayitem when contentitem is "Transfer". It is mandatory if the contentitem is Transfer.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_PARENTSTORAGEUNITID"><div CLASS="p6"><span CLASS="f6">parentstorageunitid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the parent storageunitid when contentitem is "Unknown". It is mandatory if the contentitem is Transfer and contentsdcid is Storage</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_VOLUME"><div CLASS="p6"><span CLASS="f6">volume</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the  volumes of the contents being added.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_VOLUMEUNITS"><div CLASS="p6"><span CLASS="f6">volumeunits</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the volume units of the content being added to arrayitemcontent/arrayzonecontent record</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONCENTRATION"><div CLASS="p6"><span CLASS="f6">concentration</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the concentration of the content being added</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONCENTRATIONUNITS"><div CLASS="p6"><span CLASS="f6">concentrationunits</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">List of the concentrationunits of the content being added</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_DILUENTVOLUME"><div CLASS="p6"><span CLASS="f6">diluentvolume</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">list of diluent volume for the content being added</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_DILUENTVOLUMEUNITS"><div CLASS="p6"><span CLASS="f6">diluentvolumeunits</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">list of diluent volume units for the content being added</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_DILUTIONFACTOR"><div CLASS="p6"><span CLASS="f6">dilutionfactor</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">list of dilution factors</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_REPEATNUM"><div CLASS="p6"><span CLASS="f6">repeatnum</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">list of repeatnum, if repeat of a content item is being added</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ARRAYITEMCONTENTID"><div CLASS="p6"><span CLASS="f6">arrayitemcontentid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the arrayitemcontentid to identify the array item content (when level = 'item')</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ARRAYZONECONTENTID"><div CLASS="p6"><span CLASS="f6">arrayzonecontentid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the arrayzonecontentid to identify the arrayzone content(when level = 'zone')</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_CONTENTLABEL"><div CLASS="p6"><span CLASS="f6">contentlabel</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the content label. For example: "Sample: S-140609-00009"</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated</span>
+            </div><a NAME="PROPERTY_CONTENTITEM"><div CLASS="p6"><span CLASS="f6">contentitem</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies contentitem as Unknown/Control/Treatment/Transfer in case of item level loading or
+ Control/Treatment/Operation/MasterMix in case of zone level loading</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated</span>
+            </div><a NAME="PROPERTY_CONTENTTYPE"><div CLASS="p6"><span CLASS="f6">contenttype</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies contenttype as  Sample/Treatment/Reagent/ArrayItem</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Yes</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_ARRAYZONEID"><div CLASS="p6"><span CLASS="f6">arrayzoneid</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Specifies the arrayzoneid to identify the zone to associate the content with, no needed if zone is provided. Note that zone identification needs to be specified even for item level content.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Deprecated:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_AUDITREASON"><div CLASS="p6"><span CLASS="f6">auditreason</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Auditing information recorded in the "Reason" column of the TraceLog table.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_AUDITACTIVITY"><div CLASS="p6"><span CLASS="f6">auditactivity</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Auditing information recorded in the "Activity" column of the TraceLog table.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p4"><span CLASS="f3">Required:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">No</span>
+                    </div>
+                </dd>
+            </dl><a NAME="PROPERTY_AUDITSIGNEDFLAG"><div CLASS="p6"><span CLASS="f6">auditsignedflag</span></div></a>
+            <div CLASS="p7"><span CLASS="f3">Description:</span>
+            </div>
+            <dl CLASS="p3">
+                <dd>
+                    <div CLASS="p4"><span CLASS="f4">Auditing information recorded in the "SignedFlag" column of the TraceLog table.</span>
+                    </div>
+                </dd>
+            </dl>
+            <div CLASS="p5"><span CLASS="f5">Additional Information</span>
+            </div>
+            <div CLASS="p8"><span CLASS="f3">Serial</span>
+            </div>
+            <div CLASS="p9"><span CLASS="f7">Copyright © 1999-2016 LABVANTAGE Solutions, Inc.</span>
+            </div>
+            <div STYLE="margin-top:6pt">
+            </div>
+        </div>
+    </body>
+</html>

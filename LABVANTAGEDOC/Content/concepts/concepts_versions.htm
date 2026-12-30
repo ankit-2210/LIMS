@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|Tests|Concepts">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Concepts: SDI Versioning and Approval</title>
+        <meta name="description" content="High-level description of how LabVantage implements SDC Versioning and Approval." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of SDI Versioning and Approval</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDIVersioning">SDI Versioning</a>
+                                                </p>
+                                                <p class="index2"><a href="#VersionStatus">Version Status</a>
+                                                </p>
+                                                <p class="index2"><a href="#CreatingaNewVersion">Creating 
+                      a New Version</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExpiringaVersion">Expiring a Version</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDIApprovalWithoutApprovalTypes">SDI 
+                      Approval Without Approval Types</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDIApprovalWithApprovalTypes">SDI 
+                      Approval With Approval Types</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SDIApprovalWithEffectiveDate">SDI 
+                      Approval With Effective Date</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDIApprovalWithEffectiveDateOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDIApprovalWithEffectiveDateandApprovalTypes">SDI 
+        Approval With Effective Date and Approval Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#SDIApprovalWithEffectiveDateandNoApprovalTypes">SDI Approval With Effective Date and No Approval Types</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ApprovalUsingthesdidetailmaintElement">Approval 
+                      Using the sdidetailmaint Element</a>
+                                                </p>
+                                                <p class="index2"><a href="#ApprovalUsingthesdidetailmaintElementOverview">Overview</a>
+                                                </p>
+                                                <p class="index2"><a href="#AssigningUserstoApprovalTypes">Assigning 
+                      Users to Approval Types</a>
+                                                </p>
+                                                <p class="index2"><a href="#ExampleofApprovalCycle">Example 
+                      of Approval Cycle</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#FilteringVersionStatus">Filtering 
+                      Version Status</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ProductTestMethodandQCMethodVersioning">Product, 
+                      Test Method, and QCMethod Versioning</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p />
+        <p><a name="SDIVersioning"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SDI Versioning</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="VersionStatus">Version 
+        Status </a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>A "Version" defines the status of a SDI that belongs to a Versioned SDC. Versioned 
+  SDCs contain a "VersionId" primary key, and a "VersionStatus" column to indicate 
+  the status of the Versioned SDI:</p>
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#DCDCDC"><b> Version Status</b> </td>
+                <td class="lines" bgcolor="#DCDCDC"><b> Description</b> </td>
+                <td class="lines" bgcolor="#DCDCDC"><b> SDI Editable?</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Provisional</td>
+                <td class="lines">When you create a new version of an SDI, its status is set 
+      to "Provisional". This indicates that the SDI is in the process of being 
+      configured for its intended purpose.</td>
+                <td class="lines">Yes</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Current</td>
+                <td class="lines"> Approving a "Provisional" SDI changes its status to "Current". 
+      There can be only one "Current" version of an SDI.</td>
+                <td class="lines">No</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Active</td>
+                <td class="lines">When you Approve a "Provisional" SDI, the status of the 
+      prior ("Current") version is set to "Active".</td>
+                <td class="lines">No</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Expired</td>
+                <td class="lines">"Provisional", "Current", and "Active" versions can be "Expired" 
+      when deemed not usable.</td>
+                <td class="lines">No</td>
+            </tr>
+        </table>
+        <p>For example, consider a Specification SDI with the Versions below:</p>
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>SDI</b>
+                </td>
+                <td class="linesblk"><b>Version</b>
+                </td>
+                <td class="linesblk"><b>Version Status</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Spec-001</td>
+                <td class="lines">1</td>
+                <td class="lines">Provisional</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Spec-001</td>
+                <td class="lines">2</td>
+                <td class="lines">Current</td>
+            </tr>
+        </table>
+        <p>Approving Version 1 sets it to "Current" and sets Version 2 to "Active":</p>
+        <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>SDI</b>
+                </td>
+                <td class="linesblk"><b>Version</b>
+                </td>
+                <td class="linesblk"><b>Version Status</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Spec-001</td>
+                <td class="lines">1</td>
+                <td class="lines">Current</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Spec-001</td>
+                <td class="lines">2</td>
+                <td class="lines">Active</td>
+            </tr>
+        </table>
+        <p>The <a href="../docs/maint/sdcs.htm#SDC">Version option in the SDC Maintenance 
+  page</a> enables versioning for an SDC. Although this option is preset for Versioned 
+  Core and System SDCs, you can enable this option to version your own User SDCs 
+  as well.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b>
+                </td>
+                <td>&#160;</td>
+                <td class="lines">If a Versioned SDI is passed into an SDI Maintenance page 
+      (based on the <a href="../docs/wpd04/MaintenanceFormPageType.htm">MaintenanceForm 
+      Page Type</a>) and the Version (KeyId2) of the Versioned SDI is (null), 
+      "C", or has not been passed in, the "Current" Versioned 
+      SDI is passed into the page in a read-only (non-editable) view. If no "Current" 
+      SDI exists, the latest SDI having a Version Status of "Provisional" 
+      is passed into page in an editable view. In addition to SDI Maintenance 
+      pages, this behavior also applies to pages that maintain <a href="../elims/arraymanagement/transfersmethods.htm">Array 
+      Transfer Methods</a> and <a href="../docs/eventplans/EventPlans.htm">Event 
+      Plans</a>.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CreatingaNewVersion">Creating 
+        a New Version</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Versioned SDCs contain a "New Version" button on the corresponding 
+  SDI List page. Using Parameter Lists as an example, the "New Version" 
+  button on the Parameter List List page creates a new Version of the selected 
+  Parameter List:</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIVersioningAndApproval_Versioning_001.png" width="913" height="173" />
+                </td>
+            </tr>
+        </table>
+        <p>Clicking "New Version" creates a "Provisional" Version 
+  of the selected SDI (with the Version number incremented by 1) and opens the 
+  SDI Maintenance page for the new Version:</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIVersioningAndApproval_Versioning_002.png" width="900" height="189" />
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExpiringaVersion">Expiring 
+        a Version</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>SDI List pages for Versioned SDCs should provide an "Expire Version" 
+  button to expire selected items. A confirmation message is issued before expiry. 
+  This transitions "Status" to "Expired". If required, you 
+  can create a "New Version" of the Expired Version.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIVersioningAndApproval_Versioning_003.png" width="913" height="196" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SDIApprovalWithoutApprovalTypes"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SDI Approval Without Approval Types</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>This is the simplest Approval process for Versioned SDIs. The <a href="../docs/maint/sdcs.htm">SDC 
+  Maintenance page</a> for the relevant SDC has no Approval Types defined ("Version 
+  Approval Type" is blank), and the "Use Effective Date" option 
+  is disabled.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_NoAppType_001.png" width="1137" height="239" />
+                </td>
+            </tr>
+        </table>
+        <p>Edit the SDI, then click "Approve Version". Answer the confirmation 
+  dialog (asking if you really want to Approve the SDI).</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_NoAppType_002.png" width="618" height="280" />
+                </td>
+            </tr>
+        </table>
+        <p>Version Status transitions to "Current" for Version 1 of this SDI. 
+  The "Approval Date" is set.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_NoAppType_003.png" width="616" height="271" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="SDIApprovalWithApprovalTypes"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SDI Approval With Approval Types</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>This process lets you use <a href="../docs/maint/approvaltypes.htm">Approval 
+  Types</a>. The <a href="../docs/maint/sdcs.htm">SDC Maintenance page</a> for 
+  the relevant SDC is configured with an Approval Type ("Version Approval 
+  Type"). Once again, the "Use Effective Date" option is disabled.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppType_001.png" width="1143" height="239" />
+                </td>
+            </tr>
+        </table>
+        <p>Edit the SDI. Note that a "Send For Approval" button is added. Click 
+  "Send For Approval".</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppType_002.png" width="628" height="280" />
+                </td>
+            </tr>
+        </table>
+        <p>The SDI List page loads. From the List page, edit the SDI again. Click "Approve 
+  Version". Answer the confirmation dialog (asking if you really want to 
+  Approve the SDI).</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppType_002.png" width="628" height="280" />
+                </td>
+            </tr>
+        </table>
+        <p>The Approval Steps are shown. Choose the "Disposition". "Save" 
+  and ESig, the "Close &amp; Refresh".</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppType_004.png" width="704" height="284" />
+                </td>
+            </tr>
+        </table>
+        <p>Version Status transitions to "Current" for Version 1 of this SDI. 
+  The "Approval Date" is set to the current date.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppType_005.png" width="627" height="271" />
+                </td>
+            </tr>
+        </table>
+        <p>Here, the "Reset Approvals" button offers a rollback capability by 
+  resetting the Approval Status back to "Not Ready" if the status of 
+  SDI is still "Provisional" and some or all of the Approval Steps have 
+  been performed. "Reset Approvals" can also be used if the SDI has 
+  been sent for Approval but the Approval process has not yet started.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines"> In some cases the Effective Date may be a future date.  When the Approve Version button is clicked, the Version Status will not immediately change to Current. Use the Reset Approvals button to clear the Approval Date. </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p><a name="SDIApprovalWithEffectiveDate"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        SDI Approval With Effective Date</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIApprovalWithEffectiveDateOverview">Overview</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>"Effective Date" is a feature that lets you specify an "Effective 
+  Date" on a Versioned SDI, such that an Approved Versioned SDI becomes active 
+  on the Effective Date. Although any Versioned SDC can be configured to provide 
+  this functionality, only these SDCs are configured OOB:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>LV_ReagentType</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>ProtocolSDC</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>ParamList</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>SpecSDC</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Product</td>
+                <td>&#160;</td>
+                <td>•</td>
+                <td>Workitem</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIApprovalWithEffectiveDateandApprovalTypes">SDI 
+        Approval With Effective Date and Approval Types</a></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The <a href="../docs/maint/sdcs.htm">SDC Maintenance page</a> for the relevant 
+  SDC is configured with an Approval Type ("Version Approval Type"). 
+  This time, "Use Effective Date" is enabled.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_001.png" width="1145" height="240" />
+                </td>
+            </tr>
+        </table>
+        <p>Note that the "Effective Date" field has been added. The "Effective 
+  Date" can be set to the today's date or a date in the future. If left blank, 
+  it will be set to the current date during the Approval process.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_002.png" width="628" height="535" />
+                </td>
+            </tr>
+        </table>
+        <p>Click "Send For Approval". This submits the Versioned SDI for Approval 
+  by calling the <a href="../actions/sapphire/action/SubmitSDIForApproval.html">SubmitSDIForApproval 
+  Action</a> with approvalfunction = 'Versioned'.</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_003.png" width="626" height="283" />
+                </td>
+            </tr>
+        </table>
+        <p> After submitting, you are returned to the SDI List page. Note the icon, indicating 
+  that the SDI is Pending Approval..</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_004.png" width="817" height="28" />
+                </td>
+            </tr>
+        </table>
+        <p>The SDI Maintenance page becomes read-only to protect against editing.</p>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="linesblk">
+                    <table width="490" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="67" align="center" valign="top">
+                                <p style="margin-top: 0em;"> <img src="../images/base/warnicon.jpg" width="40" height="35" /></p>
+                            </td>
+                            <td width="423"> If the versioned SDI has already been submitted for 
+            Approval, clicking "Send For Approval" issues a message 
+            indicating the the SDI has already been submitted for Approval.</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>The Approval Steps are shown. Choose the "Disposition". "Save" 
+  and ESig, the "Close &amp; Refresh".</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_005.png" width="704" height="284" />
+                </td>
+            </tr>
+        </table>
+        <p>Clicking "Approve Version" issues a confirmation dialog asking if 
+  you really want to Approve the SDI. Assuming "Effective Date" is a 
+  date in the future, "Approve Version" keeps the SDI in "Provisional" 
+  Status, and sets the "Approval Date" to the current date. The SDI 
+  will move to "Current" Status on the "Effective Date". </p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_006.png" width="629" height="271" />
+                </td>
+            </tr>
+        </table>
+        <p>The "Reset Approvals" button offers a rollback capability by resetting 
+  the Approval Status back to "Not Ready" if the status of SDI is still 
+  "Provisional" and some or all of the Approval Steps have been performed.</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIApprovalWithEffectiveDateandNoApprovalTypes">SDI Approval With Effective Date and No Approval Types</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>The <a href="../docs/maint/sdcs.htm">SDC Maintenance page</a> for the relevant 
+    SDC has no Approval Types defined ("Version Approval Type" is blank), 
+    and the "Use Effective Date" option is enabled.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/sdiapproval/SDIApproval_NoAppTypeEffectiveDate_001.png" width="1149" height="240" />
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;Note that the "Effective Date" field has been added. The 
+    "Effective Date" can be set to the today's date or a date in the 
+    future. If left blank, it will be set to the current date during the Approval 
+    process.</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/sdiapproval/SDIApproval_NoAppTypeEffectiveDate_002.png" width="618" height="531" />
+                    </td>
+                </tr>
+            </table>
+            <p>Clicking "Approve Version" issues a confirmation dialog asking 
+    if you really want to Approve the SDI. Assuming "Effective Date" 
+    is a date in the future, "Approve Version" keeps the SDI in "Provisional" 
+    Status, and sets the "Approval Date" to the current date. The SDI 
+    will move to "Current" Status on the "Effective Date".</p>
+            <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <img src="../images/sdiapproval/SDIApproval_AppTypeEffectiveDate_006.png" width="629" height="271" />
+                    </td>
+                </tr>
+            </table>
+            <p>The "Reset Approvals" button offers a rollback capability by resetting 
+    the Approval Status back to "Not Ready" if the status of SDI is 
+    still "Provisional" and the "Approval Date" is not null.</p>
+            <p>&#160;</p>
+            <p><a name="NotesConcerningSDIApproval"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Notes Concerning SDI Approval</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Here are some notes concerning various behaviors of the SDI Approval processes:</p>
+            <p style="margin-left: 1em;"><b>SDI Approval (In General)</b>
+            </p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If you click "Approve Version" for an SDI with "Current" 
+        Status, a message is issued indicating that "You cannot approve a 
+        Current SDI".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Note that if a "Version Approval Type" is not set for the 
+        SDC (you leave it blank), you will get only an "Approve Version " 
+        button for immediate Approval. The "Send For Approval" button 
+        is not available in this case. In addition to providing simplified immediate 
+        Approval, this ensures backward-compatibility with older LabVantage versions. 
+      </td>
+                </tr>
+            </table>
+            <p style="margin-left: 1em;"><b>SDI Approval with Effective Date</b>
+            </p>
+            <table style="margin-left: 2em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>After clicking "Approve Version", a warning is issued if the 
+        "Effective Date" is earlier than the "Effective Date" 
+        of other versions. "Yes" confirms to proceed with the Approval 
+        process, while "No" aborts the process.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>The "Approve Version" process is done through the "UpdateSDIsToCurrent" 
+        Task. This is a&#160;Recurring Task that checks all SDIs belonging to 
+        Version-Controlled SDCs with "Use Effective Dating" enabled, 
+        then checks for any SDI that is "Provisional", has an "Approval 
+        Date", and an&#160;"Effective Date" that is in the past. 
+        The Task then calls the SetSdiversionStatus Action to make the SDI "Current". 
+        The Task honors both date and time.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"Effective Date" is validated. A warning is issued if the 
+        "Effective Date" is in the past. This warning ("Effective 
+        Date is before Today's Date") is issued if the "Effective Date" 
+        (ignoring time) is yesterday or earlier. Additional date validation options 
+        can be configured using the Columns → Validation → Date property 
+        of the <a href="../docs/wpd05/maintElement.htm">maint Element</a> for 
+        the relevant SDI Maintenance page:</td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="ApprovalUsingthesdidetailmaintElement"></a> </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Approval Using the sdidetailmaint Element</span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ApprovalUsingthesdidetailmaintElementOverview">Overview</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>A special mechanism for SDI Approvals uses the <a href="../docs/wpd05/sdidetailmaintElement.htm">sdidetailmaint 
+    Element</a>. An example of this can be seen in the OOB configuration for Incident 
+    SDIs. This mechanism provides these special features:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Copies approvals when Templates are used in the <a href="../actions/sapphire/action/AddSDI.html">AddSDI 
+        Action</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Uses the preApprove and postApprove <a href="../docs/sdcrules.htm">SDC 
+        Rules</a>.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Uses the <a href="../docs/wpd05/sdidetailmaintElement.htm#DetailType">SDIApproval 
+        Detail Type</a> in the <a href="../docs/wpd05/sdidetailmaintElement.htm">sdidetailmaint 
+        Element</a>. </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Is supported by these Actions: 
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td><a href="../actions/sapphire/action/AddSDIApproval.html">AddSDIApproval</a></td><td>&#160;</td><td>•</td><td><a href="../actions/sapphire/action/EditSDIApprovalStep.html">EditSDIApprovalStep</a></td></tr><tr align="left" valign="top"><td>•</td><td><a href="../actions/sapphire/action/AddSDIApprovalStep.html">AddSDIApprovalStep</a></td><td>&#160;</td><td>•</td><td><a href="../actions/sapphire/action/ResetSDIApproval.html">ResetSDIApproval</a></td></tr><tr align="left" valign="top"><td>•</td><td><a href="../actions/sapphire/action/ApproveSDIStep.html">ApproveSDIStep</a></td><td>&#160;</td><td>•</td><td><a href="../actions/sapphire/action/SubmitSDIForApproval.html">SubmitSDIForApproval</a></td></tr><tr align="left" valign="top"><td>•</td><td><a href="../actions/sapphire/action/DeleteSDIApproval.html">DeleteSDIApproval</a></td><td>&#160;</td><td>&#160;</td><td>&#160;</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>Provides the capability to add Approval Types and Approval Steps, as 
+        well as assign Users to each Step.</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AssigningUserstoApprovalTypes">Assigning 
+          Users to Approval Types</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>Recall that <a href="../docs/maint/approvaltypes.htm#ApprovalSteps">when specifying 
+    Approval Steps for an Approval Type</a>, the Approval Steps cannot be assigned 
+    to individual Users. When using the SDI Approval mechanism, Users are assigned 
+    when the Approval Steps are associated with an SDI. The example below shows 
+    how this is done with an Incident SDI, which supports SDI Approval OOB. Note 
+    that it has two Approval Steps. "Assigned To" lets you specify the User for 
+    each.</p>
+            <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td>
+                        <p> <img src="../images/sdiapproval/SDIApproval_001.png" width="983" height="728" /></p>
+                    </td>
+                </tr>
+            </table>
+            <p>Additional functionality unique to the Approval form:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2" width="733">
+                <tr align="left" valign="top">
+                    <td bgcolor="#C0C0C0" class="linesblk"><b>Button</b> </td>
+                    <td bgcolor="#C0C0C0" class="linesblk"><b>Description</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Add Type</td>
+                    <td class="lines">Adds Approval Types.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td bgcolor="#F5F5F5" class="lines">Copy Step</td>
+                    <td class="lines">Duplicates the selected row. This lets you associate the 
+        same Approval Type/Approval Step combination with more than one User (by 
+        choosing a different "Assigned To" for each).</td>
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ExampleofApprovalCycle">Example 
+          of Approval Cycle</a></span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+            <p>This example uses the OOB configuration for Incident SDIs.</p>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>After adding Approval Types and saving as shown above, the SDI is not 
+          yet ready to be Approved. This is indicated by a "Status" of "Not Ready".</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p> <img src="../images/sdiapproval/SDIApproval_002.png" width="855" height="159" /></p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>Clicking "Send for Approval" issues an ESig prompt. After ESig authorization, 
+          the SDI is ready for Approval.</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p> <img src="../images/sdiapproval/SDIApproval_003.png" width="859" height="449" /></p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>The SDI has been submitted for Approval, as indicated by a "Status" 
+          of "Pending".</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p> <img src="../images/sdiapproval/SDIApproval_004.png" width="766" height="118" /></p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>Click "Approve/Reject".</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p> <img src="../images/sdiapproval/SDIApproval_005.png" width="770" height="331" /></p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>In the resulting Approval page, select the "Disposition" 
+          that indicates your judgment, then enter a "Comment". Fields 
+          are editable only if the current User is defined by the Approval Type 
+          as a valid Approver.</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p>
+                                        <img src="../images/sdiapproval/SDIApproval_006.png" width="704" height="320" />
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <p>After Saving, the page is read-only. </p>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="20" height="18">
+                        <table border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>6.</b></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td height="18">
+                        <p>In this example, the Incident has been Accepted. The SDI has therefore 
+          been Approved.</p>
+                        <table class="linesblk" style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr>
+                                <td>
+                                    <p> <img src="../images/sdiapproval/SDIApproval_007.png" width="770" height="324" /></p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+        </div>
+        <p>&#160;<a name="FilteringVersionStatus"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Filtering Version Status</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The <a href="../docs/wpd04/MaintenanceListPageType.htm">Maintenance List Page 
+  Type</a> contains a <a href="../docs/wpd04/MaintenanceListPageType.htm#Versions">Versions</a> 
+  property collection that lets you filter Versioned SDIs in the List page by 
+  Version Status.</p>
+        <p>&#160;</p>
+        <p><a name="ProductTestMethodandQCMethodVersioning"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Product, Test Method, and QCMethod Versioning</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p><a href="../docs/maint/products.htm">Products</a>, <a href="../docs/maint/testmethods.htm">Test 
+  Methods</a> (Workitems), and <a href="../elims/aqc/qcmethods.htm">QCMethods</a> 
+  are Versioned. When you add a Product, Test (SDIWorkitem), or QCMethod to an 
+  SDI, that SDI always references the added item by its actual Version number. 
+  For example, if you add Version 1 of a Product to a Sample, that Sample thereafter 
+  references Version 1 of that Product.</p>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ProductVersioning"></a>Product Versioning</b> </td>
+            </tr>
+        </table>
+        <p>With regard to Product Versioning:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When you create a Sample or Batch, you can choose a specific Product Version. 
+      The Sample or Batch thereafter references the Product using that specific 
+      Version.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When adding Products to Sample Templates, you can choose to add the "Current" 
+      Product (see <a href="../docs/maint/products.htm#Versioning">Versioning</a> 
+      in <a href="../docs/maint/products.htm">Products</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../actions/sapphire/action/AddSDI.html">AddSDI Action</a> 
+      accepts a Product Id without a Product Version. In this case, AddSDI determines 
+      the "Current" Product Version and references that specific Version. 
+      This is provided primarily for backward-compatibility.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="TestMethodWorkitemVersioning"></a>Test 
+      Method (Workitem) Versioning</b> </td>
+            </tr>
+        </table>
+        <p>With regard to Test Method (Workitem) Versioning:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When you add a Test (SDIWorkitem) to a Sample, you can choose a specific 
+      TestMethod (Workitem) Version. The Test thereafter references the Test Method 
+      using that specific Version. Note that WorkitemVersion is not part of the 
+      SDIWorkitem key.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../actions/sapphire/action/AddSDIWorkItem.html">AddSDIWorkitem 
+      Action</a> and <a href="../actions/sapphire/action/ApplySDIWorkItem.html">ApplySDIWorkitem 
+      Action</a> accept a Workitem Id without a Workitem Version. In this case, 
+      these Actions determine the "Current" Workitem Version and reference 
+      that specific Version. This is provided primarily for backward-compatibility.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The CreateSDI Scheduled Task, Stability Studies, and Stability Protocols 
+      let you reference the Workitem using a "Current" or specific Version.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="QCMethodVersioning"></a>QCMethod 
+      Versioning</b> </td>
+            </tr>
+        </table>
+        <p>With regard to QCMethod Versioning:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When you create a QCBatch, you can choose a specific QCMethod Version. 
+      The QCBatch thereafter references the QCMethod using that specific Version.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../act/r4/aqc_applyqcmethod.htm">ApplyQCMethod Action</a> 
+      and <a href="../actions/sapphire/action/CreateQCBatch.html">CreateQCBatch 
+      Action</a> accept a Version number.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

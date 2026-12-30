@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Object: sapphire.connection</title>
+        <meta name="description" content="JavaScript Object for managing User connections to LABVANTAGE." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <style>
+        </style>
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> <a name="Objectsapphireconnection"></a></p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.connection</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">Manages the connection.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecore.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Property</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">databaseId</td>
+                <td class="lines">String</td>
+                <td class="lines">Database in use by the client.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">sysUserId</td>
+                <td class="lines">String</td>
+                <td class="lines">Current user of the client.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">sysUserDesc</td>
+                <td class="lines">String</td>
+                <td class="lines">Description of the client's current user.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">sysUserRoleList</td>
+                <td class="lines">String</td>
+                <td class="lines">Roles of the current user.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">sysUserModuleList</td>
+                <td class="lines">String</td>
+                <td class="lines">Modules assigned to the current user.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">rsetid</td>
+                <td class="lines">String</td>
+                <td class="lines">Current RSetId (blank if not used).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">pingRsetFrqcy</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Timeout until an RSet ping (in seconds).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">pingConnectionFrqcy</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Timeout until a connection ping (in seconds).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">timeToTimeout</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Time remaining until the connection is lost (in seconds).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">connectionDate</td>
+                <td class="lines">String</td>
+                <td class="lines">Date the connection was created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">decimalSeparator</td>
+                <td class="lines">String</td>
+                <td class="lines">Number decimal separator generated from the FormatUtil.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">groupingSeparator</td>
+                <td class="lines">String</td>
+                <td class="lines">Number grouping separator generated from the FormatUtil.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">groupingInterval</td>
+                <td class="lines">Number</td>
+                <td class="lines">Number grouping interval generated from the FormatUtil.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">isDevMode</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Determines if the application is in Development Mode.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">isLoggingOff</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">True if a log off is initiated.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>pingRset</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Pings the RSet and keeps it alive.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">rsetid</td>
+                <td class="lines">String</td>
+                <td class="lines">RSetId.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>pingRsetError</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Error handler for Ajax error callback when rset is pinged.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">rsetid</td>
+                <td class="lines">String</td>
+                <td class="lines">RSetId.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getConnectionId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the current ConnectionId.</p>
+        <p><b>Parameters</b> </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b> </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>checkConnection</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Checks the connection to determine the time remaining 
+ until timeout, then takes the following action:</p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Time Remaining (seconds)</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Functionality</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">Less than 120</td>
+                <td class="lines">Shows a dialog.</td>
+            </tr>
+            <tr>
+                <td class="lines">Zero</td>
+                <td class="lines">Directs the current page back to the login page.</td>
+            </tr>
+        </table>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>pingConnection</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Pings the connection to keep it alive.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>dsCall</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Calls any JavaScript function with the arguments provided 
+              using the Departmental Security model to check Access Type.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sSDCId</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the SDC on which the operation is performed.</td>
+            </tr>
+            <tr>
+                <td class="lines">sKeyId1</td>
+                <td class="lines">String</td>
+                <td class="lines">List of SDIs on which the operation is performed.</td>
+            </tr>
+            <tr>
+                <td class="lines">sOperation</td>
+                <td class="lines">String</td>
+                <td class="lines">Identifier of the Operation that is performed.</td>
+            </tr>
+            <tr>
+                <td class="lines">sAccessType</td>
+                <td class="lines">String</td>
+                <td class="lines">Access Type of the operation (if known... otherwise, pass 
+      an empty string). If the Access Type is "World", the Departmental Security 
+      check is bypassed.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFailureScript</td>
+                <td class="lines">String</td>
+                <td class="lines">JavaScript to execute if authorization has failed (any failed 
+      SDIs). From the failure script, you have access to this.failedsdis and this.passedsdis.</td>
+            </tr>
+            <tr>
+                <td class="lines">oFunction</td>
+                <td class="lines">Function</td>
+                <td class="lines">Function pointer to a JavaScript function that will be executed 
+      if the security check passes.</td>
+            </tr>
+            <tr>
+                <td class="lines">oaArguments</td>
+                <td class="lines">Object Array</td>
+                <td class="lines">Arguments to pass to the function specified by the oFunction 
+      parameter (above).</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>releaseLock</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Sets the cookie string to release the current lock.</p>
+        <p class="indent1">Replaces the releaseLock method in layout.js.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sReleaseLockFlag</td>
+                <td class="lines">String</td>
+                <td class="lines">Setting this to Y releases the lock.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>setCookieRSetList</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Sets the cookie that holds the reset details.</p>
+        <p class="indent1">Replaces the setCookieRSetList method in layout.js.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sRsetlist</td>
+                <td class="lines">String</td>
+                <td class="lines">RSet Id list.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getRSetId</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets the current RSetId from the Maintenance or Data Entry page, and sets 
+            the connection.rsetid property.</p>
+        <p class="indent1">Replaces the getRSetId method in layout.js.</p>
+        <p><b>Parameters</b> </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b> </p>
+        <p class="indent1">String.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>logOff</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Forces Log Off.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Parameter</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Type</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">IForce</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">True to force a log off, false or not provided to check 
+      for connection and initiate timeout.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

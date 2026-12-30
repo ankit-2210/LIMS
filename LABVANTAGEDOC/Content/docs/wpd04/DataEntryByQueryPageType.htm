@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Page Types">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: DataEntryByQuery Page Type</title>
+        <meta name="description" content="Properties and options available when creating or modifying Data Entry By Query pages." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        DataEntryByQuery Page Type</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="700">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><b><span style="color: #0000FF;">DataEntryByQuery Page Type</span></b>
+                    </p>
+                    <p class="index2"><a href="#DataEntryByQueryPageTypeDescription">Description</a>
+                    </p>
+                    <p class="index2"><a href="#DataEntryByQueryPageTypeRequiredElements">Required 
+ Elements</a>
+                    </p>
+                    <p class="index2"><a href="#DataEntryByQueryPageTypeExample">Example</a>
+                    </p>
+                    <p class="index2"><a href="#DataEntryByQueryPageTypeProperties">Properties</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataEntryByQueryPageTypeDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p>DataEntryByQuery Pages let you enter data for Data Sets that are retrieved 
+ by executing a Query.</p>
+        <p>This is actually a DataEntryTabHolder Page containing an AdvancedSearch Element 
+ on the left and an iframe on the right of the page. The AdvancedSearch Element 
+ contains Queries that retrieve Data Sets. In the R4 configuration, executing 
+ a Query loads a DataEntryListMode or DataEntryGridMode page into the iframe 
+ (depending on the chosen format determined by the Data Entry Views property).</p>
+        <p>Here is a summary of page functionality:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> When you select an SDI in a List Page, the DataEntryByQuery page behaves 
+ as follows: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you do not pass a Query to the page, it shows all Data Sets for 
+ the SDI.</td></tr><tr align="left" valign="top"><td height="18">•</td><td height="18">If you pass a Query to the page, it shows SDI Data Sets 
+ filtered (or ordered) by the Query arguments.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When you open the DataEntryByQuery page from a menu, it opens with the 
+ optional AdvancedSearch Element. You can choose to execute a default Query, 
+ which will filter Data Sets according to the Query arguments.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Using the AdvancedSearch Element in the page, you can search by Query 
+ or perform additional filtering by searching for a specific Parameter List 
+ for the SDIs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> If you pass a Query to the page: 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If the page opens from a menu, the page executes the Query for all 
+ Data Sets in the database without regard to specific SDIs.</td></tr><tr align="left" valign="top"><td height="18">•</td><td height="18">If the page opens from a List Page, it executes the 
+ Query for only the selected SDIs.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>This Page Type provides the same support of the sditag's propsmatch attribute 
+ as that provided by the DataEntryListMode Page Type (see <a href="DataEntryListModePageType.htm">DataEntryListModePage Type</a>).</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataEntryByQueryPageTypeRequiredElements"></a>Required 
+ Elements</h2>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">The DataEntryByQuery Page Type requires the following 
+ Elements:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../wpd05/advancedsearchElement.htm">advancedsearch</a>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar</a>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataEntryByQueryPageTypeExample"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <p>See <a href="../../elims/tests/gwtdataentrypages.htm#GWTDataEntryViews">Data 
+  Entry Pages → Data Entry Views</a>.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="DataEntryByQueryPageTypeProperties"></a>DataEntryByQuery 
+ Page Type Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="110"><b>Property Name</b> </td>
+                <td bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">title</td>
+                <td>title displayed on the page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Show Data Entry Views</td>
+                <td>Yes (default) displays the Data Entry Views (below) on the page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Data Entry Views</td>
+                <td> Details concerning the <a href="../../elims/tests/gwtdataentrypages.htm#GWTDataEntryViews">Data 
+      Entry Views</a>. As an example, the DataEntryListMode or DataEntryGridMode 
+      page typically load into the iframe. The available views for these pages 
+      would be "List" or "Grid". 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Includes</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td>View</td><td>Identifier of the view.</td></tr><tr align="left" valign="top"><td>Show</td><td>Yes (default) shows the view.</td></tr><tr align="left" valign="top"><td>Text</td><td>Text to display beside the view selector.</td></tr><tr align="left" valign="top"><td>title</td><td>Text to display as the title of the page when the view is selected.</td></tr><tr align="left" valign="top"><td> Frame URL</td><td>URL of the page to load in the right iframe. If no URL is specified, 
+            this iframe is not displayed.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Default to Last View</td>
+                <td>When set to Yes, the last <a href="../../elims/tests/gwtdataentrypages.htm#GWTDataEntryViews">Data 
+      Entry View</a> chosen by a User is remembered for subsequent visits to the 
+      Data Entry page. This view is then used as default view (rather than the 
+      default view used the first time the User enters Data Entry page).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Default View</td>
+                <td>Either the identifier of the Data Entry View (above), or the URL of the 
+      page displayed first loads.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Includes</td>
+                <td> If you want to use your own JavaScript files: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Includes</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td>URL</td><td>URL of the JavaScript (*.js) file containing functions called in 
+            the page (choose by clicking the ellipsis).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Maximum Datasets Limit</td>
+                <td>Maximum number of result sets that can be retrieved. This defaults to 
+      1000. An error message is displayed if this limit is exceeded.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

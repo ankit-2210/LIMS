@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Portal Concepts</title>
+        <meta name="description" content="Describes the use case for a client portal and some benefits of deploying applications through this framework." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Concepts of a Client Portal</h1>
+        <p>There are some implementations of LabVantage that serve groups of people who do not work in the laboratory. These groups of people can be identified as clients. These clients desire an interactive means of accessing the laboratory data while at the same time being granted the opportunity to make some modifications to that data. This may include submitting new requests to the lab, reviewing past requests, and receiving notices about changes to the lab data. </p>
+        <p>A portal is a collection of apps (applications). These apps are process-driven collections of web pages created using LabVantage's Web Page Designer. These pages present a more dynamic interface than traditional forms and lists. The LabVantage portal uses ReactJS to efficiently interact with the same database used by the laboratory personnel. This means these client users can instantly access the latest lab data. This portal interface is distinct from the traditional LIMS pages thus adding a layer of security making it impossible for clients to access the same LIMS features that are available to the lab users.</p>
+        <p>Beginning in LabVantage 8.7, a new edition of page design was introduced called "Stellar". This is the next generation of the Web Page Designer configuration which is the successor to the R5 edition. Many of the principals for web page creation and configuration are retained. This includes concepts such as property-value pair inheritance, page types, elements, and gizmos. Administrators will use the familiar LabVantage Web Page Designer suite to design the client portal. A menu of configuration options gives you control over who can access the portal and what operations can be carried out by these portal users. Three example portal applications have been created which can be used as-is, or modified to suit the needs of your clients.</p>
+        <h1>Accessing the Portal</h1>
+        <p>The portal application will be deployed when the LabVantage application is deployed. While there will be no additional installation steps, there will be some configurations to perform before users can start accessing the portal. These configuration steps include:
+	 </p>
+        <ol>
+            <li value="1">Configuration of the web.xml file as described in the LabVantage <em>Installation Guide</em></li>
+            <li value="2">Creation of a <a href="clients.htm">Client</a></li>
+            <li value="3">Creation of <a href="users.htm">Portal Users</a> who will be members of said Client</li>
+            <li value="4">Granting said clients and users access to portal apps as described in the above two articles</li>
+        </ol>
+        <p>After the basic configuration of the portal has been accomplished, users will access the portal through a URL they can enter in their browser. The URL for the client portal will be similar to but distinct from the URL for LIMS. Access to the portal is only available on a secure HTTPS port. Any attempt to use the unsecure HTTP protocol will be blocked.</p>
+        <p>An example of the URL for the portal is: https://appserver.domain.com/labvantage/portal</p>
+        <p>This will serve up the logon page. An example is shown here.</p>
+        <p>
+            <img src="../../images/portal/logon.png" alt="Portal logon page" />
+        </p>
+        <h1>Example Home Page</h1>
+        <p>The portal offers a wide range of configurability including the option to have more than one App accessible through one Portal. If this is configured, an icon will appear in the top right. The icons are configurable to represent different applications.</p>
+        <p>As you navigate the application, the breadcrumb bar will keep track of where you have been. That allows you to quickly return to your previously visited views. Your landing page may be different than the example shown below. This is showing a dashboard page.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/user-interface.png" alt="Example of a portal landing page for a user who has just logged on" />
+        </p>
+        <h1>Side Navigation</h1>
+        <table>
+            <tr>
+                <td>
+                    <p>This is an example of what you might see in the side navigation on the left. These are example screen captures only. Every portal application can present different options in the side navigation. The colors, fonts and icons are configurable too.
+Side navigation will collapse automatically when your screen resolution pixel width is below 1290. This usually indicates that you are on a tablet. Other elements may be altered when the pixel width is less than 960 (phone). </p> </td>
+                <td>
+                    <img src="../../images/portal/portal-side-nav.png" width="204" height="508" alt="Example of side bar navigation" />
+                </td>
+            </tr>
+        </table>
+        <h1>Example of a List Page</h1>
+        <p>Some of the pages you will find in the portal will allow you to query for existing data to be viewed on a list. The list page will allow filtering and sorting according to the options enabled by the portal administrator.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/listpagefeatures.png" alt="Example highlights some of the features found on a standard list page" />
+        </p>
+        <h1>Example of a Maintenance Page</h1>
+        <p>In addition to listing, querying and viewing data, the portal can be used to create and edit data. Examples include being able to submit a request for samples to be tested and modification of those requests as needed. Maintenance pages afford this opportunity to add and edit information. An example is shown here.</p>
+        <br />
+        <p>
+            <img src="../../images/portal/example-maint-page.png" alt="Example of a maintenance page" />
+        </p>
+        <h1>Conclusion</h1>
+        <p>Client portals offer a user experience that provides quick, intuitive access to laboratory information while securing that data against unauthorized access. Modification of the data is limited to the operations supplied by the portal administrator. By providing a client portal, you are able to deliver a new level of self-service and transparency through dashboards, queries, reports, and maintenance pages.</p>
+        <h1>Related Topics</h1>
+        <p><a href="manage-portal.htm">Portal Management</a>
+        </p>
+        <p><a href="apps.htm">App Management</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

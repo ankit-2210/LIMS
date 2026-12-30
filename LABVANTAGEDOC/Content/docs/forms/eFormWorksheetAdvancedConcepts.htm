@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|eForms|Worksheets">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>eForm Worksheet Advanced Concepts</title>
+        <meta name="description" content="Advanced concepts of eForms Worksheets (repeating sections, multiple items/Worksheet, binding fields to multiple data records, multiple Matching rows, AddReplicate, customizing the display expression for Specifications, SDI Worksheets, Adhoc Worksheets, QC Batches, Reagents integration, SQL Datasources)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          eForm Worksheet Advanced Concepts</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#UsingRepeatingSectionstoMakeaGrid">Using Repeating Sections to Make a Grid</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#MultipleItemsperWorksheet">Multiple 
+ Items per Worksheet</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#BindingFieldstoMultipleDataRecords">Binding Fields 
+ to Multiple Data Records</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#MultipleMatchingRows">Multiple Matching Rows</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#WorksheetAdvancedConceptsAddReplicate">AddReplicate</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#CustomizingtheDisplayExpressionforSpecifications">Customizing 
+ the Display Expression for Specifications</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#WorksheetAdvancedConceptsSDIWorksheets">SDI Worksheets</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#AdhocWorksheets">Adhoc Worksheets</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#WorksheetAdvancedConceptsQCBatches">QC 
+ Batches</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#WorksheetAdvancedConceptsReagentsIntegration">Consumables 
+                      Integration</a> </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#SQLDatasources">SQL Datasources</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>This document covers some advanced topics regarding Worksheets.</p>
+            <p>&#160;</p>
+            <p><a name="UsingRepeatingSectionstoMakeaGrid"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Using Repeating Sections to Make a Grid</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>When a fixed Form layout is not required, using table rows as repeating Sections 
+ can help in situations such as when the number of Parameters is variable.</p>
+            <p> The rows (repeating Sections) are created by iterating over one of the Datasource 
+ result sets ("dataitem" is the default result set). As shown below, 
+ a table row is created for each row in the Datasource result set. The Datasource 
+ result set is derived from the Field binding. The example below is setup such 
+ that the Field binding displays a dataitem column for the "ParamId" 
+ column. This means that a table row is generated on the Form for each row 
+ in the dataitem result set.</p>
+            <p>
+                <img src="../../images/forms/WORKSHEETEXAMPLE_GRID001.png" width="650" height="440" />
+            </p>
+            <p> Table columns are Fields with Datasource Binding properties set to match 
+ the column data in the Datasource result set (below). Putting Fields in a 
+ repeating row Section lets you display multiple rows from a Datasource result 
+ set. Fields in repeating row Sections generally require fewer binding properties, 
+ but such properties can be used as filters.</p>
+            <p>
+                <img src="../../images/forms/WORKSHEETEXAMPLE_GRID002.png" width="650" height="467" />
+            </p>
+            <p>This example shows how to create a basic Worksheet Form with repeating Sections.</p>
+            <p>Use this Example Data that is provided with <a name="PRODUCT_NAME"></a>LabVantage:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> "Moisture Analysis" Test Method.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>"Moisture Analysis" Specification: Add this to the "Moisture 
+ Analysis" Test Method.</td>
+                </tr>
+            </table>
+            <p>Create a <a href="FormDefinitions.htm">Form Definition</a>. Set these Worksheet-specific 
+ options in the Form Definition as described in <a href="eFormWorksheetPrinciples.htm#CreatingaWorksheetForm">Creating 
+ a Worksheet Form</a>:</p>
+            <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td> Add a new Worksheet Form: 
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Form Type</td><td>=</td><td>Worksheet</td></tr><tr align="left" valign="top"><td align="right">Worksheet Type</td><td>=</td><td>Workitem</td></tr><tr align="left" valign="top"><td align="right">Items/Worksheet</td><td>=</td><td>1</td></tr></table></td>
+                </tr>
+            </table>
+            <p>In the <a href="FormBuilder000Overview.htm">Form Builder</a>, create text 
+ fields in the Worksheet Form as shown:</p>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td align="left" valign="top">
+                        <img src="../../images/forms/worksheet_worksheetexample003_grid.png" width="600" height="91" />
+                    </td>
+                </tr>
+            </table>
+            <p>Set these Datasource Binding properties for each Field (as described in <a href="eFormWorksheetPrinciples.htm#FieldBinding">Field 
+ Binding</a>):</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Field</b>
+                    </td>
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Datasource Binding Properties</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <p style="margin-top: 0.2em;margin-bottom: 0em;"> Param Id 
+      </p>
+                    </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Binding Mode</td>
+                                <td align="left">=</td>
+                                <td align="left"> Display DataItem Column</td>
+                            </tr>
+                            <tr align="right" valign="top">
+                                <td>Column Id</td>
+                                <td align="left">=</td>
+                                <td align="left">paramid</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <p style="margin-top: 0.2em;margin-bottom: 0em;"> Value
+      </p>
+                    </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Binding Mode</td>
+                                <td align="left">=</td>
+                                <td align="left"> AutoSave DataEntry</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <p style="margin-top: 0.2em;margin-bottom: 0em;"> Units
+      </p>
+                    </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Binding Mode</td>
+                                <td align="left">=</td>
+                                <td align="left"> Display DataItem Column</td>
+                            </tr>
+                            <tr align="right" valign="top">
+                                <td>Column Id</td>
+                                <td align="left">=</td>
+                                <td align="left">displayunits</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <p style="margin-top: 0.2em;margin-bottom: 0em;"> %Moisture 
+      </p>
+                    </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Binding Mode</td>
+                                <td align="left">=</td>
+                                <td align="left"> AutoSave DataEntry</td>
+                            </tr>
+                            <tr align="right" valign="top">
+                                <td>Parameter Id</td>
+                                <td align="left">=</td>
+                                <td align="left">%Moisture</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <p style="margin-top: 0.2em;margin-bottom: 0em;"> Spec
+      </p>
+                    </td>
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Binding Mode</td>
+                                <td align="left">=</td>
+                                <td align="left"> Display Spec Value</td>
+                            </tr>
+                            <tr align="right" valign="top">
+                                <td>Display Expression</td>
+                                <td align="left">=</td>
+                                <td align="left">InSpec</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>Make the row containing the Fields a Section, then set these <a href="FormBuilder003Sections.htm#SectionProperties">Section 
+ properties</a>:</p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Behavior</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Repeatable</td>
+                                <td align="left">=</td>
+                                <td align="left"> Yes</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td class="linesblk" bgcolor="#DCDCDC"><b>Datasource Binding Properties</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td class="lines">
+                        <table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2">
+                            <tr align="right" valign="top">
+                                <td>Section Repeater</td>
+                                <td align="left">=</td>
+                                <td align="left"> By DataItems</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <p>Create the Worksheet using one of the methods described in <a href="eFormWorksheetPrinciples.htm#CreatingWorksheetsWorkitem">Creating 
+ Worksheets: Workitem</a>. Note that you must set the "Create Worksheet 
+ Rule" for the "Moisture Analysis" Test Method, and you must 
+ add the "Moisture Analysis" Specification to the Test Method.</p>
+            <table class="linesblk" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td align="left" valign="top">
+                        <img src="../../images/forms/worksheet_worksheetexample004_grid.png" width="550" height="160" />
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <p><a name="MultipleItemsperWorksheet"></a>
+            </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Multiple Items per Worksheet</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>Loading one item per Worksheet means that during Worksheet creation, data 
+ for only one Workitem, Data Set, or SDI is loaded into the Datasource. The 
+ Datasource therefore receives a single set of keys as its input. As a result, 
+ the Datasource contains multiple dataset records for the same Parameter. The 
+ Datasource may therefore also contain multiple primary records.</p>
+  It follows that Worksheets must also be able to handle multiple items. For example, 
+ if you must show multiple Samples with each Sample's Test Method, you could 
+ show this as a grid grouped by Sample: 
+  <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><img src="../../images/forms/image035.png" width="338" height="258" /></td><td><img src="../../images/forms/image034.png" width="340" height="113" /></td></tr></table><p>Another example would be to split Preparation and Procedure Data Sets in 
+ a Test Method:</p><p><img src="../../images/forms/image036.png" width="337" height="102" /></p><p>&#160;</p><p>You can configure a Worksheet to handle multiple items by using repeating 
+ Sections to group data (such as grouping Tests by Sample):</p><p><img src="../../images/forms/worksheet_worksheetexample005_multiitems.png" width="720" height="471" /></p><p>The Datasource can then discriminate each Parameter in the Test Method relevant 
+ to each Sample:</p><p><img src="../../images/forms/worksheet_worksheetexample006_multiitems.png" width="720" height="521" /></p><p>You can create Worksheets with multiple items when:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Adding a Test or Data Set to multiple Samples.</td></tr><tr align="left" valign="top"><td>•</td><td>Assigning multiple Data Sets to a User.</td></tr><tr align="left" valign="top"><td>•</td><td>Manually generating Worksheets for multiple Workitems or Data Sets.</td></tr><tr align="left" valign="top"><td>•</td><td>Passing multiple Workitems, Data Sets, or SDIs into the CreateWorksheet 
+ Action.</td></tr></table><p>Section repeaters (as <a href="FormBuilder003Sections.htm"> Section</a> properties) 
+ define multiple Sections that are generated when the Worksheet is created. 
+ If all Fields are bound to the same Datasource result set, this property is 
+ implicit and need not be defined. You must define it when Fields in the same 
+ repeating Section are bound to different Datasource result sets.</p><p>In general, Section Repeater result set is the "master" table in 
+ the relationship among result sets. To provide matching, keys from the Section 
+ Repeater result set are inherited by the "child" result sets.</p><p><a name="PRODUCT_NAME"></a>LabVantage ships with several excellent examples of Worksheet Forms containing 
+ repeating Sections. Have a look at these:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Example</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines"> AssayParamByReps </td><td class="lines">DataSet Worksheet Type with a grid for a generalized Assay 
+ Test. Replicates are rendered in rows, Parameters in columns.</td></tr><tr align="left" valign="top"><td class="lines">AssayRepsByNameParam</td><td class="lines">Same example with Parameters in rows and Replicates in 
+ columns. </td></tr></table><p>&#160;</p><p><a name="BindingFieldstoMultipleDataRecords"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Binding Fields to Multiple Data Records</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Most Field bindings map a Field to a specific row and column in the database. 
+ For example, a data entry Field maps the Field to a specific SDIDataItem record, 
+ and a Sample description maps to the SampleDesc column in the primary result 
+ set. </p><p>However, if you consider the Sample grid of the MoistureAnalysis Test in 
+    <a href="#UsingRepeatingSectionstoMakeaGrid">Using Repeating Sections to Make 
+ a Grid</a>, you might want to associate something with the Test Method (such 
+ as an Instrument), but do not want to add it to each Sample on each row. You 
+ would probably want to add a single Instrument Field outside of the table 
+ and enter it only once. Then, it would be best if the "Save" operation 
+ updates the Data Set record (in SDIData) for each Sample with the common Instrument... 
+ in other words, you would want the Instrument field to be bound to multiple 
+ records.</p><p>The Worksheet creation process automatically binds to multiple records if 
+ more than one record is found during the binding... unless the result set 
+ is dataitem or dataspec, which must result in a unique binding.</p><p>As an example, you could add an Instrument Field outside of the table, with 
+ the DataSource Binding properties "AutoSave Dataset" and the Column 
+ Id = s_instrument. This will save the Instrument in each Data Set. </p><p><img src="../../images/forms/worksheet_worksheetexample008_multirecords.png" width="720" height="533" /></p><p>&#160;</p><p><a name="MultipleMatchingRows"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Multiple Matching Rows</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>"Multiple matching" occurs when Datasource Binding properties do 
+ not resolve to a unique row in the Datasource result set. If this is not your 
+ intent, add binding properties to resolve the issue. Multiple matching is 
+ not permitted for dataitem and dataspec result sets.</p><p>Multiple matching may also be due to multiple Data Sets for a Test associated 
+ with a Sample. You can resolve this by specifying required Data Set Number, 
+ or using the [max] keyword as the dataset binding property (this will use 
+ the latest dataset).</p><p>When showing a Specification Limit whenn multiple Specifications are associated 
+ with a Test, you can specify the Specification Id and Version as a bind property, 
+ or use the [first] or [last] keyword (this will use the first or last Specification 
+ in the list of Specifications.</p><p>&#160;</p><p><a name="WorksheetAdvancedConceptsAddReplicate"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Add Replicate</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>"Add Replicate" functionality can be done in any Worksheet Type. 
+ It is not supported in Double Data Entry Forms.</p><p>The Form must be designed to support the additional Replicates being displayed 
+ and bound on the Form. Form-based layouts require that additional Fields be 
+ defined. Use the "Bind Error" property to hide/disable the Field 
+ when a Replicate does not yet exist for the Field. Grid-based layouts with 
+ repeating Sections should automatically regenerate with the new Replicates 
+ as new rows.</p><p>Add Replicate can be done only on Worksheets in a "Pending" or 
+ "Draft" state.</p><p>Access Add Replicate functionality with a JavaScript API call (typically 
+ from a user-defined button):</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Function</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Decription</b></td></tr><tr align="left" valign="top"><td class="lines"><p style="margin-top: 0.2em;margin-bottom: 0em;"> addReplicate() 
+      </p></td><td class="lines">Uses the current Field with 1 Replicate. </td></tr><tr align="left" valign="top"><td class="lines">addReplicate( replicates, fieldid, instance )</td><td class="lines">Lets you choose the Field with multiple Replicates.</td></tr></table><p>The Field must be bound to a dataitem record. Data already entered on Form 
+ need not be saved and will be brought forward to the regenerated Worksheet. 
+ After an AddReplicate() call, the Worksheet is saved in its current state.</p><p><a name="PRODUCT_NAME"></a>LabVantage ships with these examples using Add Replicate:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Example</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines"> AssayParamByReps </td><td class="lines">DataSet Worksheet Type with a grid for a generalized Assay 
+ Test. Replicates are rendered in rows, Parameters in columns.</td></tr><tr align="left" valign="top"><td class="lines">AssayRepsByNameParam</td><td class="lines">Same example with Parameters in rows and Replicates in 
+ columns. </td></tr><tr align="left" valign="top"><td class="lines">GeneralDataset</td><td class="lines">DataSet Worksheet with a grid supporting AddReplicate().</td></tr><tr align="left" valign="top"><td class="lines">GeneralWorkitem</td><td class="lines">Workitem Worksheet with a grid supporting AddReplicate().</td></tr></table><p>&#160;</p><p><a name="CustomizingtheDisplayExpressionforSpecifications"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Customizing the Display Expression for Specifications</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>The default expression for the "Display Spec Value" Binding Mode 
+ (see <a href="eFormWorksheetPrinciples.htm#BindingKeys">Binding Keys</a>) 
+ assumes a selected Spec Limit Type and uses the Groovy expression:</p><p class="code1">spec['" + expression + "'].operator1 + spec['" 
+ + expression + "'].value1 + ' ' +</p><p class="code1"> spec['" + expression + "'].operator2 + spec['" 
+ + expression + "'].value2</p><p style="margin-left: 2em;">where</p><p style="margin-left: 2em;">expression = the selected Spec Limit Type.</p><p style="margin-left: 2em;">spec = "map of maps" containing all Specification 
+ Limits for the Specification. The map also contains all column values for 
+ the Specification, e.g., spec.specdesc returns the Specification description. 
+  </p><p>Use the Groovy editor to change the expression. For example:</p><p class="code1">spec.specid + '(v' + spec.specversionid + ') - Lower: ' +</p><p class="code1"> spec['Lower OutOfSpec'].operator1 + spec['Lower OutOfSpec'].value1 
+ + ' ' + </p><p class="code1">spec['Lower OutOfSpec'].operator2 + spec['Lower OutOfSpec'].value2 
+ + ' In Spec: ' + </p><p class="code1">spec['InSpec'].operator1 + spec['InSpec'].value1 + ' ' + spec['InSpec'].operator2 
+ + </p><p class="code1">spec['InSpec'].value2 + ' Upper: ' + spec['Upper OutOfSpec'].operator1 
+ + </p><p class="code1">spec['Upper OutOfSpec'].value1 + ' ' + spec['Upper OutOfSpec'].operator2 
+ + </p><p class="code1">spec['Upper OutOfSpec'].value2</p><p style="margin-left: 2em;">Generates:</p><p style="margin-left: 2em;">MA(v1) - Lower: &lt;0.1&#160; In Spec: &gt;=0.1 
+ &lt;=0.5 Upper: &gt;0.9</p><p>Note the use of <span class="code1">spec['Lower OutOfSpec']</span> to reference 
+ the map of Lower OutOfSpec limits. This is required because the Limit Type 
+ has a space in the Id. With no space in the Id, Groovy allows spec.InSpec.value1.</p><p>&#160;</p><p><a name="WorksheetAdvancedConceptsSDIWorksheets"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SDI Worksheets</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>In general, SDI Worksheets always require a customized approach. As stated 
+ in the <a href="eFormWorksheetPrinciples.htm#WorksheetTypesSDI">SDI Workitem 
+ Type description</a>, you must create these using the CreateWorksheet Action. 
+  </p><p>Multiple result sets are available when creating the Worksheet, thus requiring 
+ more bind properties. The result sets are restricted to primary, dataset, 
+ dataitem, dataspec, and datarelation.</p><p>Here is an example of the Worksheet Form you might create:</p><table class="linesblk" border="0" cellspacing="0" cellpadding="2"><tr><td align="left" valign="top"><img src="../../images/forms/worksheet_worksheetexample007_sdi.png" width="600" height="152" /></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Field</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Datasource Binding Properties</b></td></tr><tr align="left" valign="top"><td class="lines"><p style="margin-top: 0.2em;margin-bottom: 0em;"> Sample Id 
+      </p></td><td class="lines"><table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="right" valign="top"><td>Binding Mode</td><td align="left">=</td><td align="left"> Display Primary Column</td></tr><tr align="right" valign="top"><td>Column Id</td><td align="left">=</td><td align="left">s_sampleid</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Param List Id</td><td class="lines"><table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="right" valign="top"><td>Binding Mode</td><td align="left">=</td><td align="left"> Display DataItem Column</td></tr><tr align="right" valign="top"><td>Parameter List Id</td><td align="left">=</td><td align="left">Alkali Metals;pH;SampleWeight</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Param Id</td><td class="lines"><table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="right" valign="top"><td>Binding Mode</td><td align="left">=</td><td align="left"> Display DataItem Column</td></tr><tr align="right" valign="top"><td>Parameter List Id</td><td align="left">&#160;</td><td align="left">Alkali Metals;pH;SampleWeight</td></tr><tr align="right" valign="top"><td>Column Id</td><td align="left">=</td><td align="left">paramid</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Replicate Id</td><td class="lines"><table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="right" valign="top"><td>Binding Mode</td><td align="left">=</td><td align="left"> Display DataItem Column</td></tr><tr align="right" valign="top"><td>Parameter List Id</td><td align="left">&#160;</td><td align="left">Alkali Metals;pH;SampleWeight</td></tr><tr align="right" valign="top"><td>Column Id</td><td align="left">=</td><td align="left">replicateid</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines">Value</td><td class="lines"><table style="margin-top: 0em;margin-left: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="right" valign="top"><td>Binding Mode</td><td align="left">=</td><td align="left"> AutoSave DataEntry</td></tr><tr align="right" valign="top"><td>Parameter List Id</td><td align="left">=</td><td align="left">Alkali Metals;pH;SampleWeight</td></tr></table></td></tr></table><p>A typical application would be to add a button to the advancedtoolbar Element 
+ on a Sample List page to call this Action, with the Action set to generate 
+ the Worksheet based on the Worksheet Form:</p><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top" bgcolor="#DCDCDC"><td width="53" class="lines"><b>Property</b></td><td class="lines"><b>Values</b></td></tr><tr align="left" valign="top"><td width="53" bgcolor="#F5F5F5" class="lines"> Buttons<br /></td><td class="lines"><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>Property</b></td><td bgcolor="#DCDCDC" class="lines"><b>Value</b></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Identifier</td><td class="lines">CreateSDIWorksheetButton</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Type</td><td class="lines"> Action Button </td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Visual<br />
+              Properties</td><td class="lines"><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>Property</b></td><td bgcolor="#DCDCDC" class="lines"><b>Value</b></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Text</td><td class="lines">CreateSDIWorksheet</td></tr></table></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Action<br />
+              Button<br />
+              Properties</td><td class="lines"><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>Property</b></td><td bgcolor="#DCDCDC" class="lines"><b>Values</b></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Actions</td><td class="lines"><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>Property Name</b></td><td bgcolor="#DCDCDC" class="lines"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Identifier</td><td class="lines"> CreateSDIWorksheetButton</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Action</td><td class="lines">CreateWorksheet</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Version</td><td class="lines">1</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#F5F5F5">Input Properties</td><td class="lines"><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="lines"><b>PropertyId</b></td><td bgcolor="#DCDCDC" class="lines"><b>Value</b></td></tr><tr align="left" valign="top"><td class="lines">formid</td><td class="lines">Name of the Worksheet</td></tr><tr align="left" valign="top"><td class="lines">formversionid</td><td class="lines">1 </td></tr><tr align="left" valign="top"><td class="lines">sdcid</td><td class="lines">Sample</td></tr><tr align="left" valign="top"><td class="lines">keyid1</td><td class="lines">[keyid1]</td></tr><tr align="left" valign="top"><td class="lines">keyid2</td><td class="lines">(null)</td></tr><tr align="left" valign="top"><td class="lines">keyid3</td><td class="lines">(null)</td></tr></table></td></tr></table></td></tr></table></td></tr></table></td></tr></table><p>&#160;</p><p><a name="AdhocWorksheets"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Adhoc Worksheets</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Adhoc Worksheets provide an alternate, customizable mechanism for creating 
+ and using Worksheets. They are not linked into the OOB <a name="PRODUCT_NAME"></a>LabVantage configuration. 
+ Datasources must be manually defined and configured. Values for Datasource 
+ properties can be hardcoded or driven by other Fields on the Form. Adhoc Worksheets 
+ support custom processing rules (Action Block Editor and Groovy) and AutoSave. 
+ Worksheets must be created in the eForm Manager. </p><p>These are the fundamental differences between Adhoc Worksheet Forms and Context-Driven 
+ Worksheet Forms: </p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Adhoc Worksheet Forms require that you create your own Datasource.</td></tr><tr align="left" valign="top"><td>•</td><td>Documents based on Adhoc Worksheet Forms must be created in the eForm 
+ Manager.</td></tr><tr align="left" valign="top"><td>•</td><td>No automatic processing is provided with Adhoc Worksheets. You must 
+ define your own.</td></tr></table><p>Here is a simple example that uses example data provided with <a name="PRODUCT_NAME"></a>LabVantage.</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>Create a Worksheet Form, but do not specify a <a href="eFormWorksheetPrinciples.htm#WorksheetTypes">Worksheet 
+ Type</a> in the <a href="FormDefinitions.htm">Form Definition</a>.</td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>2.</td><td>In the <a href="FormBuilder000Overview.htm">Form Builder</a>, create 
+ a dropdown Field for selecting Sample SDIs, and three Text fields to enter 
+ data for the MoistureAnalysis Parameter List that is provided with the 
+ example data (below):</td></tr></table><p style="margin-left: 3em;"><img src="../../images/forms/worksheets_adhoc_001.png" width="494" height="206" /></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>3.</td><td>Create a new Datasource by right-clicking the Datasources Object, selecting 
+ New Datasource, and naming the Datasource when prompted (above).</td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>4.</td><td>Set these properties for the Fields and Datasource (note that values 
+ for "Id" are arbitrary):</td></tr></table><table style="margin-left: 3em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>"SampleId" Field 
+ Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Behavior</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>datasource1</td></tr><tr align="left" valign="top"><td align="right">title</td><td>=</td><td>SampleId</td></tr><tr align="left" valign="top"><td align="right">Edit style</td><td>=</td><td>dropdown</td></tr></table></td><td class="linesblk"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>"Dry" Field Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Behavior</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>drywt</td></tr><tr align="left" valign="top"><td align="right">title</td><td>=</td><td>Dry</td></tr><tr align="left" valign="top"><td align="right">Edit style</td><td>=</td><td>text</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Datasource Binding</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Binding Mode</td><td>=</td><td>AutoSave DataEntry</td></tr><tr align="left" valign="top"><td align="right">Parameter Id</td><td>=</td><td>DryWt</td></tr></table></td><td class="linesblk" rowspan="2"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Datasource Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Source</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>datasource1</td></tr><tr align="left" valign="top"><td align="right">Type</td><td>=</td><td>SDIData</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>DataSet</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">SDC Id</td><td>=</td><td>Sample</td></tr><tr align="left" valign="top"><td align="right">KeyId 1 List</td><td>=</td><td>$G{fields.sampleid}</td></tr><tr align="left" valign="top"><td align="right">Parameter List Id</td><td>=</td><td>MoistureAnalysis</td></tr><tr align="left" valign="top"><td align="right">Parameter List Version</td><td>=</td><td>1</td></tr><tr align="left" valign="top"><td align="right">Variant Id</td><td>=</td><td>1</td></tr><tr align="left" valign="top"><td align="right">Dataset</td><td>=</td><td>1</td></tr></table><p>The Groovy script for KeyId 1 List will populate the Datasource with 
+ data for the Sample selected in the "SampleId" dropdown.</p></td></tr><tr align="left" valign="top"><td class="linesblk"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>"Wet" Field Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Behavior</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>wetwt</td></tr><tr align="left" valign="top"><td align="right">title</td><td>=</td><td>Wet</td></tr><tr align="left" valign="top"><td align="right">Edit style</td><td>=</td><td>text</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Datasource Binding</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Binding Mode</td><td>=</td><td>AutoSave DataEntry</td></tr><tr align="left" valign="top"><td align="right">Parameter Id</td><td>=</td><td>WetWt</td></tr></table></td><td class="linesblk"><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>"Moisture" Field 
+ Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Behavior</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>moisture</td></tr><tr align="left" valign="top"><td align="right">title</td><td>=</td><td>Moisture</td></tr><tr align="left" valign="top"><td align="right">Edit style</td><td>=</td><td>text</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Datasource Binding</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Binding Mode</td><td>=</td><td>AutoSave DataEntry</td></tr><tr align="left" valign="top"><td align="right">Parameter Id</td><td>=</td><td>%Moisture</td></tr></table></td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>5.</td><td>Save the Form, then open it in the <a href="eFormManager.htm">eForm 
+ Manager</a>.</td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>6.</td><td>You must create the Worksheet in the eForm Manager. Do this by clicking 
+ "Create". This creates a new Document from the Adhoc Worksheet 
+ Form:</td></tr></table><p style="margin-left: 3em;"><img src="../../images/forms/worksheets_adhoc_002.png" width="600" height="197" /></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>7.</td><td>If you want to create a new Document based on the Adhoc Worksheet Form, 
+ click "New":</td></tr></table><p style="margin-left: 3em;"><img src="../../images/forms/worksheets_adhoc_003.png" width="600" height="199" /></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>&#160;&#160;&#160;</td><td>The new Document is loaded into the eForm Manager:</td></tr></table><p style="margin-left: 3em;"><img src="../../images/forms/worksheets_adhoc_004.png" width="599" height="195" /></p><p>&#160;</p><p /><p /><p /><p><a name="WorksheetAdvancedConceptsQCBatches"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          QC Batches</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>QCBatch Worksheets represent the Samples and data associated with a QC Batch. 
+ As stated in the <a href="eFormWorksheetPrinciples.htm#WorksheetTypesQCBatch">QCBatch 
+ Workitem Type description</a>, three Datasources are required to handle data: 
+ one each for the QC Batch, QC Batch Items, and QC Sample Types. In other words, 
+ a much richer set of data are required than for the other <a href="eFormWorksheetPrinciples.htm#WorksheetTypes">Worksheet 
+ Types</a> (below). </p><p style="margin-top: 1em;margin-bottom: 1em;"><img src="../../images/forms/WORKSHEETEXAMPLE_QCBATCH001.png" width="720" height="254" /></p><p>Because multiple Datasources are used, mapping between Section Fields and 
+ the Datasource must be explicit. By contrast, mapping to a single Datasource 
+ (when using other Worksheet Types) is implicit.</p><p>All Fields in a Section bind to data in the same Datasource, i.e., the Section 
+ Datasource. You cannot mix Fields or Section repeaters from different Datasources.</p><p>Although these Worksheets appear to be a composite of 3 separate Worksheets, 
+ Field binding and AutoSave are supported for each Datasource.</p><p>Fortunately, <a name="PRODUCT_NAME"></a>LabVantage ships with an excellent example of a QC Batch Worksheet 
+ Form. Look at this example Worksheet Form:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Example</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines"> PreciousMetalQCBatch</td><td class="lines">QCBatch example for the Precious Metals Assay.</td></tr></table><p>&#160;</p><p><a name="WorksheetAdvancedConceptsReagentsIntegration"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Consumables Integration</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>Changing Consumable Lots updates Calculations involving Consumable attributes. 
+    Consumable records must exist before the Worksheet is created (Consumable 
+    details are automatically copied down to the SDIDataRelation table during 
+    AddDataSet). This Binding Mode uses the UseReagent Action.</p><p><a name="PRODUCT_NAME"></a>LabVantage ships with these examples that integrate 
+    Consumable Management with Worksheets:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Example</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines"> GeneralDataset</td><td class="lines">DataSet Worksheet with a grid supporting AddReplicate().</td></tr><tr align="left" valign="top"><td class="lines">Titration</td><td class="lines">DataSet Worksheet specific to the Titration ParameterList.</td></tr></table><p>&#160;</p><p><a name="SQLDatasources"></a></p><table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          SQL Datasources</span></h1></td><td class="sectionrow4"><table class="top"><tr><td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td></tr></table></td></tr><tr><td class="sectionrow2" /><td class="sectionrow2" /></tr><tr><td class="sectionrow1" /><td class="sectionrow1" /></tr></table><p>SQL Datasources let you use a SQL query to populate the Datasource. You can 
+ use these with Worksheet Forms and non-Worksheet Forms.</p><p>To create a SQL Datasource:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>Create a Form but do not specify a <a href="eFormWorksheetPrinciples.htm#WorksheetTypes">Worksheet 
+ Type</a> in the <a href="FormDefinitions.htm">Form Definition</a>.</td></tr></table><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>2.</td><td>Create a new Datasource by right-clicking the Datasources Object, selecting 
+ New Datasource, and naming the Datasource when prompted (below).</td></tr></table><p style="margin-left: 3em;"><img src="../../images/forms/datasources_sqldatasource_001.png" width="481" height="218" /></p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>3.</td><td>In the Datasource properties, set the Type to SQL. As an example, setting 
+ these Datasource properties populates Fields with Workitems when a Product 
+ with the associated Workitems is selected the "producttests" 
+ dropdown Field:
+<table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" bgcolor="#DCDCDC"><b>Datasource Properties</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>Source</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Id</td><td>=</td><td>producttests</td></tr><tr align="left" valign="top"><td align="right">Type</td><td>=</td><td>SQL</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td class="lines" bgcolor="#DCDCDC"><b>DataSet</b></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td align="right">Select Statement</td><td>=</td><td>"select 'N' \"testselection\", workitemid \"test\" 
+ from sdiworkitem where sdcid='Product' and keyid1='${fields.productid}'"</td></tr></table></td></tr></table><p style="margin-left: 3em;">&#160;</p><p>&#160;</p><p>&#160; </p><p>&#160;</p><p><br /><br /></p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p><br /><br /><br /><br /><br /></p><p><br /><br /><br /><br /><br /></p><p><br /><br /><br /><br /></p><p>&#160;</p><p><br /><br /><br /><br /></p><p><br /></p><p><br /></p><p><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /></p><p><br /><br /><br /><br /></p><p><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /></p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p><br /><br /><br /><br /></p><p><br /></p><p><br /><br /><br /></p><p>&#160;</p><p><br /><br /></p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p><br /><br /><br /><br /></p><p><br /><br /></p><p>&#160;</p><p><br /><br /><br /><br /><br /></p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p><br /></p><p>&#160; </p><p>&#160;</p><p>&#160;</p><p>&#160;</p><p>&#160;</p></div>
+        <p>&#160; </p>
+    </body>
+</html>

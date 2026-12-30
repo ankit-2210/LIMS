@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>JavaScript Object: sapphire.cc</title>
+        <meta name="description" content="JavaScript Object for JavaScript code completion." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <style>
+        </style>
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> <a name="Objectsapphirecc"></a></p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Object: sapphire.cc</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p><b>Description</b>
+        </p>
+        <p class="indent1">LabVantage API for JavaScript code completion.</p>
+        <p><b>File</b>
+        </p>
+        <p class="indent1">WEB-CORE\scripts\sapphirecc.js</p>
+        <p><b>Properties</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Property</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">visible</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Determines whether the code completion element is visible 
+      or not.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">insertPoint</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Text insert point.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">element</td>
+                <td class="lines">Object</td>
+                <td class="lines">Text element on which code competition is active.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">searchString</td>
+                <td class="lines">String</td>
+                <td class="lines">Text entry string.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">editor</td>
+                <td class="lines">Object</td>
+                <td class="lines">Editor dialog object.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>show</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Shows the code completion object.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">IaPoint</td>
+                <td class="lines">Integer Array</td>
+                <td class="lines">X and Y coordinate.</td>
+            </tr>
+            <tr>
+                <td class="lines">oElement</td>
+                <td class="lines">Object</td>
+                <td class="lines">Text element on which the object is used.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>render</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Renders the code completion object.</p>
+        <p><b>Parameters</b> </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oDiv</td>
+                <td class="lines">String</td>
+                <td class="lines">DIV tag in which to render the object.</td>
+            </tr>
+            <tr>
+                <td class="lines">sSearchString</td>
+                <td class="lines">String</td>
+                <td class="lines">Search string to use.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b> </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectClick</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used for a click event.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectDblClick</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used for a double-click event.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>close</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Closes the code completion object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>textEntry</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b>
+        </p>
+        <p class="indent1">Enters text into the specified text element.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oElement</td>
+                <td class="lines">Object</td>
+                <td class="lines">Text element.</td>
+            </tr>
+            <tr>
+                <td class="lines">iKeyCode</td>
+                <td class="lines">Integer</td>
+                <td class="lines">Key code for the entered character.</td>
+            </tr>
+            <tr>
+                <td class="lines">sChar</td>
+                <td class="lines">String</td>
+                <td class="lines">Entered character.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>keyDown</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used for a key down event.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>keyPress</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Used for a key press event.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getGlobalObjects</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of global JavaScript objects 
+ that exist in the current page.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getDateMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the Date object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getMathMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the Math object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getArrayMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the Array object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getStringMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the String object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getScreenMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the Screen object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getDocumentMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the Document object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getWindowMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the current Window object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>getElementMembers</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Gets an object array of JavaScript objects that exist 
+ in the specified HTML element object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oElement</td>
+                <td class="lines">Object</td>
+                <td class="lines">HTML element object.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">Object Array.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>selectSelected</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Selects the selected code completion item.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveSelectionDown</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves the selected item down in the code completion 
+ object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>moveSelectionUp</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Moves the selected item up in the code completion 
+ object.</p>
+        <p><b>Parameters</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>closeEditor</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Closes the editor dialog.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oFrame</td>
+                <td class="lines">Object</td>
+                <td class="lines">Frame from which to call close methods.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the field in which the value result is placed.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>closeEditorCallback</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Callback method for closeEditor.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oDialog</td>
+                <td class="lines">Object</td>
+                <td class="lines">Dialog object.</td>
+            </tr>
+            <tr>
+                <td class="lines">lResult</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Confirm dialog result.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>okEditor</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Operates the OK button on the editor dialog.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">oFrame</td>
+                <td class="lines">Object</td>
+                <td class="lines">Frame from which to call ok methods.</td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the field in whcih the value result is placed.</td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><b>openEditor</b></span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p><b>Functionality</b> </p>
+        <p class="indent1">Opens the JS editor with code completion. Can also 
+ be used as a script editor.</p>
+        <p><b>Parameters</b>
+        </p>
+        <table class="indent1" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Parameter</b> </td>
+                <td class="linesblk"><b>Type</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr>
+                <td class="lines">sFieldName</td>
+                <td class="lines">String</td>
+                <td class="lines">Name of the field in which the value result is placed.</td>
+            </tr>
+            <tr>
+                <td class="lines">lFormat</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true (default) to format the entered script. Set 
+      to false to not format the string.</td>
+            </tr>
+            <tr>
+                <td class="lines">stitle</td>
+                <td class="lines">String</td>
+                <td class="lines">title for the editor.</td>
+            </tr>
+            <tr>
+                <td class="lines">lRemoveGroovy</td>
+                <td class="lines">Boolean</td>
+                <td class="lines">Set to true to remove the Groovy expression syntax around 
+      the string. Set to false (default) to leave the string alone. </td>
+            </tr>
+        </table>
+        <p><b>Returns</b>
+        </p>
+        <p class="indent1">None.</p>
+        <p align="left">&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p align="left">&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

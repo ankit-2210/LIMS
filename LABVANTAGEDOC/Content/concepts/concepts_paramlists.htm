@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|Tests|Concepts">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>LabVantage Concepts: Parameter Lists</title>
+        <meta name="description" content="High-level description of Parameters, Parameter Lists, Data Sets, Data Items, and Replicates." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of Parameter Lists</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#ParametersandParameterLists">Parameters 
+ and Parameter Lists</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#DataSetsDataItemsandReplicates">Data Sets, Data 
+ Items, and Replicates</a>
+                                                </p>
+                                                <p class="index2"><a href="#DataSets">Data Sets</a>
+                                                </p>
+                                                <p class="index2"><a href="#DataItems">Data Items</a>
+                                                </p>
+                                                <p class="index2"><a href="#Replicates">Replicates</a>
+                                                </p>
+                                                <p class="index2"><a href="#DataSetsVersusReplicates">Data 
+ Sets Versus Replicates</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1"><a href="#RelatedTopics">Related Topics</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+        </div><a name="ParametersandParameterLists"></a>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Parameters and Parameter Lists</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>For the purpose of this discussion, we define a "Sample" as any single 
+  entity (typically a tangible quantity of a substance) that can be tested, whether 
+  independently or as part of a collective group.</p>
+        <p> By itself, a Sample essentially represents a reference to "something 
+  that must be tested". You cannot conduct tests on a Sample unless you associate 
+  it with a predefined set of variables that can hold data values that are recorded 
+  during Sample testing. A "Parameter" is such a variable, as it represents 
+  a single variable that holds a single data value.</p>
+        <p>Several hundred Parameters, each holding a single data value, would be neither 
+  a practical nor an efficient means of entering data. It is desirable to assemble 
+  Parameters into groups called "Parameter Lists". A Parameter List 
+  is a collection Parameters that share something in common and will be subjected 
+  to the same data presentation and manipulation rules. For example, a Parameter 
+  List called "Metals" could contain the Parameters Al, Ni, and Cu (each 
+  a metallic Sample).</p>
+        <p>In the most basic sense, the major functions of a Parameter List are to:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Determine data to be entered or collected.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Define how entered data are presented (such as define "Display Formats" 
+      to change the numerical format that is actually displayed in response to 
+      the entered data).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Create "Parameter Limits" to define a set of numerical ranges 
+      and subsequently perform operations when an entered data value is within 
+      (or outside of) those ranges.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Specify mathematical operations to be performed on entered data such as 
+      "Transformations" to modify entered data (such as truncate or 
+      round the value) and "Calculations" to perform arithmetic calculations 
+      on the entered data (such as add to or subtract from the value).<br />
+      Other features of Parameter Lists include support for automatic calculation 
+      of the uncertainty of measure, Attributes (properties added to Data Sets 
+      to maintain additional information), and Version Approval (Parameter Lists 
+      are Versioned.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>&#160;</td>
+                <td bgcolor="#DCDCDC" colspan="4" class="linesblk"><b>Examples of what a Parameter 
+      List defines for each Parameter...</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameter List</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameters</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Data Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Display Format</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Calculation</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Limit</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk"> Metals</td>
+                <td class="lines">Iron</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Engineering Notation</td>
+                <td class="lines">None</td>
+                <td class="lines">&lt;20</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines">Carbon</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round to 2 significant figures</td>
+                <td class="lines">None</td>
+                <td class="lines">=20</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines">Steel</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Engineering Notation</td>
+                <td class="lines">Al + Ni</td>
+                <td class="lines">&lt;40</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk">Dimension</td>
+                <td class="lines">Length</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round to zero decimal places</td>
+                <td class="lines">None</td>
+                <td class="lines">&lt;100</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines">Width</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round to zero decimal places</td>
+                <td class="lines">None</td>
+                <td class="lines">=100</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines">Area</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Engineering Notation</td>
+                <td class="lines">L x W</td>
+                <td class="lines">&lt;200</td>
+            </tr>
+        </table>
+        <p>Three primary keys identify a Paramerer List:</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Primary Key</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><b>ParamListId</b> </td>
+                <td class="lines">Unique identifier for the Parameter List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><b>ParamListVersionId</b> </td>
+                <td class="lines">Parameter Lists are versioned SDIs. This means you can have 
+      multiple versions of the same Parameter List.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><b>VariantId</b> </td>
+                <td class="lines">A Variant is a copy of a Parameter List, associated with 
+      the same data as the original, but specifying different characteristics. 
+      Examples: 
+      <table style="margin-left: 2em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>A Company wants to collect two sets of data for a given Parameter 
+            List, each set reported in a different unit of measurement. In this 
+            case, a Parameter List might specify the Parameters in inches. A Parameter 
+            List Variant could specify these same Parameters in millimeters.</td></tr><tr align="left" valign="top"><td>•</td><td> A Project requires reporting environmental test conditions in two 
+            numerical formats. In this case, a Parameter List might specify test 
+            temperature and relative humidity in decimal notation to two significant 
+            digits. A Parameter List Variant could specify these same Parameters 
+            in engineering notation.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>Each Parameter can also be associated with a "Parameter Type", which 
+  classifies Parameters according to some criteria. Examples: </p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The Parameter Aluminum may have three types to indicate composition 
+ and grade: 1050, 2014, and 2024.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> The Parameter Dimension could have two types to indicate units of measurement: 
+ English and Metric.</td>
+            </tr>
+        </table>
+        <div align="left">
+            <p>Additionally, you can assign a "Parameter Alias" as an alternate 
+    name for a Parameter.&#160; Aliases let you define a Parameter as required 
+    by each operation that references the Parameter.&#160; For example, consider 
+    the following scenario:</p>
+            <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>a.</td>
+                    <td>Your company classically refers to a chemical as "benzene".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>b.</td>
+                    <td> An instrument identifies benzene test data as "C6H6".</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>c.</td>
+                    <td>You prefer to identify it as "B" during data entry.</td>
+                </tr>
+            </table>
+            <p>If you want to classify Parameter Aliases, you can specify the classifications 
+    in a System Reference Type called "Parameter Alias Type".&#160; 
+    Using the previous scenario as an example, you might assign Parameter Aliases 
+    as follows:</p>
+        </div>
+        <div align="left">
+            <table border="0" cellpadding="2" cellspacing="5" width="600">
+                <tr bgcolor="#DCDCDC">
+                    <td width="120" class="linesblk"><strong>Parameter Alias</strong> </td>
+                    <td width="150" class="linesblk"><strong>Parameter Alias Type</strong> </td>
+                    <td class="linesblk"><strong>Reasoning</strong> </td>
+                </tr>
+                <tr>
+                    <td width="120" class="lines">C6H6</td>
+                    <td width="150" class="lines">Instrument</td>
+                    <td class="lines">The Alias is relevant to an instrument.</td>
+                </tr>
+                <tr>
+                    <td width="120" class="lines">B</td>
+                    <td width="150" class="lines">Entry</td>
+                    <td class="lines">The Alias is relevant to data entry.</td>
+                </tr>
+            </table>
+        </div>
+        <p>&#160;</p>
+        <p><a name="DataSetsDataItemsandReplicates"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Data Sets, Data Items, and Replicates</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataSets"></a>Data 
+ Sets </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>A Parameter List is a generic entity and is not associated with a particular 
+  Sample. In order to use a Parameter List with a Sample, an instance of the Parameter 
+  List called a "Data Set" is created, and it is the Data Set that is 
+  associated with the Sample. A Data Set is therefore an instance of a Parameter 
+  List that is associated with an SDI.</p>
+        <p>Among other things, creating Data Sets allows re-use of the same Parameter 
+  List in different variations, as well as provides a subset of the Parameter 
+  List on which other operations can be performed. For example, some operations 
+  are performed at the Data Set level. This "instance" model is used 
+  in several areas of LabVantage functionality.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example 1</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 2em;">Associating the Metals Parameter List with the SDI 
+  Sample-001 creates a Data Set:</p>
+        <div style="margin-left: 3em">
+            <table border="0" cellspacing="0" cellpadding="2" width="280">
+                <tr>
+                    <td align="left" valign="top" class="linesblk" bgcolor="#DCDCDC"><b>Sample-001</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB"><b>Data Set</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter List</b>
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td width="20">
+                    </td>
+                    <td class="lines" width="100">Metals</td>
+                    <td width="5">
+                    </td>
+                    <td class="lines" width="100">Al<br />
+      Fe<br />
+      Ni </td>
+                </tr>
+            </table>
+        </div>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b>Example 2</b>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-left: 2em;">The SDI <strong>Sample-001</strong> has 5 Data Sets.&#160; 
+  Two of the Data Sets are instances of the <strong>Metals</strong> Parameter 
+  List.&#160; Each Data Set is always identical to the other, except that each 
+  is populated with different data. Three of the Data Sets are instances of the 
+  <strong>pH</strong> Parameter List. &#160; Again, each Data Set is identical, 
+  except the Data Values. Note that a <strong>Data Value</strong> is defined as 
+  the numeric or textual value of a Parameter. </p>
+        <div style="margin-left: 3em">
+            <table border="0" cellspacing="0" cellpadding="2" width="500">
+                <tr>
+                    <td align="left" valign="top" class="linesblk" bgcolor="#DCDCDC"><b>Sample-001</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter List</b>
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter</b>
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Data Value</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" width="100">Metals</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">Al<br />
+        Fe<br />
+        Ni </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">1.7<br />
+        4.3<br />
+        6.6 </td>
+                    <td width="22">
+                        <p style="margin-top: 1em">
+                            <img src="../images/base/newarrowleft_001.png" width="18" height="15" />
+                        </p>
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>Metals </b><p><b>Data Set 1</b></p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td width="102">
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">Al<br />
+        Fe<br />
+        Ni </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">2.2<br />
+        5.8<br />
+        7.4</td>
+                    <td width="22">
+                        <p style="margin-top: 1em">
+                            <img src="../images/base/newarrowleft_001.png" width="18" height="15" />
+                        </p>
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>Metals </b><p><b>Data Set 2</b></p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter List</b>
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter</b>
+                    </td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Data Value</b>
+                    </td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td class="linesblk" width="100">Acidity</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">pH</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">6.8</td>
+                    <td width="22">
+                        <p style="margin-top: 1em">
+                            <img src="../images/base/newarrowleft_001.png" width="18" height="15" />
+                        </p>
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>pH</b><p><b>Data Set 1</b></p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td width="102">&#160;</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">pH</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">7.0</td>
+                    <td width="22">
+                        <p style="margin-top: 1em">
+                            <img src="../images/base/newarrowleft_001.png" width="18" height="15" />
+                        </p>
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>pH</b><p><b>Data Set 2</b></p></td>
+                </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td width="20">
+                    </td>
+                    <td width="102">&#160;</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">pH</td>
+                    <td width="5">
+                    </td>
+                    <td class="linesblk" width="100">7.2</td>
+                    <td width="22">
+                        <p style="margin-top: 1em">
+                            <img src="../images/base/newarrowleft_001.png" width="18" height="15" />
+                        </p>
+                    </td>
+                    <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>pH</b><p><b>Data Set 3</b></p></td>
+                </tr>
+            </table>
+        </div>
+        <p>Each time you associate the same Parameter List with an SDI, the <strong>Data 
+  Set Number</strong> (integer) increments by 1, thereby indicating the number 
+  of Parameter List instances. </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataItems"></a>Data 
+ Items </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p> The term "Data Item" refers to the combination of the entered data 
+  value for a Parameter, plus all information defined by the Data Set, including 
+  the Data Set's association with the SDI.&#160; In the example below, two Data 
+  Sets are associated with Sample-001. Each Data Item is defined by a Parameter, 
+  Data Value, Data Type, Display Format, Calculation, and Limit: </p>
+        <table border="0" cellspacing="0" cellpadding="2" width="650">
+            <tr>
+                <td align="left" valign="top" class="linesblk" bgcolor="#DCDCDC"><b>Sample-001</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;margin-top: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Data Sets</b> </td>
+                <td width="1" />
+                <td width="1" />
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Parameters</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Data Value</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Data Type</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Display Format</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Calculation</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Limit</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk"> <b>Metals</b></td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Iron</td>
+                <td class="lines">2</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Eng Notation</td>
+                <td class="lines">None</td>
+                <td class="lines">&lt;20</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Carbon</td>
+                <td class="lines">4</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round</td>
+                <td class="lines">None</td>
+                <td class="lines">=20</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Steel</td>
+                <td class="lines">6</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Eng Notation</td>
+                <td class="lines">Fe + C</td>
+                <td class="lines">&lt;40</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="linesblk"><b>Dimension</b>
+                </td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Length</td>
+                <td class="lines">10</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round</td>
+                <td class="lines">None</td>
+                <td class="lines">&lt;100</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Width</td>
+                <td class="lines">12</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">Round</td>
+                <td class="lines">None</td>
+                <td class="lines">=100</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td class="lines"><b>Data Item</b>
+                </td>
+                <td>
+                    <img src="../images/base/newarrowright_001.png" width="18" height="15" />
+                </td>
+                <td class="lines">Area</td>
+                <td class="lines">120</td>
+                <td class="lines">Numeric</td>
+                <td class="lines">EngNotation</td>
+                <td class="lines">L x W</td>
+                <td class="lines">&lt;200</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Replicates"></a>Replicates</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>A significant feature of the Data Set is the ability to create "Replicates", 
+  which let you conduct repetitive testing by entering multiple data values for 
+  a single Parameter in a Data Set. A Replicate is repeat data for a single Parameter 
+  in a Data Set.&#160; Replicates allow you to enter multiple Data Values for 
+  a single Parameter in the same Parameter List.&#160; Using the Metals Parameter 
+  List, you may have three values for Nickel.&#160; In this case, each value is 
+  a Replicate:</p>
+        <table border="0" cellspacing="0" cellpadding="2" width="500">
+            <tr>
+                <td align="left" valign="top" class="linesblk" bgcolor="#DCDCDC"><b>Sample-001</b>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Data Set</b>
+                </td>
+                <td width="5">
+                </td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Parameter</b>
+                </td>
+                <td width="5">
+                </td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"><b>Data Value</b>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td class="linesblk" width="100">Metals</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">Al</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">1.7</td>
+                <td width="22">&#160; </td>
+                <td width="100">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td width="102">&#160;</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">Fe</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">4.3</td>
+                <td width="22">&#160; </td>
+                <td width="100">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td width="102">
+                </td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">Ni</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">6.6</td>
+                <td width="22"> <img src="../images/base/newarrowleft_001.png" width="18" height="15" /></td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>Replicate of Ni</b></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td width="102">
+                </td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">Ni</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">2.4</td>
+                <td width="22"> <img src="../images/base/newarrowleft_001.png" width="18" height="15" /></td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>Replicate of Ni</b></td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20">
+                </td>
+                <td width="102">
+                </td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">Ni</td>
+                <td width="5">
+                </td>
+                <td class="linesblk" width="100">9.1</td>
+                <td width="22"> <img src="../images/base/newarrowleft_001.png" width="18" height="15" /></td>
+                <td class="linesblk" bgcolor="#EBEBEB" width="100"> <b>Replicate of Ni</b></td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DataSetsVersusReplicates"></a>Data 
+ Sets Versus Replicates</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <div align="left">
+        </div>
+        <p>An important distinction: 
+  </p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Data Set Numbers track multiple instances of a Data Set.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Replicates track repetitive measurements taken for a single Parameter 
+ in a Data Set.</td>
+            </tr>
+        </table>
+        <p>&#160;
+</p>
+        <p><a name="RelatedTopics"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Related Topics</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>For more information regarding the concepts introduced above, see the following 
+  topics:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The <a href="../docs/maint/parameterlists.htm" target="_blank">Parameter List Maintenance 
+      page</a> lets you add and edit Parameter Lists.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="concepts_paramlimits.htm" target="_blank">Parameter Limits</a> define the status 
+      of Data Values, i.e., a Parameter Limit is either "met" or "not met".&#160;&#160; 
+    </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../docs/maint/testmethods.htm" target="_blank">Test Methods</a> are containers 
+      that can host Parameter Lists, <a href="concepts_specifications.htm" target="_blank">Specifications</a>, 
+      and other Test Methods. When you <a href="../elims/tests/addingtests.htm" target="_blank">add 
+      an instance of a Test Method</a> (which is a "Test") to a Sample, 
+      you are adding these items to the Sample.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Parameter List are <a href="concepts_versions.htm" target="_blank">Versioned SDCs</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../docs/maint/approvaltypes.htm" target="_blank">Approval Types</a> let you specify 
+      rules used to Approve data.&#160; When you associate Approval Types with 
+      a Parameter List, the corresponding rules apply to all Data Sets created 
+      from that Parameter List.</td>
+            </tr>
+        </table>
+        <p style="margin-left: 1em;">&#160;</p>
+        <p>&#160;
+</p>
+        <p>&#160;
+</p>
+        <p>&#160; 
+</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

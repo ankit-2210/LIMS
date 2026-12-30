@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: Basic Principles</title>
+        <meta name="description" content="Describes the basic principles of the Web Page Designer (Property Tree concepts, Web Application structure, Menus, Property Managers, etc.)." />
+        <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+        <script src="../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <p><a name="Top"></a> </p>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Web Page Designer&#160;&#160;&#160;&#160;Section 1: Basic Principles</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="400">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#Introduction">Introduction</a> </p>
+                    <p class="index2"><a href="#IntroductionOverview">Overview</a> </p>
+                    <p class="index2"><a href="#IntroductionFundamentalDefinitions">Fundamental 
+        Definitions</a> </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#PropertyTreeConcepts">Property Tree Concepts</a>
+                    </p>
+                    <p class="index2"><a href="#PropertyTreeConceptsDescription">Description</a>
+                    </p>
+                    <p class="index2"><a href="#PropertyTreeConceptsExampleApplication">Example 
+        Application</a> </p>
+                    <p class="index2"><a href="#CoreandCustomItems">Core and Custom Items</a>
+                    </p>
+                    <p class="index2"><a href="#DDPUpgradeability">DDP Upgradeability</a> </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#Menus">Menus</a> </p>
+                    <p class="index2"><a href="#PagesMenu">Pages Menu</a> </p>
+                    <p class="index3"><a href="#MenusPagesFunctionality">Functionality</a> </p>
+                    <p class="index3"><a href="#ViewingandEditingPages">Viewing and Editing 
+        Pages</a> </p>
+                    <p class="index3"><a href="#CreatingaDDP">Creating a DDP</a> </p>
+                    <p class="index3"><a href="#PropertyTreeEditingOption">Property Tree Editing 
+        Option</a> </p>
+                    <p class="index3"><a href="#RegisteringaCustomJSP">Registering a Custom 
+        JSP</a> </p>
+                    <p class="index3"><a href="#CopyingPages">Copying Pages</a> </p>
+                    <p class="index3"><a href="#QuickPageCreationWizard">Quick Page Creation 
+        Wizard</a>
+                    </p>
+                    <p class="index3"><a href="#PageOverrideWizard">Page Override 
+        Wizard</a>
+                    </p>
+                    <p class="index2"><a href="#LayoutPageTypeandElementMenus">Layout, Page 
+        Type, and Element Menus</a> </p>
+                    <p class="index3"><a href="#ViewingandEditingItems">Viewing and Editing 
+        Items</a> </p>
+                    <p class="index3"><a href="#CreatingItems">Creating Items</a> </p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><a href="#PropertyManagers">Property Managers</a> </p>
+                    <p class="index2"><a href="#PropertyManagersOverview">Overview</a> </p>
+                    <p class="index2"><a href="#PagePropertyManager">Page Property Manager</a>
+                    </p>
+                    <p class="index3"><a href="#PageDefinition">Page Definition</a> </p>
+                    <p class="index3"><a href="#PropertyListsAssociatedwithPages">Property Lists 
+        Associated with Pages</a> </p>
+                    <p class="index2"><a href="#PageTypeElementandLayoutPropertyManagers">Page 
+        Type, Element, and Layout Property Managers</a> </p>
+                    <p class="index3"><a href="#PropertyTreeDetails">Property Tree Details</a>
+                    </p>
+                    <p class="index3"><a href="#NodeMaintenance">Node Maintenance</a> </p>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="Introduction"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Introduction</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IntroductionOverview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p />
+        <p> The Web Page Designer is a browser-based JSP development tool. The Web Page 
+  Designer is currently licensed to provide two levels of functionality:</p>
+        <table style="margin-left: 1em;margin-top: 0.2em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Professional Edition (WPDPro)</b>
+                    <br />
+      The Professional edition contains the full set of Web Page Designer features, 
+ most notably the capability to create "Data-Driven Pages" (see 
+      <a href="#IntroductionFundamentalDefinitions">Fundamental Definitions</a> 
+      below) and register/modify your own custom JSPs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><b>Standard Edition (WPDStd)</b>
+                    <br />
+      With the Standard edition, you can only view existing pages and edit their 
+ properties.</td>
+            </tr>
+        </table>
+        <p> The Standard edition is a subset of the Professional edition. Accordingly, 
+  this document supports the Professional edition and, where applicable, identifies 
+  restrictions imposed by the Standard edition.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="IntroductionFundamentalDefinitions"></a>Fundamental Definitions</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The following definitions apply to the fundamental building blocks of the Web 
+  Page Designer.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Term</b> </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Definition</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">
+                    <p style="margin-top: 0em;margin-bottom: 0em;">Pages and Page Types</p>
+                </td>
+                <td class="lines"> The Web Page Designer uses the term "page" to indicate 
+      a web page that uses LabVantage technology. A "page" can be either a "Data-Driven 
+      Page" (DDP) or a "custom JSP", as described below.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Data-Driven Page (DDP)</td>
+                <td class="lines"> A "Data-Driven Page" (DDP) is a property-driven web page 
+      you create using the Web Page Designer. Essentially: 
+      <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>1.</td><td>You specify properties that determine the content and layout of 
+            the page.</td></tr><tr align="left" valign="top"><td>2.</td><td>The <a href="reqcont.htm">Request Controller</a> makes these properties 
+            available to the page at runtime.</td></tr><tr align="left" valign="top"><td>3.</td><td>A specially-prepared JSP (installed with Web Page Designer) interprets 
+            these properties and renders the HTML.</td></tr></table><div style="margin-left: 2em;"></div><p> The content and appearance of a DDP are based solely on your properties. 
+        This is why DDPs are truly "upgradeable". A LabVantage upgrade updates 
+        only "core" code that determines the low-level functionality of DDPs. 
+        The upgrade does not affect your properties. You can therefore take advantage 
+        of enhancements to page functionality, while keeping your page content 
+        intact. </p><p>Further discussion of the the DDP upgrade concept requires familiarization 
+        with "Property Trees". As such, DDP upgrades are discussed in the next 
+        section "<a href="#PropertyTreeConcepts">Property Tree Concepts</a>".</p><p>When you create a DDP, you base it on a "Page Type". The Web Page Designer 
+        provides several Page Types ready for use. For example, the "List Page" 
+        Page Type lets you create an SDI List Page.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Custom JSP</td>
+                <td class="lines">A "custom JSP" is one you have created in a text editor 
+      (rather than using the Web Page Designer). The Web Page Designer lets you 
+      register a custom JSP, then specify properties for it according to your 
+      needs. Custom JSPs also support the use of other technologies, such as <a href="tags.htm">LabVantage 
+      Custom Tags</a>, services/APIs/protocols defined by the J2EE platform specifications, 
+      and classes in the sapphire.* package. You can also convert a custom JSP 
+      into your own Page Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Elements</td>
+                <td class="lines">An "Element" is a piece of functionality you can place in 
+      a page, such as SDI lists, forms, and search (query) capability. Like Page 
+      Types, the Web Page Designer provides several Elements ready for use, each 
+      with modifiable properties to fill your requirements. You can also create 
+      your own Elements.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Layouts</td>
+                <td class="lines">A "Layout" defines the framework in which your page resides, 
+      as well as the appearance of your page. The layout can also define overall 
+      navigational controls for all of your pages. For example, one of the Layouts 
+      this tool provides is a classic "L-shaped" layout with navigation tabs at 
+      the top, and a sidebar at the left. You can also create your own Layouts.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Property Trees</td>
+                <td class="lines">"Property Trees" are hierarchies of property-value pairs 
+      used by Page Types, Elements, and Layouts. It is these properties that drive 
+      DDPs and let you modify custom JSPs without manually coding the page. The 
+      next section jumps right into a discussion of Property Trees. They are what 
+      you actually use to build and modify DDPs. Indeed, they unify the functionality 
+      of Page Types, Elements, and Layouts.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="PropertyTreeConcepts"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Property Tree Concepts</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PropertyTreeConceptsDescription"></a>Description</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>"<b>Property Trees</b>" let you add and modify the properties of each Page 
+  Type, Element, and Layout. Each branch of a Property Tree leads to a "node". 
+  Each node defines a list of property-value pairs (called a "Property List") 
+  for that node.</p>
+        <p> Consider the example Property Tree below. All Property Trees are identified 
+  by the syntax "Property Tree Type: Property Tree Id". LabVantage offers three 
+  Property Tree Types, i.e., Page Type, Element, and List. Each defines a set 
+  of properties available for use with the respective item. Property Trees look 
+  and work alike, regardless of the Property Tree Type. As an example, the Property 
+  Tree Type below is "Page Type".</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../images/base/inheritance.jpg" width="350" height="309" />
+        </p>
+        <p>The Property Tree Idis "List Page", designating it as one of the Page Types. 
+  In this case, it is the one that defines properties for a List Page such as 
+  the SDC to be listed and the columns to be placed on the page.</p>
+        <p>The &lt;Root&gt;node shows properties available for use by all List Pages. 
+  The page developer has created three nodes. The first ("SampleListPage") defines 
+  properties for a page that lists Samples for use by everyone. The second ("MySampleListPage") 
+  defines properties for a page that lists Samples for his own personal use. The 
+  third ("CustomerListPage") defines properties for a that lists Customers.</p>
+        <p> A Property List inherits from other Property lists, along the same branch, 
+ upward toward the &lt;Root&gt; node. As shown above, the "SampleListPage" 
+ inherits all property-value pairs from the &lt;Root&gt; (1), while the "MySampleListPage" 
+ inherits its property-value pairs from the "SampleListPage" (2). During 
+ inheritance, values in a Property List override those of properties inherited 
+ from its parent node. For example, if "SampleListPage" has a "color" 
+ property with a value of "blue", "MySampleListPage" will 
+ also have a "color" value of "blue" through inheritance. 
+ You can also override this property at any node. For example, if you set the 
+ "color" of "MySampleListPage" to "green", this 
+ overrides the "SampleListPage" value of "blue".</p>
+        <p>You can also add properties to a node's Property List. Any properties you have 
+ added are merged with those inherited. For example, if "Sample List Page" 
+ contains 3 columns, you could add 2 columns to "MySampleListPage", 
+ for a total of 5 columns.</p>
+        <p>Note that, because the "CustomerListPage" is a sibling of "SampleListPage", 
+ it too inherits property-value pairs only from the &lt;Root&gt; (3). You would 
+ likely override properties in order to make this page list Samples rather than 
+ Customers. </p>
+        <p>Each Property List at each node is "reconciled", meaning it contains the results 
+  of inheritance and merging with its parent.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PropertyTreeConceptsExampleApplication"></a>Example Application</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The example below is a high-level view of how you might apply four Property 
+  Trees to build our example "MySampleListPage". "MyStandardLayout" is a second-generation 
+  node that defines properties determining the appearance of the page and the 
+  framework around it, in this example placing it within the "Standard" Layout. 
+  "MySampleListElement" and "MySampleSearchElement" are third-generation nodes 
+  that define properties for blocks of functionality that will be palced in the 
+  page. In this case, the elements are those required for a "List" Page Type, 
+  i.e., a "List" Element (list of SDIs) and a "Search" Element (SDI search utility).</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;"> <img src="../images/base/proptreeexample.jpg" width="600" height="728" /></p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="CoreandCustomItems"></a>Core and Custom Items </span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Page Types, Elements, and Layouts supplied with this tool are "Core" 
+ items. Their properties are "Core" properties. You can configure Core 
+ items by specifying values for their Core properties to provide required functionality, 
+ but you can not alter the property "definitions". For instance, in 
+ the previous example, you could configure the properties at any node by specifying 
+ property values, adding buttons to the List pages, and adding columns to the 
+ List elements. However, you can not delete a property or change its data types 
+ (this would be changing the property "definition"). Protecting Core 
+ items in this manner guarantees upgradeability.</p>
+        <p>Advanced users can also create their own "custom" Page Types, Elements, and 
+  Layouts, as well as create "custom" properties to drive them. This is covered 
+  in the Advanced Operations section of this document (see <a href="wpd06.htm#CreatingPageTypesElementsandLayouts">Creating 
+  Page Types, Elements, and Layouts</a>).</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="DDPUpgradeability"></a>DDP Upgradeability</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When you use the Web Page Designer to create a DDP, the tool automatically 
+ creates a JSP to interpret your reconciled Property List for each node and render 
+ the HTML. As shown below, this JSP interprets your reconciled Property Lists 
+ by retrieving values from instances of JSTL objects. The JSTL objects therefore 
+ specify the content of the page, data retrieved by the page, and the overall 
+ appearance of the page. You need not know more about JSTL Objects unless you 
+ are creating custom JSPs. When you are ready, see <a href="wpd06.htm#WorkingwithJSPs">Working 
+ with JSPs</a> in the Advanced Operations section (Part 3) of this document.</p>
+        <p>The base functionality of the page is driven by low-level "core" 
+ code (below), which is completely independent of your properties made available 
+ by the JSTL objects. This is what makes DDPs truly upgradeable. A <a name="PRODUCT_NAME"></a>LabVantage upgrade 
+ modifies the "core" code. Your Property Lists, defined in each JSTL 
+ object instance, remain unchanged.</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;"> <img src="../images/base/ddpupgrade.jpg" width="604" height="403" />&#160;</p>
+        <p>In general, load a DDP or a registered 
+  custom JSP at http://&lt;hostname&gt;:&lt;port&gt;/&lt;mywebapp&gt;/rc?command=page&amp;page=&lt;PageId&gt;</p>
+        <p class="indbig1">where &lt;PageId&gt; is the identifier of your page (this is 
+  the identifier of the WebPage SDI).</p>
+        <p>Note that during page development, you may wish to load a non-registered custom 
+  JSP. You can do this at http://&lt;hostname&gt;:&lt;port&gt;/&lt;mywebapp&gt;/rc?command=file&amp;file=&lt;path&gt;/&lt;filename&gt;.jsp</p>
+        <p class="indbig1">where &lt;path&gt; is the path to your JSP from the root of 
+  &lt;mywebapp&gt; and &lt;filename&gt; is the name of your JSP file. </p>
+        <p>This is the syntax of the "Request Controller" servlet. See <a href="reqcont.htm">Request 
+  Controller</a> for more information concerning this syntax.</p>
+        <p>&#160;</p>
+        <p><a name="Menus"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Menus</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>The Web Page Designer's browser-based interface offers a menu-driven system 
+  for creating, registering, configuring, and managing pages. This section describes 
+  functionality provided by each menu.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PagesMenu"></a>Pages Menu</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="MenusPagesFunctionality"></a>Functionality</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The Pages menu lets you:</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>View a list of existing pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Edit existing pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Create DDPs (Data-Driven Pages).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Register custom JSPs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Copy pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Export pages as XML files.</td>
+            </tr>
+        </table>
+        <p>Addtionally, both the Pages and New Page menu let you quickly create a standard 
+  set of pages using the <a href="#QuickPageCreationWizard">Quick Page Creation 
+  Wizard</a>.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b> </td>
+                <td class="lines">The Standard edition of Web Page Designer does not let you 
+      create DDPs or register custom JSPs.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="ViewingandEditingPages"></a>Viewing 
+ and Editing Pages</h2>
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-left: 1em">Viewing Pages</h2>
+        <p class="indbig1">Clicking Pages loads the "Page List", which lets 
+  you choose how you want the list of pages grouped for viewing. Clicking a selection 
+  in the left frame shows relevant pages in the right frame.</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Selection</b> </td>
+                <td bgcolor="#DCDCDC" class="linesblk"><b>Shows Pages Grouped by...</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Categories</td>
+                <td class="lines">LabVantage Categories.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Folders</td>
+                <td class="lines"> Web Application folders you have created in your own Web 
+      Application to contain custom JSPs. The file location is shown for all custom 
+      JSPs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"> Page Types </td>
+                <td rowspan="3" class="lines"> Page Type, Element, and Layout Property Trees 
+      associated with the page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Elements</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Layouts</td>
+            </tr>
+        </table>
+        <h2 style="margin-left: 1em">Editing Pages</h2>
+        <p class="indbig1">Clicking a page in the right frame loads its Property Manager 
+ (see <a href="#PagePropertyManager">Page Property Manager</a>), which lets you 
+ edit properties associated with the page.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="CreatingaDDP"></a>Creating 
+ a DDP</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Clicking <b>New Page</b> starts the page wizard, which walks you through the 
+ process of creating a page, as shown in the diagram below. Descriptions following 
+ the diagram refer to each screen displayed by the wizard.</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../images/base/createddp.jpg" width="600" height="841" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;">
+		Create a New Page</p>
+                </td>
+            </tr>
+        </table>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20" height="16">a.</td>
+                <td height="16">Choose "Create a data-driven page (based on one of the 
+ following Page Types)".</td>
+            </tr>
+        </table>
+        <table width="99%" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td width="20" height="16">b.</td>
+                <td height="16"> Choose the Page Type upon which the DDP will be based.</td>
+            </tr>
+        </table>
+        <p> See the Core Properties section (Part 2) of this document for descriptions 
+  of the Page Types available to you. </p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose a Page Type Node</p>
+                </td>
+            </tr>
+        </table>
+        <p>This screen shows the Page Type Property Tree (all existing Page Type nodes). 
+ You have two options:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Choose a node having property values you want to apply to your page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>or</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Exercise the Property Tree editing option, as directed by instructions 
+ on the screen. This loads the Page Type Property Manager, which lets you 
+ edit properties for all nodes in the tree. See <a href="#PropertyTreeEditingOption">Property Tree Editing Option</a> for details.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Page Definition</p>
+                </td>
+            </tr>
+        </table>
+        <p>These are the page-level details:</p>
+        <p class="indbig1"><b>Page Id</b>
+            <br />
+  Enter the identifier of the page you are creating (this is actually the identifier 
+ of the WebPage SDI).</p>
+        <p class="indbig1"><b>Description</b>
+            <br />
+  Enter a brief description (optional).</p>
+        <p class="indbig1"><b>Elements</b>
+            <br />
+  This shows all elements that will be installed in the page. Since you are creating 
+ the page, these will be mandatory Required Elements, i.e., those required for 
+ the page to run. Each Page Type Property description in this document specifies Required Elements 
+ for the Page Type. </p>
+        <p class="indbig1"><b>Page Categories<br />
+  Page Roles</b>
+            <br /><a name="PRODUCT_NAME"></a>LabVantage Categories to which the page belongs and <a name="PRODUCT_NAME"></a>LabVantage Roles that have 
+ access to the page.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose the Elements</p>
+                </td>
+            </tr>
+        </table>
+        <p>Choose the Elements you want on the page. Checkboxes that are grayed-out denote 
+ mandatory Required Elements. You can not remove them from the page.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose the Element Nodes</p>
+                </td>
+            </tr>
+        </table>
+        <p>This screen shows Property Trees for all existing Elements that will be installed 
+ in the page. The functionality is similar to the "Choose a Page Type Node" 
+ screen, again providing two options:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Choose a node having property values you want to apply to each Element.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>or</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Exercise the Property Tree editing option, as directed by instructions 
+ on the screen. This loads the Element Property Manager, which lets you edit 
+ properties for all nodes in the tree. See <a href="#PropertyTreeEditingOption">Property 
+ Tree Editing Option</a> for details.</td>
+            </tr>
+        </table>
+        <p> See the Core Properties section (Part 2) of this document for descriptions 
+ of all Elements. </p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose a Layout style</p>
+                </td>
+            </tr>
+        </table>
+        <p>Choose how you want your page displayed. All DDPs require one of the Layouts 
+ provided with the Web Page Designer.</p>
+        <p>The style sheet (CSS) you use for the Layout is also used for the page within 
+ the Page Area. The default CSS is WEB-CORE/stylesheets/sapphire.css.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose a Layout Node</p>
+                </td>
+            </tr>
+        </table>
+        <p>This screen shows Property Trees for the Layout (if any) that will be used 
+ to display the page. The functionality is similar to the "Choose a Page 
+ Type Node" screen, again providing two options:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Choose a node having property values you want to apply to the Layout.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#160;</td>
+                <td>or</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Exercise the Property Tree editing option, as directed by instructions 
+ on the screen. This loads the Layout Property Manager, which lets you edit 
+ properties for all nodes in the tree. See <a href="#PropertyTreeEditingOption">Property 
+ Tree Editing Option</a> for details.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Finish</p>
+                </td>
+            </tr>
+        </table>
+        <p>After you click Finish, the Web Page Designer generates the DDP.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Loading the DDP</p>
+                </td>
+            </tr>
+        </table>
+        <p>Load the DDP from your Web Application as previously described in <a href="#DDPUpgradeability">DDP Upgradeability</a>.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="PropertyTreeEditingOption"></a>Property Tree Editing Option</h2>
+                </td>
+            </tr>
+        </table>
+        <p>When you "Choose a Page Type Node", "Choose Element Nodes", 
+ or "Choose a Layout Node", you have the option of editing any node 
+ in the relevent Property Tree. When you choose to edit nodes as directed by 
+ instructions on the screen, the Property Manager for the selected item (Page 
+ Type, Element, or Layout) loads, allowing you to edit properties for all nodes 
+ in the tree. The section <a href="#PropertyManagers">Property Managers</a> (specifically 
+  <a href="#PageTypeElementandLayoutPropertyManagers">Page Type, Element, and 
+ Layout Property Manager</a>) describe these editing capabilities. The example 
+ below shows how this editing option can be used to edit a Page Type node while 
+ in the wizard for creating a DDP.</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../images/base/proptreeeditopt.jpg" width="600" height="482" />
+        </p>
+        <p>In the above example, only the &lt;Root&gt; node is available when the "Choose 
+ a Page Type Node" screen loads. Editing the Property Tree loads the relevant 
+ Property Manager (in this case, for Page Types) in a new browser instance. When 
+ the Property Manager opens, it shows properties for the node you selected in 
+ the previous screen (in this case, &lt;Root&gt;). However, you are now in a 
+ Property Manager. This means you can edit the entire Property Tree from here... 
+ you can change property values for any node, create new nodes, delete nodes, 
+ and perform all other operations possible in the Property Manager.</p>
+        <p>In our example, we enter the "Choose a Page Type Node" screen with 
+ only the &lt;Root&gt; node. We click as directed by the screen to exercise the 
+ Property Tree editing option, which opens the "Page Type Property Manager" 
+ in a new window. We can now change the &lt;Root&gt; node properties, or add 
+ a child to the &lt;Root&gt;. In this case, we have chosen to add a page to list 
+ Sample SDIs ("SampleListPage"). We then specify property values for 
+ the new child node, then click Save. The new window closes, and a "Reload 
+ Page" button appears on the "Choose a Page Type Node" screen. 
+ Clicking this button refreshes the page to show the new child node, which we 
+ have selected for use as the Page Type upon which the page will be based. We 
+ can then continue through the wizard.</p>
+        <p>The Property Tree Editing Option works in the same manner for Elements and 
+ Layouts.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="RegisteringaCustomJSP"></a>Registering a Custom JSP</h2>
+                </td>
+            </tr>
+        </table>
+        <p>As with DDPs, clicking <b>Add Page</b> starts the page wizard as shown in the 
+ diagram below. Descriptions following the diagram refer to wizard screens involved 
+ with registering a custom JSP.</p>
+        <p style="margin-top: 1em;margin-bottom: 1em;">
+            <img src="../images/base/createjsp.jpg" width="600" height="548" />
+        </p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Create a New Page</p>
+                </td>
+            </tr>
+        </table>
+        <p>Choose Register a Custom JSP.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Page Definition</p>
+                </td>
+            </tr>
+        </table>
+        <p>These are the page-level details:</p>
+        <p class="indbig1"><b>Page Id</b>
+            <br />
+  Enter the identifier of the page you are creating (this is actually the WebPage 
+ SDI Id).</p>
+        <p class="indbig1"><b>Description</b>
+            <br />
+  Enter a brief description (optional).</p>
+        <p class="indbig1"><b>Filename</b>
+            <br />
+  This must point to your custom JSP. You can browse to the JSP or enter it. If 
+ you enter it, you must enter the full path from the root of your own Web Application. 
+ For example, if your JSP is in mywebapp/customJSP, enter customJSP/filename.jsp.</p>
+        <p class="indbig1"><b>Properties</b>
+            <br />
+  These properties are available to the page through the pagedata JSTL object 
+ that provides a reconciled Property List for the entire page. You can access 
+ these property-value pairs using JSTL tags (the preferred technique), or methods 
+ called on the pageinfo instance of the PageTagInfo class. See <a href="wpd06.htm#WorkingwithJSPs">Working 
+ with JSPs</a> in the Advanced Operations section (Part 3) of this document.</p>
+        <p class="indbig1">The Add Properties button lets you define page-level properties. 
+ When you are ready to do this, see <a href="wpd06.htm#AddingCustomProperties">Adding 
+ Custom Properties</a> in the Advanced Operations section (Part 3) of this document, 
+ but don't attempt it until you have read everything between here and there.</p>
+        <p class="indbig1"><b>Elements</b>
+            <br />
+  These Elements are available to the page through JSTL objects that provide a 
+ reconciled Property List for each Element. You can access these property-value 
+ pairs using JSTL calls to the object, or point to the object using an Element 
+ defined by a <a name="PRODUCT_NAME"></a>LabVantage Custom Tag (sdilist, sdimaint, etc.). See <a href="wpd06.htm#WorkingwithJSPs">Working 
+ with JSPs</a> and <a href="wpd06.htm#CreatingPageTypesElementsandLayouts">Creating 
+ Page Types, Elements, and Layouts</a> in the Advanced Operations section (Part 
+ 3) of this document.</p>
+        <p class="indbig1">The Add Elements button lets you add your own custom Element 
+ or one of the Elements supplied with this tool. When you are ready to do this, 
+ see <a href="wpd06.htm#CreatingElements">Creating Elements</a> in the Advanced 
+ Operations section (Part 3) of this document, but the advice previous given 
+ about properties also applies to Elements - don't attempt this until you have 
+ read everything between here and there.</p>
+        <p class="indbig1"><b>Page Categories<br />
+  Page Roles</b>
+            <br /><a name="PRODUCT_NAME"></a>LabVantage Categories to which the page belongs and <a name="PRODUCT_NAME"></a>LabVantage Roles that have 
+ access to the page.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose the Element Nodes</p>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-top: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Choose a Layout style</p>
+                </td>
+            </tr>
+        </table>
+        <p>These screens work in the same manner as those described in <a href="#CreatingaDDP">Creating 
+ a DDP</a>.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Finish</p>
+                </td>
+            </tr>
+        </table>
+        <p>After you click Finish, the Web Page Designer registers the JSP with any properties 
+ you have added to the page.</p>
+        <table style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#000000">
+                    <p style="font-size: 9pt;color: #FFFFFF;font-weight: bold;margin-top: 0em;margin-bottom: 0em;margin-left: 0.5em;margin-right: 0.5em;"> 
+        Loading the Custom JSP</p>
+                </td>
+            </tr>
+        </table>
+        <p>Load the registered JSP from our Web Application as previously described in 
+  <a href="#DDPUpgradeability">DDP Upgradeability</a>.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="CopyingPages"></a>Copying Pages</h2>
+                </td>
+            </tr>
+        </table>
+        <p>You can make a copy of any selected page in the Page List. Simply select the 
+ page and click <b>Copy Page</b>. When prompted, enter a unique identifier for 
+ the page. After exiting the prompt dialog, the <a href="#PagePropertyManager">Page 
+ Property Manager</a> for the new page will load.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="QuickPageCreationWizard"></a>Quick Page Creation Wizard</h2>
+                </td>
+            </tr>
+        </table>
+        <p>This feature allows rapid creation of a standard set of pages based on an SDC.</p>
+        <p style="margin-left: 1em;"> <img src="../images/base/QuickPageCreation.png" alt="Using the Quick Page Creation Wizard" /></p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>Choose "Run the Quick Page Creation Wizard". Click Next.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> 
+      Choose the SDC to be maintained by the pages.
+      <p>Choose the types of pages you want to create, then provide a name for 
+ each.<br />
+        If the name you've chosen already exists, it will say "Already exists" 
+ and you must choose another name. "Available" indicates that 
+ you can use the name you've chosen.</p><p>Optionally choose page Categories.</p><p>Optionally choose Create Stellar Edition Page if this page is intended for use within the <a href="portal/portal-concepts.htm">Client Portal</a>.</p><p>Click Next.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>3.</td>
+                <td>Choose the columns you want to appear on the pages. Click Next.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>4.</td>
+                <td>
+      Choose whether the Lookup page will display single or multiple SDI.
+      <p>Choose the sitemap, tab, and menu under which the page will be accessed.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="PageOverrideWizard"></a>Page 
+        Override Wizard</h2>
+                </td>
+            </tr>
+        </table>
+        <p>This feature allows creation of a page that is a modified version of an existing 
+  page. For example, you may want to create a simplified version of the SampleList 
+  page that shows fewer buttons and columns. The is achieved by creating a new 
+  page that inherits from an existing page. For the purpose of this example, we 
+  refer to the original page as the "parent page" and the newly created 
+  page as the "child page". </p>
+        <p>For Portal pages, select "Create a new Stellar page that modifies the properties of an existing page".</p>
+        <p style="margin-left: 1em;"> <img src="../images/base/PageOverrideWizard.png" alt="Page Override Wizard" /></p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>1.</td>
+                <td>
+                    <p>Choose "Create a new page that modifies the properties of an existing 
+      page".</p>
+                    <p>Click Next.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>2.</td>
+                <td> Provide the new Page Id and Description. 
+      <p>Choose the "Parent Webpage" (page from which the new page will 
+        inherit).</p></td>
+            </tr>
+        </table>
+        <p>Note that the new child page inherits properties from the parent page (below 
+  left). When editing the parent page, the child pages are shown (below center). 
+  In the Property Tree, the child page is grouped and indented under the parent 
+  page (below right). The child page can be modified without affecting the parent 
+  page.Changes to the parent page are reflected in the child page.</p>
+        <p>
+            <img src="../images/base/PageOverrideWizardPropertyTrees.png" width="722" height="302" />
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="LayoutPageTypeandElementMenus"></a>Layout, PageType, and Element Menus</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b> </td>
+                <td class="lines">The Standard edition of Web Page Designer does not let you 
+      create DDPs or register custom JSPs.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="ViewingandEditingItems"></a>Viewing 
+ and Editing Items</h2>
+                </td>
+            </tr>
+        </table>
+        <h2 style="margin-left: 1em">Viewing Items</h2>
+        <p style="margin-left: 1em">To view a list of Layouts, Page Types, or Elements, click the relevant menu 
+ item. This loads the Layout List, Page Type List, or Element List. Each of these 
+ shows a list of the respective items.</p>
+        <h2 style="margin-left: 1em">Editing Items</h2>
+        <p style="margin-left: 1em">Clicking an item loads its Property Manager (see <a href="#PageTypeElementandLayoutPropertyManagers">Page 
+ Type, Element, and Layout Property Managers</a> below), which lets you edit 
+ the item.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="CreatingItems"></a>Creating Items</h2>
+                </td>
+            </tr>
+        </table>
+        <p>See <a href="wpd06.htm#CreatingPageTypesElementsandLayouts">Creating Page 
+ Types, Elements, and Layouts</a> in the Advanced Operations section 
+ of this document.</p>
+        <p>&#160;</p>
+        <p><a name="PropertyManagers"></a> </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Property Managers</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PropertyManagersOverview"></a>Overview</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>There are two kinds of Property Managers:</p>
+        <h2>Page Property Manager</h2>
+        <p>This lets you:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Modify properties of a page, whether it is a DDP or custom JSP.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Access the "Page Type, Element, and Layout Property Managers".</td>
+            </tr>
+        </table>
+        <h2>Page Type, Element, and Layout Property Manager</h2>
+        <p>The Property Manager for each of these items works in the same manner. These 
+  let you work with Property Trees to:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Create and modify properties for Page Types (DDPs only), Elements, and 
+      Layouts.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Access the "Page Property Manager".</td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>NOTE:</b> </td>
+                <td class="lines">The Standard edition of Web Page Designer does not provide 
+      access to the Page Type, Element, and Layout Property Manager (see <a href="#PropertyListsAssociatedwithPages">Property 
+      Lists Associated with Pages</a>).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PagePropertyManager"></a>Page Property Manager</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>This lets you:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Modify properties of a page, whether it is a DDP or custom JSP.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Access the "Page Type, Element, and Layout Property Managers".</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="PageDefinition"></a>Page Definition</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Just as PageType, Elements, and Layouts have Property Trees that define their 
+ functionality, pages also have a set of "Page Properties" that define 
+ their attributes and behavior. The Property Manager for Pages offers the following 
+ structure to let you add and edit these Page Properties.</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td width="89" class="linesblk"><b>Property</b> </td>
+                <td width="1245" class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">PageId</td>
+                <td width="1245" class="lines">Identifier of the page. This is actually the 
+      identifier of the WebPage SDI. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Description</td>
+                <td width="1245" class="lines">Brief description of the page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Filename</td>
+                <td width="1245" class="lines"> This applies only to custom JSPs. It is the 
+      full path from the root of your own Web Application. For example, if your 
+      JSP is in mywebapp/customJSP, enter mywebapp/customjsp/filename.jsp. 
+      <p>This is not shown for DDPs, as the path and file to the JSP is determined 
+        by the Web Application (the JSP just interprets your properties and renders 
+        the HTML).</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Properties</td>
+                <td width="1245" class="lines"> You will see these only if you have added 
+      properties to WebPage SDIs for use by registered custom JSPs. 
+      <p>These properties are provided for backward-compatibility with custom 
+        JSPs registered with <a name="PRODUCT_NAME"></a>LabVantage builds prior 
+        to DM0204, as well as a convenience when you need to generate only a few 
+        simple pages with only a few properties each. In the latter case, you 
+        may want to simply add the properties to WebPage SDIs as you did in previous 
+        <a name="PRODUCT_NAME"></a>LabVantage versions.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Virtual Page</td>
+                <td width="1245" class="lines">Checking this lets Virtual Users access this 
+      page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Categories</td>
+                <td width="1245" class="lines"><a name="PRODUCT_NAME"></a>LabVantage Category 
+      to which the page belongs.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="89" class="lines">Page Roles</td>
+                <td width="1245" class="lines"><a name="PRODUCT_NAME"></a>LabVantage Roles 
+      having access to the page.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="PropertyListsAssociatedwithPages"></a>Property 
+ Lists Associated with Pages</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Below the "Page Definition" are links to the Property Lists for each Element 
+  and Layout associated with the page. If the page is a DDP, a link to the "Page 
+  Type" Property List is also shown. Since these Property Lists are associated 
+  with the page, they correspond to a node in the relevant Property Tree. For 
+  example, using the Property Trees in our <a href="#PropertyTreeConceptsExampleApplication">Example 
+  Application</a> above, the Property Manager for "MySampleListPage" page would 
+  contain a link to "MySampleSearchElement". Note that "MySampleSearchElement" 
+  is a node of the "SearchElement" Property Tree. What you can do with these Property 
+  Trees depends on whether you are using the Professional or Standard version 
+  of Web Page Designer.</p>
+        <table class="lines" style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC"><b>Web Page Designer Professional</b>
+                </td>
+            </tr>
+        </table>
+        <p> You can view and edit one of these Property Trees using the "<b>Edit</b>" 
+ button below the Property Trees.</p>
+        <p>For example, if you are in the Page Property Manager and looking at a Property 
+ List for an Element:</p>
+        <ol>
+            <li value="1">Click the Element you want to edit.</li>
+            <li value="2">Click the "<b>Edit Element</b>" button. This loads the Property 
+ Manager for the Element (see <a href="#PageTypeElementandLayoutPropertyManagers">Page 
+ Type, Element, and Layout Property Managers</a>). You can then modify properties 
+ for the Element.</li>
+            <li value="3"> The Property Manager for the Element contains an "<b>Edit Page</b>" 
+ button. After saving your changes to the Element, click Edit Page. You are 
+ returned to the Page Property Manager and the Property Lists associated with 
+ the Page.</li>
+        </ol>
+        <p style="margin-top: 0em;margin-bottom: 0em;">
+            <img src="../images/base/switch_600x439.jpg" style="width: 600;height: 439;" />
+        </p>
+        <p>&#160;</p>
+        <p>The "Edit" buttons thereby facilitate rapid switching between the 
+ Page Property Manager and the Element Property Manager for Elements associated 
+ with the page. This functionality is the same if you are looking at a Property 
+ List for Page Types (displays a "Switch to Page Type" button that 
+ loads the Page Type Property Manager), or a Property List for Layouts (displays 
+ a "Switch to Layout" button that loads the Layout Property Manager).</p>
+        <p>Other buttons are displayed in the Page Property Manager, depending on the 
+  content of your page. For example, if your page has Elements, "Add Element" 
+  loads a page that lets you add an Element to the page, and offers to add the 
+  same Element to other Pages of the same Page Type and Edition (below):</p>
+        <p>
+            <img src="../images/base/addelementotherpages.jpg" width="416" height="193" />
+        </p>
+        <p>You can also collapse all Property Lists associated with a page into a single 
+ Property List for that page. The "Collapse Properties" button rolls-up 
+ all properties inherited by the page into a single, fixed Property List for 
+ the page, which is moved to the &lt;Root&gt; node (below). This is useful if 
+ Core Properties change during an upgrade, i.e., the collapsed Property List 
+ is associated with the page, and is thereby not affected.</p>
+        <p style="margin-top: 1em;">
+            <img src="../images/base/collapseprop.jpg" width="600" height="430" />
+        </p>
+        <table class="lines" style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC"> <b>Web Page Designer Professional</b> </td>
+            </tr>
+        </table>
+        <p> You cannot edit Page Types, Elements, or Layouts with the Standard version. 
+  When you select one of these, you will not see a button that lets you edit it. 
+  However, you can add Elements to a page. Accordingly, an "Add Element" button 
+  may be displayed. Clicking this takes you through the "Choose Elements" 
+  and "Choose Element Nodes" branches of the wizard used to add Elements 
+  in the Professional edition. For a full description of this wizard, see the 
+  diagram "Creating a Data-Driven Page" and its accompanying explanation in the 
+  section <a href="#CreatingaDDP">Creating a DDP</a>.</p>
+        <table class="lines" style="margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td bgcolor="#DCDCDC"> <b>Core Properties</b> </td>
+            </tr>
+        </table>
+        <p>Regardless of whether you are using the Professional or Standard Edition, you 
+  will be editing the same Core properties.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="PageTypeElementandLayoutPropertyManagers"></a>Page Type, Element, 
+ and Layout Property Managers</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The Property Manager for each of these items works in the same manner. These 
+  let you work with Property Trees to:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Create and modify properties for Page Types (DDPs only), Elements, and 
+      Layouts.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Access the "Page Property Manager".</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="PropertyTreeDetails"></a>PropertyTreeDetails</h2>
+                </td>
+            </tr>
+        </table>
+        <p>These are attributes that identify the Property Tree and determine its overall 
+ behavior.</p>
+        <table style="margin-left: 2em;" border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC" align="left" valign="top">
+                <td class="linesblk"><b>Property</b> </td>
+                <td class="linesblk"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Property Tree</td>
+                <td class="lines">PropertyTreeId (identifier of the Page Type, Element, or 
+      Layout Property Tree).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Type</td>
+                <td class="lines"> Identifies the item as a Page Type, Element, or Layout.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Description</td>
+                <td class="lines">Brief description of the item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Object Name</td>
+                <td class="lines"> Name of the JSP or other object associated with the Property 
+      Tree.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines">Categories</td>
+                <td class="lines">Category to which the item belongs.</td>
+            </tr>
+        </table>
+        <p>The Property Tree shows the Property List's associated with a Page Type, Element, 
+ or Layout. Clicking a node loads the Property List for that node. Here, you 
+ specify values for each property. </p>
+        <p>Pages associated with Page Types, Elements, and Layouts are displayed as "page 
+  nodes" (identified by a "page" icon, as approximated below in an example using 
+  a List Element). Items having page nodes are shown with the "plus" symbol and 
+  the number of associated nodes in parentheses. Clicking this symbol shows the 
+  page nodes, i.e., pages associated with the item. Page nodes refer to page properties 
+  - clicking a page node loads the Page Property Manager for that page.</p>
+        <p style="margin-top: 1em;">
+            <img src="../images/base/pagenode.jpg" width="250" height="174" />
+        </p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="NodeMaintenance"></a>Node Maintenance</h2>
+                </td>
+            </tr>
+        </table>
+        <p>You can modify nodes in the Property Tree using the following buttons:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="100" class="linesblk"><b>Button</b> </td>
+                <td class="linesblk"><b>Purpose</b> </td>
+                <td class="linesblk"><b>Comments</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Add Child</td>
+                <td class="lines">Creates a new node and adds it as a child of the current 
+      node.</td>
+                <td class="lines"> When prompted, supply a name for the new child. 
+      <p> The new child inherits property-value pairs from its parent.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Insert Parent</td>
+                <td class="lines">Creates a new node and makes it the parent of the current 
+      node.</td>
+                <td class="lines"> When prompted, supply a name for the new parent. 
+      <p> The new parent inherits property-value pairs from its siblings or parent, 
+        depending on its place in the Property Tree.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Rename</td>
+                <td class="lines">Assigns a new name to the current node.</td>
+                <td class="lines">When prompted, supply a new name for the current node.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Copy Node</td>
+                <td class="lines">Duplicates the current node and makes the duplicate a sibling 
+      of the current node.</td>
+                <td class="lines">The duplicate node has the same property-value pairs as 
+      the current node, which is now its sibling.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Move Node</td>
+                <td class="lines">Makes the current node a child of the node you select.</td>
+                <td class="lines"> When prompted, select the node that will be the current 
+      node's new parent. 
+      <p>The current node retains its original property-value pairs.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Delete Node</td>
+                <td class="lines">Removes the current node from the Property Tree.</td>
+                <td class="lines">Prior to removing the node, a confirmation dialog asks if 
+      you really want to do this.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Move Page</td>
+                <td class="lines">Applies only to page nodes. Makes the current page node 
+      a child of the node you select.</td>
+                <td class="lines">When prompted, select the node that will be the current 
+      page node's new parent. 
+      <p>The current page node retains its original property-value pairs.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="100" class="lines">Promote Page</td>
+                <td class="lines">Applies only to page nodes. Creates a new node and makes 
+      it the parent of the current page node.<br />
+      The new parent node has the same property-value pairs as the page node.</td>
+                <td class="lines"> When prompted, supply a name for the new parent node. 
+      <p>The child page node now inherits its property-value pairs from the new 
+        parent node.</p></td>
+            </tr>
+        </table>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

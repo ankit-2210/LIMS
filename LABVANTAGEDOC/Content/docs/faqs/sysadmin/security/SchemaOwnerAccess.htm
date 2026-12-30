@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+    <head><title>Schema Owner Access to LabVantage</title>
+	<meta name="description" content="Answers a frequently asked question about application security." />
+        <link rel="stylesheet" href="../../../../css/sphsty.css" type="text/css" /></head>
+ <body bgcolor="#FFFFFF">
+<p>&#160;</p>
+<p><a name="Question" id="Question"></a> </p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">How do I grant/restrict access to the LabVantage application for the schema owner?</span> </h1></td>
+    <td class="sectionrow4"></td>
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+</table>
+<p>When LabVantage is installed, a database connection is established. This is necessary for the LabVantage application to be able to store data in a database. This connection is required to remain active. How can LabVantage be configured to prevent unauthorized access to the LabVantage application through the browser interface as this privileged user? If access to the application should be allowed as the system owner account, how can this be enabled as it was prior to LabVantage 8.5?</p>
+<a name="Answer" id="Answer"></a>
+<p>&#160;</p>
+ <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Answer</span></h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<p>&#160;</p>
+ <p>Beginning in LabVantage 8.5.0, a configuration option was introduced which provides an additional layer of security. This is designed to prevent attackers from being able to access LabVantage as the system owner. The default for all LabVantage installations will now block access to the web browser interface as this schema owner account. For backward compatibility, you may add the following property to a configuration file on the application server. Modification of this file will require file-system access. You will not be able to make this change using your browser.</p>
+ <p>&#160;</p>
+<table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+  <tr align="left" valign="top">
+    <td width="20"><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span> </td>
+      </tr>
+    </table></td>
+    <td><p>Sign into the operating system of of the application server.</p> 
+      On Windows you might use Remote Desktop or a file share.</td>
+  </tr>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" style="margin-left: 1em;margin-top: 0em;margin-bottom: 0em;">
+  <tr align="left" valign="top">
+    <td width="20"><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span> </td>
+      </tr>
+    </table></td>
+    <td><p>Navigate to your LABVANTAGE_HOME\applications\[app_name]</p>
+        <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+          <tr>
+            <td><img src="../../../../images/security/053_LabVantageConfig.png" width="314" height="200" alt=""/></td>
+          </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Edit the file <font class="code0">labvantageconfig.props</font></p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/security/054_LabVantageConfig.png" width="379" height="337" alt=""/></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>4.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Add this line (your line numbers may be different):</p>
+      <p class="code0">com.labvantage.sapphire.server.enablesystemuser=Y</p>
+      <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2">
+        <tr>
+          <td><img src="../../../../images/security/055_LabVantageConfig.png" width="417" height="54" alt=""/></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td><table border="0" cellspacing="0" cellpadding="2">
+      <tr>
+        <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>5.</b></span></td>
+      </tr>
+    </table></td>
+    <td><p>Save the file. Restart your application server software.</p></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#160;</td>
+    <td>For security reasons, you should revert the enablesystemuser property value to 'N' (the default) as soon as you have enabled other administrator accounts. Allowing this account to continue to access the application using the browser interface poses significant security risks.</td>
+  </tr>
+ </table>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+</body>
+</html>

@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|SDMS">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Using Talend with LabVantage</title>
+        <meta name="description" content="Describes configuration of Talend ETL for use with LabVantage." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF"><a name="Top"></a>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;">Using Talend with LabVantage</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+            <tr height="27">
+                <td class="contentcolor" width="100%">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr height="27">
+                <td width="100%">
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td width="17">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Overview">Overview</a> </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="17">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#Talend">Installing Talend</a>
+                                            </p>
+                                            <p class="index2"><a href="#CreatingaLVWorkspace">Creating a LabVantage Workspace</a>
+                                            </p>
+                                            <p class="index2"><a href="#AddingSapphireJAR" title="Adding the sapphire.jar to your Workspace">Adding the sapphire.jar</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#ContextVariables">Context Variables</a>
+                                            </p>
+                                            <p class="index2"><a href="#AttachmentHandlerContexts">Attachment Handler Contexts</a>
+                                            </p>
+                                            <p class="index2"><a href="#ReportHandlerContexts">Report Handler Contexts</a>
+                                            </p>
+                                            <p class="index2"><a href="#ObtainingSetUpVariables">Obtaining Set Up Variables</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="17">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td><a href="#BuildingaJob">Building a Job Using Talend</a>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="17">
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td><a href="#DevelopmentMode">Development Mode</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td width="15">&#160; </td>
+                            <td>
+                                <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#StandardComponentDocumentation">Standard Component Documentation</a><a href="#Talend"></a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageAction">tLabVantageAction</a><a href="#CreatingaLVWorkspace"></a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageQueryInput">tLabVantageQueryInput</a><a href="#AddingSapphireJAR" title="Adding the sapphire.jar to your Workspace"></a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageSDIInput">tLabVantageSDIInput</a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageFileOutput">tLabVantageFileOutput</a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageLinkSDI">tLabVantageLinkSDI</a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageMetaData">tLabVantageMetaData</a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageDocumentParser">tLabVantageDocumentParser</a>
+                                            </p>
+                                            <p class="index2"><a href="#tLabVantageResultGrid">tLabVantageResultGrid</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td>
+                                            <table class="squarebullet">
+                                                <tr>
+                                                    <td />
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td>
+                                            <p class="index1"><a href="#LIMS%20CI%20Migrations">LIMSCI Migrations</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">&#160; </td>
+                                        <td class="index1">
+                                            <p class="index1">&#160;</p>
+                                        </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                        <td width="15">&#160; </td>
+                                        <td>
+                                            <p class="index1">&#160;</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p><a name="Overview"></a>
+        </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>Talend is third-party software that can be used to graphically design a parser. The purpose is to be able to extract, transform, and load data from files stored as attachments. <a href="../attachments/attachment-handlers.htm">Attachment Handlers</a> will employ jobs that you have compiled in Talend. Run File Reports can also take advantage of this technology. This allows you to design the output needed from LabVantage in order to send data to an instrument in the form of a file.</p>
+        <p>This document will cover installing Talend, getting a workspace set up and using all the LabVantage components. To complete these instructions, you will benefit from a Talend Workspace provided by LabVantage. This will include components for implementations that are using Talend for the first time. Migrating Jobs from LIMSCI may require you to add legacy components also available from LabVantage.</p><a name="Talend"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Installing Talend for Data Integration</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Begin by downloading the installer from <a href="https://www.talend.com/products/data-integration/data-integration-open-studio/">https://www.talend.com/products/data-integration/data-integration-open-studio/</a></p>
+        <p>Once downloaded, install to your C:\Talend folder and provide the rest of the defaults for the installation.</p>
+        <p>Obtain the sapphire.jar file from the application server where you installed LabVantage. This will be in the LabVantage home path.</p><a name="CreatingaLVWorkspace" id="LVWorkspace"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Creating a LabVantage Workspace</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>If you have launched the Talend program, exit the program now.</p>
+        <p>Obtain the SDMSWorkspace.zip from LabVantage and extract it to your "C:\Talend\workspace\" folder (where C:\Talend\" is the Talend root installation). This creates a "C:\Talend\workspace\LABVANTAGE_SDMS\" folder. Take the "SDMSComponents.zip" and extract it into the "components" folder under the "LABVANTAGE_SDMS" workspace folder. </p>
+        <p>Prior to LabVantage 8.5, complex instruments were integrated with LabVantage using a component called LIMSCI. If you used this and you desire to migrate your drivers to LabVantage 8.5, you might want to optionally import additional components. If you require the LIMS CI migration components then take "SDMSLIMSCIComponents.zip" and extract it into the same "C:\Talend\workspace\LABVANTAGE_SDMS\components" folder. </p>
+        <p>Now launch  Talend and select switch projects/workspace. </p>
+        <p>Select the "LabVantage_SDMS" project and hit Finish.</p>
+        <p>In some cases, you may have to use the "Import an existing project" option to import that workspace before you can select it on your list.</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/talend/installing_workspace.png" width="608" height="306" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>A successful import of the LabVantage workspace will give you seven example job designs in your repository (left panel) and eight LabVantage components (right panel). If you have optionally imported the LIMS CI components, six additional LabVantage components are available to you for a total of 14.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/labvantage_workspace.png" width="820" height="458" alt="" />
+        </p><a name="AddingSapphireJAR" id="AddingSapphireJAR"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Adding the sapphire.jar</span> </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Using your Talend menus, navigate to Window &gt; Preferences</p>
+        <p>Within the <em>Preferences</em> dialog, expand <strong>Java</strong> then <strong>Build Path</strong> and select <strong>User Libraries</strong></p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/importing_sapphirejar1.png" width="319" height="261" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>On the right, click the<strong> New</strong> button. Provide a name for this library. <u>Do not tick</u> "System library"</p>
+        <p>&#160;</p>
+        <img src="../../images/talend/importing_sapphirejar2.png" width="280" height="198" alt="" />
+        <p>&#160;</p>
+        <p>Click OK.</p>
+        <p>On the right, click the <strong>Add External JARs...</strong> button.</p>
+        <p>Browse your file system for the place where you have copied LabVantage's sapphire.jar</p>
+        <p>Once you are finished, your User Libraries should look similar to this:</p>
+        <p>&#160;</p>
+        <p>
+            <img src="../../images/talend/importing_sapphirejar3.png" width="661" height="549" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Click <strong>Apply and Close</strong></p>
+        <p><a name="ContextVariables" id="ContextVariables"></a>
+        </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Context Variables</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>When a Talend Job is executed inside LabVantage as an Attachment Handler or Report, there are several context variables sent to the Job which can be accessed with the "context.variable" syntax in Talend. Here is an example:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/context.png" width="451" height="214" alt="" />
+        </p>
+        <p>
+        </p><a name="AttachmentHandlerContexts" id="AttachmentHandlerContexts"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Attachment Handler Contexts</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This is a list of context variables that you can pass to Talend. These can be used when testing a job in developer mode using the Talend before loading the code into LabVantage. The purpose of these is primarily to support the extraction, transformation, and loading of data from a file that is attached to an SDI in LabVantage. These files are usually instrument test results but could be of other origins.</p>
+        <ul>
+            <li value="1"><strong>fileNameX</strong> (where X is a number from 1) - This is the filepath to the data file. There will always be at least one file passed in (fileName1) but there could be many which will increment this number.</li>
+            <li value="2"><strong>connectionid</strong> - The labvantage connection id for the current session. Technically you should not need this for our OOB components, however this is useful if you wish to use SOAP or our remote API in a Java component or custom component.</li>
+            <li value="3"><strong>sdcid</strong> - The sdcid of the Attachment Handler operation. In SDMS this would be LV_DataCapture.</li>
+            <li value="4"><strong>keyid1/2/3</strong> - The keys of the Attachment Handler operation. In SDMS this would be just keyid1 which would be the data capture id.</li>
+            <li value="5"><strong>attachmenthandlerid</strong> - The keyid1 for the attachment handler being processed</li>
+            <li value="6"><strong>property_xxx</strong> (where xxx is the setup variable id) - This allows any Attachment handler set up variables to be passed in. These might be superseded by the Instrument. The property id will be prefixed with "property_". Please see below for a TalendUtil method to obtain set up variables.</li>
+            <li value="7"><strong>metadata_yyy</strong> (where yyy is the attribute id) - This allows any primary attributes to be passed in. The attribute id will be prefixed with "metadata_". In SDMS these will be attributes of the Data Capture and is a great way of passing variables between attachment handlers (and hence jobs).</li>
+            <li value="8"><strong>devtoken</strong> - A LabVantage authentication token generated and active. This is used in development mode from Talend OS (described later).</li>
+            <li value="9"><strong>lvendpoint</strong>- The URL to the Labvantage system. This is used in development mode from Talend OS (described later).</li>
+        </ul><a name="ReportHandlerContexts" id="ReportHandlerContexts"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">Report Handler Contexts</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This is a list of context variables that you can pass to Talend. These can be used when testing a job in developer mode using the Talend before loading the code into LabVantage. The primary purpose for these is to be able to extract data from LabVantage, transform it to an output that can be read by an instrument, and supply a file to an SDMS Collector.</p>
+        <ul>
+            <li value="1"><strong>connectionid</strong> - The labvantage connection id for the current session. Technically you should not need this for our OOB components, however this is useful if you wish to use SOAP or our remote API in a tJava component or custom component.</li>
+            <li value="2"><strong>reportid</strong> - The LabVantage report id being executed</li>
+            <li value="3"><strong>reportversionid</strong> - The LabVantage report version being executed</li>
+            <li value="4"><strong>property_xxx</strong> (where xxx is the report parameter id) - This allows any report parameters to be passed in. The property id will be prefixed with "property_". Please see below of a way of obtaining variables using TalendUtil.</li>
+            <li value="5"><strong>devtoken</strong> - A LabVantage authentication token generated and active. This is used in development mode from Talend OS (described later).</li>
+            <li value="6"><strong>lvendpoint</strong>- The URL to the Labvantage system. This is used in development mode from Talend OS (described later).</li>
+        </ul><a name="ObtainingSetUpVariables" id="ObtainingSetUpVariables"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">Obtaining Set Up Variables</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>When executing the Job inside LabVantage any Attachment Handler/Operation set up variables or Report Properties are passed into the Context as property_variableid where variableid is the set up variable name or report property name. You are then free to access them through the context. You can simulate this to test your Job in Talend. Te limitation of this is:</p>
+        <ol>
+            <li type="1" value="1">Names are case sensitive</li>
+            <li type="1" value="2">You need to provide the "property_" prefix</li>
+            <li type="1" value="3">Executing the Job outside of LIMS and in dev mode means that these context variables are not loaded up until the first Labvantage Component is executed in the Job (which might be the last component in your job).
+  <br />
+  For example, if your job parses a file to process data, the context values will not be available when reading the file until the end. Therefore we recommend using our provided API to do retrieval of any set up or report variables.</li>
+        </ol>
+        <p>Use the LabVantageUtil class (sapphire.talend.LabVantageUtil) provided in Sapphire.jar. Inside Talend you will need to either import Sapphire.jar as an external library or do this as part of the install above when setting up our LabVantage Components. You can then use "sapphire.talend.LabVantageUtil.getVariable" static method when required (please also note that you may chose to import the "sapphire.talend.LabVantageUtil" class by using the standard tJava Component and under the advanced settings adding the "sapphire.talend.LabVantageUtil" as an import. All components downstream of this will then allow just LabVantageUtil.getVariable to be used. Here are a couple of examples:</p>
+        <ul>
+            <li value="1">LabVantageUtil.getVariable("column1", "sampleid",context, globalMap) - this would obtain the context variable which is a set up variable from LIMS called column1 (found in context as property_column1) and if not found or is empty use "sampleid" as the default.</li>
+            <li value="2">LabVantageUtil.getVariable("column1", "sampleid",context, globalMap, true) - this would do the same as above, except if the column1 variable is in different case it would still return the value. Please note it is good practice to keep your Talend Job case sensitive.</li>
+        </ul>
+        <p><strong>Remember that in development mode, no properties will be available unless you provide a report id or attachment handler id as context variables for the Job. At run time in LabVantage these are passed in.</strong>
+        </p>
+        <p>The LabvantageUtil also has two other static methods, one to fetch a dataset based on query and another to execute an action.</p><a name="BuildingaJob" id="BuildingaJob"></a>
+        <p>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Building a Job for LabVantage</span> </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>All LabVantage components will build and run outside of LabVantage. However when run in Talend, the components will run in debug mode and output log information, but will not perform any functionality. For the LabVantage components to function the Job needs to be built then imported into an Attachment Handler or Report following these instructions.</p>
+        <p>First open the Job file you wish to compile and make sure it runs using the Run button in the toolbar:</p>
+        <p>Observe the run is successful and the log shows no errors:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/run_job.png" width="847" height="749" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>From the left hand Repository Tree right click on your job file and select "Build Job". In the Build Job dialog specify the following:</p>
+        <ul>
+            <li value="1">Output path for the zip file</li>
+            <li value="2">Specify the Job version (the most current version if you are using versioning)</li>
+            <li value="3">Leave the build type as "Standalone Job"</li>
+            <li value="4">Tick the "Extract the zip file" checkbox</li>
+            <li value="5">Uncheck the "Shell Launcher" option</li>
+            <li value="6">Untick the "Context scripts" option</li>
+            <li value="7">Untick the "Items" option</li>
+            <li value="8">Untick the "Java Sources" option</li>
+        </ul>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/build_job.png" width="543" height="563" alt="" /> </p>
+        <p>&#160;</p>
+        <p>Click the Finish button and wait until the build is complete and the dialog disappears.</p>
+        <p>Before continuing take a note of the class full name by visiting the "Code" tab in the editor, taking the package name and appending the generated class name:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/code.png" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>In the example above the full class name would be "labvantage_sdms.autotasterresults_0_1.AutoTasterResults".</p>
+        <p>Now navigate to the folder specified in the Output path for the export Job. Inside this path you should see a folder by the job name and a "lib" folder.</p>
+        <p>First take the Jar file from the Job name folder which has the package name in the filename and copy to a centralized location:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/package_filename.png" width="482" height="214" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Next if there are any 3rd party libraries the Job requires which are found in the Lib folder then copy them to the centralized location also. You have the following choices to distribute your additional third-party jars:</p>
+        <ul>
+            <li value="1">Place them inside the LabVantage Class Path.
+    <ul><li value="1">This is by either placing them inside the EAR or in the JVM classpath.</li><li value="2">This could have issues if the compiled Job uses newer or modified versions of library files that LabVantage also uses (such as POI).</li><li value="3">You may also have custom code and project code that uses different library versions and therefore conflicts can occur.</li></ul></li>
+            <li value="2">Attach them with the Job File to the Attachment Handler.
+    <ul><li value="1">Take the additional class libraries and attach them to the Attachment Handler in labvantage.</li><li value="2">This then uses our dynamic class loader to load the libraries at run time. This uses a top down approach where the provided libraries are loaded first before any core system libraries and thus removes conflicts.</li><li value="3">The class loaders are cached for each server node to improve efficiency</li><li value="4">This is great for cloud-based systems or development systems where you need to quickly build and develop instrument parsing logic.</li></ul></li>
+            <li value="3">Use the DyncamicClassLibaries folder inside Application Home folder
+    <ul><li value="1">Inside here you will find two folders Product and Custom, where Product contains any libraries our product provides (overridden at upgrade) and Custom is where you provide any additional libraries</li><li value="2">This folder is only used for our dynamic class loading and will not affect any other aspect of the product</li><li value="3">This is more efficient than just attaching them all to each Attachment Handler and means you can centrally place all Talend based libraries to cover your full driver development</li><li value="4">This is more efficient as the libraries are loaded once per clustered node.</li><li value="5">We distribute routines.jar under the Product sub folder for our support of Talend 7.2 Jobs.</li><li value="6">You can also use this option for the Job file as well and place any Jar files for the main job in the custom sub folder.</li><li value="7">You can change the path of this Dynamic Library folder using the System Configuration page. This is advised when running on a clustered environment to make sure libraries are centrally located.</li></ul></li>
+        </ul>
+        <p>In the example below we only require talendcsv.jar for the Job to work as all others are provided:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/library.png" width="570" height="219" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Dynamic class loading is disabled system wide by default. To use it, you need to go into the <a href="../policies/SecurityPolicy.htm">Security Policy</a> and find the "Java Based Attachments" section. Set "Enable On Attachment Handlers" and "Enable on Reports" to Yes. See <a href="../policies/PoliciesOverview.htm">Policies Help Topic</a> for more details. You will also need to check that a role is specified in the "Java Attachments Role" and that your user has that role.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/securitypolicysettings.png" width="515" height="482" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>In this document we will cover adding your Jars dynamically.</p>
+        <ul>
+            <li value="1">First create a new Attachment Handler SDI on the <a href="../attachments/attachment-handlers.htm">Attachment Handlers</a> List page.</li>
+            <li value="2">Set the type to "Talend Job" and provide the handler class as found earlier (example: labvantage_sdms.autotasterresults_0_1.AutoTasterResults)</li>
+            <li value="3">Save the handler.</li>
+        </ul>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/attachment_handler.png" width="572" height="352" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Using the Upload File button, attach the library files you are executing.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/attachment_handler_libraries.png" width="382" height="182" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Add any example files that you know the Talend Job works with in the Example Files tab and click Save.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/attachment_handler_examplefile.png" width="720" height="519" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>To validate your new Attachment Handler, click the <strong>Test Handler</strong> button and click OK on the prompt without selecting an attachment class. This button will create an adhoc Data Capture SDI, attach the example file, add itself as the operation on the Data Capture and process it.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/success_message.png" width="616" height="103" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>When the page refreshes with the green information box, click the link to the adhoc Data Capture to open it. Jump to the executions tab on the Data Capture to view the execution information on that Talend Job.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/data_capture.png" width="778" height="405" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>You can click the "Log" column to see the detailed log from Talend. You can also change the attachment and click the re-execute if you wish to retry the execution.</p><a name="DevelopmentMode"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Development Mode</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Some of the LabVantage components support being run outside of LabVantage while developing and building the driver/report/parsing logic. However this is for development purposes and restricts certain functionality which is only available when executed inside LabVantage from an Attachment Handler. Development mode is just to aid the building of instrument and parsing drivers and not to fully execute functionality outside of LabVantage.</p>
+        <p>The following components support full operation in development mode:</p>
+        <ul>
+            <li value="1">tLabVantageFileOutput</li>
+            <li value="2">tLabVantageLinkSDI</li>
+            <li value="3">tLabVantageQueryInput</li>
+            <li value="4">tLabVantageDocumentParser</li>
+        </ul>
+        <p>
+            <br />
+        </p>
+        <p>The following components support limited functionality in development mode:</p>
+        <ul>
+            <li value="1">tLabVantageAction - Will only allow in line Synchronous Actions to be executed. It will now run the completed action block but will log the action block structure.</li>
+            <li value="2">tLabVantageExec - This is the old LIMS CI migration component and like tLabVantageAction will allow actions which are executed in line of the job to be run.</li>
+        </ul>
+        <p>
+            <br />
+        </p>
+        <p>The following components do not operate outside of LabVantage and in development mode:</p>
+        <ul>
+            <li value="1">tLabVantageResultGrid - No result grid functionality will operate outside of LabVantage, however the structure of the grid will be logged.</li>
+            <li value="2">tLabVantageLinkSDI - No Link SDI will be written back to LabVantage</li>
+            <li value="3">tLabVantageMetaData - No meta data will be written back to LabVantage</li>
+        </ul>
+        <p>
+            <br />
+        </p>
+        <p>To place the Job in development mode you simply need to set the "devtoken" and "lvendpoint" context parameters. These are prompted for when executing the Job from Talend using the LabVantage default context library. The devtoken is an encrypted authentication token obtained from Labvantage following these steps:</p>
+        <p>To begin, register a new external application in the External Apps area in LabVantage. If you already have an External App called "TalendDeveloper", please review the settings to verify they match what is shown here. You can find more details about this in the <a href="../security/auth_token_externalapps.htm">Authentication Tokens for External Applications</a> help topic.</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/external_app1.png" width="758" height="350" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Make sure you set the Status to Active and check the checkbox next to Requires SOAP WebServices. Next, register a new external user in LabVantage.</p>
+        <p>System Admin &gt; Security &gt; Users... Add</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/external_app2.png" width="722" height="478" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Add a new Token in the Auth Tokens area in LabVantage.</p>
+        <p>System Admin &gt; Security &gt; Auth Tokens:</p>
+        <p>&#160;</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/external_app3.png" width="696" height="338" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>Set the External App and External User to the ones you set up earlier and change the Token status to active. You now need to copy the Token Value and use this as the "devtoken" in the context parameter in Talend.</p>
+        <p>The "lvendpoint" is simply the URL to the LabVantage application including the server, port and application name. For for example: https://server_host:8080/labvantage</p>
+        <p>Certain processing might not be allowed according to your Security Policy. Navigate to System Admin &gt; Configuration &gt; Policies... and edit the SecurityPolicy. Enable WebServices, Full Action Processing, and Unregistered SQL. Please note that these settings are not recommended for a production system and should be used for development only. This can be turned off again once development is complete and the attachment handler is running inside LabVantage. Also, it is recommended once the Talend Job is built and deployed to LabVantage that you also deactivate the authentication token used for development mode.</p>
+        <p>Now when you execute a Job directly from Talend, the LabVantage components will use SOAP based webservices to communicate with Talend and allow functionality such as querying Labvantage.</p>
+        <p>Another feature of Development Mode is the ability for the framework to fetch additional context variables that would normally be available to you when running the Job inside LabVantage. This includes set up variables for the Attachment Handler and meta data for the Data Capture. To enable this simply provide the context parameter "attachmenthandlerid" when executing the Job inside Talend Studio. The Development Mode framework will then fetch the set up variables from the provided attachment handler and populate the context parameters (logging out the variables). You can then also pass an "sdcid" and "keyid1" context parameters which would be the Data Capture details (sdc being LV_DataCapture" and the keyid1 being the data capture id). When provided it additionally retrieves any operation level overrides to the set up variables as well as any meta data on the data capture and populates the context parameters (again logging out the parameters). This then means you can use the context parameters in your driver development.</p>
+        <p><a name="Standard Component Documentation" id="StandardComponentDocumentation"></a> </p>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Standard Component Documentation</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>LabVantage supplies several components that are designed specifically for building Jobs that can insert information into LabVantage using the API. You have these components if you imported a workspace or the individual components in the first section of this document <a href="#CreatingaLVWorkspace" title="Creating a LabVantage Workspace in this document">Creating a LabVantage Workspace</a></p><a name="tLabVantageAction" id="tLabVantageAction"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageAction</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This component is used for executing a single action in LabVantage. The action is executed directly in the LIMS and all at the end once the Job has finished working. Internally an action block is constructed from any call to the Action component and that action block is then executed as the Job returns to LabVantage. This entire block is therefore in the same transaction. However by checking the "Synchronous Execution" checkbox in the component properties it will force the action to be executed immediately in its own transaction in the run of the Job. This latter option is useful if you need to run an action to use its output to drive the properties of another component in the Job. </p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageAction Basic Settings</span> </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Action Id - The id of the action</li>
+            <li value="2">Action Version - The version of the action (defaults to 1)</li>
+            <li value="3">Synchronous Execution - As mentioned above the actions by default will be compiled into an action block and executed at the end of the Job in the same transaction. Checking this box will instead make the action run as the component is executed.</li>
+            <li value="4">Input Properties - Key Value Pair of input properties for the action (these are in addition to the schema driven properties). Like with normal Actions you can use [] expressions to pass output properties from one action to input properties of another.</li>
+            <li value="5">Output Properties - Key Value Pair of output properties for the action. Use [] expressions to pass output properties out as action block properties so they can be used in other actions (this is only applicable if not Synchronous).</li>
+            <li value="6">Schema - The schema allows any properties to be defined and then these are added to any properties defined in the input properties</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageAction.png" width="921" height="764" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageAction Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Works in limited use outside of LabVantage. When run in Development mode from Talend OS it will only allow synchronous actions to be processed.</p><a name="tLabVantageQueryInput" id="tLabVantageQueryInput"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageQueryInput</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This is a very simple component that will simply execute a query into the LabVantage database using the SQL provided. Please note that this bypasses any SDI and Departmental security and therefore it is recommended to use the tLabVantageSDIInput instead if you wish to execute queries on SDI's. Also note that because all our components are executed inside LabVantage automation service, that you do not need to relax your security policy for unregistered SQL.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageQueryInput Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Schema - The schema is a list of columns returned by your SQL. The code will populate these columns at run time once the SQL is executed.</li>
+            <li value="2">Query - The SQL query to execute in LabVantage.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageQueryInput.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageQueryInput Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Works fully outside of LabVantage. When run in Development mode from Talend OS it will use SOAP webservices to query the LabVantage system.</p><a name="tLabVantageSDIInput" id="tLabVantageSDIInput"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageSDIInput</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This is a component that will execute and SDI Request for LabVantage SDI's using our full security layers.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageSDIInput Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">SDC Name - The SDC Id</li>
+            <li value="2">DataSet Name - The data set to take from the SDI (e.g. Attributes, Attachments, Primary, etc). The default is the Primary data set.</li>
+            <li value="3">Query From - The Query From SQL for the SDI Request</li>
+            <li value="4">Query Where - The Query Where SQL for the SDI Request</li>
+            <li value="5">Schema - The schema is a list of columns returned by your SDI Request. The code will populate these columns at run time once the SDI Request is executed.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageSDIInput.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageQueryInput Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Works fully outside of LabVantage. When run in Development mode from Talend OS it will use SOAP webservices to query the LabVantage system.</p>
+        <p><a name="tLabVantageFileOutput" id="tLabVantageFileOutput"></a> </p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageFileOutput</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This component will return a file back to LabVantage. When run as an Attachment Handler this will have the effect of adding another Attachment to the Data Capture. When run from a report this will have the result of returning the file as the report content. To use this component any Talend components in the Job creating files need to output the file to the defined temporary file path which is provided by the Global Map property "FILEPATH". For instance if you add a tLabvantageFileOutput to your Job and it is named "tLabVantageFileOutput_1" then you will have a global map variable "tLabVantageFileOutput_1_FILEPATH". Also if you have more than one file to output you will need multiple tLabvantageFileOutput components.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageFileOutput Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">File Name - The filename to call the file when it is returned to LabVantage (and hence the name of the file in the attachment or report).</li>
+            <li value="2">Attachment Class - The Attachment Class to use when the file is returned as part of an Attachment Handler. This is not applicable when using Java/Talend Reporting and only applicable when using Talend Attachment Handlers. By providing a class name such as "Processed Data File" it allows the Attachment Operations to be called with particular attachments. For instance you could have a first Talend job which outputs a new CSV file from an instrument file and then another Attachment Operation as a Talend Job which takes that file and inputs the data. Thus the first operation would need to attach the new CSV file with a particular attachmentclass so that the second operation could be sent it.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageFileOutput.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageFileOutput Advaned Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">File Path - By default the component will use the create temporary directory functionality of the Java JVM to dump files to feed back to LabVantage. However, you can override that by providing a specific directory in this property.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageFileOutputAdvanced.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageFileOutput Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Works fully outside of LabVantage. However no files would be written back to LabVantage.</p><a name="tLabVantageLinkSDI" id="tLabVantageLinkSDI"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageLinkSDI</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This component will return back a set of links to create the primary (Data Capture) to the provided SDI's (e..g Sample). This means you can link any processed data to the data capture.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageLinkSDI Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Schema - Simply a schema of SDCId, Keyid1/2/3 for the link. For example if we wanted to link back to Sample S-0001 we would map Sample to SDCId and S-0001 to Keyid1.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageLinkSDI.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageLinkSDI Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Does not work outside of LabVantage. No linking would occur back in LabVantage.</p><a name="tLabVantageMetaData" id="tLabVantageMetaData"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageMetaData</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>This component allows you to return key value pair attributes back to LabVantage which are then added to the Attachment Handler primary (e.g. Data Capture). As through context you are passed meta data through metadata_xxx (where xxx is the attribute id) this is a way of passing data that's not LIMS data between Jobs or Attachment Handlers or just a way of storing non-LIMS data which can still be searched and queried.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageMetaData Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Schema - Simply a schema of attribute id and value where the column name is the attribute and the value mapped to it is the value.</li>
+            <li value="2">Additional Meta Data - A key value pair of additional attributes not mapped by the schema</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageMetaData.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageMetaData Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Does not work outside of LabVantage. No meta data would be created in LabVantage</p>
+        <p><a name="tLabVantageDocumentParser" id="tLabVantageDocumentParser"></a> </p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageDocumentParser</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Talend does not provide a way to parse and process PDF or Post Script files. Therefore, LabVantage provides this component which allows you to input a PDF or PS document and extract tabular data. The document parser does not rely on LabVantage internal functionality. This component can be run outside of LabVantage and from a standard Job.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageDocumentParser Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">File Path - The path to the file to parse</li>
+            <li value="2">Schema - The columns expected to be extracted from the Document</li>
+            <li value="3">Table Column Names - The column to look for in the table to start the extraction</li>
+            <li value="4">End Table Text - The text to find to indicate the end of a table</li>
+            <li value="5">Page From - The page in the PDF to begin searching for tabular data (default is -1 to indicate to start from the beginning)</li>
+            <li value="6">Page To - The page in the PDF to end searching for tabular data (default is -1 to indicate to do the entire document)</li>
+            <li value="7">Table Number to Extract - If multiple tables are found then which table to extract. A default of -1 means take the first one.</li>
+            <li value="8">Merge Columns String - The columns to merge together as its extracted. For some documents which are not in well formed tables or using older layouts then many empty columns may be found as white space and tabs are treated as column borders. This property allows you to collapse those down.</li>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageDocumentParser.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageDocumentParser Example Use Case</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Here is an example PDF which we require to extract the second table with the forca [ibf] column:</p>
+        <p>&#160;</p>
+        <img border="2" style="solid: ;" src="../../images/talend/tLabVantageDocumentParserExample.png" alt="" />
+        <p>We want the columns from a table containing the [IBF] column and want to end the table collection as soon as  we encounter the string "Pagina" which is the end of the page. The number column also produces two columns due to the white space so we want to merge them together. Finally, we want to output the columns in the order they are found as Number, Force, Result and Date. The settings of the component are shown above.</p>
+        <p>&#160;</p>
+        <p>Example Output:</p>
+        <p>
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageDocumentParserOutput.png" alt="" />
+        </p>
+        <p>&#160;</p>
+        <p>We then map the Number, Date and Result to a new XLS file:</p>
+        <p>
+            <img src="../../images/talend/tLabVantageDocumentParserXLS.png" width="330" height="254" alt="" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageDocumentParser Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Works fully outside of LabVantage.</p><a name="tLabVantageResultGrid" id="tLabVantageResultGrid"></a>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000">tLabVantageResultGrid</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The result grid component is the SDMS component that allows SDI's and Data to easily be created and updated in the LIMS with minimal effort. It automatically fills in missing information such as missing replicate ids and allows through property driven settings to define how the data should be imported and saved. The functionality of this component wraps the Result Grid API.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageResultGrid Basic Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Schema - The columns expected by the result grid. Not all have to be provided. Note that additional columns that are on the primary record (where sdcid, keyid1/id) can be added as well.
+    <ul><li value="1">id</li><li value="2">sdcid</li><li value="3">keyid1/2/3</li><li value="4">workitemid</li><li value="5">paramlistid</li><li value="6">paramlistversionid</li><li value="7">variantid</li><li value="8">dataset</li><li value="9">paramid</li><li value="10">paramtype</li><li value="11">replicateid</li><li value="12">value</li></ul></li>
+            <p>Using these mappings, the API will attempt to find a match within the existing datasets that are on the primary SDC identifier. Matching is attempted in this order:</p>
+            <ol type="1">
+                <li type="1" value="1">The value supplied for paramid will attempt a match to a parameter ID value in LIMS. If not found then...</li>
+                <li type="1" value="2">The instrumentfield</li>
+                <li type="1" value="3">Any parameter aliases</li>
+                <li type="1" value="4">If no matches are found or if multiple matches, then the rules below are evaluated</li>
+            </ol>
+            <p>
+            </p>
+            <br />
+            <img border="1" style="solid: ;" src="../../images/talend/tLabVantageResultGrid1.png" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <p>Result Grid DataItem Matching Rules</p>
+        <ul>
+            <li value="1">Auto Add SDI - Set to Always to always add any missing SDI (e.g. Sample). Set to Never to always expect the SDI to be present. If no match is found, the "Missing Data Error Handling" rules apply.</li>
+            <li value="2">Auto Add DataSet - Set to Always to always add any missing datasets. Set to Never to expect the dataset to be present. If no match is found, the "Missing Data Error Handling" rules apply. Set to Remeasure to create a new dataset if there is one present.</li>
+            <li value="3">Auto Add WorkItem - Set to Always to  add the missing Test Method if the Test was pre-defined as master data in LIMS. Set to Never to expect the Test Method to be present on the Primary. If no match is found, the "Missing Data Error Handling" rules apply.</li>
+            <li value="4">Auto Add Parameter - Set to Always to add any missing parameters into the DataSet on the Primary as long as it is a valid parameter identified within LabVantage as master data. If the parameter does not exist, the "Missing Data Error Handling" rules apply. Set to Never to expect the Primary data set to have the Parameter.</li>
+            <li value="5">Auto Add Replicate - Set to Always to always add any missing replicates. Set to Never to expect the Default Replicate ID (specified below) to be present.</li>
+            <li value="6">Auto Release - Check this if you want the DataItem to be  released after the values are committed. This will also release any calculated values resulting from this job.</li>
+            <li value="7">Release Handling Rule - Set to Error if you want an error to be thrown if release of the datitem fails. Set to ignore to ignore any release errors. Finally, set to override to override the release error and release anyway.</li>
+            <li value="8">Default Replicate Id - See options below.</li>
+            <li value="9">Default DataSet Number - See options below.</li>
+            <li value="10">Options for Default Replicate ID and Default DataSet Number</li>
+            <ol>
+                <li type="1" value="1">One - Always use replicate or dataset number 1. If this replicate is already populated, the value will be changed. Changes and historical values are visible in the audit log.</li>
+                <li type="1" value="2">Max Plus One (deprecated) - Find the highest replicate or dataset number that is already populated and populate the next higher number. Generates an error if multiple replicates are available. As of LabVantage 8.5.1, this option is obsolete. If you are upgrading from LV8.5.0, you must change your jobs and use "First Available".</li>
+                <li type="1" value="3">First Available (the default) - Looks for the first matching replicate/dataset that is not released and populates that dataitem.</li>
+                <ol>
+                    <li type="1" value="1">If no free dataitem is available and "Auto Add Replicate" is set to "Always", a new replicate is added to the existing dataset.</li>
+                    <li type="1" value="2">If "Auto Add DataSet" is "Always", the system adds a new dataset number when no available dataitem is found.</li>
+                    <li type="1" value="3">When both are set to "Always", "Auto Add Replicate" has priority and replicates are added.</li>
+                    <li type="1" value="4">If no free dataitem is available and neither "Auto Add Replicate" or "Auto Add DataSet" is set to "Always", an error is raised.</li>
+                </ol>
+            </ol>
+            <br />
+            <img src="../../images/talend/tLabVantageResultGrid2.png" alt="" />
+            <p>&#160;</p>
+            <li value="11">Missing Data Error Handling - In some cases, the data that is found within a data file will have no matching destination within LabVantage. This includes data that does not require storage in LIMS. When the ResultGrid API finds no match and the "Auto Add" options are set to 'Never', there are two possible outcomes: </li>
+            <ul>
+                <li value="1">Error: This is the default if neither 'Ignore' nor 'Error' is specified. LabVantage will not insert any results if one result in a row doesn't match an available dataitem in LIMS. An example is when the matching dataitem is currently Released. An error message is written in labvantage.log and datacapture log. Processing is aborted and any uncommited data is rolled back.</li>
+                <li value="2">Ignore: If AutoAddParameter is set to 'Always' and the parameter is not found in the DataSet, it will attempt to add the dataitem. However, if the parameter is not in the Parameter SDC, it will skip the parameter and continue. Likewise, the unmatched or unavailable result is skipped when AutoAddParameter is 'Never'. A message is written to the labvantage.log about the missing data. The attachment handler continues processing additional rows.</li>
+            </ul>
+        </ul>
+        <p>&#160;</p>
+        <table style="margin-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageResultGrid Advanced Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li value="1">Add SDI Properties - A set of additional properties to push into the AddSDI action calls that are made while adding any missing SDI's</li>
+            <li value="2">AddDataSet Properties - A set of additional properties to push into the AddDataSet action calls that are made while adding any missing DataSets</li>
+            <li value="3">AddDataItem Properties - A set of additional properties to push into the AddDataItem action calls that are made while adding any missing Data Items.</li>
+            <li value="4">EnterDataItem Properties - A set of additional properties to push into the EnterDataItem action calls that are made while entering data.</li>
+            <li value="5">SDC ID - The default is "Sample" but you can override the SDC Id here to handle other SDC's</li>
+            <img src="../../images/talend/tLabVantageResultGrid3.png" width="1046" height="580" alt="" />
+        </ul>
+        <p>&#160;</p>
+        <table style="margn-top: 0.3em" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td height="6">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">tLabVantageResultGrid Development Mode Settings</span>
+                    </h2>
+                </td>
+            </tr>
+            <tr>
+                <td height="4" bgcolor="#B5CEDE">
+                </td>
+            </tr>
+        </table>
+        <p>Does not work outside of LabVantage. No meta data would be created in LabVantage.</p>
+        <p>
+        </p><a name="LIMS CI Migrations"></a>
+        <p>&#160;</p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        LIMS CI Migrations</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>SDMS Also provides a set of components that are aimed to support migration of Talend Jobs written for LIMS CI to new SDMS Jobs. As such, some components are deprecated and do not perform any function other than allowing the Job to compile without error. These components show a yellow warning triangle on their icon in the lower right corner. Other components still function but its recommended to migrate them to the newer SDMS components. These components are shown with a green warning triangle in the bottom right corner of the icon.</p>
+        <p>Please refer to this document on how to migrate from LIMS CI to SDMS: <a href="talend_migration_from_LIMSCI.htm">LIMS CI Component Migration</a></p>
+        <h5 id="TalendUsageDocumentation-tLabVantageConnection-deprecated">tLabVantageConnection - deprecated</h5>
+        <p>This component used to be used by LIMS CI to create a connection object to LabVantage as LIMS CI used to execute the Job outside of the Labvantage environment and use Webservices to communicate with LabVantage. In the new SDMS this is not required and hence is deprecated. The Job would still compile and build with this component inside it, but it will not do anything. The recommendation is to remove it when rebuilding the job.</p>
+        <h5 id="TalendUsageDocumentation-tLabVantageCloseConnection-deprecated">tLabVantageCloseConnection - deprecated</h5>
+        <p>Like the connection component this is no longer required and is deprecated functionality. The job would still compile and build with this component inside it, but it will not do anything. The recommendation is to remove it when rebuilding the job.</p>
+        <h5 id="TalendUsageDocumentation-LIMSCI/tLabVantageLIMSCIFileInput-deprecated">LIMSCI/tLabVantageLIMSCIFileInput - deprecated</h5>
+        <p>This LIMS CI component managed import of CSV and Excel data into Talend. However in the later editions of Talend this functionality is provided with core Talend functionality which also provides nice graphical parsers. Therefore this component will no longer function in the Job and should be swapped for the tFileInputDelimited component.</p>
+        <h5 id="TalendUsageDocumentation-LIMSCI/tLabVantageLIMSCIPostData-deprecated">LIMSCI/tLabVantageLIMSCIPostData - deprecated</h5>
+        <p>This LIMS CI component managed the export of data from the instrument result parsing into a LIMS table ready for input into the system. The SDMS does no longer use this mechanism or staging area and instead directly executes the functionality in the LIMS with full traceability and the ability to examine the changes and re-execute them. Hence this component is no longer supported and should be migrated to the new tLabVantageResultGrid component which aims to do the same functionality and more.</p>
+        <h5 id="TalendUsageDocumentation-tLabVantageExec-functioning">tLabVantageExec - functioning</h5>
+        <p>This LIMS CI Component will still continue to function in the SDMS built jobs what with more limited functionality than the new tLabVantageAction component. You should be able to do a direct migration from the tLabVantageExec to the new tLabVantageAction and make benefit of the more powerful support as well as the auto linking of created SDI's to the data capture.</p>
+        <p><strong>Component Basic Settings:</strong>
+        </p>
+        <ul>
+            <li value="1">Schema - Columns to represent the properties for the action.</li>
+            <li value="2">Action Id - The action id</li>
+            <li value="3">Action Version Id - The action version id</li>
+            <li value="4">Immediate Execution - If checked then like the sync flag with tLabVantageAction the execution of the action will occur while processing the Job and its output will be immediately available. If unchecked then the actions will be added to a master action block which will be executed after the Job has completed.</li>
+            <li value="5">Number of rows before execution - Defaults to 100. This is the number of rows to build up in an action block until you execute the block.</li>
+            <li value="6">Retrieving output property - Check this to allow the output property to be used as a variable.</li>
+        </ul>
+        <p><strong>Development Mode Settings</strong> - Partially works outside of LabVantage. Only inline synchronous actions will be executed using SOAP based webservices.</p>
+        <h5 id="TalendUsageDocumentation-tLabVantageInput-functioning">tLabVantageInput - functioning</h5>
+        <p>This LIMS CI Component will still continue to function in the SDMS built jobs what with more limited functionality than the new tLabVantageQueryInput or tLabVantageSDIInput components. You should be able to do a direct migration from the tLabVantageInput to the new tLabVantageQueryInput and make benefit of the more powerful support.</p>
+        <p><strong>Component Basic Settings:</strong>
+        </p>
+        <ul>
+            <li value="1">Schema - The schema is a list of columns returned by your SQL. The code will populate these columns at run time once the SQL is executed.</li>
+            <li value="2">Query - The SQL query to execute in LabVantage.</li>
+        </ul>
+        <p><strong>Development Mode Settings</strong> - Works fully outside of LabVantage. Queries will be executed using SOAP based webservices.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

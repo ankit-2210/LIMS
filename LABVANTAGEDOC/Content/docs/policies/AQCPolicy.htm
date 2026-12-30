@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>AQC Policy</title>
+        <meta name="description" content="Describes the AQC Policy, which specifies project-specific configuration properties for AQC." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          AQC Policy</span></big> </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The AQC Policy specifies project-specific configuration properties for AQC. 
+</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Property Name</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">DataSet Selection Mode</td>
+                <td class="lines"> Determines if the SDIWorkitemitem should be honored when 
+      the QC Batch is created. 
+      <p>When creating a new QC Batch, the system looks at the Workitems specified 
+        in the QC Method. Those workitems define the Parameter Lists to be included 
+        in the QC Batch. This property determines which Data Sets are added to 
+        the QC Batch.</p><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tbody><tr align="left" valign="top"><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Property Name</span></td><td bgcolor="#dcdcdc" class="lines"><span style="font-weight: bold;"> 
+            Description</span></td></tr><tr align="left" valign="top"><td class="lines">Honor SDIWorkItemItem</td><td class="lines"> If set to "Yes", only Data Sets belonging 
+            to the specific QC Method's Workitem on the unknown Samples are included 
+            in the created QC Batch. 
+            <p>If set to "No", any Data Sets associated with Parameter 
+              Lists defined by the QC Method's Workitem are included in the created 
+              QC Batch.</p></td></tr></tbody></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">QC Batch Review Validation</td>
+                <td class="lines"> When the Review Disposition of the QCBatchReviewMaint page 
+      (reviewdisposition column) is set to "Approved", an onChange event 
+      is fired, which checks the value of this property. 
+      <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If set to "Requires Dataset Approval", the QC Batch Review 
+            Disposition is not set to "Approved" until the status of 
+            all Data Sets in the QC Batch are "Completed".</td></tr><tr align="left" valign="top"><td>•</td><td>For backward-compatibility, the default value is "Independent 
+            of DataSet Approval".</td></tr></table><p>The QCBatch SDC has a preEdit SDC Rule to check this when the Review 
+        Disposition is set to "Approved".</p><p>This property affects only QC Batch Approval. Rejection and Retesting 
+        are not affected by it.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Translate QC Rule Description</td>
+                <td class="lines">"Yes" translates the QC Rule Description and saves 
+      it in the database.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">Copy QC Batch Security Department To QC 
+      Samples </td>
+                <td class="lines">"Yes" copies the securitydepartment from the QC 
+      Batch to the QC Samples.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">DataSets added by Reflex Rules are Automatically part of the same QC Batch</td>
+                <td class="lines">Whether or not datasets created by a Reflex Rule are linked to the same QC Batch as the source dataset.
+    "Yes" is the default.
+    <p>Set this property to "No" if you would prefer datasets created by a reflex rule were not linked to the same QC Batch as the source dataset. The new dataset could then be used by other QCBatches.</p></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

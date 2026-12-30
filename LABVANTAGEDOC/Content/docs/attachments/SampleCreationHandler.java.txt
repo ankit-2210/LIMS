@@ -1,0 +1,132 @@
+package sapphire.attachmenthandler;
+
+import com.labvantage.sapphire.actions.sdi.AddSDI;
+import com.labvantage.sapphire.util.file.FileTransfer;
+import com.labvantage.sapphire.util.file.FileTransferOptions;
+import org.apache.commons.io.IOUtils;
+import org.json.JSONObject;
+import sapphire.SapphireException;
+import sapphire.attachment.Attachment;
+import sapphire.util.ActionBlock;
+import sapphire.xml.PropertyList;
+
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.Iterator;
+import java.util.List;
+
+/**
+ * Created by gstimson on 27/02/2019.
+ */
+public class SampleCreationHandler extends BaseAttachmentHandler {
+
+    public void handleData( List<Attachment> attachments, PropertyList properties ) throws SapphireException {
+//        if (true)
+//            throw new SapphireException( "Test Failure- can not compute SECOND!"  );
+        logDebug( "Inside SampleCreationHandler" ); // will only show when in debug mode
+        int copies = Integer.parseInt( properties.getProperty( "copies", "-1" ) );
+        String sampledesc =  properties.getProperty( "sampledesc", "" );
+
+        if ( attachments == null || attachments.size() == 0 ){
+            throw new SapphireException( "No attachments provided." );
+        }
+
+
+        // this is a simple handler that reads the JSON in from a file and uses it to create a sample
+        logMessage( "Sample creation handler started..." );
+
+        try{
+            if ( attachments.size() > 1 ){
+                logMessage( "More than one file/attachment provided. Only first one will be processed." );
+            }
+            String json = "";
+            try {
+
+                Attachment attachment = attachments.get( 0 ); // get first attachment
+
+
+
+                ByteArrayOutputStream bos = new ByteArrayOutputStream(  ); // create an output buffer to hold the data
+                try{
+                    InputStream is = attachment.getInputStream();
+                    try {
+                        IOUtils.copy( is, bos ); // copy data into buffer
+                    }
+                    finally {
+                        is.close(); // close the stream
+                    }
+                }
+                finally {
+                    bos.close(); // close the stream
+                }
+
+                if ( bos.size() > 0 ) {
+                    json = new String( bos.toByteArray() ); // convert to string
+                }
+                else {
+                    logMessage( "No data in attachment." );
+                }
+            }
+            catch ( Exception e ){
+                throw new SapphireException( "Failed to read file/attachment" );
+            }
+
+            PropertyList propertyList = null;
+            if ( json.length() > 0 ){
+                try {
+                    JSONObject job = new JSONObject( json );
+                    // turn any ints to strings
+                    Iterator it = job.keys();
+                    while ( it.hasNext() ){
+                        String k = (String)it.next();
+                        Object val = job.get( k );
+                        if ( ! ( val instanceof String ) ){
+                            job.put( k, val.toString() );
+                        }
+                    }
+                    propertyList = new PropertyList( job );
+                    // inject copies property if there
+                    if ( copies > -1 ){
+                        propertyList.setProperty( "copies", "" + copies );
+                    }
+                    if ( sampledesc.length() > 0 ) {
+                        propertyList.setProperty( "sampledesc", "" + sampledesc );
+                    }
+                }
+                catch ( Exception e ){
+                    throw new SapphireException( "Failed to parse JSON." );
+                }
+            }
+
+            // now simply process the incoming JSON
+            if ( propertyList != null ){
+                logMessage( "About to generate AddSDI" );
+                try {
+                    ActionBlock actionBlock = new ActionBlock(  );
+                    actionBlock.setAction( "SampleCreationHandler", AddSDI.ID, "1", propertyList );
+                    setActionBlock( actionBlock );
+                    //getActionProcessor().processAction( AddSDI.ID, "1", propertyList );
+                    addLinkSDI( "Sample", "[" + AddSDI.RETURN_NEWKEYID1 + "]", "", "" ); // will link this sdi to the data capture if defined - use [] expressions to evaluate after action is executed
+                    //addField( "newkeyid1", "[" + AddSDI.RETURN_NEWKEYID1 + "]" ); // will also create a new field and populate with the return value
+                }
+                catch ( Exception e ){
+                    throw new SapphireException( e );
+                }
+                finally {
+                    logMessage( "AddSDI generated." );
+                }
+            }
+
+
+
+
+        }
+        finally {
+            logMessage( "Sample creation handler finished." );
+        }
+
+    }
+
+}

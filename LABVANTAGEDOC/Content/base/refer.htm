@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Naming Restrictions and Syntax Standards</title>
+<meta name="description" content="Explains naming restrictions, relative dating abbreviations, and some details about Data Types." />
+<link rel="stylesheet" href="../css/lvs.css" type="text/css" />
+</head>
+<body>
+<a name="Top"></a>
+<h1>Naming Restrictions and Relative Dates</h1>
+    <p>Explains naming restrictions, relative dating abbreviations, and some details about DataTypes</p>
+<div class="toc">
+<h2>Content</h2>
+<ul><li class="squarebullet">
+    <a href="#NamingRestrictions">Naming Restrictions</a></li>
+    <li class="squarebullet">
+    <a href="#RelativeDateandTime">Relative Date and Time</a></li>
+    <li class="squarebullet">
+    <a href="#SapphireDataTypes">LabVantage Data Types</a></li>
+</ul>
+</div>
+    <a name="NamingRestrictions"></a><a name="SDCNamingConvention"></a>
+<p>&#160;</p>
+<h2>Naming Restrictions</h2>
+    <p>Some rules and restrictions must be followed when modifying or creating identifying data in a database and more specifically when utilizing the LabVantage application. Those rules are listed in this section. This can include maximum character lengths and the prohibition against the use of certain characters.</p>
+<h3>SDCs, SDIs, Reference Types, and Reference Values</h3>
+<p class="h3">Character Length:</p>
+<table class="">
+  <tr class="graycolumnheading">
+    <td class="linesblk">Item</td>
+    <td class="linesblk">Column</td>
+    <td class="linesblk">Maximum Character Length</td>
+  </tr>
+  <tr>
+    <td rowspan="2" class="rowheading">User SDCs</td>
+    <td class="lines">SDCId</td>
+    <td class="lines">13</td>
+  </tr>
+  <tr>
+    <td class="lines">SDI Primary Keys</td>
+    <td class="lines">40 (adjustable using the &quot;Usable Key Size&quot; property 
+      in the <a href="../docs/maint/sdcs.htm#SDC">SDC Maintenance page</a>)</td>
+  </tr>
+  <tr>
+    <td class="rowheading">System SDCs</td>
+    <td class="lines">SDI Primary Keys</td>
+    <td class="lines">40 (adjustable using the &quot;Usable Key Size&quot; property 
+      in the <a href="../docs/maint/sdcs.htm#SDC">SDC Maintenance page</a>)</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td rowspan="2" class="rowheading">Reference Types </td>
+    <td class="lines">RefTypeId</td>
+    <td class="lines">20</td>
+  </tr>
+  <tr align="left" valign="top">
+    <td class="lines">RefValueId</td>
+    <td class="lines">80</td>
+  </tr>
+</table>
+<p>Illegal Characters:</p>
+<table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td>Do not use these characters in the identifier:
+      <table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="2" width="300">
+        <tr bgcolor="#DCDCDC">
+          <td width="80" align="center" class="linesblk">Character</td>
+          <td width="220" class="linesblk">Description</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">'</td>
+          <td width="220" class="lines">single quote</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">"</td>
+          <td width="220" class="lines">double quote</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">[</td>
+          <td width="220" class="lines">open square bracket</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">]</td>
+          <td width="220" class="lines">close square bracket</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">{</td>
+          <td width="220" class="lines">open curly bracket</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">}</td>
+          <td width="220" class="lines">close curly bracket</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">|</td>
+          <td width="220" class="lines">pipe</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">;</td>
+          <td width="220" class="lines">semicolon</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">\</td>
+          <td width="220" class="lines">backslash</td>
+        </tr>
+        <tr>
+          <td width="80" align="center" class="lines">&amp;</td>
+          <td width="220" class="lines">ampersand</td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr align="left" valign="top">
+    <td>&#8226;</td>
+    <td> Do not use these words as identifiers:
+      <table style="margin-left: 1em;" border="0" cellpadding="0" cellspacing="0" width="200">
+        <tr>
+          <td width="100">all</td>
+          <td width="100">none</td>
+        </tr>
+        <tr>
+          <td width="100">current</td>
+          <td width="100">null</td>
+        </tr>
+        <tr>
+          <td width="100">date</td>
+          <td width="100">operator</td>
+        </tr>
+        <tr>
+          <td width="100">default</td>
+          <td width="100">system</td>
+        </tr>
+        <tr>
+          <td width="100">developer</td>
+          <td width="100">startup</td>
+        </tr>
+        <tr>
+          <td width="100">first</td>
+          <td width="100">this</td>
+        </tr>
+        <tr>
+          <td width="100">last</td>
+          <td width="100">&#160;</td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr height="27">
+    <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="SDIColumns"></a>SDI 
+        Columns</span> </h2></td>
+    <td class="subsectionrow2">&#160; </td>
+  </tr>
+</table>
+<div align="left">
+  <p>When naming SDI columns you have added:</p>
+  <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+    <tr align="left" valign="top">
+      <td>&#8226;</td>
+      <td>Do not assign column identifiers that already exist in the table.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td>&#8226;</td>
+      <td> We recommend that you do not assign column identifiers that already 
+        exist anywhere in the <a name="PRODUCT_NAME"></a>LabVantage database. Following this practice will 
+        make it easier to track your table columns and debug your queries.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td>&#8226;</td>
+      <td> Do not name columns using these <a name="PRODUCT_NAME"></a>LabVantage Core column identifiers:
+        <table style="margin-left: 1em;" border="0" cellpadding="0" cellspacing="0" width="200">
+          <tr>
+            <td width="100">auditedflag</td>
+            <td width="100">keyid1</td>
+          </tr>
+          <tr>
+            <td width="100">auditpromptflag</td>
+            <td width="100">keyid2</td>
+          </tr>
+          <tr>
+            <td width="100">auditsequence</td>
+            <td width="100">keyid3</td>
+          </tr>
+          <tr>
+            <td width="100">createby</td>
+            <td width="100">moddt</td>
+          </tr>
+          <tr>
+            <td width="100">createdt</td>
+            <td width="100">modtool</td>
+          </tr>
+          <tr>
+            <td width="100">createtool</td>
+            <td width="100">sdcid</td>
+          </tr>
+          <tr>
+            <td width="100">modby</td>
+            <td width="100">tracelogid</td>
+          </tr>
+          <tr>
+            <td width="100">&#160;</td>
+            <td width="100">usersequence</td>
+          </tr>
+        </table></td>
+    </tr>
+  </table>
+</div>
+<a name="RelativeDateandTime"></a>
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow3"><h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> Relative Date and Time Shortcuts</span> </h1></td>
+    <td class="sectionrow4"><table class="top">
+        <tr>
+          <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td class="sectionrow2" />
+    <td class="sectionrow2" />
+  </tr>
+  <tr>
+    <td class="sectionrow1" />
+    <td class="sectionrow1" />
+  </tr>
+</table>
+    <p>In place of an actual date or time, you can enter the following abbreviations into any date or time field presented in the LabVantage user interface. This will take your current date and add to it in some cases or subtract from it in others.</p>
+<table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+  <tr class="graycolumnheading">
+    <td class="linesblk">Date</td>
+    <td class="linesblk">Syntax</td>
+    <td width="20">&#160;</td>
+    <td class="linesblk">Time</td>
+    <td class="linesblk">Syntax</td>
+  </tr>
+  <tr>
+    <td class="lines">End Hour</td>
+    <td class="lines">EH</td>
+    <td width="20">&#160;</td>
+    <td class="lines">Days</td>
+    <td class="lines">D</td>
+  </tr>
+  <tr>
+    <td class="lines">End Month</td>
+    <td class="lines">EM</td>
+    <td width="20">&#160;</td>
+    <td class="lines">Hours</td>
+    <td class="lines">H</td>
+  </tr>
+  <tr>
+    <td class="lines">End Next Hour</td>
+    <td class="lines">EN</td>
+    <td width="20">&#160;</td>
+    <td class="lines">Minutes</td>
+    <td class="lines">M</td>
+  </tr>
+  <tr>
+    <td class="lines">End Next Month</td>
+    <td class="lines">ENM</td>
+    <td width="20">&#160;</td>
+    <td class="lines">Seconds</td>
+    <td class="lines">S</td>
+  </tr>
+  <tr>
+    <td class="lines">End Tomorrow</td>
+    <td class="lines">EO</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">End Previous Month</td>
+    <td class="lines">EPM</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">End Year</td>
+    <td class="lines">ER</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">End Today</td>
+    <td class="lines">ET</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">End Yesterday</td>
+    <td class="lines">EY</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">End Week</td>
+    <td class="lines">EW</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Midday Tomorrow</td>
+    <td class="lines">MO</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Midday Today</td>
+    <td class="lines">MT</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Midday Yesterday</td>
+    <td class="lines">MY</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Now</td>
+    <td class="lines">N</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Hour</td>
+    <td class="lines">SH</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Month</td>
+    <td class="lines">SM</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Next Hour</td>
+    <td class="lines">SN</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Next Month</td>
+    <td class="lines">SNM</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Tomorrow</td>
+    <td class="lines">SO</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Previous Month</td>
+    <td class="lines">SPM</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Year</td>
+    <td class="lines">SR</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Today</td>
+    <td class="lines">ST</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Yesterday</td>
+    <td class="lines">SY</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Start Week</td>
+    <td class="lines">SW</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Today</td>
+    <td class="lines">T</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Tomorrow</td>
+    <td class="lines">O</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+  <tr>
+    <td class="lines">Yesterday</td>
+    <td class="lines">Y</td>
+    <td width="20">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+  </tr>
+</table>
+<a name="SapphireDataTypes"></a>
+    <p>&#160;</p>
+<h2>LabVantage Data Types</h2>
+<p>These <a name="PRODUCT_NAME"></a>LabVantage Data Types determine how certain types of information are displayed.</p>
+<table style="margin-left: 1em;" cellspacing="5" cellpadding="2" border="0">
+  <tbody>
+    <tr class="graycolumnheading">
+      <td class="linesblk">Property Type</td>
+      <td class="linesblk">Syntax</td>
+      <td class="linesblk">Description</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> string </td>
+      <td class="lines"> string </td>
+      <td class="lines"> Common string data type for data that need not be restricted 
+        to any of the data types listed below.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> sdclist_</td>
+      <td class="lines"> sdclist_user </td>
+      <td class="lines"> Displays the SDC you specify in a read-only select list. 
+        The syntax example at the left shows the User SDC.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> sdcelist_</td>
+      <td class="lines"> sdcelist_role </td>
+      <td class="lines"> Displays SDCs in an editable select list. The syntax example 
+        at the left shows the Role SDC. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> yesno </td>
+      <td class="lines"> yesno </td>
+      <td class="lines"> Displays a select list containing 'Yes' and 'No'. This 
+        returns a value of Y or N depending on the item selected. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> absreldate </td>
+      <td class="lines"> absreldate </td>
+      <td class="lines"> Values for Absolute and Relative dates, entered according 
+        to <a href="#RelativeDateandTime">Relative Date and Time Syntax Standards</a>.&#160;These 
+        values are passed into the Action as displayed in the select list. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> file_ </td>
+      <td class="lines"> file_ </td>
+      <td class="lines"> Displays a file selection dialog. &#160;Selecting a file 
+        assigns the complete file path to the property. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> rgb </td>
+      <td class="lines"> rgb </td>
+      <td class="lines"> Displays a color selection dialog box. &#160;After selecting 
+        a color, a color number is assign to the property after the Action is processed. 
+        The color number is the rgb long value.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> stringpassword </td>
+      <td class="lines"> stringpassword </td>
+      <td class="lines"> Opens a password dialog in which a user enters a password. 
+        &#160;The value is encrypted when stored. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> list_<i>{ItemList}</i></td>
+      <td class="lines"> list_Item1;Item2 </td>
+      <td class="lines"> Dispays a list of items.&#160;Use a semicolon to separate 
+        each item. The syntax example at the left displays a select list containing 
+        Item1 and Item2. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading"> elist_<i>{ItemList}</i></td>
+      <td class="lines"> elist_Item1;Item2 </td>
+      <td class="lines"> Displays an editable list of items.&#160;Use a semicolon 
+        to separate each item.&#160;The syntax example at the left displays a select 
+        list containing Item1 and Item2. </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading">reftype_</td>
+      <td class="lines">reftype_color</td>
+      <td class="lines">Displays Reference Types in a read-only select list. The 
+        syntax example at the left shows the color Reference Type.</td>
+    </tr>
+    <tr align="left" valign="top">
+      <td class="rowheading">ereftype</td>
+      <td class="lines">reftype_hue</td>
+      <td class="lines">Displays Reference Types in an editable select list. The 
+        syntax example at the left shows the hue Reference Type.</td>
+    </tr>
+  </tbody>
+</table>
+<p>&#160;</p>
+  <button class="top">
+  <a href="#Top" class="top">Top <img src="../images/base/arwup.gif" width="11" height="11" alt="Return to top of page" border="0"></a>
+  </button>
+<p>&#160;</p>
+</body>
+</html>

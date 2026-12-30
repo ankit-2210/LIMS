@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="Lab Admin|eForms|Form Builder">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Form Builder: Groups</title>
+        <meta name="description" content="Describes Groups in the eForms Form Builder (Group Properties and Variables)." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Form Builder: Groups</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                <tr height="27">
+                    <td class="contentcolor" width="100%">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                        </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#GroupProperties">Group Properties</a>
+                                                </p>
+                                                <p class="index2"><a href="#GroupPropertiesBehavior">Behavior</a>
+                                                </p>
+                                                <p class="index2"><a href="#GroupPropertiesValidation">Validation</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#VariablesExposedinGroupProperties">Variables 
+ Exposed in Group Properties</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#GroupObjectProperties">Group ObjectProperties</a>
+                                                </p>
+                                                <p class="index2"><a href="#ObjectsFrameContextMenusforGroups">Objects Frame Context Menus for Groups</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+        </div>
+        <p><a name="Overview"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Overview</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>A Group is a logical collection of related Fields. For example, 3 radiobuttons 
+ called "Red", "Green", and "Blue" could be put 
+ into a Group called "Color".</p>
+        <p>Fields in a Group can be anywhere on the Form (they need not be contiguous).</p>
+        <p>Like Fields, Groups have an identifier and title (used in messages), and can 
+  also have a value. You can apply validation to a Group, generate the value associated 
+  with a Group, do complex validation defined by Group properties, and conditionally 
+  hide and protect a Group.</p>
+        <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> To add/remove Groups, use the <a href="#ObjectsFrameContextMenusforGroups">Objects 
+ Frame Context Menus for Groups</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>To add/remove Fields to/from a Group, use the <a href="FormBuilder001Fields.htm#ShortcutToolbarforFields">Shortcut Toolbar for Fields</a>.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="GroupProperties"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Group Properties</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>These define properties of the Group selected in the Editing frame or Objects 
+ frame.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GroupPropertiesBehavior"></a>Behavior</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Property</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a name="BehaviorGroupId"></a>Id</td>
+                <td class="lines"> Identifier of the Group. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">title</td>
+                <td class="lines"> Alias for the Group Id. When you are providing feedback 
+ to the user, the Group Id is not friendly, so this is something they can 
+ understand.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Readonly</td>
+                <td class="lines" rowspan="2">Can be used to configure the Group as visible/invisible 
+ or readonly/readwrite based on entries made for other Form Objects. For 
+ example, "This Group is readwrite only if another Group is readonly.<b><span style="color: #0000FF;"> </span></b><b></b><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td><p style="margin-top: 0em;margin-bottom: 0.2em;">If a Group is readonly, 
+ all fields in the Group are readonly. If a Group is visible, all 
+ fields in the Group are visible.</p></td></tr><tr align="left" valign="top"><td>•</td><td>When a Group is hidden, all Fields in the Group are hidden. </td></tr><tr align="left" valign="top"><td>•</td><td>When a Group is disabled (readonly), all Fields in the group are 
+ disabled. </td></tr><tr align="left" valign="top"><td>•</td><td>Any Labels associated with a Field are also affected.</td></tr></table><p>Values can be "Y", "N", or a Groovy expression. For 
+ example, assume the smoker field is a checkbox with values of "Y" 
+ or "N". The Group visibility or protection could be based on 
+ whether or not the checkbox is checked, e.g.,</p><p class="code1">fields.smoker == "Y" ? "Y" : "N"</p><p style="margin-left: 4em;">or simply</p><p class="code1">fields.smoker</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Visible</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Value Rule</td>
+                <td class="lines"> Groovy expression that defines a rule to represent the 
+ value of that Group. You can then use this "Group value" during 
+ Form processing. 
+      <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td><input type="checkbox" /></td><td><p>Red</p></td><td width="10">&#160;</td><td rowspan="3"> For example, a Group of three checkboxes can be put 
+ into a Group. 
+            <p> The Value Rule can do things such as return the semicolon-separated 
+ list of values, i.e., </p><p>Red;Green;Blue</p></td></tr><tr align="left" valign="top"><td><input type="checkbox" /></td><td><p>Green</p></td><td>&#160;</td></tr><tr align="left" valign="top"><td><input type="checkbox" /></td><td><p>Blue</p></td><td>&#160;</td></tr></table><p>Value Rule provides access to:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Group Field values via fields Map</td></tr><tr align="left" valign="top"><td>•</td><td>Group members via members List</td></tr><tr align="left" valign="top"><td>•</td><td>Group properties and functions via group object</td></tr><tr align="left" valign="top"><td>•</td><td>Connection values via user Map</td></tr><tr align="left" valign="top"><td>•</td><td>The database (read-only)</td></tr><tr align="left" valign="top"><td>•</td><td><a name="PRODUCT_NAME"></a>LabVantage Java API accessors in sapphire.accessor</td></tr></table><p>The Group value...</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Is stored with the field values in the DocumentField table.</td></tr><tr align="left" valign="top"><td>•</td><td>Is always a String</td></tr><tr align="left" valign="top"><td>•</td><td>Can be used in validation expressions.</td></tr></table><p>Examples:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> To concatenate the Field values of the Group: 
+            <p class="code1">fields.alkalimetals + ";" + fields.appearance 
+ + ";" + fields.assay</p></td></tr><tr align="left" valign="top"><td>•</td><td><p style="margin-top: 0em;margin-bottom: 0.2em;">To return a semicolon 
+ separated list of the Field values in the Group:</p><p class="code1">group.valueList()</p><p style="margin-top: 0.5em;margin-bottom: 0.2em;">Those who require 
+ a comma separator can use:</p><p class="code1">group.valueList( "," )</p></td></tr><tr align="left" valign="top"><td>•</td><td><p style="margin-top: 0em;margin-bottom: 0.2em;">To return the a list 
+ of custom attributes for checkboxes that are selected in the Group:</p><p class="code1">group.attributeList( "workitemid" )</p></td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="GroupPropertiesValidation"></a>Validation</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>You can use Groovy to return various operations that define "pass" 
+ conditions and return error messages. This actually reads from the database, 
+ but cannot update the database.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><b>Property</b>
+                </td>
+                <td class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Simple Validation</td>
+                <td class="lines"> Allows enforcement of rules for Fields in a Group, such 
+ as "at least 1 Field in the Group must have an value entered" 
+ or "only 2 checkboxes must be checked". You can define multiple 
+ validation rules and specify that a message be returned and displayed in 
+ the <a href="eFormManager.htm#ReviewPanel">eForm Manager Review Panel</a>. 
+      <table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB"><b>NOTE:</b></td><td>The combined length of all Field entries in the Group must be less 
+ than 100 characters.</td></tr></table><p>You can use "Declarative Validations" or (for custom functionality) 
+ Script Validation (below), which lets you use Groovy expressions.</p><p><img src="../../images/forms/draft_images/groupvalidation.png" width="362" height="115" /></p><p>Declarative Group Validation is not executed "live" during 
+ data entry; it is executed only in response to a document operation (such 
+ as Check, Draft, Submit).</p><p>Declarative Group Validation is done through the interface shown above. 
+ Examples:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td><p style="margin-top: 0em;margin-bottom: 0.2em;">Checked Count = 1, 
+ Greater than or equal to:<br />
+              This means at least 1 checkbox must be checked.</p></td></tr><tr align="left" valign="top"><td>•</td><td>Group Value= Appearance, no operator specified:<br />
+            This means that one of the selected values must be "Appearance".</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td> "Value1" and "Value2" can be a Groovy expression. 
+ This lets you do things such as reference other Fields as part of 
+ the value, e.g., "value is greater than fields.fielda". 
+ Examples: 
+            <p class="code1">Value &gt; $G{fields.dob}<br />
+              Length &gt;= $G{fields.autoreceive=="Y" ? 10:0} and &lt;= 
+ 2</p></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td> "Entered Count" and "Checked Count" can be 
+ a Groovy expression, e.g., 
+            <p class="code1">EnteredCount &gt; $G{fields.maxentries}</p></td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines" colspan="2">Operation</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Entered Count</td><td class="lines">Number of Fields in the Group that have a value entered.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Checked Count</td><td class="lines">Number of checkboxes that are checked in the Group.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Group Value</td><td class="lines">Value of the Group.</td></tr></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tr><td colspan="4" class="lines" bgcolor="#EBEBEB">Entered Count and Checked 
+ Count</td></tr><tr><td colspan="4" class="lines">Example:</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#EBEBEB">Operator</td><td class="lines" bgcolor="#EBEBEB">Value 1</td><td class="lines" bgcolor="#EBEBEB">Value 2</td><td class="lines" bgcolor="#EBEBEB">Entered value and number of checkboxes 
+ checked must be...</td></tr><tr align="left" valign="top"><td class="lines">Greater Than</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">&gt;20</td></tr><tr align="left" valign="top"><td class="lines">Less Than</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">&lt;20</td></tr><tr align="left" valign="top"><td class="lines">Equal To</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">=20</td></tr><tr align="left" valign="top"><td class="lines">Greater Than or Equal To</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">&gt; or = 20</td></tr><tr align="left" valign="top"><td class="lines">Less Than or Equal To</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">&lt; or = 20</td></tr><tr align="left" valign="top"><td class="lines">Not Equal To</td><td class="lines">20</td><td class="lines" bgcolor="#EBEBEB">&#160;</td><td class="lines">not equal to 20</td></tr><tr align="left" valign="top"><td class="lines">Inclusive Between</td><td class="lines">20</td><td class="lines">20</td><td class="lines">10&lt;=x&lt;=20</td></tr><tr align="left" valign="top"><td class="lines">Exclusive Between</td><td class="lines">20</td><td class="lines">20</td><td class="lines">10&lt;x&lt;20</td></tr><tr align="left" valign="top"><td class="lines">Inclusive Outside</td><td class="lines">20</td><td class="lines">20</td><td class="lines">x&lt;=10 or x&gt;=20</td></tr><tr align="left" valign="top"><td class="lines">Exclusive Outside</td><td class="lines">20</td><td class="lines">20</td><td class="lines">x&lt;10 or x&gt;20</td></tr><tr align="left" valign="top"><td class="lines">Contains</td><td class="lines" colspan="3">Semicolon-delimited list of values matching 
+ criteria.</td></tr></table><table style="margin-left: 1em;" border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td class="lines" colspan="3" bgcolor="#EBEBEB">Value and Operator: 
+ Example of Group Value</td></tr><tr align="left" valign="top"><td class="lines" bgcolor="#EBEBEB">Operator</td><td class="lines" bgcolor="#EBEBEB">Group Value</td><td class="lines" bgcolor="#EBEBEB">The Group must contain one of these 
+ values:</td></tr><tr align="left" valign="top"><td class="lines">Contains</td><td class="lines">Red;Green;Blue</td><td class="lines">Red;Green;Blue</td></tr></table><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Error Message</td><td class="lines"> Message to display following validation failure. 
+ The message accepts the tokens groupid, title, groupvalue, operation, 
+ operator, value1 and value2. For example: 
+            <p style="margin-left: 1em;">Group value [groupvalue] is invalid for 
+ group [groupid]</p><p style="margin-left: 1em;">returns</p><p style="margin-left: 1em;">Group value Yellow;Orange;Violet is invalid 
+ for group Colors</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Script Validation</td>
+                <td class="lines"> Groovy expression that returns various operations to define 
+ a Pass Condition (below). 
+      <p>Groovy Group validation is not executed "live" during data 
+ entry; it is executed only in response to a document operation (such as 
+ Check, Draft, Submit).</p><p>Groovy Script provides access to</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Field values via fields Map</td></tr><tr align="left" valign="top"><td>•</td><td>Group Field values via groupfields Map</td></tr><tr align="left" valign="top"><td>•</td><td>Group members via members List</td></tr><tr align="left" valign="top"><td>•</td><td>Connection values via user Map</td></tr><tr align="left" valign="top"><td>•</td><td>The database (read-only)</td></tr><tr align="left" valign="top"><td>•</td><td><a name="PRODUCT_NAME"></a>LabVantage Java API accessors in sapphire.accessor</td></tr></table><p>The return value is used as a comparison to the Pass Condition.</p><p>Example:</p><p class="code1">def list = new StringBuffer()</p><p class="code1">members.each {</p><p class="code2"> field -&gt; list.append( field.value )</p><p class="code1">}</p><p class="code1">return list.length() &gt; 50 ? false : true</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Pass Condition</td>
+                <td class="lines">Groovy expression that defines the "pass" condition. 
+ The validation fails and the Message is generated if the return value from 
+ the script does not equal the Pass Condition.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Message</td>
+                <td class="lines"> Error message to return from the Groovy expression. You 
+ can use these tokens in messages: fieldid, title, groupvalue. Example: 
+      <p style="margin-left: 1em;">Group value [groupvalue] is invalid for group 
+ [groupid] </p><p style="margin-left: 2em;">returns</p><p style="margin-left: 1em;">Group value a;b;c is invalid for group Tests</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Enabled</td>
+                <td class="lines">Enables/disables Group validation. Unlike Field validation, 
+ this property is not Groovy-based.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="VariablesExposedinGroupProperties"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        VariablesExposedinGroupProperties</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>These variables are exposed when evaluating Group properties.</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Variable</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB"> fields</td>
+                <td class="lines"> Map containing the fields of the Group.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">group</td>
+                <td class="lines">
+                    <p style="margin-top: 0em;margin-bottom: 0.5em;">Group object that provides 
+ some API utilities for the current group, e.g.,</p>
+                    <p class="code1"> group.attributeList( "workitem" )</p>
+                    <p> See Note 1 below.</p>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">members</td>
+                <td class="lines">List of the fields in the Group.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">user</td>
+                <td class="lines"> Map containing string values of the connection details. 
+ For example, user.sysuserid is the current user.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">logger</td>
+                <td class="lines"> Logger object for logging to sapphire.log. These log entries 
+ are also maintained and returned from the script, and ultimately saved in 
+ the ProcessingLog column of the SDIDocument table. See Note 2 below.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB">database</td>
+                <td class="lines"> DBRead object that provides readonly access to the database. 
+ See Note 3 below.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines" bgcolor="#EBEBEB"> actionProcessor 
+      <p>queryProcessor</p><p>sdcProcessor</p></td>
+                <td class="lines">
+                    <p style="margin-top: 0em;margin-bottom: 0.5em;">Standard <a name="PRODUCT_NAME"></a>LabVantage Java 
+ Public API Accessors (see Note 4 below). Example:</p>
+                    <p style="margin-left: 1em;" class="code1">DataSet projects = queryProcessor.getSQLDataSet("select 
+ * from s_project " )</p>
+                    <p>Note that there are shorthands for a number of the common methods. Here 
+ are some examples: </p>
+                    <table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td> actionProcessor.processAction( actionid, version, props ) can be 
+ written as just processAction( actionid, props )</td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td>•</td>
+                            <td>queryProcessor.getSQLDataSet( sql ) can be written as getSQLDataSet( 
+ sql )</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>When evaluating Group Properties:</p>
+        <table style="margin-top: 0em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">1.</td>
+                <td> The "group" variable is not exposed when evaluating Script 
+ Validation properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2.</td>
+                <td>The "logger" variable is exposed only when evaluating Script 
+ Validation properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3.</td>
+                <td>The "database" variable is exposed only when evaluating Script 
+ Validation properties.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4.</td>
+                <td>The accessor variables are exposed only when evaluating Script Validation 
+ properties.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p><a name="GroupObjectProperties"></a>
+        </p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Group Object Properties</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ObjectsFrameContextMenusforGroups"></a>Objects Frame Context Menus for Groups</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Groups shown in the the Objects Frame have Context Menus that perform operations 
+ on the Group.</p>
+        <p>Right-click "Groups":</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Menu Item</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Expand</td>
+                <td class="lines" rowspan="2">Expand/collapse (if any Groups exist) </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Collapse</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Add Group</td>
+                <td class="lines">Adds a Group.</td>
+            </tr>
+        </table>
+        <p>Right-click a Group:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Menu Item</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Expand</td>
+                <td class="lines" rowspan="2">Expand/collapse (if any items in the Group) 
+      </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Collapse</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Remove Group</td>
+                <td class="lines">Removes the Group.</td>
+            </tr>
+        </table>
+        <p>Right-click a Field in a Group:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top">
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Menu Item</b>
+                </td>
+                <td class="linesblk" bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Remove from Group</td>
+                <td class="lines">Removes the Field from the Group. </td>
+            </tr>
+        </table>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

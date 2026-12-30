@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Page Types">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: AttachmentManager Page Type [DEPRECATED]</title>
+        <meta name="description" content="Properties and options available when creating or modifying Attachment Manager pages." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        AttachmentManager Page Type</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tbody>
+                <tr align="left" valign="top">
+                    <td bgcolor="#dcdcdc" class="linesblk"><b>NOTE:</b>
+                    </td>
+                    <td class="lines">Beginning with LabVantage 8.3.0, functionality provided 
+      by the AttachmentManager Page Type has been superseded by a new implementation 
+      uses the <a href="../wpd05/attachmentElement.htm">attachment Element</a>. 
+      See <a href="../maint/attachments.htm">Attachments</a> for details.</td>
+                </tr>
+            </tbody>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="550">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <p style="margin-bottom: 0em;margin-left: 1em;"><span style="color: #0000FF;"><b>AttachmentManager Page Type</b></span>
+        </p>
+        <table style="margin-top: 0em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#Overview">Overview</a>
+                                </p>
+                                <p class="index2"><a href="#Description">Description</a>
+                                </p>
+                                <p class="index2"><a href="#RequiredElements">RequiredElements</a>
+                                </p>
+                                <p class="index2"><a href="#OptionalElements">OptionalElements</a>
+                                </p>
+                                <p class="index2"><a href="#Example">Example</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#Properties">Properties</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#AttachmentstoMaintenanceFormPages">Attachments 
+ to Maintenance Form Pages</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td>
+                                <p class="index1"><a href="#AttachmentstoDataSetandDataItemSDCs">Attachments 
+ to DataSet and DataItem SDCs</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="15">&#160; </td>
+                <td>
+                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td class="index1">
+                                <p class="index1"><a href="#RequestControllerCommand">Request Controller 
+ Command</a>
+                                </p>
+                                <p class="index2"><a href="#AddingAttachments">Adding Attachments</a>
+                                </p>
+                                <p class="index2"><a href="#EditingAttachments">Editing Attachments</a>
+                                </p>
+                                <p class="index2"><a href="#DeletingAttachments">Deleting Attachments</a>
+                                </p>
+                                <p class="index2"><a href="#ViewingandDownloadingAttachments">Viewing 
+ and Downloading Attachments</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <tr align="left" valign="top">
+                            <td width="15">
+                                <table class="squarebullet">
+                                    <tr>
+                                        <td />
+                                    </tr>
+                                </table>
+                            </td>
+                            <td class="index1">
+                                <p class="index1"><a href="#FileLocationsPolicy">File Locations Policy</a>
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Overview"></a>Overview</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="Description"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The AttachmentManager Page Type:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Performs operations defined by all <a href="#AttachmentTypes">Attachment 
+ Types</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Manages DataSet and DataItem <a href="../../concepts/concepts_sdcs.htm#OverviewofSDCTypes" target="_blank">Definition 
+ SDCs</a>, with detail Element support in both MaintenanceForm and SuperDataEntry 
+ pages.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Can be driven by a <a href="#RequestControllerCommand">Request Controller command</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Is not associated with any specific SDC (accepts SDC and SDI keys as inputs).</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="RequiredElements"></a>Required 
+ Elements</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The AttachmentManager Page Type requires the following Element:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td><a href="../wpd05/advancedtoolbarElement.htm">advancedtoolbar</a>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="OptionalElements"></a>Optional 
+ Elements</h2>
+                </td>
+            </tr>
+        </table>
+        <p>None.</p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="Example"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <p>See <a href="../maint/attachments.htm">Attachments</a>.&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Properties"></a>AttachmentManager 
+ Page Type Properties</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="140"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">title</td>
+                <td>Text displayed as the title of the page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Tab title</td>
+                <td> 
+      Text displayed on the attachment tab.
+      <p>This accepts the tokens [sdcid], [keyid1], [keyid2], [keyid3], [desccol], 
+ and [rowcount]. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Show Primary Tab</td>
+                <td>Yes/No shows/hides the primary key and description tab at the top of 
+ the form.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Allow Edit</td>
+                <td> Yes/No allows/prevents client-side editing of the attachments. 
+      <p>Use this to disable the edit icon if editing is not possible due to browser 
+ constraints.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">View Only</td>
+                <td>Yes renders a read-only form. All editing, adding, and removing capability 
+ is disabled.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><s>Can Re-store Attachments</s>
+                </td>
+                <td> Deprecated. Select N if you do not wish to allow users to repeat upload and store and store on saved attachments. Attachment Types, "Content Editable" overrides this property. If "Content Editable" is not set then only LIMS will honor this property.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">SDC</td>
+                <td>The primary SDC on which the attachment is made.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Buttons</td>
+                <td> Inserts buttons and specifies their overall functionality. The AttachmentManager 
+ Page Type has a attachment API in the attachmentManager JavaScript object. 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td width="120"> Text</td><td>Text displayed on the button.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td width="120"> Function</td><td> JavaScript function to execute in response to an onClick event.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td width="120">Image</td><td>Image displayed on the button.</td></tr><tr align="left" valign="top" bgcolor="#FFFFFF"><td width="120">Tip</td><td>Help text displayed on mouseover.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5">Button Position</td>
+                <td>Position of the buttons relative to the form.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5">Columns</td>
+                <td> Specifies attributes of additional custom columns to show on the grid. 
+ You can save them if they are part of the SDIAttachment table. 
+      <p>Core columns are defined and locked. Certain properties on Core columns 
+ will be overridden by the page if they are changed.</p><p>All Core columns are required for the page to function. However, the 
+ Description, Attachment Number, and Type columns can be hidden.</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Column Id</td><td>Identifier of the SDI column to be displayed in the form or grid.</td></tr><tr align="left" valign="top"><td width="120"> title</td><td>Text displayed to identify the Column Id.</td></tr><tr align="left" valign="top"><td width="120"> Mode</td><td> Specifies how the input form control (generated HTML input tag) 
+ works. For descriptions, see the <a href="../wpd05/maintElement.htm#MaintElementColumnProperty">Column 
+ property for the maint Element</a>.</td></tr><tr align="left" valign="top"><td width="120">Display Value</td><td>Values displayed in place of the corresponding retrieved values. 
+ Separate each with a semicolon. For example, if you retrieve values 
+ from the createby column, you could specify JDrake=JD. All values 
+ retrieved as JDrake would then be displayed as JD. This works only 
+ if you replace the entire retrieved string (it does not work on partial 
+ strings).</td></tr><tr align="left" valign="top"><td width="120">Dropdown RefType</td><td>If the Column Mode property is dropdownlist, this is the identifier 
+ of the Reference Type defining the selectable values.</td></tr><tr align="left" valign="top"><td width="120">Dropdown SQL</td><td> SQL script that retrieves data when the Column Mode property (above) 
+ is set to dropdownlist. If two columns are selected, the first column 
+ is used as the actual data, and the second column is used as the Display 
+ Value. 
+            <p>For example, if you setup a <b>sampledesc</b> column in <b>dropdownlist</b> 
+              mode, then specify the <b>DropdownSQL</b> script</p><p class="code1">select s_productid, productdesc from s_product</p><p>the maint Element should render a dropdown list of <b>productdesc</b> 
+              for the <b>sampledesc</b> field. If the query is</p><p class="code1">select s_productid from s_product</p><p>the Element should render a list of Product SDIs.</p></td></tr><tr align="left" valign="top"><td width="120">Events</td><td>JavaScript function to execute in response to an event occurring 
+ on the form control: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+ in the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Event</td><td>DHTML event that executes the JavaScript function.</td></tr><tr align="left" valign="top"><td width="120">JavaScript</td><td>JavaScript function to execute in response to the event. Your 
+ function can be in a *.js file referenced from the page, or 
+ in the page itself.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Column Width</td><td>Width of the column.</td></tr><tr align="left" valign="top"><td width="120">style Class</td><td>Class in the CSS defined for the Layout. The default CSS is WEB-CORE/stylesheets/sapphire.css.</td></tr><tr align="left" valign="top"><td width="120">Mandatory</td><td>"Yes" makes this a mandatory field.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5"><a name="AttachmentTypes"></a>Attachment Types</td>
+                <td> Defines the Attachment Types that will be handled by the page. If none 
+      are specified, the page will work with all Attachment Types. 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Allowed Type</td><td> Type of Attachment (see <a href="../maint/attachments.htm">Attachments</a> 
+            for more information). 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Upload and Store</td><td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Opens a client-side browse window.</td></tr><tr align="left" valign="top"><td>•</td><td>When saved, uploads the file from the client to the 
+                        server's memory, then saves the file in the database (SDIAttachment 
+                        table).</td></tr><tr align="left" valign="top"><td>•</td><td>No files are stored on the server.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Reference</td><td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Opens a server-side browse window.</td></tr><tr align="left" valign="top"><td>•</td><td>When saved, checks that the server can see the file. 
+                        If so, stores a pointer/reference to the file.</td></tr><tr align="left" valign="top"><td>•</td><td>No files are stored on the server or in the database.</td></tr><tr align="left" valign="top"><td>•</td><td>If the referenced file changes (or is deleted), the 
+                        Attachment is changed.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Upload and Reference</td><td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Opens a client-side browse window.</td></tr><tr align="left" valign="top"><td>•</td><td>When saved, uploads the file from the client to the 
+                        designated upload directory on the server. A pointer/reference 
+                        to this file is then placed in the database.</td></tr><tr align="left" valign="top"><td>•</td><td>The file is stored on the server (or in a location accessible 
+                        to the server). </td></tr><tr align="left" valign="top"><td>•</td><td>No files are stored in the database.</td></tr><tr align="left" valign="top"><td>•</td><td>Changes to the file on the client will not affect the 
+                        referenced file, but changes to the file in the upload 
+                        directory will.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Store</td><td><table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>Opens a server-side browse window.</td></tr><tr align="left" valign="top"><td>•</td><td>When saved, stores the file in the database.</td></tr><tr align="left" valign="top"><td>•</td><td>No files are uploaded from the client.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">URL</td><td>Attaches a URL to the SDI. You can choose between an external 
+                  URL or LabVantage URL that redirects to a LabVantage page. </td></tr><tr align="left" valign="top"><td width="120">Plain Text</td><td>Attaches plain text (*.txt) to the SDI.</td></tr><tr align="left" valign="top"><td width="120">Linked Reference</td><td>Creates a pointer to an Attachment in another SDI. No physical 
+                  Attachment is added to the current SDI. The pointer can also 
+                  refer to another Linked Reference for another SDI to provide 
+                  a multi-level Linked Reference. These Attachments are not editable.</td></tr><tr align="left" valign="top"><td>Rich Text</td><td>Attaches rich text (*.txt) to the SDI.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Content Editable</td><td>Yes/No enables/disables editing of the Attachment contents for the 
+            selected "Allowed Type" if the Allowed Type is editable 
+            (see <a href="../maint/attachments.htm">Attachments</a> for more information). 
+            This affects onlyu the Attachment contents. Other fields (such as 
+            Description and Attachment Class) will be editable.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5">Show Inner Vertical Scrollbar</td>
+                <td>"Yes" shows a scrollbar in the inner frame. This allows scrolling 
+ of the Attachments section without losing the advancedtoolbar.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5">Show Disabled Buttons as Grey</td>
+                <td>"Yes" greys-out unavailable or disabled buttons (rather than 
+ hiding them).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="140" bgcolor="#F5F5F5">Overwrite of Uploaded File</td>
+                <td> Action taken before overwriting files that already exist: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Prompt (default)</td><td>Prompt for confirmation before overwriting (default).</td></tr><tr align="left" valign="top"><td width="120">Allow</td><td>Allow files to be overwritten without prompting.</td></tr><tr align="left" valign="top"><td width="120">Not Allow</td><td>Do not allow files to be overwritten. A message indicates that the 
+ file already exists.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentstoMaintenanceFormPages"></a>Attachments to Maintenance Form Pages</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The OOB AttachmentManager Page Type is integrated into the OOB implementation 
+ of Attachment management for the Sample SDC. This can be reached by clicking 
+ the "Attachments" detail link in the sidebar when on the Sample List 
+ or Maintenance page. See <a href="../maint/attachments.htm">Attachments</a> 
+  for a functional description of the Attachment Manager OOB page implementation.</p>
+        <p>&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="AttachmentstoDataSetandDataItemSDCs"></a>Attachments to DataSet and DataItem SDCs</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DSDIOverview"></a>Overview</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>Key columns in the SDIData table (SDIDataId) and the SDIDataItem table (SDIDataItemId) 
+ can be used as the KeyId1 for the Attachment. Because the DataSet and DataItem 
+ SDCs are <a href="../../concepts/concepts_sdcs.htm#OverviewofSDCTypes" target="_blank">Definition 
+ SDCs</a> (rather than Core or System), these keys allow each SDC to be used 
+ with Attachments. These keys are automatically updated... either by the update 
+ trigger, or (in edit mode only) when the Attachment Manager detects that no 
+ key is present.</p>
+            <p>To make this mechanism more generic, the SDC table contains an SDIKeyId column. 
+ This value is used as the SDC's KeyId1 column if a KeyId1 column is not present. 
+ The keycol1 property of the SDCProcessor.class thereby has the SDIKeyId1 column 
+ for both Dataset and DataItem SDCs. Currently, <a name="PRODUCT_NAME"></a>LabVantage code allows only these 
+ two SDCs to use of this feature.</p>
+            <p>The Attachment Manager mechanism knows when it is editing DataSet and DataItem 
+ (Definition) SDCs. As such, it uses the additional Parameter List information 
+ provided by these SDCs.</p>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataSets"></a>Data Sets</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When opening an Attachment Manager page, you can pass in SDCId, KeyId1, 
+ KeyIid2, KeyId3, ParamListId, ParamListVersionIid, VariantId and Dataset 
+ for the Data Set. The Attachment Manager looks up the real KeyId values 
+ from SDIData.SDIDataId.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>You can also pass in the SDIData.SDIDataId value if you do not want the 
+ Attachment Manager to find it.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>If the value of SDIData.SDIDataId is null, the column is populated on 
+ edit/manage of the Attachment.</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DataItems"></a>Data Items</b>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When opening an Attachment Manager page, you can pass in SDCId, KeyId1, 
+ KeyIid2, KeyId3, ParamListId, ParamListVersionIid, VariantId, Dataset, ParamId, 
+ ParamTypeId, and ReplicateId for the Data Item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>As with Data Sets, you can also provide the SDIDataItem.SDIDataItemId 
+ value if you do not want the Attachment Manager to find it (perform an extra 
+ select).</td>
+            </tr>
+        </table>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DirectPass"></a>Direct Pass</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>Also note that the Attachment Manager mechanism will work with Data Set and 
+ Data Item SDCs if (like any other SDC) you directly pass in the real SDC (DataSet 
+ or DataItem) and the real values from SDIData.SDIDataId or SDIDataItem.SDIDataItemId.</p>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="SuperDataEntryPages"></a>Data 
+      Entry Pages</b> </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p>The Attachment Manager mechanism is integrated into the <a href="../../elims/tests/gwtdataentrypages.htm">Data 
+    Entry pages</a> as the detail tabs for Data Sets and Data Items. These tabs 
+    show a read-only grid of Attachments. Clicking the "Manage" button opens the 
+    Attachment Manager page in edit mode. Editing this page refreshes the read-only 
+    grid in the original detail tab.</p>
+        </div>
+        <p>&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="RequestControllerCommand"></a>Request Controller Command</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The "attachment" command for the <a href="../reqcont.htm">Request 
+ Controller</a> servlet can be used to drive the AttachmentManager Page Type:</p>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="AddingAttachments"></a>Adding Attachments</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p><b>Command</b>
+            </p>
+            <p style="margin-left: 1em;" class="code1">rc?command=attachment&amp;mode=Add</p>
+            <p><b>Associated Parameter-Value Pairs</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="80" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><b>Value</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">sdcid</td>
+                    <td class="lines">Identifier of the SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">keyid1<br />
+        keyid2<br />
+        keyid3 </td>
+                    <td class="lines">Identifiers of the SDI keys.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">type</td>
+                    <td class="lines"> Attachment Type: 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Value</b></td><td class="linesblk"><b>Attachment Type</b></td></tr><tr align="left" valign="top"><td class="lines">S</td><td class="lines">Upload and Store</td></tr><tr align="left" valign="top"><td class="lines">R</td><td class="lines">Reference</td></tr><tr align="left" valign="top"><td class="lines">U</td><td class="lines">Upload and Reference</td></tr><tr align="left" valign="top"><td class="lines">F</td><td class="lines">Store</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">filename</td>
+                    <td class="lines">Name of the file to be stored or referenced.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">file1</td>
+                    <td class="lines">Binary file (if in multipart request).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">uploaddir</td>
+                    <td class="lines">Destination directory for upload.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">maxsize</td>
+                    <td class="lines">Maximum upload size allowed.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">description</td>
+                    <td class="lines">Text description of the attachment.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">colid</td>
+                    <td class="lines">The parameter "colid" can be any other column 
+ you want to update.</td>
+                </tr>
+            </table>
+            <p><b>Comments</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If you run the command through a normal request, you can use only the 
+ properties that are not greyed-out, and you can manage only Attachments 
+ of type "Store" or "Reference"... in other words, you 
+ cannot deal with binary files.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If you are using a form and multipart request with a file input field, 
+ all properties are applicable.</td>
+                </tr>
+            </table>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="EditingAttachments"></a>Editing Attachments</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p><b>Command</b>
+            </p>
+            <p style="margin-left: 1em;" class="code1">rc?command=attachment&amp;mode=Edit</p>
+            <p><b>Associated Parameter-Value Pairs</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="80" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><b>Value</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">sdcid</td>
+                    <td class="lines">Identifier of the SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">keyid1<br />
+        keyid2<br />
+        keyid3 </td>
+                    <td class="lines">Identifiers of the SDI keys.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">attachmentnum</td>
+                    <td class="lines">Attachment number to edit.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">type</td>
+                    <td class="lines"> Attachment Type: 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Attachment Type</b></td></tr><tr align="left" valign="top"><td class="lines">S</td><td class="lines">Upload and Store</td></tr><tr align="left" valign="top"><td class="lines">R</td><td class="lines">Reference</td></tr><tr align="left" valign="top"><td class="lines">U</td><td class="lines">Upload and Reference</td></tr><tr align="left" valign="top"><td class="lines">F</td><td class="lines">Store</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">filename</td>
+                    <td class="lines">Name of the file to be re-stored or re-referenced.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">file1</td>
+                    <td class="lines">Binary file (if in multipart request).</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">uploaddir</td>
+                    <td class="lines">Destination directory for upload.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">maxsize</td>
+                    <td class="lines">Maximum upload size allowed.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">description</td>
+                    <td class="lines">Text description of the attachment.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">colid</td>
+                    <td class="lines">The parameter "colid" can be any other column 
+ you want to update.</td>
+                </tr>
+            </table>
+            <p><b>Comments</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If you run the command through a normal request, you can use only the 
+ properties that are not greyed-out, and you can manage only Attachments 
+ of type "Store" or "Reference"... in other words, 
+ you cannot deal with binary files.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td>•</td>
+                    <td>If you are using a form and multipart request with a file input field, 
+ all properties are applicable.</td>
+                </tr>
+            </table>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="DeletingAttachments"></a>Deleting Attachments</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p><b>Command</b>
+            </p>
+            <p style="margin-left: 1em;" class="code1">rc?command=attachment&amp;mode=Delete</p>
+            <p><b>Associated Parameter-Value Pairs</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="80" class="linesblk"><b>Parameter</b>
+                    </td>
+                    <td class="linesblk"><b>Value</b>
+                    </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">sdcid</td>
+                    <td class="lines">Identifier of the SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">keyid1<br />
+        keyid2<br />
+        keyid3 </td>
+                    <td class="lines">Identifiers of the SDI keys.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">attachmentnum</td>
+                    <td class="lines">Attachment number to edit.</td>
+                </tr>
+            </table>
+            <p><b>Comments</b>
+            </p>
+            <p style="margin-left: 1em;">None.</p>
+        </div>
+        <table style="margin-bottom: 0.5em;margin-top: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td style="border-top: none;border-bottom: thin;border-bottom-style: ridge;border-left: none;border-right: none;"><b><a name="ViewingandDownloadingAttachments"></a>Viewing and Downloading Attachments</b>
+                </td>
+            </tr>
+        </table>
+        <div style="margin-left: 1em;">
+            <p><b>Command</b>
+            </p>
+            <p style="margin-left: 1em;" class="code1">rc?command=attachment&amp;mode=ViewAttachment</p>
+            <p><b>Associated Parameter-Value Pairs</b>
+            </p>
+            <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2">
+                <tr align="left" valign="top" bgcolor="#DCDCDC">
+                    <td width="80" class="linesblk"><b>Parameter</b> </td>
+                    <td class="linesblk"><b>Value</b> </td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">sdcid</td>
+                    <td class="lines">Identifier of the SDC.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">keyid1<br />
+        keyid2<br />
+        keyid3 </td>
+                    <td class="lines">Identifiers of the SDI keys.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">attachmentnum</td>
+                    <td class="lines">Attachment number to edit or download.</td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">download</td>
+                    <td class="lines"> Download flag: 
+        <table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>Value</b></td><td class="linesblk" bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Y</td><td class="lines">Download the Attachment.</td></tr><tr align="left" valign="top"><td class="lines">N</td><td class="lines">View the Attachment (do not download).</td></tr></table></td>
+                </tr>
+                <tr align="left" valign="top">
+                    <td width="80" class="lines">attachmentclass</td>
+                    <td class="lines">Value of "Attachment Class" Reference Type.</td>
+                </tr>
+            </table>
+            <p><b>Comments</b>
+            </p>
+            <p style="margin-left: 1em;">None.</p>
+        </div>
+        <p>&#160;</p>
+        <table class="linesblk" style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="FileLocationsPolicy"></a>File Locations Policy</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The AttachmentManager Page Type uses the File Locations Policy (see Policy 
+ Maintenance) to store file paths:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The "Upload" node defines the upload directories.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The "Attachment" node defines shortcuts for the Attachment browse 
+ dialog.</td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" class="linesblk" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <img src="../../images/attachments/PolicyFileLocations.png" width="600" height="243" />
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160; </p>
+    </body>
+</html>

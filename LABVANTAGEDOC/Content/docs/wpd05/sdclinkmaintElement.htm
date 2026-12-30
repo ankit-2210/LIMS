@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Elements">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: sdclinkmaint Element</title>
+        <meta name="description" content="Properties and options available when creating or modifying sdclinkmaint Elements, which maintain detail, many to many and reverse foreign key links." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        sdclinkmaint Element</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="200">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><b><span style="color: #0000FF;">sdclinkmaint Element</span></b>
+                    </p>
+                    <p class="index2"><a href="#sdclinkmaintElementDescription">Description</a>
+                    </p>
+                    <p class="index2"><a href="#sdclinkmaintElementExample">Example</a>
+                    </p>
+                    <p class="index2"><a href="#sdclinkmaintElementProperties">Properties</a>
+                    </p>
+                    <p class="index2"><a href="#AddingansdclinkmaintElement">Adding an sdclinkmaint 
+        Element</a>
+                    </p>
+                    <p class="index2"><a href="#SelectColumnandRelatedFillDown">Select Column and Related Fill-Down</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="sdclinkmaintElementDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The sdclinkmaint Element maintains:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2" width="660">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Detail and many-to-many links originating from a specified SDC (referred 
+ to as the "Primary SDC").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Reverse foreign key links (foreign key links pointing to the "Primary 
+ SDC" and originating from a different SDC).</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="sdclinkmaintElementExample"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The example below is the Specification Maintenance page, which uses details 
+ from (among others) the SpecParamItems, SpecParamList, SpecLimtType, and SpecParamLimits 
+ tables. Choosing a Limit Type loads the associated details into the Parameter 
+ Limits and Parameter Details tabs.</p>
+        <p style="margin-left: 1em;"> <img src="../../images/screens/sdclinkmaintElement.png" width="615" height="591" /></p>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="sdclinkmaintElementProperties"></a>sdclinkmaint 
+ Element Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table border="1" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC"><b>Property Name</b> </td>
+                <td bgcolor="#DCDCDC"><b>Description</b> </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Primary SDC</td>
+                <td>Identifier of the Primary SDC. This is a mandatory field.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Link Definition</td>
+                <td> Defines the link: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong> Property Name </strong></td><td bgcolor="#DCDCDC"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Normal Detail and<br />
+            Many to Many Links</td><td> Defines detail (D) and many-to-many (M) links originating from 
+            the Primary SDC: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong> Property Name </strong></td><td bgcolor="#DCDCDC"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Link Id</td><td>Value of the LinkId column in the SDCLink table.</td></tr></table></td></tr><tr align="left" valign="top"><td>Reverse Foreign Key Links</td><td> Defines foreign key links pointing to the Primary SDC and originating 
+            from a different SDC ("To SDC" below): 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong> Property Name </strong></td><td bgcolor="#DCDCDC"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>To SDC</td><td>The foreign key originates from this SDC (value of the LinkSDCId 
+                  column in the SDCLink table).</td></tr><tr align="left" valign="top"><td>Link Id</td><td>Value of the LinkId column in the SDCLink table.</td></tr></table></td></tr></table><p>This is how you setup these links:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td class="linesblk" height="16" width="120" bgcolor="#DCDCDC"><b>Link 
+            Type</b></td><td height="16" class="linesblk" bgcolor="#DCDCDC"><b>Property Setup</b></td></tr><tr align="left" valign="top"><td width="120" height="16" class="lines"> Detail (D) 
+            <p>and </p><p>Many to Many (M)</p></td><td height="16" class="lines"> Set the "Primary SDC", then click "Save". 
+            <p>Set the "Link Id" for "Normal Detail and Many to Many Links". </p></td></tr><tr align="left" valign="top"><td width="120" height="16" class="lines">Foreign Key (F)</td><td height="16" class="lines"> From this Element, the F-type link defines 
+            a reverse foreign key: 
+            <p style="margin-left: 1em;">Set the "Primary SDC", but do not click 
+              Save.</p><p style="margin-left: 1em;">Set the "To SDC" for "Reverse Foreign 
+              Key Links", then click "Save".</p><p style="margin-left: 1em;">Set the "Link Id" for "Reverse Foreign 
+              Key Links".</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><strike>SDC Link Id</strike> <br />
+      (Deprecated) </td>
+                <td> Identifier of the link. This is the value of the LinkId column in the 
+      SDCLink table (detail of the SDC table). Supports only detail links. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">style</td>
+                <td>Determines if the Element is rendered as a Maintenance Form, Maintenance 
+      Grid, or a Maintenance Grid with checkbox row selection.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">View Only</td>
+                <td>Determines if the linked data are editable or read-only.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Show in Add Mode</td>
+                <td>Determines if the Element is shown when adding an SDI.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Tab</td>
+                <td> Properties of the tab that adds the detail items. In the example above, 
+      adding a Limit Type adds detail items to the Parameter Limits and Parameter 
+      Details tabs. 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong> Property Name </strong></td><td bgcolor="#DCDCDC"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Show</td><td>Yes (default) displays the Element.</td></tr><tr align="left" valign="top"><td>Text</td><td>Text displayed in the tab header.</td></tr><tr align="left" valign="top"><td>Width</td><td>Width of the tab in pixels (defaults to the size of the tab).</td></tr><tr align="left" valign="top"><td>body Width</td><td>Width of the content body (text area beneath the tab). The default 
+            is 100%.</td></tr><tr align="left" valign="top"><td>body Height</td><td>Fixed height of the content body. A scrollbar is added as required.</td></tr><tr align="left" valign="top"><td>Expandable</td><td>Yes (default) allows the tab to be expanded and collapsed. No disables 
+            this feature and the tab is always expanded.</td></tr><tr align="left" valign="top"><td>Expanded</td><td>Yes (default) initially expands the tab if Expandable property is 
+            set to Yes.</td></tr><tr align="left" valign="top"><td>Highlight</td><td>Yes (default) highlights the tab on a mouseover event. The CSS defines 
+            this.</td></tr><tr align="left" valign="top"><td>Tip</td><td>Help text to appear on mouseover.</td></tr><tr align="left" valign="top"><td>Id</td><td>Identifier of the Element (defaults to the Element name).</td></tr><tr align="left" valign="top"><td>Function</td><td>Optional JavaScript function to execute.</td></tr><tr align="left" valign="top"><td>Group</td><td>Defines a tab group. See <a href="maintElement.htm#TabGroupsandFieldGroups">Tab 
+            Groups and Field Groups</a> in the <a href="maintElement.htm">maint 
+            Element</a>.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="NewItemDetails"></a>New Item Details</td>
+                <td> Properties defining how the detail items will be added and displayed. 
+      <p>See <a href="lookupexamples.htm">Lookup Page Examples</a> for examples 
+        of how to use these properties.</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong> Property Name </strong></td><td bgcolor="#DCDCDC"><strong> Description </strong></td></tr><tr align="left" valign="top"><td>Addition Type</td><td> Determines how a new detail item will be selected: 
+            <p style="margin-left: 1em;">Add Blank Row inserts an unpopulated 
+              row.</p><p style="margin-left: 1em;">Use Lookup opens a Lookup page.</p><p>The next six properties apply if you choose Use Lookup.</p></td></tr><tr align="left" valign="top"><td>Lookup Page</td><td>Lookup page (defaults to WEB-CORE/lookup/lookup.jsp).</td></tr><tr align="left" valign="top"><td>Merge with Lookup Page</td><td> If you are using a custom Lookup page, "Yes" merges/overrides the 
+            columns and mapping with the page. 
+            <p>The default is "No".</p></td></tr><tr align="left" valign="top"><td>Lookup Callback</td><td>Optional JavaScript function to call from the Lookup page. This 
+            overrides the standard lookup return.</td></tr><tr align="left" valign="top"><td>SDC Id</td><td>Identifier of the SDC to pass to the Lookup page.</td></tr><tr align="left" valign="top"><td>Table Id</td><td>If you want to pass a table name to the Lookup page rather than 
+            an SDC, this is the identifier of the table.</td></tr><tr align="left" valign="top"><td>Multiple Select</td><td>"Yes" renders checkboxes. "No" renders radio 
+            buttons. </td></tr><tr align="left" valign="top"><td>Query Where</td><td>Query WHERE clause by which to filter the detail data.</td></tr><tr align="left" valign="top"><td>Restrictive Where</td><td>Additional where clause to further restrict data retrieval. This 
+            additional criteria is either merged with the custom Lookup page (it 
+            provided) or used on the default Lookup page.</td></tr><tr align="left" valign="top"><td><a name="LookupPageColumns"></a>Lookup Page Columns</td><td> Columns passed to the Lookup page: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong>Property Name </strong></td><td bgcolor="#DCDCDC"><strong>Description </strong></td></tr><tr align="left" valign="top"><td>Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+                  in the HTML tag.</td></tr><tr align="left" valign="top"><td height="48">Column Id</td><td height="48"> Identifier of the column. 
+                  <p>If merging with columns in a custom Lookup page, either the 
+                    Column Id or the title (below) must match the Lookup page.</p></td></tr><tr align="left" valign="top"><td>title</td><td> title displayed to identify the column. 
+                  <p>If merging with columns in a custom Lookup page, either the 
+                    title or the Column Id (above) must match the Lookup page.</p></td></tr><tr align="left" valign="top"><td><a name="LookupPageColumnsMode"></a>Mode</td><td> Specifies how the Lookup page populates <a href="#Columns">detail 
+                  columns</a>: 
+                  <table width="500" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" height="16" class="lines">Display 
+                        Only</td><td height="16" class="lines">Show the value, but do not 
+                        populate the <a href="#Columns">detail column</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Return Only</td><td class="lines">Populate the <a href="#Columns">detail 
+                        column</a>, but do not show the value.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Display and Return</td><td class="lines">Show the value and populate the <a href="#Columns">detail 
+                        column</a>.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Hidden Only</td><td class="lines">Hidden fields.</td></tr></table></td></tr><tr align="left" valign="top"><td>Display Value</td><td> Value displayed in place of the corresponding retrieved value 
+                  (see <a href="#DisplayValue">Display Value</a> below for example). 
+                  <p>Use this only if merging with a custom Lookup page. </p></td></tr><tr align="left" valign="top"><td>Pseudo Column</td><td> See <a href="#PseudoColumn">Pseudo Column</a> below for example. 
+                  <p>Use this only if merging with a custom Lookup page. </p></td></tr><tr align="left" valign="top"><td>Map to Column</td><td>If the <a href="#LookupPageColumnsMode">Mode</a> is "Return 
+                  Only" or "Display and Return", this is the identifier of the 
+                  <a href="#Columns">detail column</a> that will be popluated.</td></tr><tr align="left" valign="top"><td>Part of Unique Key</td><td> Yes filters duplicate records. 
+                  <p>If this property is not set to Yes for at least one <a href="#Columns">detail 
+                    column</a>, duplicate records can be selected.</p></td></tr></table></td></tr><tr align="left" valign="top"><td>Dialog Type</td><td>Specifies modal dialog to use: <a name="PRODUCT_NAME"></a>LabVantage 
+            dialog or the browser's dialog.</td></tr><tr align="left" valign="top"><td>Auto Add New Row</td><td>"Yes" automatically adds a new row when the page is opened 
+            and when the last row is modified.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Edit Item Details</td>
+                <td> Properties that build the Edit button for reverse foreign key links: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b> </td><td bgcolor="#DCDCDC"><b>Description</b> </td></tr><tr align="left" valign="top"><td>Edit Page</td><td>Page to open when editing an item. This is required.</td></tr><tr align="left" valign="top"><td>Edit Window</td><td>Specifies the Window for the edit page (the current browser window, 
+            a <a name="PRODUCT_NAME"></a>LabVantage dialog, or a new browser window).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Button Placement</td>
+                <td>Position of the button within the tab. If you leave this blank, buttons 
+      will not be displayed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Buttons</td>
+                <td> Properties of the buttons: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td>Show</td><td>Yes (default) shows the button.</td></tr><tr align="left" valign="top"><td>Text</td><td>Text displayed on the button.</td></tr><tr align="left" valign="top"><td>Width</td><td>Width of the button in pixels (defaults to the width of the text 
+            on the button).</td></tr><tr align="left" valign="top"><td>Function</td><td>JavaScript to execute for an onclick mouse event.</td></tr><tr align="left" valign="top"><td>Tip</td><td>Help text to display for an onmouseover button event.</td></tr><tr align="left" valign="top"><td>Image</td><td>URL of the image displayed on the button.</td></tr><tr align="left" valign="top"><td>Appearance</td><td>Options to select the appearance of the button. If you leave this 
+            blank, it defaults to standard.</td></tr><tr align="left" valign="top"><td>Margin</td><td>Margin of the button in pixels.</td></tr><tr align="left" valign="top"><td>style</td><td>Choose a style, or specify a CSS if you need to define button style 
+            using a stylesheet.</td></tr><tr align="left" valign="top"><td>Highlight</td><td>Yes (default) highlights the button on mouseover. The CSS defines 
+            this.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5"><a name="Columns"></a>Columns</td>
+                <td> Properties of the detail columns: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td><a name="ColumnId"></a>Column Id</td><td>Identifier of the column in the Primary SDC.</td></tr><tr align="left" valign="top"><td>title</td><td>title displayed as the column header.</td></tr><tr align="left" valign="top"><td><a name="Mode"></a>Mode</td><td> Specifies how the input form control (generated HTML input tag) 
+            works.
+<table style="margin-left: 1em" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#CDCDCD"><td width="100"><b>Value</b></td><td><b>Description</b></td><td><b>Designed for use with . . .</b></td></tr><tr align="left" valign="top"><td width="100">input</td><td>Equivalent to type=text attribute of HTML input tag. As an 
+                  example, this lets you use the page to add SDIs.</td><td>Inputs such as the "description" column of SDCs.</td></tr><tr align="left" valign="top"><td width="100">readonly</td><td>Equivalent to readonly attribute of HTML input tag.</td><td>All data.</td></tr><tr align="left" valign="top"><td width="100"><a name="hidden">hidden</a></td><td>Equivalent to type=hidden attribute of HTML input tag.</td><td>All data.</td></tr><tr align="left" valign="top"><td width="100">lookup</td><td>Text field with capability to open "Lookup Page" and find 
+                  a value of "string" data type.</td><td>SDC data (such as finding SDI Ids or SDC links).</td></tr><tr align="left" valign="top"><td width="100"><font color="#FF0000"></font>dropdowncombo</td><td>This is a dropdownlist (equivalent to HTML select tag that 
+                  inserts a select form control), but the field is an editable 
+                  "input" field.</td><td>Typically used for Reference Type data.</td></tr><tr align="left" valign="top"><td width="100"><a name="dropdownlist">dropdownlist</a></td><td> Equivalent to HTML select tag that inserts a select form 
+                  control. 
+                  <p>You can also use this property in conjunction with the <a href="#DropdownSQL">Dropdown 
+                    SQL</a> property (below). This lets you retrieve data resulting 
+                    from execution of a SQL script specified by the DropdownSQL 
+                    property.</p></td><td>SDC data and Reference Type data.</td></tr><tr align="left" valign="top"><td width="100">checkbox</td><td>Equivalent to type=checkbox attribute of HTML input tag.</td><td> Typically used for Reference Type data. This works the same 
+                  as it does in HTML, i.e., you need two values. Therefore, use 
+                  a Reference Type having two Reference Values. The first Reference 
+                  Value you specify is the "checked" value, the second is the 
+                  "unchecked". 
+                  <p>When using checkbox mode, set the <a href="#DisplayValue">Display 
+                    Value</a> to Y;N (or similar) if the column is not linked 
+                    to a Reference Type.</p></td></tr><tr align="left" valign="top"><td width="100">radiobutton/vertical</td><td>Equivalent to type=radio attribute of HTML input tag. This 
+                  arranges the radios vertically within the column.</td><td rowspan="2">Reference Type data, generally best for choosing 
+                  from more than two values.</td></tr><tr align="left" valign="top"><td width="100">radiobutton/horizontal</td><td>Equivalent to type=radio attribute of HTML input tag. This 
+                  arranges the radios horizontally within the column.</td></tr><tr align="left" valign="top"><td width="100">datelookup</td><td>Date field with capability to open a search window and find 
+                  a value of "date" data type.</td><td> LabVantage "date" data type. 
+                  <p>Also see the <a href="#DateFormat">Date Format</a> property 
+                    (below).</p></td></tr><tr align="left" valign="top"><td width="100">password</td><td>Entry field that displays asterisks for each character you 
+                  enter.</td><td>Entering passwords.</td></tr><tr align="left" valign="top"><td width="100">inputarea</td><td>Installs multi-line text input control.</td><td>Use this when you require a multi-line input.</td></tr><tr align="left" valign="top"><td width="100">iconlookup</td><td> Installs an icon lookup.</td><td> Use this when you want to lookup an image as shown below. 
+                  <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/maint/maintelement_iconlookup_001.png" width="341" height="28" /></td></tr></table></td></tr><tr align="left" valign="top"><td width="100">displayicon</td><td> Renders an icon configured by a Reference Type.</td><td> Use this when you want to render an icon as shown below. 
+                  <table class="linesblk" style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr><td><img src="../../images/maint/maintelement_displayicon_001.png" width="341" height="28" /></td></tr></table><p> The icon is defined by the <a href="../maint/referencetypes.htm">Reference 
+                    Type</a> specified by the <a href="#DropdownorIconRefType">Dropdown 
+                    or Icon RefType</a> property.</p><p>If an icon is not configured in the Reference Type, you can 
+                    use an HTML image tag for the <a href="#DisplayValue">Display 
+                    Value</a>. </p></td></tr><tr align="left" valign="top"><td width="100">retrievedata</td><td>Retrieves the value in the column but does not render it on 
+                  the page.</td><td>Use this when you want to replace the value of another column's 
+                  property with the value of this column. 
+                  <p>For example, if you setup a samplestatus column in retrievedata 
+                    mode, then setup a pseudocolumn with the value samplestatus: 
+                    [samplestatus], you will see the actual sample status (value 
+                    represented by the [samplestatus] variable) in the pseudocolumn. 
+                    Without using retrievedata mode, the [samplestatus] variable 
+                    would not be replaced with the actual column value. </p><p> This differs from the <a href="#hidden">hidden</a> property 
+                    above... the hidden property renders the value on the page.</p></td></tr><tr align="left" valign="top"><td width="100"><font color="#FF0000"></font> default</td><td colspan="2"> Same as not choosing any of these Mode properties. 
+                  If you do not choose a Mode property (that is, leave it blank), 
+                  nodes that inherit this property will never actually be blank... 
+                  they will inherit the previous node's Mode. So, rather than 
+                  not choosing any Mode at all, choose "default". </td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="Validation"></a>Validation</td><td> Client-side validation rules for text entered into input fields. 
+            Non-conformal inputs throw an error when attempting to save. These 
+            default JavaScript functions are in WEB-CORE/elements/scripts/maint.js. 
+            <p>Checking "Mandatory" makes the input a mandatory field.</p><table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td class="linesblk"><b>Validation Type</b></td><td class="linesblk"><b>Description</b></td></tr><tr align="left" valign="top"><td class="lines">Date</td><td class="lines">LabVantage Date (D) Data Type. This also provides 
+                  options for validation on "Past date only", "Future 
+                  date only", "Today or past date only", and "Today 
+                  or future date only".</td></tr><tr align="left" valign="top"><td class="lines">Length</td><td class="lines"> Integer length of the the LabVantage String 
+                  (S) Data Type. Specify the "Length" within a "range". 
+                  Range values are inclusive. For example, a range of 6 to 12 
+                  means that the string length must be 6, 12, or any integer between.</td></tr><tr align="left" valign="top"><td class="lines"> Number</td><td class="lines" rowspan="3">LabVantage Number (N) Data Type. 
+                  Specify the length within a range as you would when specifying 
+                  a "Length" (above).</td></tr><tr align="left" valign="top"><td class="lines">Integer</td></tr><tr align="left" valign="top"><td class="lines">Decimal</td></tr></table><p>Regarding validation of Date (LabVantage Date (D) Data Type):</p><table style="margin-top: 0.5em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Date validation is enabled by default in the OOB configuration 
+                  if a column is a "Date" Data Type and no validation 
+                  is configured.</td></tr><tr align="left" valign="top"><td>•</td><td>If Date validation is set to one of the provided options, 
+                  Date validation occurs before "Length" range validation.</td></tr><tr align="left" valign="top"><td>•</td><td>Date validation handles all valid months and dates except 
+                  for differences between leap years and non-leap years. Valid 
+                  dates include Jan 31, June 30, Feb 29, etc. Invalid dates include 
+                  Jan 32, June 31, Feb 30, etc. Feb 29 in a non-leap year is treated 
+                  as valid and rolls forward to Mar 1.</td></tr><tr align="left" valign="top"><td>•</td><td>Valid Date formats include the specified default "Date" 
+                  and "Date Only" formats, any Java standard Short and 
+                  Medium date/time format combinations, and LabVantage date syntax 
+                  (such as n or n+3).</td></tr><tr align="left" valign="top"><td>•</td><td>Date validation is specific to the User's Locale.</td></tr></table><p>Regarding validation of Number/Integer/Decimal (LabVantage Number 
+              (N) Data Type):</p><table style="margin-top: 0.5em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> Number validation is enabled by default in the OOB configuration 
+                  if a column is a Number Data Type and no validation is configured. 
+                  Grouping separators are not allowed in the validation.</td></tr><tr align="left" valign="top"><td>•</td><td>Checking the "Do Not Validate" option disables validation 
+                  of the Number Data Type. This is provided to allow custom business 
+                  rules to process special numeric input.</td></tr></table><p>If you want to define your own JavaScript validation function, 
+              specify it using the Customjs function (below).</p><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines"> The maint Element has built-in client-side 
+                  validation. The following varchar fields are rejected: 
+                  <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2" width="300"><tr bgcolor="#DCDCDC" align="left" valign="top"><td class="linesblk"><b>Columns Containing<br />
+                        SDI KeyId</b></td><td class="linesblk"><b>All Other<br />
+                        Columns </b></td></tr><tr align="left" valign="top"><td class="lines">' (single quote)</td><td rowspan="6" class="lines">; (semicolon)</td></tr><tr align="left" valign="top"><td class="lines">" (double quote)</td></tr><tr align="left" valign="top"><td class="lines">\ (backslash)</td></tr><tr align="left" valign="top"><td class="lines">| (pipe)</td></tr><tr align="left" valign="top"><td class="lines">; (semicolon)</td></tr><tr align="left" valign="top"><td class="lines">[] (square brackets)</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td>Custom JS</td><td>Custom validation JavaScript function executed after form submission.</td></tr><tr align="left" valign="top"><td>Link URL</td><td> Specifies attributes of a hyperlinked column: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>HRef</td><td>URL specifying the destination of the hyperlink (page to open 
+                  when clicked).</td></tr><tr align="left" valign="top"><td>Target</td><td> Name of the window in which the child page opens in response 
+                  to an onclick (default is _self): 
+                  <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Value</b></td><td bgcolor="#DCDCDC"><b>Opens in...</b></td></tr><tr align="left" valign="top"><td>_self</td><td>Same window</td></tr><tr align="left" valign="top"><td>_parent</td><td>Caller window</td></tr><tr align="left" valign="top"><td>_blank</td><td>New window</td></tr><tr align="left" valign="top"><td>_top</td><td>Browser window</td></tr></table></td></tr><tr align="left" valign="top"><td>Tip</td><td>Help text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td>CSS Class</td><td>CSS class to use in place of the default in sapphire.css.</td></tr><tr align="left" valign="top"><td><strike>Lookup Page</strike></td><td>Deprecated.</td></tr><tr align="left" valign="top"><td>Lookup URL</td><td> Defines the Lookup page. This works only if the <a href="#Mode">Mode</a> 
+            property of the column is "lookup". 
+            <p>See <a href="lookupexamples.htm">Lookup Page Examples</a> for examples 
+              of how to use these properties. </p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>URL to which the Lookup icon is linked.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Help text displayed on mouseover.</td></tr><tr align="left" valign="top"><td width="120">SDC Id</td><td> SDC to use for a custom Lookup page. 
+                  <p>If you have specified a Lookup Page, this is ignored.</p><p>If you have not specified a Lookup Page, the SDC is obtained 
+                    from the HRef attributes.</p></td></tr><tr align="left" valign="top"><td width="120">Selector Type</td><td> Checkboxs or radio buttons. 
+                  <p>You need an Accept button to return these.</p><p>If you do not specify a value, the Lookup page uses either 
+                    the provided List page's set value, or the new List page's 
+                    defaults.</p><p>Multiple items are returned semicolon-delimited.</p></td></tr><tr align="left" valign="top"><td width="120">Restrictive Where</td><td>Optional restrictive where clause that either combines with 
+                  the provided List page's restrictive where clause, or is used 
+                  as the primary restrictive where clause on the default Lookup 
+                  page. </td></tr><tr align="left" valign="top"><td width="120">Lookup Columns</td><td> Columns that are either merged with the List page specified 
+                  by the HRef property, or (if not specified by the HRef property) 
+                  used to define a new List page: 
+                  <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>If you are overriding/merging with an existing List 
+                        page, specify the same identifier as the column on the 
+                        List page. Otherwise, this creates a new column.</td></tr><tr align="left" valign="top"><td width="120">Column Id</td><td>If merging with an existing List page, if no match can 
+                        be found for the identifier, this tries to match on a 
+                        column id. If a match is still not found, a new column 
+                        is created.</td></tr><tr align="left" valign="top"><td width="120">title</td><td>title of the column.</td></tr><tr align="left" valign="top"><td width="120">Mode</td><td>Specifies how the column is populated: 
+                        <table width="500" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#EBEBEB" height="16" class="lines">Display 
+                              Only</td><td height="16" class="lines">Show the value, but 
+                              do not populate the column.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Return Only</td><td class="lines">Populate the column, but do not 
+                              show the value.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Display and Return</td><td class="lines">Show the value and populate the 
+                              column.</td></tr><tr align="left" valign="top"><td bgcolor="#EBEBEB" class="lines">Hidden Only</td><td class="lines">Hidden fields.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Display Value</td><td>Value displayed in place of the corresponding retrieved 
+                        value (see <a href="#DisplayValue">Display Value</a> below 
+                        for example).</td></tr><tr align="left" valign="top"><td width="120">Pseudo Column</td><td>See <a href="#PseudoColumn">Pseudo Column</a> below 
+                        for example. </td></tr><tr align="left" valign="top"><td width="120">Map to Column</td><td>If you return more than one column, use this to specify 
+                        the destination of the returned values.</td></tr><tr align="left" valign="top"><td width="120">Width</td><td>Column width in pixels.</td></tr><tr align="left" valign="top"><td width="120">Searchable</td><td>Determines if the value in the Dynamic Lookup is searchable. 
+                        See <a href="lookupdynamic.htm">Dynamic Lookups</a>.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Dialog Type</td><td><a name="PRODUCT_NAME"></a>LabVantage modal dialog or the 
+                  browser's default dialog.</td></tr><tr align="left" valign="top"><td width="120">Dynamic Lookup</td><td>Enables the field for Dynamic Lookup. See <a href="lookupdynamic.htm">Dynamic 
+                  Lookups</a>.</td></tr><tr align="left" valign="top"><td width="120">Allow Create New on Dynamic Lookup</td><td> Determines if the field supports <a href="../gui/GUI.htm#QuickCreateSDI">Create 
+                  New SDI</a> functionality.</td></tr><tr align="left" valign="top"><td width="120">Create New Options</td><td> If "Allow Create New on Dynamic Lookup" is "Yes", 
+                  this defines <a href="../gui/GUI.htm#QuickCreateSDI">Create 
+                  New SDI</a> page.
+<table style="margin-left: 1em" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"> <b>Property Name</b></td><td bgcolor="#DCDCDC"> <b>Description</b> </td></tr><tr align="left" valign="top"><td width="120">Create New Text</td><td>title displayed on the page header.</td></tr><tr align="left" valign="top"><td width="120">QuickCreateSDI Page</td><td> QuickCreateSDI Page</td></tr><tr align="left" valign="top"><td width="120">Template</td><td>Optional Template to use for the page.</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td><a name="DisplayValue"></a>Display Value</td><td>Values displayed in place of the corresponding retrieved values. 
+            Separate each with a semicolon. For example, if you retrieve values 
+            from the createby column, you could specify JDrake=JD. All values 
+            retrieved as JDrake would then be displayed as JD. This works only 
+            if you replace the entire retrieved string (it does not work on partial 
+            strings).</td></tr><tr align="left" valign="top"><td><a name="PseudoColumn"></a>Pseudo Column</td><td>A pseudocolumn is a column that is rendered on the page, but does 
+            not exist in the SDC. Do not choose a database columnid when specifying 
+            a pseudocolumn. If you want to access this pseudocolumn using a JavaScript 
+            function or another pseudocolumn, specify an identifier of your own 
+            choice. 
+            <p> This value you enter can be HTML, a Variable, or an Expression 
+              (see <a href="../wpd02.htm#Variables">Variables</a>). For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+                  the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+                  columns defined by the <a href="dataentryElements.htm#DataentrygridColumnIdProperty">Column 
+                  Id</a> property. In this case, you can hide the actual column 
+                  so that only the pseudocolumn is displayed. For example, you 
+                  could specify <b>Date: [moddt]</b> to display the date and time 
+                  a Sample was last modified (such as <b>Date: 8/1/2003 15:36:24</b>), 
+                  but only if you have previously chosen <b>moddt</b> as one of 
+                  the columns to be rendered.</td></tr></table><p>This applies if no <a href="#Mode">Mode</a> is specified, or the 
+              Mode is readolny.</p></td></tr><tr align="left" valign="top"><td width="120">Column Span</td><td>Number of columns over which the current column spans (must be less 
+            than or equal to the total number of columns).</td></tr><tr align="left" valign="top"><td width="120">Size in Grid</td><td>Size of the input field when using the Maint Grid format.</td></tr><tr align="left" valign="top"><td width="120">Events</td><td>JavaScript function to execute in response to an event occurring 
+            on the form control: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+                  in the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Event</td><td>DHTML event that executes the JavaScript function. If you 
+                  specify an onChange event, see <a href="maintElement.htm#BehaviorofonChangeEventsinMaintElements">Behavior 
+                  of onChange Events in maint Elements</a>.</td></tr><tr align="left" valign="top"><td width="120">JavaScript</td><td>JavaScript function to execute in response to the event. Your 
+                  function can be in a *.js file referenced from the page, or 
+                  in the page itself.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="DateFormat"></a>Date Format</td><td> Format in which date/time is displayed, as determined by the user's 
+            Locale. For information about how <a name="PRODUCT_NAME"></a>LabVantage 
+            handles Locale, see <a href="../m18n.htm#LocaleandTimeZone">Locale 
+            and Time Zone</a> in the topic <a href="../m18n.htm">Internationalization 
+            and Localization</a>. 
+            <p>The popup calendar and all date validation routines recognize and 
+              function with the chosen format.</p><p>If you choose a format that specifies only date (without time), 
+              the time defaults to midnight in your time zone. Be advised that 
+              this could be a day earlier for a user in a different time zone.            </p></td></tr><tr align="left" valign="top"><td width="120"><a name="DropdownSQL"></a>Dropdown SQL</td><td> SQL script that retrieves data when the <a href="#Mode">Mode</a> 
+            property (above) is set to <b>dropdownlist</b>. If two columns are 
+            selected, the first column is used as the actual data, and the second 
+            column is used as the Display Value. 
+            <p>For example, if you setup a <b>sampledesc</b> column in <b>dropdownlist</b> 
+              mode, then specify the <b>DropdownSQL</b> script</p><p class="code1">select s_productid, productdesc from s_product</p><p>the maint Element should render a dropdown list of <b>productdesc</b> 
+              for the <b>sampledesc</b> field. If the query is</p><p class="code1">select s_productid from s_product</p><p>the Element should render a list of Product SDIs.</p><p>"Dynamic Dropdowns" can also be created to alter the 
+              contents of a dropdown based on the selection made in another dropdown. 
+              See <a href="maintElement.htm#DynamicDropdowns">maint Element → Dynamic Dropdowns</a>.</p></td></tr><tr align="left" valign="top"><td width="120"><a name="DropdownorIconRefType">Dropdown or Icon RefType</a></td><td> If the <a href="#Mode">Mode</a> is dropdownlist, this is the identifier 
+            of the Reference Type defining the selectable values. 
+            <table border="0" cellspacing="5" cellpadding="2"><tr><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines">Reference Values will be automatically translated 
+                  unless the "Translate Value" property (below) is explicitly 
+                  set to "No".</td></tr></table><p>If the <a href="#Mode">Mode</a> is displayicon, this is the Reference 
+              Type that defines the icon to display.</p></td></tr><tr align="left" valign="top"><td width="120">Dropdown Definition</td><td> If the <a href="#Mode">Mode</a> is dropdownlist, this retrieves 
+            data based on an SDC definition: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">SDC Id</td><td>The SDC for which data is retrieved.</td></tr><tr align="left" valign="top"><td width="120">Query From</td><td>Value of the From clause for the query.</td></tr><tr align="left" valign="top"><td width="120">Query Where</td><td>Value of the Where clause for the query.</td></tr><tr align="left" valign="top"><td width="120">Query Order By</td><td>Value of the Order By clause for the query.</td></tr><tr align="left" valign="top"><td width="120">Value Column</td><td>Actual column value.</td></tr><tr align="left" valign="top"><td width="120">Display Column</td><td>Column value displayed to users.</td></tr></table><p>"Dynamic Dropdowns" can also be created to alter the contents 
+              of a dropdown based on the selection made in another dropdown. See 
+              <a href="maintElement.htm#DynamicDropdowns">maint Element → 
+              Dynamic Dropdowns</a>.</p></td></tr><tr align="left" valign="top"><td width="120">Dynamic Dropdown</td><td> Allows a dropdown list to be generated from values of a field in 
+            another sdclinkmaint Element. 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Element Id</td><td>Identifier of the sdclinkmaint Element from which to get the 
+                  value. </td></tr><tr align="left" valign="top"><td width="120">Value Column</td><td>Column Id in the sdclinkmaint Element from which to get the 
+                  value.</td></tr><tr align="left" valign="top"><td width="120">Display Value Column</td><td>Column Id in the sdclinkmaint Element from which to get the 
+                  display value.</td></tr><tr align="left" valign="top"><td width="120">Filter</td><td> Imposes a restrictive where clause to filter the dropdown 
+                  values based on other column values. 
+                  <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Column</td><td>Column by which to filter.</td></tr><tr align="left" valign="top"><td width="120">Operator</td><td>Operator for the restrictive where clause ("is" 
+                        or "is not").</td></tr><tr align="left" valign="top"><td width="120">Value</td><td>Value of the "Column" property.</td></tr></table><p>As an example, consider the "Consumable Types" sdclinkmaint 
+                    detail in the <a href="../maint/testmethods.htm">Test Method 
+                    Maintenance page</a>. The "Linked To" dynamic dropdown 
+                    shows only Parameter Lists. This is configured as follows:</p><table style="margin-left: 1em;" border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td width="120" bgcolor="#EBEBEB" class="lines">Column</td><td class="lines">sdcid</td></tr><tr align="left" valign="top"><td width="120" bgcolor="#EBEBEB" class="lines">Operator</td><td class="lines">is</td></tr><tr align="left" valign="top"><td width="120" bgcolor="#EBEBEB" class="lines">Value</td><td class="lines">ParamList</td></tr></table></td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Translate Value</td><td>See <a href="../wpd02.htm#TranslatingProperties">Translating Properties</a> 
+            in section 2 <a href="../wpd02.htm">Properties Overview</a> for details 
+            regarding property translation. In general: 
+            <table style="margin-left: 1em" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>"Yes" translates all values in the column regardless of context.</td></tr><tr align="left" valign="top"><td>•</td><td>"No" does not translate any values.</td></tr><tr align="left" valign="top"><td>•</td><td>"No (Allow Edit Translations)" adds an icon to to 
+                  the field which (onClick) opens a Translation Maintenance page. 
+                  This is supported only for column modes input, readonly, lookup, 
+                  dropdownlist, dropdowncombo, and radiobutton.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Default Value</td><td> Default value to use when creating new SDIs. 
+            <p> If creating the new SDIs from an SDI Template, the Default Value 
+              overrides the value in the Template.</p><p> For columns accepting text input, you can specify variables such 
+              as [currentuser] (the current user). For columns accepting the date, 
+              you can specify relative date format such as <b>[today]</b> or <b>(N+3)</b>, 
+              the latter meaning "now plus 3 days".</p><p>When the Element style is set to render as a Maint Grid, the Default 
+              Values are applied to each SDI as you add rows to the grid.</p></td></tr><tr align="left" valign="top"><td width="120">Disable on Save</td><td>Sets the field to read-only after a Save operation.</td></tr><tr align="left" valign="top"><td width="120">Disable</td><td>Disables the field while preserving the original mode.</td></tr><tr align="left" valign="top"><td width="120"><a name="Group"></a>Group</td><td> Column where you want to insert a tab or field break. For example, 
+            suppose you have defined three columns... 
+            <p style="margin-left: 1em;">column A<br />
+              column B<br />
+              column C</p><p>If you want two tab groups, with columns A and B in the group and 
+              column C in the second, enter column C.</p><p>See <a href="maintElement.htm#TabGroupsandFieldGroups">Tab Groups 
+              and Field Groups</a>.</p></td></tr><tr align="left" valign="top"><td width="120">Language Direction</td><td>Determines the Language direction for this specific field. 
+            <p>"LTR" and "RTL" force this field to always 
+              be presented left-to-right or right-to-left, respectively. When 
+              set to "Default" (or left blank), the column uses the 
+              direction defined by the current User's Language.</p><p>This can be used to override the Language for fields that continue 
+              to display English text regardless of the User's Language (such 
+              as Groovy or Calculation Expressions).</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Show Progress Dialog</td>
+                <td> Yes shows a progress dialog when you add, remove, or move an item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Custom Separator</td>
+                <td>A semicolon is used by default to separate each detail Action. If you 
+      want to use a different separator, specify it here.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Data Filter</td>
+                <td> Filters data from the linked data before they are rendered: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Column Id</td><td>Column to filter.</td></tr><tr align="left" valign="top"><td width="120">Column Value</td><td>Value to filter. For example, a value of 1234 results in display 
+            of only rows with Column Id having a value of 1234.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">FK Where Clause</td>
+                <td>Optional where clause used only for reverse foreign key links.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">FK Show Templates</td>
+                <td> When set to Yes, this allows the SDI request to return SDI Templates 
+      when a reverse foreign key link is defined. For example, suppose an sdclinkmaint 
+      Element with Primary SDC = Request is added to a Request Maintenance page. 
+      The sdclinkmaint Element has a Link Definition = Reverse Foreign Key Links 
+      (To SDC = Sample, Link Id = RequestId). Setting "FK Show Templates" 
+      to Yes will allow a Sample Template associated with the Request to be visible 
+      in the sdclinkmaint Element on the Request Maintenance page. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Sort By</td>
+                <td> Column sort function that overrides the default usersequence ordering, 
+      thereby disabling the "move up" and "move down" controls: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Id</td><td>Unique identifier for this item, rendered as an ID attribute in 
+            the HTML tag.</td></tr><tr align="left" valign="top"><td width="120">Column</td><td>Column by which to sort.</td></tr><tr align="left" valign="top"><td width="120">Order</td><td>Ascending or Descending.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Enable Dynamic Audit</td>
+                <td> Determines if "Dynamic Auditing" is enabled for the Page Type. 
+      See <a href="../../concepts/concepts_auditing.htm#DynamicAuditing">Dynamic 
+      Auditing</a> for a complete description of this feature with examples. 
+      <p> Alternatively, this property can be left blank, in which case the "Enable 
+        Dynamic Audit" property setting in the <a href="maintElement.htm">maint 
+        Element</a> or <a href="../wpd04/MaintenanceFormPageType.htm">MaintenanceForm 
+        Page Type</a> is used.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">Retain Rset Value</td>
+                <td>Determines whether or not to retain the Rset value for the Element.
+      The default is "Yes". This means a lock is retained on the original retrieved rows until a new row is added, or an existing row is deleted.
+      <p>Set this option to "No" to always refresh the detail rows when the page is saved or an Action is executed.  This property should only be set to "No" (since it is less efficient) when an event or business rule adds or deletes new detail records.</p></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="SelectColumnandRelatedFillDown"></a>Select Column and Related Fill-Down</h2>
+                </td>
+            </tr>
+        </table>
+        <p>These features are also provided:</p>
+        <table style="margin-left: 1em" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td><b>Feature</b>
+                </td>
+                <td><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Select Column</td>
+                <td>Clicking the header of a column selects all fields in that column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>Related Fill-Down</td>
+                <td>Based on the columns defined in the Lookup Columns collection, a lookup 
+      column will fill-down any related columns when the primary column is filled-down. 
+      For example, if you look up a ProductId that returns the Product Version 
+      and Product Description as well (defined in the "Lookup Columns" 
+      collection and "Map to Column" property), filling-down the ProductId 
+      also fills-down the Product Version and Description even if they are read-only.</td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content">
+            <tr>
+                <td>
+                    <h2 style="margin-top: 0.5em;"><a name="AddingansdclinkmaintElement"></a>Adding an sdclinkmaint Element</h2>
+                </td>
+            </tr>
+        </table>
+        <p>When you add a new MaintenanceForm page (based on the <a href="../wpd04/MaintenanceFormPageType.htm">MaintenanceForm 
+  Page Type</a>), you will notice that the the sdclinkmaint Element is not listed. 
+  You must add it after you create the new page. Edit the new page, click "Add 
+  Element", choose "sdclinkmaint" from the dropdown, then provide the ElementId:</p>
+        <p style="margin-left: 1em;"> <img src="../../images/screens/SDCLinkMaintElement_Add001.jpg" width="444" height="296" /></p>
+        <p>In the Page Type: MaintenanceForm node, set these <a href="../wpd04/MaintenanceFormPageType.htm">MaintenanceForm 
+  Page Type</a> properties for the Element:</p>
+        <table style="margin-left: 1em;margin-top: 0.3em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> Set "Element Id" identifier you specified when adding the Element.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Set "Show" to "Yes".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Set the "Element Type" to "sdclinkmaint".</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td> The "<a href="../wpd04/MaintenanceFormPageType.htm#IncludeinRequest">Include 
+ in Request</a>" is fundamental to how the sdclinkmaint Element works: 
+      <p style="margin-left: 1em;">For detail (D) links and many to many (M) links, 
+ where the data is obtained in the SDI request of the primary, set this 
+ to "Yes".</p><p style="margin-left: 1em;">For reverse foreign key (F) links that must 
+ be obtained in a new SDI Request, set this to "No".</p></td>
+            </tr>
+        </table>
+        <img src="../../images/screens/SDCLinkMaintElement_Add002.jpg" width="601" height="269" />
+        <p>&#160;</p>
+        <p>&#160; </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

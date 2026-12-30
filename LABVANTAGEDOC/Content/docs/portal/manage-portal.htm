@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Portal">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Managing a Portal</title>
+        <meta name="description" content="Explains the configuration options you have when managing a portal as a system administrator." />
+        <style type="text/css">.style2
+{
+	color: #FF0000;
+}
+
+</style>
+        <link href="../../css/lvs.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body><a name="Introduction" id="Introduction"></a>
+        <h1>Managing a Portal</h1>
+        <p>LabVantage 8.7 supports one licensed portal configuration. Future releases may allow more than one. Through the Manage Portal page, you will be able to set your portal title, add or remove apps, add or remove client access to the app, set your portal logo and control additional properties described in this article.</p>
+        <h1>The Portal Maintenance Page</h1>
+        <p>Navigate to: System Admin &gt; Portal &gt; Manage Portal</p>
+        <p>The maintenance page will open showing your core portal. This cannot be deleted. You will manage your settings through the RequestPortal. The identifier and description will not be visible to end users. The Title will appear in both the user logon page and in the footer of all portal pages.</p>
+        <p>
+            <img src="../../images/portal/manage-portal.png" alt="Portal maintenance page" />
+        </p>
+        <p>The toolbar on the maint page contains just two buttons. Use <strong>Save</strong> to retain any changes you make. Use <strong>Manage App Access</strong> after you have added <a href="#Apps">apps</a> and <a href="#Clients">clients</a> to these detail elements on this page. Below is an example of this Manage App Access grid when you have two apps and three clients.</p>
+        <p>
+            <img src="../../images/portal/manage-app-access.png" alt="Manage App Access example" />
+        </p>
+        <p>By ticking the checkboxes in this grid, you are granting client members access to the apps within your portal. Each user will still require individual permission to access each app.</p><a name="Apps"></a>
+        <h1>Portal Details: Apps</h1>
+        <p>The first detail element on the Manage Portal page is the Apps detail. Use this to add, remove, show, hide, or manage the apps you have included with your portal. This example shows two apps.</p>
+        <p>
+            <img src="../../images/portal/manage-portal-apps.png" alt="Manageing portal applications" />
+        </p>
+        <p>Use the Add button to open a lookup of <a href="apps.htm">apps that you have previously created</a>.</p>
+        <p>Tick to select a row if you wish to remove an app. Next, click Remove.</p>
+        <p>Set the Show? value to 'No' if the app should be temporarily hidden for users of your portal.</p>
+        <p>The Icon column displays the icon that was linked to the listed app. Use the Manage link to change this and other properties about your app.</p><a name="Clients"></a>
+        <h1>Portal Details: Clients</h1>
+        <p>The second detail element on the Manage Portal page is the Clients detail. <a href="clients.htm">Clients</a> are also known as departments within LabVantage. Users who are members of a client listed here will have access to your portal. Additionally, you will need to identify which apps within the portal are accessible to those users. This can be done through the Manage App Access button in the top toolbar.</p>
+        <p>
+            <img src="../../images/portal/portal-clients.png" alt="Clients detail on the manage portal page" />
+        </p><a name="PortalLogo"></a>
+        <br />
+        <h1>Portal Details: Logo</h1>
+        <p>The portal logon page and the header of your app pages will display a logo. This comes in the form of an icon file that you can upload using this detail element. The below two images are examples of how a logo can be configured which will change the user's experience. If no logo is supplied, the LabVantage logo is used.</p>
+        <p>
+            <img src="../../images/portal/manage-portal-icon1.png" alt="Logo detail on the manage portal page" />
+            <img src="../../images/portal/manage-portal-icon2.png" alt="User experience when the logo icon is a smiley face." />
+        </p>
+        <p>If more than one logo is identified with the class of 'Icon' the first icon is used.</p>
+        <p>You may load a second image here with a class 'Logon Image'.&#160;This forms the backdrop of the logon page.</p>
+        <p>
+            <img src="../../images/portal/portal-logon-image.png" width="400" height="150" alt="Logon Image settings" />
+            <img src="../../images/portal/portal-logon.png" width="267" height="149" alt="Example logon page with Logon Image in the backdrop." />
+        </p>
+        <p>Using the Portal Properties tab at the top, you can decide if you want this Logon Image to stretch and fill the available space, or be cropped when the aspect ratio of the browser windows changes. See&#160;<a href="#StretchBackground" title="Jump to the Logon Page property settings of this help topic">Logon Page Settings (below)</a>.</p>
+        <h1>Portal Details: Help Documents</h1>
+        <p>You can author your own documentation to be accessed from the client portal help links. These documents must be in the PDF format. LabVantage has supplied some example templates to help you get started. These are Microsoft Word files. These files can be found within the LabVantage installation media under documentation/portal. LabVantage expects that you will want to modify these with your own corporate branding and specific user instructions for your clients to use. After finalizing your documentation edits, save as a PDF. The file name you use is immaterial.</p>
+        <p>Any PDF files that you upload here will be selectable when a user clicks the question mark icon in the portal. The attachment description becomes the displayed text in the help menu.&#160;Help documentation can also be added to each individual portal app. These links will add to any general portal documentation you offer.</p>
+        <p>
+            <img src="../../images/portal/help-documents.png" width="500" height="150" alt="Example of the help detail element with a document attached." /> <img src="../../images/portal/portal-help.png" width="262" height="144" alt="" /></p>
+        <br />
+        <p>Use the standard LabVantage attachment upload features to store your help documents.</p>
+        <p>You will have the option to show or hide the help menu icon as a <a href="#HeaderBarProperties">portal property</a>. This will be represented as a question mark in the portal (above right).</p>
+        <h1>Portal Details: Categories</h1>
+        <p>This detail does not currently offer any extended functionality beyond allowing an association to a category value.</p>
+        <h1>Portal Properties</h1>
+        <p>Several properties control settings related to your portal interface. This includes the header bar, keyboard shortcuts, theme colors, speech recognition, logon page options, and default application. This section describes these properties and provides some examples.</p>
+        <p>
+            <img src="../../images/portal/portal-properties.png" width="222" height="130" alt="" />
+        </p>
+        <p><strong>Portal Base URL</strong> - This string is included as a link in an email when a user requests a password reset. This setting only applies to users who authenticate through LIMS rather than through SSO or LDAP. This should be the base of the URL that external clients access from outside the LAN. This could be a proxy server or load balancer. This will not be the full URL to the portal. If you are using a non-standard port, you should include that as well. In the below example, 443 is a standard SSL port. Adding this number is slightly redundant. Example:</p>
+        <p>https://myproxyserver.mydomain.com:443/labvantage</p>
+        <p>Use values as appropriate for your proxy or load balancer's settings to include the correct LabVantage Application root context. In the above example, this is 'labvantage'.</p><a name="HeaderBarProperties"></a>
+        <h2>Header Bar Properties</h2>
+        <p>These properties set the values for the messages users can send to other users or receive as system notifications.</p>
+        <p>
+            <img src="../../images/portal/notifications.png" alt="Example user experience when notifications are shown." />
+        </p>
+        <br />
+        <table border="1" cellspacing="2" cellpadding="2">
+            <caption>
+	     Notification and Messages Properties
+       </caption>
+            <tbody>
+                <tr>
+                    <th scope="col">
+                        <p>Property</p>
+                    </th>
+                    <th scope="col">
+                        <p>Description</p>
+                    </th>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Show Notifications</p>
+                    </td>
+                    <td>
+                        <p>Yes or No. Choose No to hide the icon and the ability to send or receive these notices.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Popup Title</p>
+                    </td>
+                    <td>
+                        <p>When the user clicks the notifications icon, this will be the title in the popup.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Initial Page Count</p>
+                    </td>
+                    <td>
+                        <p>Set a number of pages that the user can click through to see older messages.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Bcc for All Messages</p>
+                    </td>
+                    <td>
+                        <p>Choose a user as a default account to which all notifications will blind carbon copy.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Help Menu Show Icon</p>
+                    </td>
+                    <td>
+                        <p>Yes or No. Choose yes to display the question mark icon.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>&#160;</p>
+        <p>Example configuration:</p>
+        <p>
+            <img src="../../images/portal/portal-notifications.png" alt="Example property settings for portal notifications" />
+        </p>
+        <p>User experience with above settings:</p>
+        <p>
+            <img src="../../images/portal/example-notifications.png" width="404" height="446" alt="Example user experience for messages" />
+        </p>
+        <h2>Keyboard and Speech Commands, Speech Recognition, and Speech Engine</h2>
+        <p>Stellar portals and pages support keyboard and speech control of the interface. This is designed for portal navigation, list, and maintenance page commands. For the details on these properties, please see <a href="commands.htm" title="Navigate to the Keyboard and Speech Commands help topic">Keyboard and Speech Commands</a></p>
+        <h2>Override Theme</h2>
+        <p>The default for this property is 'No'. You have the option of setting your own color palette if you choose. Changing override theme to 'Yes' will present you with some advanced properties. These are divided into two major groups: lighttheme and darktheme. </p>
+        <p>Users are allowed to switch on 'dark mode' for their browser experience. You can therefore set the color palette for darktheme to respond to this selection. Otherwise, users will experience the lighttheme.</p>
+        <p>Throughout the configuration of your pages and dashboards, you will find many areas where a color option is available. You can either choose a color category, such as palette.primary.dark, or you can set a unique color using standard HTML hexadecimal color codes. Choosing a theme color promotes consistency and uniformity in your portal. Use these properties to set your own color palette as needed.</p>
+        <p>A button is available in the top toolbar allowing you to restore the colors to their factory settings. Click the Reset Theme button to remove any overrides that have been applied to your portal themes.</p>
+        <img src="../../images/portal/reset-theme.png" width="300" height="153" alt="Highlighting the Reset Theme button on the manage portal page." />
+        <h2>Logon Page Settings: Languages</h2>
+        <p>Enabling translations will allow each user to decide which language they would like presented in the logon page. For information about creating language translations, please see <a href="../maint/translations.htm">Translations</a></p>
+        <p>Here is an example of a configuration and the resulting user experience.</p>
+        <p>
+            <img src="../../images/portal/logon-page-settings.png" alt="Example of configuring logon page language settings" />
+        </p>
+        <p>User Experience</p>
+        <p>
+            <img src="../../images/portal/logon-page-translated.png" alt="Example of logon page with translated prompts" />
+        </p><a name="StretchBackground"></a>
+        <br />
+        <h2>Logon Page Settings: Stretch Background</h2>
+        <p>As shown in&#160;<a href="#PortalLogo" title="Jump back to the portal details section of this help topic">Portal Details (above)</a>, you can add a background image to your logon page. With this setting, you can&#160;choose to allow the image to stretch and compress in an attempt to show the entire image. The image can be stretched both horizontally and vertically. To prevent any image distortion, you can set this property to 'No'. Some of&#160;the image will not be visible if the aspect ratio&#160;of the image is&#160;not compatible with that of the browser window.</p>
+        <p>
+            <img src="../../images/portal/portal-stretch-background.png" width="450" height="216" alt="" />
+        </p><a name="DefaultApp"></a>
+        <br />
+        <h2>Default App</h2>
+        <p>This section allows you to control which application is displayed immediately after the user signs on to the portal. There are two properties. One applies to the first time a user accesses the portal. The other applies to subsequent sign-on events.</p>
+        <p>
+            <img src="../../images/portal/portal-defaultapp.png" width="517" height="80" alt="Default app properties" />
+        </p>
+        <p>When the <strong>Start Up Application</strong> is set, then users will see that app on their first entry into this portal. If no start up app is specified, then on first entry they will see the first app in the list of apps for this portal. If the user has not been granted access to either of these, their start up app will be the first app in the list of apps to which they have been granted access.</p>
+        <p>When <strong>Use Last App</strong> is Yes, the system will store the ID of the app that is in use when the user logs off. This is done for each user account. The next time that user accesses the portal, they will see their last app rather than the Start Up Application. When Use Last App is No, the Start Up Application (or first app this user can access) is always presented.</p>
+        <h1>Related Topics</h1>
+        <p><a href="apps.htm">Portal Application Management</a>
+        </p>
+        <p><a href="portal-concepts.htm">Portal Concepts</a>
+        </p>
+        <p><a href="clients.htm">Clients</a>
+        </p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

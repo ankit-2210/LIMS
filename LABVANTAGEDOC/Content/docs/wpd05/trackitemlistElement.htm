@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Web Page Designer|Elements">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Web Page Designer: trackitemlist Element</title>
+        <meta name="description" content="Properties and options available when creating or modifying trackitemlist Elements, which list all Trackable Items in a Storage Unit." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">trackitemlist 
+ Element</span>
+                    </h1>
+                </td>
+                <td class="sectionrow4">&#160; </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" class="content" width="200">
+            <tr>
+                <td>
+                    <h2>Content</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+            <tr align="left" valign="top">
+                <td width="15">
+                    <table class="squarebullet">
+                        <tr>
+                            <td />
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <p class="index1"><b><span style="color: #0000FF;">trackitemlist Element</span></b>
+                    </p>
+                    <p class="index2"><a href="#trackitemlistElementDescription">Description</a>
+                    </p>
+                    <p class="index2"><a href="#trackitemlistElementRequirements">Requirements</a>
+                    </p>
+                    <p class="index2"><a href="#trackitemlistElementExample">Example</a>
+                    </p>
+                    <p class="index2"><a href="#trackitemlistElementProperties">Properties</a>
+                    </p>
+                </td>
+            </tr>
+        </table>
+        <table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="trackitemlistElementDescription"></a>Description</h2>
+                </td>
+            </tr>
+        </table>
+        <p>The trackitemlist Element:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Lists all Trackable Items in a Storage Unit.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Is an extension of the list Element, thus providing all of its features. 
+ Rows are dynamically added and removed client-side. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Defines all columns to be displayed for an SDC relevant to a Trackable 
+ Item, then joins these columns with the TrackItem table. and will use the 
+ list element's ability to render it.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Does not save or otherwise modify data... that is done using Action buttons.</td>
+            </tr>
+        </table>
+        <table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="trackitemlistElementRequirements"></a>Requirements</h2>
+                </td>
+            </tr>
+        </table>
+        <p>Requirements for using this Element:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>All Trackable Items in a Storage Unit must belong to the same SDC.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>The advancedsearch element is not supported.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>You can pass a semicolon-separated list of keyid1s, but all keyid1s must 
+ belong to the same SDC. The Element shows Trackable Items for the keyid1s.</td>
+            </tr>
+        </table>
+        <table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="trackitemlistElementExample"></a>Example</h2>
+                </td>
+            </tr>
+        </table>
+        <p>See <a href="../../elims/storage/trackitems.htm#TrackItemListPage">Trackable 
+  Items TrackItem List Page</a>. </p>
+        <table class="subhead" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td>
+                    <h2><a name="trackitemlistElementProperties"></a>trackitemlist Element Properties</h2>
+                </td>
+            </tr>
+        </table>
+        <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" width="112"><b>Property Name</b>
+                </td>
+                <td bgcolor="#DCDCDC"><b>Description</b>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> SDC</td>
+                <td>Identifier of the SDC for SDIs listed by this Element.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Selector Type</td>
+                <td> HTML input attribute used for selecting SDIs in the list: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td><b>Value</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>checkbox</td><td>Equivalent to type=checkbox attribute of HTML input tag (allows 
+ selection of multiple SDIs).</td></tr><tr align="left" valign="top"><td>radiobutton</td><td>Equivalent to type=radio attribute of HTML input tag (permits selection 
+ of only one SDI).</td></tr><tr align="left" valign="top"><td>none</td><td>No selection capability.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Initial Select All</td>
+                <td>If the Selector Type (above) is a checkbox, Yes selects all SDIs when 
+ the page loads.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Initial Expand All</td>
+                <td>If you set the Group By property (below), Yes opens the page with each 
+ SDI grouped by the column you have selected using the Group By property.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"><a name="ListELementMaxRowsPerPage"></a>Max 
+ Rows/Page</td>
+                <td> If you want the retrieved SDIs to be distributed over multiple pages 
+ with each page displaying a specified number of SDIs, enter the number of 
+ SDIs to be displayed in each page. For example, enter 60 if you want each 
+ page to display no more than 60 Samples. If your query retrieves 180 Samples, 
+ 60 Samples will be displayed on each of 3 pages. A page index follows each 
+ list, e.g., 
+      <p style="margin-left: 1em;">1 <span style="text-decoration: underline;">2</span> <span style="text-decoration: underline;">3</span> <span style="text-decoration: underline;">Next</span></p><p>If you want all SDIs displayed on a single page, leave this blank.</p><p>WEB-CORE\elements\scripts\list.js contains the JavaScript functions getSelected() 
+ to get all selected items on a single page, and getSelectedInAllPages() 
+ to get all selected items on all pages over which the retrieved SDIs are 
+ distributed. </p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112">Max Rows/Retrieve</td>
+                <td> Maximum number of rows (records) that will be retrieved. If the maximum 
+ is exceeded, the count of qualified rows is displayed. 
+      <table width="500" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>NOTE:</b></td><td>This is an Element-level setting. You can also set a Global value 
+            for the maximum number of rows that will be retrieved. See the <a href="../sysconfig.htm#RSetandSQLControl">RSet and SQL Control</a> option.</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Query</td>
+                <td> Query to execute when the page loads. This can be either a Query SDI 
+ or a SQL statement. 
+      <p>Properties for specifying a Query SDI:</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> Query</td><td> Query SDIs relevant to the SDC this page will list. For example, 
+ if this page lists Samples, only Query SDIs retrieving column values 
+ from the Sample table will be displayed. 
+            <p>When constructing your Query SDI, you can use either Collective 
+ or Cascaded Arguments. However, do not use the "Auto Quote 
+ Arguments" feature (it will corrupt the query).</p></td></tr><tr align="left" valign="top"><td> Params</td><td> Parameters (if any) defined by the Query SDI. 
+            <table border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td><b>Property Id</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>value</td><td>Value of the parameter.</td></tr></table></td></tr></table><p>Properties for specifying a SQL "select" statement:</p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> From Clause</td><td>Identifier of the database table to query.</td></tr><tr align="left" valign="top"><td> Where Clause</td><td> SQL where clause. Do not enter the word "where" (enter 
+ only the clause).</td></tr></table><p>When using this page without a Search Bar (such as in a Lookup Page), 
+ be certain to specify a Query. If you don't, nothing will be displayed 
+ and you won't be able to search for anything.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Columns</td>
+                <td> Behavior and appearance of columns in the list: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"><a name="ListElementColumnProperty"></a>Column</td><td>Identifier of the SDI column containing values displayed in the 
+ list.</td></tr><tr align="left" valign="top"><td width="120"> title</td><td>Text displayed on the column header of the SDI list.</td></tr><tr align="left" valign="top"><td width="120"> Mode</td><td> Display attributes of retrieved values in the column: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top" bgcolor="#DCDCDC"><td><b>Mode</b></td><td><b>Description</b></td></tr><tr align="left" valign="top"><td>Display Text</td><td>Shows retrieved values.</td></tr><tr align="left" valign="top"><td>Hidden Value</td><td>Hides retrieved values.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"> Width</td><td>Width of the column in pixels.</td></tr><tr align="left" valign="top"><td width="120"> Alignment</td><td>Horizontal position within the SDI list column (left, middle, or 
+ right).</td></tr><tr align="left" valign="top"><td width="120"> Return Value</td><td>Use this only if you are using this page as a Lookup Page. A value 
+ of Yes returns the key value of the selected column. For example, 
+ when you choose a Sample on a Lookup Page, this would return the keyid1 
+ (sampleid).</td></tr><tr align="left" valign="top"><td width="120"> Link</td><td> If you are using this page as an SDI List Page and want items in 
+ the column to be hyperlinks, specify these values: 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td>Destination of the link, specified as a call to the Request 
+ Controller. For syntax rules and guidelines, see <a href="../reqcont.htm">Request 
+ Controller</a> and <a href="../wpd02.htm#Variables">Variables.</a></td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Name of the window in which the linked page opens. You can 
+ enter any name here, and the new window (browser instance) will 
+ automatically assume that name. If you do not specify a target, 
+ the linked page opens in the current window.</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table><p>If you are using this page as a Lookup Page and want to select 
+ the item in the column when you click it, specify these values: 
+            </p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">HRef</td><td> JavaScript function that passes the column value to the page 
+ that opened the Lookup Page. We supply a function to pass a 
+ single value to the requesting page, i.e., the value of the 
+ current column. To use it, enter: 
+                  <p class="indbig1">Javascript:parent.accept('[columnid]')</p><p>If you write your own function to pass multiple values to 
+ the requesting page, see <a href="../wpd02.htm#Variables">Variables</a> 
+                    for rules on specifying multiple columns.</p></td></tr><tr align="left" valign="top"><td width="120">Target</td><td> Leave this blank (the target has no meaning for Lookup Pages).</td></tr><tr align="left" valign="top"><td width="120">Tip</td><td>Popup text displayed on mouseover.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120"><a name="ListElementDisplayValue"></a>Display Value</td><td>Values displayed in place of the corresponding retrieved values. 
+ Separate each with a semicolon. For example, if you retrieve values 
+ from the createby column, you could specify JDrake=JD. All values 
+ retrieved as JDrake would then be dispalyed as JD. This works only 
+ if you replace the entire retrieved string (it does not work on partial 
+ strings).</td></tr><tr align="left" valign="top"><td width="120">Pseudocolumn</td><td>A "pseudocolumn" is a column that is rendered on the page, 
+ but does not exist in the SDC. Do not choose a database columnid when 
+ specifying a pseudocolumn. If you want to access this pseudocolumn 
+ using a JavaScript function or another pseudocolumn, specify an identifier 
+ of your own choice. 
+            <p> This value you enter can be HTML or a <a href="../wpd02.htm#Variables">Variable</a>. 
+ For example:</p><table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>If you enter an HTML image tag, then specify a link (using 
+ the Link URL property above), the image becomes a hyperlink.</td></tr><tr align="left" valign="top"><td>•</td><td>If you use a variable, the variable must point to one of the 
+ columns defined by the <a href="#ListElementColumnProperty">Column</a> 
+                  property. In this case, you can hide the actual column so that 
+ only the pseudocolumn is displayed. For example, you could specify 
+                  <b>Date: [moddt]</b> to display the date and time a Sample was 
+ last modified (such as <b>Date: 8/1/2003 15:36:24</b>), but 
+ only if you have previously chosen <b>moddt</b> as one of the 
+ columns to be rendered.</td></tr></table></td></tr><tr align="left" valign="top"><td width="120">Date Format</td><td><span style="color: #FF0000;"><b></b></span>Format in which date/time is 
+ displayed, as determined by the user's Locale. For information about 
+ how <a name="PRODUCT_NAME"></a>LabVantage handles Locale, see <a href="../m18n.htm#LocaleandTimeZone">Locale 
+ and Time Zone</a> in the topic <a href="../m18n.htm">Internationalization 
+ and Localization</a>. 
+            <p>The popup calendar and all date validation routines recognize and 
+ function with the chosen format.</p><p>If you choose a format that specifies only date (without time), 
+ the time defaults to midnight in your time zone. Be advised that 
+ this could be a day earlier for a user in a different time zone. 
+            </p></td></tr><tr align="left" valign="top"><td width="120">Translate Value</td><td>"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Sort By</td>
+                <td> Specifies how columns are sorted: 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"> Column</td><td>Identifier of the SDI column by which to sort all other columns.</td></tr><tr align="left" valign="top"><td width="120"> Direction</td><td>Specify "a" to sort the column in ascending order, or 
+ "d" to sort in descending order. If you do not choose a 
+ direction, this sorts in ascending order.</td></tr><tr align="left" valign="top"><td width="120"> Dynamic</td><td> Yes sorts all columns when the current column is clicked, then 
+ refreshes the list to show the new sort order. 
+            <p>Sorting is performed by the JavaScript function sortResult(), located 
+ in WEB-CORE/elements/scripts/list.js.</p></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112"> Group By</td>
+                <td> Groups by the SDI column you select, creating expandable-collapsible 
+ lists to group the SDIs by this column. 
+      <p>This works for any column, even linked columns. If there is an SDC (foreign 
+ key) link from a column of one or more SDIs in the list to the primary 
+ key of another SDC, this property creates expandable-collapsible lists 
+ to group SDIs by the SDC to which they are linked. For example, if this 
+ is a Sample list, and the "batch" column of the Sample SDC is 
+ linked by foreign key to the Batch SDC, each expandable-collapsible list 
+ represents a Batch, with items below this list being the Samples linked 
+ to the Batch. </p><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" width="120"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td width="120">Identifier</td><td>Unique identifier for this item, rendered as an ID attribute in 
+ the HTML tag.</td></tr><tr align="left" valign="top"><td width="120"> Column</td><td>Identifier of the column by which you want to group the SDIs. For 
+ foreign keys, this is the SDC column that is linked by foreign key 
+ to another SDC. </td></tr><tr align="left" valign="top"><td width="120"> title</td><td>Text that precedes the identifier of a group in each collapsible-expandable 
+ list. For example, assume each collapsible-expandable list represents 
+ a Batch with items below it being Samples with columns linked to the 
+ Batch SDC. Each Batch SDIId is the number of the Batch (such as B001). 
+ If you enter a title of "Batch", the collapsible-expandable 
+ list of Samples for B001 would be labeled "Batch B001". 
+          </td></tr><tr align="left" valign="top"><td width="120">Display Value</td><td>See the description of <a href="#ListElementDisplayValue">Display 
+ Value for the Columns Property</a>.</td></tr><tr align="left" valign="top"><td width="120"> Link</td><td> Hyperlink for items in the column. For syntax rules and guidelines, 
+ see <a href="../reqcont.htm">Request Controller</a> and <a href="../wpd02.htm#Variables">Variables</a>.</td></tr><tr align="left" valign="top"><td width="120">Translate Value</td><td>"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties Overview</a>).</td></tr><tr align="left" valign="top"><td width="120">Addtional Columns</td><td> Lets you display additonal columns. 
+            <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td>Identifier</td><td>Unique identifier for this item, rendered as an ID attribute 
+ in the HTML tag.</td></tr><tr align="left" valign="top"><td>Column</td><td>Identifier of the column you want to display. </td></tr><tr align="left" valign="top"><td>title</td><td> Text that identifies each column in the header.</td></tr><tr align="left" valign="top"><td>Display Value</td><td>Values displayed in place of the corresponding retrieved values. 
+ Separate each with a semicolon. For example, if you retrieve 
+ values from the createby column, you could specify JDrake=JD. 
+ All values retrieved as JDrake would then be displayed as JD. 
+ This works only if you replace the entire retrieved string (it 
+ does not work on partial strings).</td></tr><tr align="left" valign="top"><td>Translate Value</td><td>"Yes" translates all values in the column (see <a href="../wpd02.htm#TranslatingProperties">Translating 
+ Properties</a> in section 2 (<a href="../wpd02.htm">Properties 
+ Overview</a>).</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5" width="112">Texts</td>
+                <td> Substitues your text in place of the default text rendered on the page:<b></b><table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><b>Property Name</b></td><td bgcolor="#DCDCDC"><b>Description</b></td></tr><tr align="left" valign="top"><td> page</td><td rowspan="4">Text generated by the <a href="#ListELementMaxRowsPerPage">Max 
+ Rows/Page</a> property.</td></tr><tr align="left" valign="top"><td> Prev</td></tr><tr align="left" valign="top"><td> Next</td></tr><tr align="left" valign="top"><td>of</td></tr><tr align="left" valign="top"><td>No Rows Found</td><td>String returned when the Element has not found any data to retrieve.</td></tr><tr align="left" valign="top"><td>Group By</td><td rowspan="5">If you want to replace the default text at the left, 
+ specify the new text here.</td></tr><tr align="left" valign="top"><td>Select All</td></tr><tr align="left" valign="top"><td>Deselect All</td></tr><tr align="left" valign="top"><td>Collapse All</td></tr><tr align="left" valign="top"><td>Expand All</td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#F5F5F5">JavaScript Includes</td>
+                <td>JavaScript file to include in the Element. When specified here, the script 
+ does not have to be included in each Page that uses this Element. 
+      <table style="margin-left: 1em;" border="1" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC"><strong>Property Name </strong></td><td bgcolor="#DCDCDC"><strong>Description </strong></td></tr><tr align="left" valign="top"><td>Javascript Source File</td><td>URL of the JavaScript (*.js) file to include in the Element.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>
+            <br />
+        </p>
+        <p />
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

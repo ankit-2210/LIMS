@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="LIMS|Array Management">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>Array Operations</title>
+        <meta name="description" content="Describes Array operations such as creating and loading Arrays." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <style type="text/css">.style3
+{
+	color: #FFFFFF;
+}
+
+.style4
+{
+	color: #FF0000;
+}
+
+</style>
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <div>
+            <h1><a name="Top"></a>
+            </h1>
+            <table class="pageheader">
+                <tr>
+                    <td class="pageheadercolor">
+                        <h1>
+                            <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Array Operations</span></big>
+                            </p>
+                        </h1>
+                    </td>
+                </tr>
+            </table>
+            <p>&#160;</p>
+            <div align="left">
+                <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                        </td>
+                    </tr>
+                    <tr height="27">
+                        <td>
+                            <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                <tr align="left" valign="top">
+                                    <td>
+                                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#Overview">Overview</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#CreatingArrays">Creating/Adding Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ApplyingArrayMethods">Applying Array Methods</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td width="15">
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td>
+                                                    <p class="index1"><a href="#LoadingArrays">Loading Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ItemLevelLoading">Item Level Loading</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ZoneLevelLoading">Zone Level Loading</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#VolumeandConcentration">Volume and Concentration</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ViewingLoadedArrays">Viewing Loaded Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#UnloadingArrays">Unloading Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#MultipleArrayMethods">Multiple Array Methods</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#HistoricalArrays" class="index1">Historical Arrays</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#LoadingSamplestoanArray">Loading Samples to an Array</a>
+                                                </td>
+                                            </tr>
+                                            <tr align="left" valign="top">
+                                                <td>
+                                                    <table class="squarebullet">
+                                                        <tr>
+                                                            <td />
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td><a href="#MiscellaneousOperations" class="index1">Miscellaneous Operations</a>
+                                                    <p class="index2"><a href="#StoringArrays">Storing Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#DisposingArrays">Disposing Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#CancelingArrays">Canceling Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ShipArrays">Ship Arrays</a>
+                                                    </p>
+                                                    <p class="index2"><a href="#ViewGenealogy">View Genealogy</a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td width="15">&#160; </td>
+                                    <td>&#160;</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <p>&#160;</p>
+            </div>
+        </div>
+        <div align="left">
+        </div>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.5em;"><a name="Overview" id="AddingDraftingRequests"></a>Overview</span></span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a><a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Prior to adding and managing Arrays you must first define Array Master Data to identify the different types of Arrays you will create, and  define a  method for processing the Array. See <a href="masterdatasetup.htm">Master Data Setup</a> for more information.</p>
+        <p>Most Array operations are performed from the Plates and Gels List page. First, 
+    create an Array. Next, process it through the various steps of the Array life 
+    cycle. Once created, you can Load Arrays using rules previously defined in <a href="masterdatasetup.htm#ArrayLayouts">Array Layouts</a> and <a href="masterdatasetup.htm#ArrayMethods">Array 
+    Methods</a>. Access the Plates and Gels list page from either Lab Admin → Arrays → 
+  Arrays <strong>or</strong> LIMS → Tests → Plates and Gels menu.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayslistpage.png" width="1222" height="430" />
+        </p>
+        <p>Following is a list of the Array Operation buttons and tasks you can perform from the Plates and Gels List Page. See <a href="transfers.htm">Transfers</a> for information about Transfer Operations.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Button</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#CreatingArrays">Add</a>
+                </td>
+                <td class="lines">Adds a blank Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Edit </td>
+                <td class="lines">Selects an Array to edit primary columns, manage Attachments 
+      and View details about the Array and any Applied Methods.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">View Array</td>
+                <td class="lines">Shows the Array Grid for details allowing examination of 
+      content and results.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Delete</td>
+                <td class="lines">Deletes the individual Array instance.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Show Notes
+    <p>Add Note</p></td>
+                <td class="lines">Adds or Shows related Notes to the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#ItemLevelLoading">Load</a>
+                </td>
+                <td class="lines">Loads content into  individual Array Items. When Loading, 
+      available content is determined by the Level field in the <a href="masterdatasetup.htm">Array Method</a> Content 
+      Detail tab. Only Zones defined as Item-level are displayed. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#ZoneLevelLoading">Load Zones</a>
+                </td>
+                <td class="lines">Loads content into all Array Items in a single step by specifying the content once for the entire Zone. When loading, available content is determined by the Level field in the <a href="masterdatasetup.htm">Array Method</a> Content Detail tab. Only Zones defined as Zone level are displayed. <br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="arraydataentry.htm#SendingArraytoInstrument">Send to Instrument</a>
+                </td>
+                <td class="lines">Sends the Array to an Instrument to obtain results. <br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="arraydataentry.htm#UploadResultsfromtheInstrument">Upload Results</a>
+                </td>
+                <td class="lines">Uploads Instrument Results to the Array. Browse for the 
+      file to upload.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="resultshandling.htm">QC Review</a>
+                </td>
+                <td class="lines">Performs a QC Review against the whole Array (such as evaluating, 
+      inspecting controls and other checks, as well as noticing when alert limits 
+      are flagged or not). You can accept or reject all or part of the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#ApplyingArrayMethods">Apply Array Method</a>
+                </td>
+                <td class="lines">Applies an Array Method to a newly created Array or to an 
+      Existing Array. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="../biobanking/biobanking_movesamples.htm#TakeCustody">Take Custody</a>
+                </td>
+                <td class="lines">Opens the "Take Array Custody" dialog where you can  take, or force custody, of an Array (if permitted). The current user and department become the custodian.  See <a href="../biobanking/biobanking_movesamples.htm#TakeCustody">Move Samples (Custodial Management)</a> for more information.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Check In</td>
+                <td class="lines">Puts an Array into a Storage Location.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#DisposingArrays">Dispose</a>
+                </td>
+                <td class="lines">Disposes of the entire Array. Status becomes "Disposed" and 
+      moves to the Historical Array List page. Once Disposed, an Array cannot 
+      be re-used.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#CancelingArrays">Cancel Array Method</a>
+                </td>
+                <td class="lines">Cancels the most recently Applied Array Method (provided the Array Method status has not reached "Reviewed" or "Completed").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="arraydataentry.htm#ManualDataEntry">Manual Data Entry</a>
+                </td>
+                <td class="lines">Performs manual Data Entry directly into the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone Data Entry</td>
+                <td class="lines">Manually enters Zone-level data. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#StoringArrays">Assign Storage</a>
+                </td>
+                <td class="lines">Assigns an Array to a Storage Unit. Once an Array is stored, 
+      the status changes to "Stored" and moves to the Historical List page. From 
+      there you can clear the Storage and return the Array to the Plates and Gels 
+      list page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="transfers.htm">Transfer</a>
+                </td>
+                <td class="lines">Array Transfer is the process of moving Array Item content from source 
+    Arrays to target Arrays or using <a href="../storage/aslgridtransfer.htm">ASL Grid Transfer</a>, move  Array Item content to or from an ASL Grid. See <a href="transfers.htm">Transfer</a> for information about the different types of Transfers you can perform.</td>
+            </tr>
+        </table>
+        <h4>Within the Life Cycle Menu:</h4>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="resultshandling.htm#PromoteResults">Promote Results</a>
+                </td>
+                <td class="lines">Used to update the results back onto the loaded content 
+      Samples. Promoting results can include either Pushing results (see <a href="masterdatasetup.htm#SimplePush">Simple 
+        Push</a>) or pulling results using Calculations (see <a href="masterdatasetup.htm#ComplexPull">Complex 
+          Pull</a>).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#DisposingArrays">Dispose</a>
+                </td>
+                <td class="lines">Disposes of the entire Array. Status becomes "Disposed" and 
+      moves to the Historical Array List page. Once Disposed, an Array cannot 
+      be re-used.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#CancelingArrays">Cancel Array Method</a>
+                </td>
+                <td class="lines">Cancels the most recently Applied Array Method (provided the Array Method status has not reached "Reviewed" or "Completed").</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="arraydataentry.htm#ManualDataEntry">Manual Data Entry</a>
+                </td>
+                <td class="lines">Performs manual Data Entry directly into the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone Data Entry</td>
+                <td class="lines">Manually enters Zone-level data. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="#StoringArrays">Assign Storage</a>
+                </td>
+                <td class="lines">Assigns an Array to a Storage Unit. Once an Array is stored, 
+      the status changes to "Stored" and moves to the Historical List page. From 
+      there you can clear the Storage and return the Array to the Plates and Gels 
+      list page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines"><a href="../biobanking/biobanking_movesamples.htm#Ship">Ship</a>
+                </td>
+                <td class="lines">Should you need to Ship  Array(s) to an internal or external Shipping Location select the Arrays and choose "Ship" from the Lifecycle → Ship menu. The Add Package dialog displays. See <a href="../biobanking/biobanking_movesamples.htm#Ship">Move Samples (Custodial Management)</a> for more information about creating a Package for shipment.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>The following fields are displayed in the Plates and Gels list.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Fields</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Array</td>
+                <td class="lines">Number automatically generated when the Array was created.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Status</td>
+                <td class="lines">Status of the Array:<br /><table border="0" cellpadding="2" cellspacing="5"><tr align="left" valign="top"><td width="49" class="lines">Created<br /></td><td width="321" class="lines">Status directly after the Array is created, but nothing else is done to it.</td></tr><tr align="left" valign="top"><td class="lines">Applied</td><td class="lines">Array Method has been applied but the loading of an 
+            Array has not yet started.</td></tr><tr align="left" valign="top"><td class="lines">Loaded</td><td class="lines">Either Array Item or Zone loading has started per 
+            the definition of the Array method.</td></tr><tr align="left" valign="top"><td class="lines">Sent to Instrument</td><td class="lines">The Array has been sent to an Instrument.</td></tr><tr align="left" valign="top"><td class="lines">Data Entered</td><td class="lines">Results have been entered for the Array either manually or automatically.</td></tr><tr align="left" valign="top"><td class="lines">Completed</td><td class="lines">Arrays that do not require Review after data entry 
+            move to Completed upon promoting the results to the Samples.</td></tr><tr align="left" valign="top"><td class="lines">Reviewed</td><td class="lines">Array results have been reviewed.</td></tr><tr align="left" valign="top"><td class="lines">Disposed</td><td class="lines">Final status of the Array. Once disposed the Array cannot be used.</td></tr><tr align="left" valign="top"><td class="lines">Cancelled</td><td class="lines">When all applied Array Methods are cancelled, the Array status becomes Cancelled. </td></tr></table></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Description</td>
+                <td class="lines">Description of the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Active Array Method</td>
+                <td class="lines"> Active Array Method. See <a href="#ApplyingArrayMethods">Applying 
+      Array Methods</a> for information about Applying Multiple Array Methods.<br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Array Layout</td>
+                <td class="lines">Array Layout.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Array Type</td>
+                <td class="lines">Array Type.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Samples</td>
+                <td class="lines">Number of Samples associated with the Array. Click the number 
+      to view the Samples in the Sample List page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Custodial User</td>
+                <td class="lines">The Custodial User of this Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Custodial Department</td>
+                <td class="lines">The <a href="../../docs/maint/departments.htm">Custodial Department</a> to which this Array is assigned.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Location</td>
+                <td class="lines">The Location path of an Array when  placed in a <a href="../storage/storagelocations.htm">Storage Unit</a>. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Genealogy</td>
+                <td class="lines">Clicking the Genealogy icon <img src="../../images/elims/arrays/a_genealogyicon.PNG" width="24" height="22" />opens the <a href="#ViewGenealogy">Genealogy Viewer</a> where you can see parent-child relationships. See ASL Grid Transfer </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Executions</td>
+                <td class="lines">View the details of a Transfer Execution. See <a href="../storage/aslgridtransfer.htm#ViewTransferExecutionDetails">View Transfer Execution</a> Details for more information.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><a name="CreatingArrays" id="CreatingArrays"></a><span class="style3">Creating/Adding Arrays</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>In the Plates and Gels list page, click "Add". The Add Array 
+  dialog opens.&#160;</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">You can also add Samples to an Array directly from a Sample List page. See <a href="#LoadingSamplestoanArray">Loading Samples to an Array</a> for more information.</td>
+            </tr>
+        </table>
+        <p>
+            <img src="../../images/elims/arrays/a_arraychooselayoutmethod.png" width="550" height="237" />
+        </p>
+        <p>&#160;</p>
+        <p> You can either apply an <a href="masterdatasetup.htm">Array Method</a> now  (the Layout is defined on the Array Method), or choose just an <a href="masterdatasetup.htm">Array Layout</a> and apply an Array Method before Loading. Should you choose only a Layout, you 
+    will need to apply an Array Method manually before loading can take place. Changes made to an Array Method after it has been applied to an Array, are not 
+  reflected in the Array. You will need to create a new Array with the changed 
+  Array Method. Choose an Array Layout or Method, then click "Add". An Array 
+  ID is automatically generated, the Array is saved, and appears on the Plates 
+  and Gels List Page. </p>
+        <h3><a name="ApplyingArrayMethods"></a>Applying an Array Method</h3>
+        <p>The Array Method defines the procedure for the execution of a Laboratory technique. 
+  This includes both how the Array is to be loaded, as well as how it will be 
+analyzed and on which instrument. See <a href="masterdatasetup.htm#ArrayMethods">Master Data Setup → Array Methods</a> for details about defining an Array Method.</p>
+        <p>Typically, when the Array is created, the Array Method is automatically applied. 
+  However, there are cases when you need to apply an Array Method separately.  </p>
+        <p>For example, in complex situations you may need to send the Array to multiple instruments for data collection. You will need to apply a new Array Method for each 
+  step of the process (an Array Method would need to be Applied each time the Array is sent to an Instrument in order to collect that Instrument's data). </p>
+        <p>When Transferring Source Arrays to new Target Arrays, 
+  the new Target Array will need to have an Array Method applied.</p>
+        <p>To Apply an Array Method, select the Array then click the "Apply Array Method button" on the Plates and Gels list page.</p>
+        <p>See <a href="masterdatasetup.htm#CreatingOverlays">Creating Overlays</a> for detailed information about applying multiple Methods to an Array.</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.5em;"><a name="LoadingArrays" id="AddingDraftingRequests2"></a>Loading Arrays</span></span> </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>When Loading Arrays, you are loading content (such as a Sample or Consumable) 
+    into a position in the Array, specifying how much and of what concentration. 
+  Arrays can be loaded:</p>
+        <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="8">•</td>
+                <td width="971">From the Plates and Gels list page.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Directly from Sample List pages, Samples are selected and then loaded into a Plate. See <a href="#LoadingSamplestoanArray">Loading Samples to an Array</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Transferring Array content. Transfers automatically load content from one Array to another. See <a href="transfers.htm">Transfers</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Using the LoadArray and LoadArrayByPosition Actions supports Custom Loading. See <a href="arrayactionexamples.htm">Array Management API Usage Examples</a> for information about OOB Array Management Actions.</td>
+            </tr>
+        </table>
+        <p>This section describes loading Arrays from the Plates and Gels list page.</p>
+        <p>From the Plates and Gels list page you are given two loading options. You can either Load individually 
+  (Array Item by Array Item), or entire Zones at a time. Typically, Unknowns 
+  are loaded individually, as you may want to choose content more specifically. 
+  Alternatively, you may choose to load a single Consumable into an entire Control 
+  Zone, exactly the same, in each Array Item.</p>
+        <p>The Level you define in the <a href="masterdatasetup.htm#ArrayMethods">Array 
+  Method</a> determines whether you are loading at the Array <strong>Item</strong> level or <strong>Zone</strong> level. The content displayed is also determined 
+  by the level, Item level content is available during Item Loading and Zone level 
+  content when Zone Loading. Load Arrays from the Plates and Gels List page, choosing 
+  Load or Load Zone:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="61" class="lines"><strong>Load</strong>
+                </td>
+                <td width="214" class="lines">Item-level Load. Loads Array Items individually.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td class="lines"><strong>Load Zone</strong>
+                </td>
+                <td class="lines">Load Zone. Loads an entire Zone at once.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ItemLevelLoading" id="ItemLevelLoading"></a>Item Level Loading</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>From the Plates and Gels List select the newly created Array and click "Load". 
+  The Load Array page opens.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadarray.png" width="1237" height="535" />
+        </p>
+        <p>The Load Array page has two panels. </p>
+        <p>The Left panel displays the Array ID (automatically generated when the 
+  Array is added) and the available Content (SDIs) as determined by the Content 
+Detail tab on the Array Method. </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="60" class="linesblk"><strong>Feature</strong>
+                </td>
+                <td width="708" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Content Selector</td>
+                <td class="lines">Choose the Content you want to load. If multiple <a href="masterdatasetup.htm#DefineContentDetails">Content Types</a> were defined at the Item level on the Array Method each will be available here. Upon choosing different contents, the left hand Side Candidate List is refreshed.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Content Search</td>
+                <td class="lines">If the <a href="masterdatasetup.htm#DefineContentDetails">Array Method</a> defines a query for the Content List, the list top Search displays with the specified query as the only option. 
+    <p>If no query is defined in the Array Method, an Advanced Search Element corresponding to the defined Content SDC (Sample, Consumable) displays. Choose any query configured for the SDC.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Candidate List</td>
+                <td class="lines">In the left pane,  the Content available for Loading (according to the query defined in the <a href="masterdatasetup.htm#DefineContentDetails">Array Method</a>) displays. When no query is defined, use the Advanced Search Element to find Content.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Scan Icon</td>
+                <td class="lines">Scan one or more Samples to quickly locate the Sample(s) within the Candidate list. If the Sample is not found within the list an error displays.
+      See <a href="#ScanIcon">Scan Icon</a> for more information.      </td>
+            </tr>
+        </table>
+        <p>The right panel provides information about 
+  the Array based on the Layout and Method chosen when Creating and Loading the 
+  Array. </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Feature</strong>
+                </td>
+                <td class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Array Tab</td>
+                <td class="lines">The Array tab displays information about the Array being loaded. Configure the fields displayed in this tab using the <a href="../../docs/policies/ArraysPolicy.htm">Arrays Policy</a>.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone Selector</td>
+                <td class="lines">If multiple Zones are defined on the <a href="masterdatasetup.htm#ArrayLayouts">Array Layout</a> each will display here, toggle between the Zones. When you choose different Zones, the Content Selector shows the possible contents of that Zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Arrangement Rule</td>
+                <td class="lines">Displays the <a href="masterdatasetup.htm#DefiningArrangements">Arrangement</a> specified in the Array Layout.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Loading Direction</td>
+                <td class="lines">Loading direction defaults to Horizontal.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Working Grid</td>
+                <td class="lines">Allows you to visualize loading the Array. The "active" part of the grid is determined by the Zone selected in the Zone selector. Highlight the the start position.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Reference Grid</td>
+                <td class="lines">Provides an overall picture of the entire Array. When zoomed, a red box outlines the portion of the grid into which you are zoomed. You can move the box to any part of the grid to easily view Content.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Selected Array Item Panel</td>
+                <td class="lines">Selecting an Array Item in the working grid displays detail information about the Content. 
+      Information displayed could include:
+    <table width="987" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;"><tr align="left" valign="top"><td width="8">•</td><td width="971">Alert Limits, Diluent Volumes, individual Content Volume, and Concentrations in addition to the total Well Volume and net Concentration. The Volume and Concentration values can be modified on the  Array Loading page.</td></tr><tr align="left" valign="top"><td>•</td><td>When an Array Item is transferred or cherry-picked to be loaded into another Array, the content of that Array Item is also shown as indented under the Array Item that was loaded.</td></tr></table></td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">The Load Array page is configurable using the arrayloadtransfer Element. You can configure things like whether or not the Scan icon is available or  define the columns that display in the left panel.</td>
+            </tr>
+        </table>
+        <h2>Choose Content</h2>
+        <p>In the left panel a list of available content displays (such as Samples 
+  or Consumables). T<span style="margin-bottom: 0.5em">he list of available content 
+  is dependent on what you choose in the Zone Selector (such as whether you want 
+  to load the Unknown or Control Zone) <strong>and</strong> what you choose in 
+  the Content Selector.</span><span style="margin-bottom: 0.5em">Typically only one Content Type is defined 
+  per Zone. However, if you define multiple Content Types for the same Zone in 
+  the Array Layout, all will be available here. You can toggle between each when selecting the Content Type.</span> Select the content you want 
+  to load into the Array.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadexample1.png" width="1212" height="535" />
+        </p>
+        <p><strong><a name="ScanIcon"></a>Scan Icon</strong>
+        </p>
+        <p>Use the Scan Icon to quickly locate Content within the list. Clicking the Scan Icon opens the "Scan find and select" dialog. Scan the Samples you 
+        want to load into the Array. As each is scanned, those found  are selected in the list (a check indicates the Sample was found).
+Those not found display with a warning icon. </p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadarrayscan.PNG" width="478" height="278" />
+        </p>
+        <p>&#160;</p>
+        <h2>Select the Array Items to Load</h2>
+        <p>In the right panel, the Array, as defined in the Layout, is displayed. You can 
+  load the Array automatically by selecting the content to load, then clicking 
+  the Load button. The Array is loaded according to the Arrangement defined in 
+  the Array Layout. An error message displays if you have not selected (or the 
+  Zone does not contain) enough Array Items for the <a href="masterdatasetup.htm#DefiningArrangements">Arrangement</a>. 
+</p>
+        <p style="margin-bottom: 0.5em"><strong>Manual Loading</strong>
+        </p>
+        <p>You can optionally load content manually. Click a Sample(s) in the Left panel and drag it to any Array Item in the Array. That Array Item serves as the starting position (first Array Item). The content is then loaded according to the Arrangement including all repeats and dilutions. </p>
+        <h2>Confirm Loading Pattern</h2>
+        <p>Loading direction defaults to Horizontal. You can optionally change it during 
+  loading. </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Option</strong>
+                </td>
+                <td class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="60" bgcolor="#EBEBEB" class="lines">Horizontal</td>
+                <td width="708" class="lines">Array Items are ordered Horizontally starting with the selected item. Loading moves from one row to the next beginning each new row at the first column of the Zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Vertical</td>
+                <td class="lines">Array Items are ordered Vertically starting with the selected item. Loading moves from one column to the next, beginning each new column at the first row of the Zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Horizontal Snaking</td>
+                <td class="lines">Array Items are ordered Horizontally and snake through the selected items. When snaking, after the last Array Item in a row is filled loading moves to the  last Array Item of the next row and moves back toward the first column.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Vertical Snaking</td>
+                <td class="lines">Array Items are loaded vertically and snake through the 
+      selected items. When snaking, after the last Array Item in a column is filled 
+      loading moves to the last Array Item of the next column and moves back toward 
+      the first row.</td>
+            </tr>
+        </table>
+        <h2>Load the Array</h2>
+        <p>Click "Load". The Volume and Concentration dialog displays. See <a href="#VolumeandConcentration">Volume and Concentration</a> or  <a href="#ViewingLoadedArrays">Viewing Loaded Array</a> for further details.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ZoneLevelLoading"></a>Zone Level Loading</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Zone Level loading allows you to load the same Content (such as a Consumable, 
+  Control or Master Mix) to an entire Zone. From the Plates and Gels List, select 
+  the newly created Array and click "Load Zone". Any Zones defined 
+  as Zone level display.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadarrayzone.png" width="1107" height="209" />
+        </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Fields</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone</td>
+                <td class="lines">Zone to load.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Content</td>
+                <td class="lines">Content Type (such as Control, MasterMix, Treatment or Operation).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Description</td>
+                <td class="lines">Description of the Content to be loaded (defined in the Array Method).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Control</td>
+                <td class="lines"> Control to be loaded (Consumable Type).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone Items Count</td>
+                <td class="lines">Number of available Array Items in the Zone.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Container</td>
+                <td class="lines">Choose a specific Consumable ContainerID that is used for loading. The container may either be scanned, or chosen from the lookup.<br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Available Quantity</td>
+                <td class="lines">Available inventory of the  Container.<br /></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Consumable Lot ID</td>
+                <td class="lines">Id of the Consumable Lot.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Volume per Well</td>
+                <td class="lines">Optional quantity loaded per Array Item. This will default to the quantity specified in the Array Method. Total quantity is therefore multiplied by the number of Array Items.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Concentration per Well</td>
+                <td class="lines">Optional concentration loaded for each Array Item. Defaults to the concentration specified in the Array Method.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Description and Status of Container Selected</td>
+                <td class="lines">This validation confirms that the container ID that is scanned, matches the correct specified Consumable Type, and that if there is an expiration of the Consumable Lot that it is not expired.</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="margin-bottom: 0.5em"><a name="AdhocZoneLoading" id="AdhocZoneLoading"></a>Adhoc Zone Loading</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If, in the <a href="masterdatasetup.htm#ArrayLayouts">Array Layout</a>, you defined a Zone as Adhoc you can Load Samples into Array Items as desired. Choose to load a single Sample into multiple Array Items, or a single Sample into a single Array Item. You cannot load multiple Samples into multiple Array Items using Adhoc Loading. </p>
+        <p>When loading multiple Array Items from a single Sample the Source Sample is decremented according to the number of Array Items selected. If you select 5 Array Items, and the defined Content to load is 10 ul, the source Sample will be decremented by 50 ul.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayadhocload.png" width="749" height="280" />&#160;</p>
+        <p>The Sample is loaded into the selected Array Items.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayadhocload2.png" width="334" height="379" />
+        </p>
+        <p>
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="margin-bottom: 0.5em"><a name="VolumeandConcentration"></a>Volume and Concentration</span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>On each Load of an Array Item, LABVANTAGE presents a Volume Dialog. This Volume Dialog manages 3 different volumes whenever loading an Array Item. </p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td width="117" class="linesblk"><strong>Volume</strong>
+                </td>
+                <td width="1072" class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Source Volume (and concentration)
+    <p>Decrement Source</p></td>
+                <td class="lines">With the Source Volume shown is the current volume, specify how much will be decremented from the source. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Loaded Content</td>
+                <td class="lines">Specifies how much Volume is being loaded into the Array Item.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Total Well</td>
+                <td class="lines">Since the loaded content may be added to content already in the Array Item, the total final Array Item volume is supplied.</td>
+            </tr>
+        </table>
+        <p>After clicking Load, the volume Dialog 
+  opens showing volume values defaulted from the Array Method. You can change them 
+  here or accept the defaults.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadvolumeinputbox.png" width="230" height="240" />
+        </p>
+        <p>The following table describes the fields in the Volume Dialog.</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Fields</strong>
+                </td>
+                <td class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Source ID</td>
+                <td class="lines">Id of the content that is being loaded into the Array Item. This may be either the SampleId, Consumable ContainerID, or another SourceArrayItemID, as when transferring from one Array to another.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Source Volume</td>
+                <td class="lines">Current Volume of the source being loaded. 
+    <p>For Samples and Consumables this comes from the current trackitem quantity. For Array Item transfers this comes from the Array Item total volume.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Source Concentration</td>
+                <td class="lines">Current concentration of the source being loaded. 
+    <p>For Samples, this comes from the s_sample.concentration column. For Array Item transfers, this comes from the Array Item total concentration. Not used for Consumables.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="179" bgcolor="#EBEBEB" class="lines">Loaded Content Volume and Concentration</td>
+                <td width="680" class="lines">This is the target Volume and Concentration to put in the individual Array Item.  
+      Defaults to the amount specified in the Array Method Content Detail tab.
+      <p> Concentration will default to the source concentration if not specified 
+        in Array Method. This volume and concentration amount can be changed during loading. </p><p> Volume cannot exceed the Maximum Item Value defined in the Array Type.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Decrement Source Volume</td>
+                <td class="lines">Suggested amount to decrement from the source is calculated based on the change of concentration, and the amount loaded into each Array Item, as well as considering if serial dilution is used. The detailed calculation is shown here: <br /><br />
+      If not serially diluting:<br />
+        DSV = N * LCV * (LCC / SC)
+        <p> If serially diluting:<br />
+        Case 1: dilutefirstflag = false<br />
+        DSV = N * LCV * (LCC / SC) * (1/(DF - 1)) </p><p>Case 2: dilutefirstflag = true<br />
+          DSV = N * LCV * (LCC / SC) * (1 + (1/(DF - 1)))</p><p><br />
+            Where:<br /><strong>DSV</strong> is the calculated amount to decrement<br /><strong>N</strong> is the number of repeated Array Items  [defaults to 1 when not repeating]<br /><strong>LCV</strong> is the specified volume per Array Item<br /><strong>SC</strong> is the source's current concentration<br /><strong>LCC</strong> is the specified concentration per Array Item<br /><strong>DF</strong> is the DF if serially diluting </p><p><br />
+            You can optionally override the calculated amount and specify how much to 
+      decrement from the source. </p><p>If the amount to decrement exceeds the current volume, then a warning will be issued. The source will then simply be set to 0 volume. This is not an error condition, only a warning.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Total Well</td>
+                <td class="lines">This is the total volume of the Array Item. Defaults to 
+      the sum of the previous, plus what is added. This can be overridden, as often total volume is not simply additive when mixing contents.</td>
+            </tr>
+        </table>
+        <p>Click "Ok" to load the Array Items. </p>
+        <p>When loading multiple contents a grid displays where you can enter volume information for all content at the same time.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadmultisamplevolume.png" width="598" height="262" />
+        </p>
+        <p>When the Array Method does not specify the Volume and Concentration but does specify the Amount, one of the following calculations is used to determine Volume and Concentration: Volume=Amount/Concentration, or Concentration=Amount/Volume. The volume dialog may present the default volume, or default concentration, based on the supplied Amount in the Array Method.</p>
+        <p style="margin-bottom: 0.5em">
+        </p>
+        <p>
+        </p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;">Example Item Level Load</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In the following simple example, we selected 
+  two Samples in the left panel, selected the Unknown Zone in the right panel, then 
+  clicked "Load". The Samples were loaded starting in the first Array 
+  Item in the Unknown Zone (A2, it would have been light green indicating that it was the next Array item to be loaded), then loaded horizontally. </p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadexample2.png" width="1009" height="441" />
+        </p>
+        <p>Note that each Sample was loaded twice (repeats = 2). </p>
+        <p>Once loaded the Sample ID,  Volume and Concentration values display in the selected Array Item panel. Make changes to these values as necessary. As changes are made to Volume, the Total Volume is recalculated. If the Total Volume exceeds the maximum value allowed for the well (defined in the <a href="masterdatasetup.htm#ArrayTypes">Array Type</a>) a warning displays.&#160;</p>
+        <p>The Loaded/Unload 
+  icon <img src="../../images/elims/arrays/a_arrayloadloadicon.png" width="17" height="17" /> appears  next to  the Sample.  Clicking the icon will unload the Sample from that Array Item. If the Array was previously persisted, unloading will not increment the source volume. If a Serial Dilution had been defined that 
+  information would also display in the Array Item. See Viewing Loaded Arrays 
+  below for details about viewing this and more detailed information about the 
+  Samples loaded into each Array Item.</p>
+        <table border="0" cellpadding="2" cellspacing="0">
+            <tr align="left" valign="top">
+                <td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td>
+                <td>&#160;</td>
+                <td class="lines">In this example the Sample Id is used to identify the Content displayed in the Grid. Using the <a href="../../docs/policies/ArraysPolicy.htm">Arrays Policy</a> you can choose to display a different Sample column or the Sample Alias to identify the Content.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ViewingLoadedArrays" id="ViewingLoadedArrays"></a>Viewing Loaded Array</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>In the above example, the Array Items are zoomed so that the Sample information 
+  is visible. In the case of very large Arrays, a smaller version of the entire 
+  Array is displayed to the right to show into which portion of the Array you 
+  are zoomed. You can move the red bordered box over the entire grid to zoom to 
+  a particular location. Use the toolbar to zoom in and out in order to view the 
+  content of the Array Items or search for specific content. </p>
+        <p>
+            <img src="../../images/elims/arrays/a_arrayloadviewtoolbar2.png" width="90" height="42" />
+        </p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top">
+                <td width="16" bgcolor="#EBEBEB" class="lines">1</td>
+                <td width="756" class="lines">Zoom in. As you zoom in, more and more details about what is included in the Array Items are shown.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">2</td>
+                <td class="lines">Zoom out.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">3</td>
+                <td class="lines">Zooms Array Item so that all content is visible.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">4</td>
+                <td class="lines">Returns the Array to the original view.</td>
+            </tr>
+        </table>
+        <p>Selecting a Sample in the left panel highlights the Sample in the Array with a red box, allowing you to quickly locate a Sample within the Array. </p>
+        <p><a name="ArrayItemPanel"></a>Content information is diplayed in the Array Item Panel. When a particular well on the Working Grid is selected (and it already has Content loaded) the following details are displayed.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="UnloadingArrays"></a>Unloading Array Item Content</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>If you find you incorrectly loaded Array Item content click the Unload icon <img src="../../images/elims/arrays/a_arrayloadloadicon.png" width="17" height="17" /> 
+  next to the Sample in the Selected Array Item Panel. </p>
+        <p>Note:  You can only unload content loaded at "Item" level. Content loaded at the Zone level cannot be unloaded.<br /></p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadunloadarrayitem.PNG" width="612" height="330" />
+        </p>
+        <p>Clicking the icon will undo the Load and 
+  the Array Items are cleared (all repeats and dilutions are also cleared). If you have also loaded Treatments  Unload only unloads the Sample, the Treatments will remain.</p>
+        <h2>Unload Multiple Array Items</h2>
+        <p>Select (ctrl click) multiple Array Items within the working grid and click the "Unload" button.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadunloadarrayitem2.PNG" width="954" height="390" />
+        </p>
+        <p>&#160;</p>
+        <p>The selected Content and associated repeats and dilutions are cleared.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadunloadarrayitem3.PNG" width="945" height="384" />
+        </p>
+        <h2>Unload by Content</h2>
+        <p>When a Content Sample is loaded in one or more Array Items the Unload icon <img src="../../images/elims/arrays/a_arrayloadloadicon.png" width="17" height="17" /> displays in the Content List. Hovering over the icon highlights the Array Items (loaded with this Sample) in the Working Grid. Click the icon to unload all the Array Items loaded with the Sample.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadunloadarrayitem4.PNG" width="802" height="421" />
+        </p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="MultipleArrayMethods"></a>Multiple Array Methods</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Apply as many Array Methods as needed to an Array creating overlays. Doing so creates a new Array Method instance.  At any given point, only a single Array Method is in play at a time on an Array.  Each time a new Method is Applied, the previous Applied Method must have a status of either Completed or Reviewed, if not, that instance will be cancelled and the latest Method Applied will be the Active Method. </p>
+        <p>When all Applied Methods are Complete, the Array is complete. You can manually Cancel an Applied Method using the Cancel Array Method button on the Plates and Gels list page. If all applied Methods are cancelled the Array is cancelled.</p>
+        <p>Clicking the Array link in the Plates and Gels list or selecting the Array and clicking "Edit" displays general details about the Array including any Applied Methods and their status.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_methodstatus.png" width="538" height="88" />
+        </p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.5em;"><a name="HistoricalArrays" id="ArraysandWorkflows8"></a>Historical Arrays</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <p>The Historical Plates and Gels List page displays Arrays that have been Stored, 
+    Disposed or Cancelled.</p>
+        </div>
+        <p>Navigate to: Lab Admin → Arrays → Historical Arrays:</p>
+        <p>
+            <img src="../../images/elims/arrays/a_historicalArrays.png" width="1018" height="185" />
+        </p>
+        <p>Arrays move to the Historical Plates and Gels List when any of the following occurs:</p>
+        <table width="839" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="7">•</td>
+                <td width="724">An Array is Disposed using the Dispose button on the Plates and Gels list page. Arrays can be disposed from any state. Once disposed it cannot be used again.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When all associated Methods are cancelled using the Cancel Array Method on the Plates and Gels list page, the Array itself  becomes Cancelled.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>When the Array is placed in Storage using the Assign Storage button on the Plates and Gels list page. Use the Clear Storage button to return the Array to its previous state.</td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.5em;"><a name="LoadingSamplestoanArray" id="ArraysandWorkflows6"></a>Loading Samples to an Array</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Optionally, as a quick  alternative to the Array Loading page, load selected Samples into an Array from the <a href="../samples/manage.htm">Samples 
+    List</a> page and the Biobanking <a href="../biobanking/biobanking_samples_operations.htm">Lab 
+Operations List</a> page. This is a non visual means of loading Samples onto one or more Arrays, and may be more efficient for high volume, high throughput situations. When using this approach:</p>
+        <table width="839" border="0" cellpadding="2" cellspacing="0" style="margin-top: 0.5em;margin-left: 1em;">
+            <tr align="left" valign="top">
+                <td width="7">•</td>
+                <td width="724">The Array will be created immediately, and the Array Method will be Applied.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>•</td>
+                <td>Multiple Arrays will be created, depending on the number of selected Samples, and how many may fit on a single Array.</td>
+            </tr>
+        </table>
+        <p>Choose the Samples to load and click, More options, Miscellaneous, choose "Load 
+  into Plate". The following dialog opens.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadsamplestoplate.png" width="516" height="492" />
+        </p>
+        <p>Define the following information about the Array to be created:</p>
+        <table border="0" cellpadding="2" cellspacing="5">
+            <tr align="left" valign="top" bgcolor="#DCDCDC">
+                <td class="linesblk"><strong>Field</strong>
+                </td>
+                <td class="linesblk"><strong>Description</strong>
+                </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Array Methods</td>
+                <td class="lines">Choose the <a href="masterdatasetup.htm#ArrayMethods">Array  Method</a> to apply to this Array. </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Zone</td>
+                <td class="lines">Choose the Zone into which to load these Samples. Although all zones are provided, you typically only want to load Samples into the Unknown Zone of the Array.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td width="148" bgcolor="#EBEBEB" class="lines">Target Volume
+      <p>Target Volume Units</p></td>
+                <td width="804" class="lines">Volume to transfer to the Target.
+      <p>Target Volume unit.</p></td>
+            </tr>
+            <tr align="left" valign="top">
+                <td bgcolor="#EBEBEB" class="lines">Target Concentration
+    <p>&#160;</p><p>Target Concentration Units</p></td>
+                <td class="lines">Concentration of the content being transferred.
+      <p>&#160;</p><p>Units of the Concentration.</p></td>
+            </tr>
+        </table>
+        <p>Clicking <strong>OK</strong> creates a new Array and Loads the selected Sample(s).</p>
+        <p>
+            <img src="../../images/elims/arrays/a_arraycreatedmessage.png" width="612" height="84" />
+        </p>
+        <p>Viewing the new Array you can see that it has been loaded with the Sample according to the Array Method.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_loadedplatefromsample.png" width="966" height="493" />
+        </p>
+        <p>Note that the selected Sample is referenced in the selected Array Item panel when an Array 
+  Item (A2) is selected.&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <div align="left">
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"><span style="margin-top: 0.5em;"><a name="MiscellaneousOperations" id="ArraysandWorkflows"></a>Miscellaneous Operations</span></span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+        </div>
+        <p>Perform the following miscellaneous operations from the Plates and Gels List page.&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="StoringArrays" id="StoringArrays"></a>Storing Arrays</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>When you are finished with an Array, but do not want to dispose of it, you can place it into Storage. From the Plates and Gels list page select the Array you want to store then click  "Life Cycle  → Assign Storage". The Assign Storage Unit dialog displays. Use the lookup to open the <a href="../storage/storagelocations.htm#UsingStorageExplorer">Storage Explorer</a> where you can find available Storage.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_assignstorage.png" width="363" height="203" />
+        </p>
+        <h2>Clearing Storage</h2>
+        <p>Once assigned to a Storage Unit you can easily clear an Array from storage using the "Clear Storage" button on the <a href="#HistoricalArrays">Historical List Page</a>.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="DisposingArrays"></a>Disposing Arrays</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>&#160;You can dispose an Array at any time. From the Plates and Gels List page select the Array you want to dispose then click the "Dispose" button. The operation is confirmed with the following message.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_disposearraymsg.png" width="550" height="71" />
+        </p>
+        <p>Disposed Arrays are moved to the <a href="#HistoricalArrays">Historical List Page</a>. Once disposed an Array can no longer be used.</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="CancelingArrays" id="CancelingArrays"></a>Canceling Arrays</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Arrays are cancelled when all Applied Array Method instances are cancelled. From the Plates and Gels list page select the Array you want to cancel then click the "Cancel Array Method" button. This cancels the active Array Method instance and, provided all other Array Method instances are cancelled, the Array Status becomes "Cancelled" and moves to the <a href="#HistoricalArrays">Historical Arrays</a> List Page. See <a href="#MultipleArrayMethods">Multiple Array Methods</a> for more information about Array Method instances.</p>
+        <p>Note: Each time a new Array Method is Applied any previous Array Methods are cancelled (provided the&#160;Array Method status has not already reached "Reviewed" or "Completed").</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ShipArrays" id="StoringArrays2"></a>Ship Arrays</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Should you need to Ship  Array(s) to an internal or external Shipping Location select the Arrays and choose "Ship" from the Lifecycle → Ship menu. The Add Package dialog displays. See <a href="../biobanking/biobanking_movesamples.htm#Ship">Move Samples (Custodial Management)</a> for more information about creating a Package for shipment.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><a name="ViewGenealogy" id="StoringArrays3"></a>View Genealogy</h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>Clicking the Genealogy icon <img src="../../images/elims/arrays/a_genealogyicon.PNG" width="24" height="22" /> on the Plates and Gels list page opens the Genealogy Viewer. Here we see that Array Pla-181001-00001 is a child of Array Pla161202-00001. A View of the Array details is provided.</p>
+        <p>
+            <img src="../../images/elims/arrays/a_genealogyviewer.PNG" width="904" height="557" />
+        </p>
+        <p>Note that when viewing the Child Array the Parent Array is referenced in the Array Item details.</p>
+        <p>Transfers involving an ASL Grid will include information about the ASL Grid to or from which the Array was transferred.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

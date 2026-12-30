@@ -1,0 +1,685 @@
+<!doctype html>
+<html>
+    <head>
+	<title>LabVantage Concepts of Actions</title>
+	<meta name="description" content="High-level description of LabVantage Actions." />
+    <link rel="stylesheet" href="../css/sphsty.css" type="text/css" />
+    </head>
+<body bgcolor="white" topmargin="0">    
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          Concepts of Actions</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <div align="left">
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="2" cellpadding="2" class="lines">
+                    <tr height="27">
+                        <td class="contentcolor" width="100%">
+                            <h2 style="margin-top: 0.3em;margin-bottom: 0em;margin-left: 0.2em;"><span style="color: #FFFFFF;">Content</span>
+                            </h2>
+                    </td>
+                </tr>
+                <tr height="27">
+                    <td width="100%">
+                        <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                            <tr align="left" valign="top">
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td>
+                                                <p class="index1"><a href="#Overview">Overview</a>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td><a href="#ActionProcessing">Action Processing</a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="15">&#160; </td>
+                                <td>
+                                    <table style="margin-top: 0em;" border="0" cellspacing="0" cellpadding="0">
+                                        <tr align="left" valign="top">
+                                            <td width="15">
+                                                <table class="squarebullet">
+                                                    <tr>
+                                                        <td />
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td class="index1"><a href="#RelatedTopics">Related Topics</a>
+                                            </td>
+                                        </tr>
+                                        <tr align="left" valign="top">
+                                            <td width="15">&#160; </td>
+                                            <td class="index1">&#160;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div align="left">
+            <p>&#160;</p>
+            <p><a name="Overview"></a>
+          </p>
+            <table width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow3">
+                        <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+          Overview</span>
+                        </h1>
+                    </td>
+                    <td class="sectionrow4">
+                        <table class="top">
+                            <tr>
+                                <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="sectionrow2" />
+                    <td class="sectionrow2" />
+                </tr>
+                <tr>
+                    <td class="sectionrow1" />
+                    <td class="sectionrow1" />
+                </tr>
+            </table>
+            <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+                <tr height="27">
+                    <td class="subsectionrow1">
+                        <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">High-Level 
+ Description </span>
+                        </h2>
+                    </td>
+                    <td class="subsectionrow2">&#160; </td>
+                </tr>
+            </table>
+        </div>
+        
+<p>An Action is a set of programmatic instructions that performs a specific operation. 
+  <a name="PRODUCT_NAME"></a>LabVantage provides ready-to-use Actions (called 
+  &quot;System Actions&quot;), or you can create your own (which are called &quot;User 
+  Actions&quot;).</p>
+        
+<p>As an example, consider the System Action called &quot;AddSDI&quot;. This is 
+  probably the most frequently used System Action, as it adds SDIs to the database. 
+  To provide an Action with arguments, you specify &quot;Input Properties&quot;. 
+  In the example below, we want to add two Sample SDIs and specify their identifiers.</p>
+        
+<table border="0" cellpadding="2" cellspacing="5">
+  <tr> 
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" width="75" class="linesblk" bgcolor="#000000"><b><font color="#FFFFFF">Action</font></b></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="6"><font color="#FFFFFF"><b>Database</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">Input 
+      Properties </font></b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="center" valign="middle" rowspan="5" class="linesblk" bgcolor="#DCDCDC"><b>AddSDI</b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">SDC 
+      table </font></b></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Sys 
+      table</b></font></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>s_ 
+      Sample table</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>sdcid</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>SDCId</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>TableId</b></td>
+    <td align="left" valign="top" class="lines">s_Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>KeyId1</b></td>
+    <td align="left" valign="top" class="lines">Sample-001;Sample-002</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>keyid1</b></td>
+    <td align="left" valign="top" class="lines">Sample-001;Sample-002</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Output 
+      Properties</b></font></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowleft_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>newkeyid1</b></td>
+    <td align="left" valign="top" class="lines">Sample-001;Sample-002</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+</table>
+<p>The AddSDI Action then cuts records in the Sample table, creating two Samples 
+  and maintaining the Sample SDI data structure in the database. AddSDI is an 
+  Action that returns values of &quot;Output Properties&quot;. The Output Property 
+  newkeyid1 shows the identifiers of the added SDIs.</p>
+        
+<p>AddSDI has other properties. The example below shows Input Properties required 
+  to add two Samples with automatically-generated keys.</p>
+        
+<table border="0" cellpadding="2" cellspacing="5">
+  <tr> 
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" width="75" class="linesblk" bgcolor="#000000"><b><font color="#FFFFFF">Action</font></b></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="6"><font color="#FFFFFF"><b>Database</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">Input 
+      Properties </font></b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="center" valign="middle" rowspan="6" class="linesblk" bgcolor="#DCDCDC"><b>AddSDI</b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">SDC 
+      table </font></b></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Sys 
+      table</b></font></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>s_Sample 
+      table</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>sdcid</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>SDCId</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>TableId</b></td>
+    <td align="left" valign="top" class="lines">s_Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>KeyId1</b></td>
+    <td align="left" valign="top" class="lines">S-0418-01;S-0418-02</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>overrideautokey</b></td>
+    <td align="left" valign="top" class="lines">n</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>copies</b></td>
+    <td align="left" valign="top" class="lines">2</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Output 
+      Properties</b></font></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowleft_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>newkeyid1</b></td>
+    <td align="left" valign="top" class="lines">S-0418-01;S-0418-02</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+</table>
+<p>The next example shows Input Properties required to generate two Samples from 
+  an SDI Template, thus creating two identical Samples, each with an automatically-generated 
+  key.</p>
+        
+<table border="0" cellpadding="2" cellspacing="5">
+  <tr> 
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" width="75" class="linesblk" bgcolor="#000000"><b><font color="#FFFFFF">Action</font></b></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="6"><font color="#FFFFFF"><b>Database</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">Input 
+      Properties </font></b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="center" valign="middle" rowspan="7" class="linesblk" bgcolor="#DCDCDC"><b>AddSDI</b></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowright_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><b><font color="#FFFFFF">SDC 
+      table </font></b></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Sys 
+      table</b></font></td>
+    <td align="left" valign="top" class="linesblk" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>s_Sample 
+      table</b></font></td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>sdcid</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>SDCId</b></td>
+    <td align="left" valign="top" class="lines">Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>TableId</b></td>
+    <td align="left" valign="top" class="lines">s_Sample</td>
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>KeyId1</b></td>
+    <td align="left" valign="top" class="lines">S-0418-01;S-0418-02</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>templateid</b></td>
+    <td align="left" valign="top" class="lines">Template-A</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>overrideautokey</b></td>
+    <td align="left" valign="top" class="lines">n</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#DCDCDC" class="lines"><b>copies</b></td>
+    <td align="left" valign="top" class="lines">2</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" bgcolor="#000000" colspan="2"><font color="#FFFFFF"><b>Output 
+      Properties</b></font></td>
+    <td align="left" valign="top"><img src="../images/base/newarrowleft_001.png" width="18" height="15" alt="" /></td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+  <tr> 
+    <td align="left" valign="top" class="lines" bgcolor="#DCDCDC"><b>newkeyid1</b></td>
+    <td align="left" valign="top" class="lines">S-0418-01;S-0418-02</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+    <td align="left" valign="top">&#160;</td>
+  </tr>
+</table>
+<p>Each Action performs its function from a Java class. Fields (variables) in 
+ the class define and hold values of the Input and Output Properties. In simplest 
+ terms, an Action performs the following functions when it executes:</p>
+        <table style="margin-left: 1em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>1.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+      <p><b>Get and Parse Properties</b> <br />
+        After instantiating the appropriate class, the Action retrieves and interprets 
+        all Input Properties. For example, before it can add SDIs to the database, 
+        an AddSDI Action must determine (among other things) the relevant SDC 
+        and the number of SDIs you want to add.</p>
+      </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>2.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+      <p><b>Build and Do Inserts, then Commit</b> <br />
+        Actions that alter SDI data build and insert the required records into 
+        the affected tables, then commit all changes.</p>
+      </td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>
+                    <table border="0" cellspacing="0" cellpadding="2">
+                        <tr>
+                            <td style="padding-top: 0em;padding-bottom: 0em;" bgcolor="#000000"><span style="color: #FFFFFF;"><b>3.</b></span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+      <p><b>Return</b> <br />
+        Finally, the Action returns values if it has Output Properties.</p>
+      </td>
+            </tr>
+        </table>
+        <p>Actions can automate operations internal or external to <a name="PRODUCT_NAME"></a>LabVantage in any of 
+ the following contexts:</p>
+        <table style="margin-left: 1em;margin-top: 0.5em;margin-bottom: 0.5em;" border="0" cellspacing="0" cellpadding="2">
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td><b>Tasks</b>
+                    <br />
+      A Task is an Action accompanied by a Schedule for execution.&#160; Tasks 
+ can automate internal and external operations from the ToDo List Monitor 
+ (such as periodically print a report), or from Parameter Lists (such as 
+ display a warning message in the event of a Parameter Limit failure).</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td><b>Limit Rules</b>
+                    <br />
+      You can execute an Action if a data value meets or does not meet a Parameter 
+ Limit.</td>
+            </tr>
+            <tr align="left" valign="top">
+                <td>&#8226;</td>
+                <td><b>Stand-Alone</b>
+                    <br />
+      An Action can be executed outside of the above contexts, such as through 
+ a request parameter (called when loading a JSP).</td>
+            </tr>
+        </table>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">System 
+ Actions </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        <p>The ready-to-use <b> System Actions</b> are described in the <a href="../actions/index.html">Javadoc 
+ for System Action Public Interfaces</a>.</p>
+        <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr height="27">
+                <td class="subsectionrow1">
+                    <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;">User 
+ Actions </span>
+                    </h2>
+                </td>
+                <td class="subsectionrow2">&#160; </td>
+            </tr>
+        </table>
+        
+<p>User Actions must be written in Java, compiled, and packaged into your classpath on your application server.</p>
+    <p><a name="ActionProcessing"></a></p>
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+      <td class="sectionrow1" />
+      <td class="sectionrow1" />
+    </tr>
+    <tr>
+      <td class="sectionrow2" />
+      <td class="sectionrow2" />
+    </tr>
+  <tr>
+      <td class="sectionrow3">
+      <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;"> 
+        Automated Action Processing</span></h1>
+    </td>
+    <td class="sectionrow4">
+          <table class="top">
+          <tr>
+            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+          </tr>
+          </table>
+    </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+<p>The LabVantage Automation Engine is involved with multiple  background activities. Navigate to System Admin &gt; Monitoring &gt; System  Monitor and expand the Automation Stats detail for a list of automation tasks being performed by that server, and by other servers in a clustered environment.</p>
+<p>In a clustered environment, it is possible to exclude a server from performing automation tasks. In theory, this can provide a more responsive user experience if the user load is directed to servers that do not participate in background processing. There are two ways to configure this.</p>
+<ol>
+  <li type="1">By editing the labvantageconfig.props file in the LabVantage application home directory</li>
+  <li type="1">By editing standalone-ha.xml in JBoss or application server's profile settings&nbsp;&nbsp;</li>
+</ol>
+<p>The profile (standalone-ha.xml in JBoss) can have a property added called AUTOMATION_SERVER. If this value is  set to &quot;false&quot; (default is "true"), the server will not participate in ToDoList  processing or SDMS file processing. This means that the server can be reserved for processing web requests only. Here is an example:</p>
+<p><img src="../images/actionblock/automation_server.png" width="470" height="106" alt=""/></p>
+<p>An alternative is to edit the labvantageconfig.props file and add a line as shown here...</p>
+<p>Line 35 was added. Your line numbers will vary. The added text is:</p>
+    <p class="code0">com.labvantage.sapphire.server.automationserver=false</p>
+<p><img src="../images/actionblock/automation_server_labvantageconfig.png" width="474" height="80" alt=""/></p>
+<p>LabVantage will ensure there is always at least one automation server in the cluster. LabVantage will automatically and temporarily turn on the automation engine for servers where this is turned off if no other automation servers are running. This prefents a single point of failure in a LV cluster. A temporary automation server will stop being an automation server when other automation servers are back online.</p>
+<p>If there are multiple automation servers in a cluster, one of them will be automatically nominated by LV as the "primary automation server". The primary automation server is elected by LabVantage during startup and may adjust as servers are added or removed from the cluster. Here is a list of activities  performed by only the primary automation server:</p>
+  <ol>
+    <li>Polling Tasks and adding them to the todolist</li>
+    <li>Polling ScheduleTasks (defined in SchedulePlans) and adding those to the todolist</li>
+    <li>Polling for SDMS data-capture-folders (.zip files) and adding import commands to the todolist</li>
+    <li>Timout connections and rsets</li>
+    <li>Performing database housekeeping  (like deleting old bulletins)</li>
+    <li>Performing Lucene (search) indexing</li>
+  </ol>
+<p>The default ToDoList Poll interval is one second. This means that after an action has been placed on the todolist, it could take up to one second for a quiet automation engine to "wake up"; todolist entries will then be processed continuously until the todolist queue is once again empty. </p>
+<p>Consider an example of two automation servers in a cluster.  Each automation server defaults to 10 threads per automation engine. Which of our two servers will pick up this item could depend on the backlog. If 19 other items are already processing, the one idle thread (10 threads per server) will pick it up. </p>
+<p>In an extremely busy system with a large backlog of ToDoList  processing, a Buffer Time helps reduce the number of database reads from the todolist table. The default buffer time is 100ms. Setting this  to a lower number may cause the Poller to allocate threads more frequently but  cause the database to process more queries for new items.</p>
+<p>In a multi-threaded or a clustered environment, entries on  the ToDoList are not guaranteed to be picked up or completed in the order that  they are added to the list. This could have some undesired consequences if Action2 relies on Action1 to finish first. To address this, you can use ToDoList Groups. The AddToDoList action has a groupname property. When supplied a value, all entries on the list can still be processed by individual threads. However, each thread is instructed to wait until the prior item in the group has completed processing.</p>
+<p>&#160;</p>
+<p><a name="RelatedTopics"></a></p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+        <td class="sectionrow1" />
+        <td class="sectionrow1" />
+    </tr>
+    <tr>
+        <td class="sectionrow2" />
+        <td class="sectionrow2" />
+    </tr>
+    <tr>
+        <td class="sectionrow3">
+            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF;">Related Topics</span>
+            </h1>
+        </td>
+        <td class="sectionrow4">
+            <table class="top">
+                <tr>
+                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td class="sectionrow2" />
+        <td class="sectionrow2" />
+    </tr>
+    <tr>
+        <td class="sectionrow1" />
+        <td class="sectionrow1" />
+    </tr>
+</table>
+
+  <table style="margin-top: 1em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="0">
+    <tr align="left" valign="top"> 
+      <td width="15"> 
+        <table class="squarebullet">
+          <tr> 
+            <td /> 
+          </tr>
+        </table>
+      </td>
+      <td> 
+        <p class="index1"><a href="../actions/index.html">Javadoc for System Action 
+          Public Interfaces</a> </p>
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td width="15"> 
+        <table class="squarebullet">
+          <tr> 
+            <td /> 
+          </tr>
+        </table>
+      </td>
+      <td><a href="../javadoc/index.html" target="_blank">Java Public API</a> 
+      </td>
+    </tr>
+    <tr align="left" valign="top"> 
+      <td width="15"> 
+        <table class="squarebullet">
+          <tr> 
+            <td /> 
+          </tr>
+        </table>
+      </td>
+      <td><a href="../docs/sdcrules.htm">SDC Rules</a> </td>
+    </tr>
+    <tr align="left" valign="top">
+      <td><table class="squarebullet">
+          <tr> 
+            <td /> 
+          </tr>
+        </table></td>
+      <td><a href="../javadoc/coding_guide.htm">Secure Coding Guide</a></td>
+    </tr>
+  </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

@@ -1,0 +1,241 @@
+
+<html>
+    <head><title>Query Date Handling</title>
+	<meta name="description" content="Describes how LabVantage handles relative dates in query where clauses" />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+    </head>
+ <body bgcolor="#FFFFFF">
+<table class="pageheader">
+    <tr>
+        <td class="pageheadercolor">
+            <h1>
+                <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+  <big><a name="Top"></a></big>Query Date Handling</span></big>                </p>
+      </h1>      </td>
+  </tr>
+</table>
+<p>&#160;</p>
+<p>For an explanation of Queries, please see <a href="queries.htm">LabVantage Queries</a>. This document explains how dates are treated when used as criteria for displaying data in the LabVantage user interface.</p>
+<p>Some standard queries are based on or include a date or a date range. While date values stored in the database include date (calendar day) and time, a "date" for query purposes is just the calendar day not including time. More specifically, for conceptual use in queries, a date effectively represents a calendar day from 00:00:00 (midnight) through 23:59:59. For the general class of queries involving dates, user-supplied argument values may or may not include time. Included time will be stripped, so a user-supplied date value effectively will refer to midnight of that calendar day in the user's time zone. To avoid ambiguity in this document, "date" will refer to a calendar day without time and "datetime" will refer to the date with time included.</p>
+<p>For consistency and simplicity, date handling in queries will always refer to a date data type value representing midnight of a calendar day in the user's time zone, converted to system time zone.</p>
+<p>&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27">
+        <td class="subsectionrow1">
+            <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Timezone"></a>Time Zone</span>
+            </h2>
+        </td>
+        <td class="subsectionrow2">&#160; </td>
+    </tr>
+</table>
+ <p>Datetime values in the database are stored using the database's time zone. In the context of the user interface, people normally assume date and datetime values reflect the user's time zone. The users might not operate in the same time zone as the database. Thus, 23:00 on December 31, 1999 may be 06:00 on January 1, 2000 for different users. As such, queries involving stored datetime values must take into account user time zones for proper comparison. For use in queries involving dates, this datetime as 00:00:00 (midnight) in the user's time zone must be converted to a datetime in the system time zone.</p>
+<p>&#160;</p>
+<div align="left">
+  <table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27">
+      <td class="subsectionrow1"><h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="Strategy"></a>Strategy</span></h2></td>
+      <td class="subsectionrow2">&#160; </td>
+    </tr>
+  </table>
+</div>
+ <p>For consistency and simplicity, date (without time) handling in queries will always refer to a date data type value representing midnight of a calendar day in the user's time zone, converted to system time zone. The "beginning" of a day for comparison purposes will be this 00:00:00 midnight value. The "end" of that day is normally up to and including 23:59:59. When a person selects an end date of today (again, not selecting a time), the assumption is the query will show results for everything up to and including today. To handle this, LabVantage will strip any time making the time value  midnight. Next, add a day to the user end-date selection before issuing a query which will include everything less than 00:00:00 the next day in that user's time zone.</p>
+<p>&#160;</p>
+<table style="margin-top: 1em;" width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr height="27">
+        <td class="subsectionrow1">
+            <h2 style="margin-top: 0.3em;margin-bottom: 0em;"><span style="color: #000000;"><a name="ControlledFlag"></a>Using </span>RSet Substitution Tokens</h2>
+        </td>
+        <td class="subsectionrow2">&#160; </td>
+    </tr>
+</table>
+<p>Beyond ensuring consistency, the primary benefit of using date substitution tokens is that both the complexity described above, and database-specific syntax are hidden, eliminating need for Oracle and MSS versions or queries that do not have other database-specific syntax. All tokens are replaced in the built query with a string returning a date data type that represents 00:00:00 (midnight) in the user's time zone, converted to system time zone. When arguments are involved, the returned string will include the argument tokens (per queryarg.argvalue) such that proper substitution with actual supplied user date value(s) will also be subsequently applied</p>
+<p>No argument – "today" –  [%usertoday%] </p>
+<ul>
+<li>[%usertoday%] will be replaced in the built query with a string value, returning a date data type representing 00:00:00 (midnight) for the user's current day in the user's time zone, converted to system time zone</li>
+<li>Examples:
+  <ul>
+    <li>(today)    duedt &gt;= [%usertoday%] AND duedt &lt; [%usertoday%] + 1</li>
+    <li>(future)   duedt &gt; [%usertoday%] + 1</li>
+    <li>(past)     duedt &lt; [@usertoday%]
+    </li>
+  </ul>
+</li>
+</ul>
+Single argument – [%adjdate%]
+    <ul>
+      <li>arginto argument must be [date]</li>
+      <li>[%adjdate%] will be replaced in the built query with a string value, including [date], returning a date data type representing 00:00:00 according to [date] with conversion to system time zone</li>
+      <li>If no [date] value is provided, server date is used</li>
+      <li>Example use: (on given date)   duedt &gt;= [%adjdate%] AND duedt &lt; [%adjdate%] + 1
+          
+      </li>
+      <li>Query definition must include argument [date] in queryarg table as the passed input date value 
+        <ul>
+          <li>[%adjdate%] token uses [date] internally</li>
+        </ul>
+      </li>
+    </ul>
+Separate start/end arguments – [%adjstartdate%] and [%adjenddate%]
+    <ul>
+      <li>arginto arguments must be [startdate] and [enddate]</li>
+      <li>[%adjstartdate%] and [%adjenddate%] will be replaced in the built query with string values, including [startdate] and [enddate], returning a date data types representing 00:00:00 according to [startdate] and [enddate], respectively, with conversion to system time zone</li>
+      <li>If no [startdate] value is provided, 1/1/1900 is used</li>
+      <li>If no [enddate] value is provided, 1/1/2100 is used</li>
+      <li>Example: (between given dates)   duedt &gt;= [%adjstartdate%] AND duedt &lt; [%adjenddate%] + 1
+          
+      </li>
+      <li>Query definition must include argument [startdate] and [enddate] in queryarg table as the passed input date range values
+        <ul>
+          <li>[%adjstartdate%] and [%adjenddate%] use [startdate] and [enddate] internally</li>
+        </ul>
+      </li>
+    </ul>
+<p> <em>NOTE: As of LabVantage 8.5.0, These substitution tokens are built into the database API, but are not currently implemented in the application API. Defined queries using these tokens must be query-based RSets</em></p>
+<a name="ArgumentCrossReference"></a>
+<p>&#160;</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="2">
+    <tr>
+        <td class="sectionrow1" />
+        <td class="sectionrow1" />
+    </tr>
+    <tr>
+        <td class="sectionrow2" />
+        <td class="sectionrow2" />
+    </tr>
+    <tr>
+        <td class="sectionrow3">
+            <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Substitution Token/Defined Argument Cross Reference</span></h1>
+        </td>
+        <td class="sectionrow4">
+            <table class="top">
+                <tr>
+                    <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td class="sectionrow2" />
+        <td class="sectionrow2" />
+    </tr>
+    <tr>
+        <td class="sectionrow1" />
+        <td class="sectionrow1" />
+    </tr>
+</table>
+<p>&#160;</p>
+ <p>Date substitution tokens translate to specific defined arguments (per arginto in queryarg)</p>
+ <ul>
+          <li>The Core LabVantage queries are standardized to all use these values as in cross reference table below</li>
+          <li>Single date queries mostly used [date], range queries mostly already used [startdate]/[enddate] </li>
+          <li>Substitution tokens currently allow up to 2 date ranges and up to 3 single dates</li>
+ </ul>
+        <p><br />
+ </p>
+<div>
+  <table border="1" style="solid" width="489" role="grid">
+    <colgroup>
+      <col>
+      <col>
+      <col>
+    </colgroup>
+    <thead>
+      <tr align="left" role="row">
+        <th data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="token: No sort applied, activate to apply an ascending sort"><div>token</div></th>
+        <th data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="arginto: No sort applied, activate to apply an ascending sort"><div>arginto</div></th>
+        <th colspan="1" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="default if null: No sort applied, activate to apply an ascending sort"><div>default if null</div></th>
+      </tr>
+    </thead>
+    <tbody aria-live="polite" aria-relevant="all">
+      <tr role="row">
+        <td>[%adjstartdate%]</td>
+        <td>[startdate]</td>
+        <td colspan="1"><p>1/1/1900</p></td>
+      </tr>
+      <tr role="row">
+        <td>[%adjenddate%]</td>
+        <td>[enddate]</td>
+        <td colspan="1">1/1/2100</td>
+      </tr>
+      <tr role="row">
+        <td>[%adjstartdate2%]</td>
+        <td>[startdate2]</td>
+        <td colspan="1">1/1/1900</td>
+      </tr>
+      <tr role="row">
+        <td colspan="1">[%adjenddate2%]</td>
+        <td colspan="1">[enddate2]</td>
+        <td colspan="1">1/1/2100</td>
+      </tr>
+      <tr role="row">
+        <td colspan="1">[%adjdate%]</td>
+        <td colspan="1">[date]</td>
+        <td colspan="1">server timestamp</td>
+      </tr>
+      <tr role="row">
+        <td colspan="1">[%adjdate2%]</td>
+        <td colspan="1">[date2]</td>
+        <td colspan="1">server timestamp</td>
+      </tr>
+      <tr role="row">
+        <td colspan="1">[%adjdate3%]</td>
+        <td colspan="1">[date3]</td>
+        <td colspan="1">server timestamp</td>
+      </tr>
+    </tbody>
+</table>
+  <blockquote>&#160;</blockquote>
+</div>
+<a name="OracleDateTokens"></a>
+<p></p>
+        <table width="100%" border="0" cellspacing="0" cellpadding="2">
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow3">
+                    <h1 style="margin-top: 0;margin-bottom: 0;margin-left: 0.2em;"><span style="color: #FFFFFF">Oracle Format Masks and Date Tokens</span></h1>
+                </td>
+                <td class="sectionrow4">
+                    <table class="top">
+                        <tr>
+                            <td><a href="#Top" style="text-decoration: none;color: CC0000;">Top</a> <a href="#Top"><img src="../../images/base/arwup.gif" width="11" height="11" alt="../images/arwup.gif (846 bytes)" border="0" /></a></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="sectionrow2" />
+                <td class="sectionrow2" />
+            </tr>
+            <tr>
+                <td class="sectionrow1" />
+                <td class="sectionrow1" />
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>Date queries with argument values currently all only use format mask: "dd/mm'yyyy hh:mi:ss am". Accordingly, RSet date substitution tokens all use this format, implying all supplied argument values for dates are expected in this format. While query definitions can be modified in query definitions should a different format be needed, users cannot directly adjust the formats in the database API. Should a different format be necessary, the Oracle database API implements a global property, propertyid = RSetQueryDateFormat, that can be used to specify a different format mask. This propertyvalue must be a valid Oracle date format mask, and values passed to query-based RSets must then be in this format. As with all RSet global properties, any changes require app server restart since the settings are cached in the Oracle sessions.  NOTE: For MSS, configurable date format mask does not seem to be applicable at this time, so no override is available.</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+<p>&#160;</p>
+    </body>
+</html>

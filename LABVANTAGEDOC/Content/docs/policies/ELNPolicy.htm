@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false" data-mc-toc-path="System Admin|Configuration|Policies">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>ELN Policy</title>
+        <meta name="description" content="Describes the ELN Policy, which defines global configuration options for ELN/LES functionality." />
+        <link rel="stylesheet" href="../../css/sphsty.css" type="text/css" />
+        <script src="../../../Resources/Scripts/custom.modernizr.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript">
+        </script>
+    </head>
+    <body bgcolor="white" topmargin="0">
+        <h1><a name="Top"></a>
+        </h1>
+        <table class="pageheader">
+            <tr>
+                <td class="pageheadercolor">
+                    <h1>
+                        <p style="margin-top: 0em;margin-bottom: 0.5em;margin-left: 0.5em;"><big><span style="font-family: Arial;font-size: 12pt;font-weight: bold;color: #FFFFFF;"> 
+          ELN Policy</span></big>
+                        </p>
+                    </h1>
+                </td>
+            </tr>
+        </table>
+        <p>The ELN Policy defines global configuration options for <a href="../eln/ELNIntroduction.htm">ELN/LES</a> 
+  functionality.&#160;</p>
+        <table border="0" cellspacing="5" cellpadding="2">
+            <tr bgcolor="#DCDCDC">
+                <td align="left" valign="top" class="linesblk"><b>Property</b>
+                </td>
+                <td align="left" valign="top" class="linesblk"><b>Description</b>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines"> Name</td>
+                <td valign="top" class="lines"> Currently unused. This is the name used in 
+      the Worksheet Options that describes the node that can be chosen.&#160;    </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Worksheet Manager Role</td>
+                <td valign="top" class="lines">When using Worksheets based on Worksheet Templates, 
+      a user with this Role bypasses many of the restrictions imposed by the Worksheet 
+      Template from which the Worksheet was created. Users in the "Worksheet 
+      Manager" Role can perform administrative functions such as modify Change 
+      Author, User Privileges, Worksheet Options, and Advanced Configuration.</td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">User Privileges</td>
+                <td valign="top" class="lines"> Defines Worksheet Options that can be perfomed 
+      by each User. See <a href="../eln/ELNWorksheetManager.htm#UserPrivileges">ELN 
+      Worksheet Manager → Detail Panel → Actions → User Privileges</a>.    </td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Global Template Behavior</td>
+                <td valign="top" class="lines">Determines approval requirements for Global Templates.
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><strong>Option</strong></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Require Approval for Use</td><td align="left" valign="top" class="lines">When "Yes" (applies to the Sapphire Custom node only), Provisional Global Templates (Worksheet, Section and Control) are not available for use (only Curent Templates are available).
+<p>This is set to "No" by default (meaning that Provisional global templates can be used). </p><p>The list of templates presented in the AddWorksheet dialog and the AddContent dialog, is filtered accordingly. </p><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> This restriction does not apply to private templates as these are not version controlled. </td></tr></table><table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines"> This restriction does not apply to Users who have the ELNAdmin role (or more specifically, the Administrator role defined on the Sapphire Custom node of the ELNPolicy). This exception is made so that administrators can use and test the templates.</td></tr></table></td></tr><tr><td align="left" valign="top" class="lines">Enforce Peer Approval</td><td align="left" valign="top" class="lines">When "Yes", the author of the global template can not approve their own template.  Another user having the ELNAdmin role will need to perform the approval.
+            <table border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b> </td><td>&#160;</td><td class="lines">Unlike Worksheet approval, when approving a template, note that a "Peer" is restricted to the single author of the template, not to everyone who has contributed to template creation.</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Add Content</td>
+                <td valign="top" class="lines"> Determines the content and rendering of the 
+      "Add Content" dialog in the Worksheet Manager. Among other things, 
+      this can be useful when you want different Worksheet Types to have different 
+      Controls. 
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines">Controls</td><td align="left" valign="top" class="lines">Configures the "Add 
+            Content" dialog. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Type</td><td valign="top" class="lines"> Defines the dialog that opens 
+                  when you click the "Add Content" button or press the 
+                  "Insert" key. 
+                  <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Dialog</b></td><td align="left" valign="top" class="linesblk"><b>Shows:</b></td></tr><tr><td align="left" valign="top" class="lines"> Control</td><td align="left" valign="top" class="lines"> Selection button 
+                        that adds that Control into the Worksheet.</td></tr><tr><td align="left" valign="top" class="lines">Section</td><td align="left" valign="top" class="lines">Selection button 
+                        that adds a Section into the Worksheet.</td></tr><tr><td align="left" valign="top" class="lines">Copy</td><td align="left" valign="top" class="lines">Selection button 
+                        that copies a Section or Control from another Worksheet.</td></tr><tr><td align="left" valign="top" class="lines">Group</td><td align="left" valign="top" class="lines">Selection button 
+                        that displays a sub-group of selection buttons that are 
+                        defined in the "Controls" property collection 
+                        below. As such, this option makes the "Controls" 
+                        collection available for use.</td></tr></table></td></tr><tr><td valign="top" class="lines"> Text</td><td valign="top" class="lines">Text that identifies the Control.                </td></tr><tr><td valign="top" class="lines"> Image</td><td valign="top" class="lines">Image displayed next to the text.</td></tr><tr><td valign="top" class="lines">Show</td><td valign="top" class="lines">Determines if the item appears 
+                  in the "Add Content" dialog.</td></tr><tr><td valign="top" class="lines"> Tip</td><td valign="top" class="lines">Tooltip displayed for the Control.</td></tr><tr><td valign="top" class="lines"> Key</td><td valign="top" class="lines"> Determines the keyboard shortcut 
+                  key. Options are A through Z.</td></tr><tr><td valign="top" class="lines"> <a name="AddContentControlsPropertyTree">Property 
+                  Tree</a></td><td valign="top" class="lines"><a href="../eln/ELNControls/ELN_Control_Index.htm">Control</a> 
+                  to which the "Add Content" dialog applies.</td></tr><tr><td valign="top" class="lines">Template Only</td><td valign="top" class="lines">When adding a Control, this determines 
+                  if you are required to choose a Control Template.</td></tr><tr><td valign="top" class="lines">Add Text</td><td valign="top" class="lines">Text shown in the "Add Content" 
+                  dialog when adding content to the Worksheet (such as "Add 
+                  a new Form").</td></tr><tr><td valign="top" class="lines">Default Template</td><td valign="top" class="lines">If "Template Only" is 
+                  "Yes", this determines the default Template.</td></tr><tr><td valign="top" class="lines">Template Category</td><td valign="top" class="lines">Determines the Template Categories 
+                  that are available.</td></tr><tr><td valign="top" class="lines">Group Name</td><td valign="top" class="lines">Allows Controls to be grouped in 
+                  the "Add Content" dialog. For example, if the Group 
+                  Name is "LIMS Controls", this Control will be in the 
+                  "LIMS Control" group.</td></tr><tr><td valign="top" class="lines"> Controls</td><td valign="top" class="lines"> This collection is available if 
+                  the "Type" is "Group". Defines a Group of 
+                  Controls. 
+                  <table border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Text</td><td valign="top" class="lines">Text displayed to identify 
+                        the Group.</td></tr><tr><td valign="top" class="lines"> Image</td><td valign="top" class="lines">Image displayed to identify 
+                        the Group.</td></tr><tr><td valign="top" class="lines">Show</td><td valign="top" class="lines">Determines if the item appears 
+                        in the "Add Content" dialog.</td></tr><tr><td valign="top" class="lines"> Tip</td><td valign="top" class="lines">Tooltip displayed for the 
+                        Group.</td></tr><tr><td valign="top" class="lines"> Property Tree</td><td valign="top" class="lines"> Control in the Group. Choices 
+                        are the same as <a href="#AddContentControlsPropertyTree">Add 
+                        Content → Controls → Property Tree</a>.</td></tr><tr><td valign="top" class="lines">Template Only</td><td valign="top" class="lines">When adding a Control, this 
+                        determines if you are required to choose a Control Template.</td></tr><tr><td valign="top" class="lines">Add Text</td><td valign="top" class="lines">Text shown in the "Add 
+                        Content" dialog when adding content to the Worksheet 
+                        (such as "Add a new Form").</td></tr><tr><td valign="top" class="lines">Default Template</td><td valign="top" class="lines">If "Template Only" 
+                        is "Yes", this determines the default Template.</td></tr><tr><td valign="top" class="lines">Template Category</td><td valign="top" class="lines">Determines the Template Categories 
+                        that are available.</td></tr></table></td></tr></table></td></tr></table><table border="0" cellspacing="5" cellpadding="2"><tr align="left" valign="top"><td bgcolor="#DCDCDC" class="linesblk"><b>NOTE:</b></td><td class="lines"> The items rendered in the "Add Content" 
+            dialog depend on the ELN Policy node to which the Worksheet Template 
+            points. The node is set 
+            by the <a href="../eln/ELNWorksheetManager.htm#WorksheetOptionsPolicyNode">Worksheet 
+            Options → Policy</a> option in the <a href="../eln/ELNWorksheetManager.htm">Worksheet 
+            Manager</a>. 
+            <p> As configured OOB:</p><table style="margin-top: 0.2em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td>The Sapphire Custom node renders all Controls in a single 
+                  list.</td></tr><tr align="left" valign="top"><td>•</td><td>The Experiment Custom node renders all Controls that do not 
+                  apply to LIMS Data. A "LIMS Data" link is provided 
+                  to render all LIMS Data Controls. A "Back" button 
+                  is provided.</td></tr><tr align="left" valign="top"><td>•</td><td>The LES Custom node renders all LIMS Data Controls. An "ELN 
+                  Controls" link is provided to render all Controls that 
+                  do not apply to LIMS Data. A "Back" button is provided.</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Publish Format</td>
+                <td valign="top" class="lines"> Defines Microsoft Word publish formatting properties. 
+      This is based solely on Word, before any other conversion occurs.&#160; 
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines">Publish Options</td><td align="left" valign="top" class="lines"> 
+            Offers options for exported files.
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Publish Filename</td><td valign="top" class="lines"> Filename for the published file. 
+                  Two default options are provided: [worksheetid] and [worksheetname]. 
+                  <p>This property is editable and supports many substitution 
+                    options, including [currentuser], [authorid], [author], [authorname], 
+                    [title], [worksheetname], [worksheetdesc], [worksheetid], 
+                    [worksheetversionid], [worksheetstatus], [workbookid], [workbookdesc], 
+                    [workbookname], [workbookownerid], [workbookowner], [workbookownername], 
+                    [shortdate], [mediumdate], [longdate], [shortdatetime], [mediumdatetime], 
+                    [longdatetime], [date], [datetime], [currentdate], and [currentdatetime].</p></td></tr><tr><td valign="top" class="lines">Based on Word Template</td><td valign="top" class="lines"> Word template to be used as the 
+                  basis for the exported document, e.g., [applicationhome]/officetemplates/ELN2.dotx. 
+                  <p>Two example templates (ELN1.dotx and ELN2.dotx) are available 
+                    OOB in the LABVANTAGE_HOME\APPLICATION_HOME\officetemplates 
+                    directory. Projects can add their own additional templates 
+                    in this folder if desired.</p><p>Word Templates can include tokens whose values will be substituted 
+                    from the Worksheet at publish time. These token can be used 
+                    in both the title page and in headers and footers. For example, 
+                    the following header in the Word Template:</p><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5"><tr><td align="left" valign="top"> <img src="../../images/eln/ELN_Policy_ExportOption_001.png" width="616" height="34" /></td></tr></table><p>Looks like this at publish time:</p><table style="margin-left: 1em" class="linesblk" border="0" cellspacing="0" cellpadding="5"><tr><td align="left" valign="top"> <img src="../../images/eln/ELN_Policy_ExportOption_002.png" width="634" height="36" /></td></tr></table><p>The following tokens are available for use (tokens in parentheses 
+                    are synonyms): [currentuser], [authorid], ( [author], [authorname] 
+                    ), ( [title], [worksheetname], [worksheetdesc] ), [worksheetid], 
+                    [worksheetversionid], [worksheetstatus], [workbookid], ( [workbookdesc], 
+                    [workbookname] ), [workbookownerid], ( [workbookowner], [workbookownername] 
+                    ), [shortdate], ( [date], [mediumdate], [currentdate] ), [longdate], 
+                    [shortdatetime], ( [datetime], [mediumdatetime], [currentdatetime] 
+                    ), and [longdatetime].</p><p>Using a Word template has the following affect on other Publish 
+                    options:</p><table style="margin-top: 0.5em;margin-left: 1em;" border="0" cellspacing="0" cellpadding="2"><tr align="left" valign="top"><td>•</td><td> "Text Style" properties are ignored. All 
+                        styling information should be defined within the template.</td></tr><tr align="left" valign="top"><td>•</td><td>The "Include Title Page" option is still honored. 
+                        If set to "Yes", the publish routine will generate 
+                        a title page. However, it is recommended that the title 
+                        page is included in the Word template itself, as this 
+                        allows for more visually pleasing documents.</td></tr><tr align="left" valign="top"><td>•</td><td>The "Include Table of Contents" option is 
+                        still honored. If set to "Yes", a Table of Contents 
+                        page will be automatically generated.</td></tr><tr align="left" valign="top"><td>•</td><td>Header and Footer properties are ignored when using 
+                        a Word template. These are expected to be defined in the 
+                        template itself.</td></tr></table></td></tr><tr><td valign="top" class="lines">
+                  Allow MS Word
+                  <p>Allow PDF</p><p>Allow HTML</p></td><td valign="top" class="lines"> These properties are provided 
+                  to restrict exports to specified file formats. When set to "Yes", 
+                  the publish file format is shown when clicking the "Publish" 
+                  button on the <a href="../eln/ELNWorksheetManager.htm">Worksheet 
+                  Manager</a> Toolbar, and allows the format to be exported using 
+                  the <a href="../../actions/sapphire/action/ExportWorksheet.html">ExportWorksheet 
+                  Action</a>. Setting the relevant property to "No" 
+                  prevents the format from being shown by the Publish button, and 
+                  prevents the format from being published by the Action.</td></tr></table></td></tr><tr><td valign="top" class="lines"> PageSetup </td><td align="left" valign="top" class="lines"> Defines page formatting 
+            in the exported document.&#160; 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Page Size </td><td valign="top" class="lines">Determines the printed page size. 
+                  Options are Letter, Legal, A4, A5, B5, Custom. Alternatively, 
+                  you can also specify custom page width and height below.</td></tr><tr><td valign="top" class="lines"> Custom PageWidth </td><td valign="top" class="lines">Custom page width. The units can 
+                  be any supported by Word.</td></tr><tr><td valign="top" class="lines"> Custom Height </td><td valign="top" class="lines">Custom page height in the same 
+                  units as page width.&#160;</td></tr><tr><td valign="top" class="lines"> Orientation </td><td valign="top" class="lines">Determines the printed page orientation. 
+                  Options are Portrait and Landscape.</td></tr><tr><td valign="top" class="lines"> Margin Style </td><td valign="top" class="lines">Options are Normal, Narrow, Moderate, 
+                  Wide (as defined by Word). Alternatively, you can also specify 
+                  custom margins below.</td></tr><tr><td valign="top" class="lines"> Custom Margin Top </td><td valign="top" class="lines">Custom top margin (if desired) 
+                  in the same units as page width.</td></tr><tr><td valign="top" class="lines"> Custom Margin Bottom </td><td valign="top" class="lines">Custom bottom margin (if desired) 
+                  in the same units as page width.</td></tr><tr><td valign="top" class="lines"> Custom Margin Left </td><td valign="top" class="lines">Custom left margin (if desired) 
+                  in the same units as page width.&#160;</td></tr><tr><td valign="top" class="lines"> Custom Margin Right </td><td valign="top" class="lines">Custom right margin (if desired) 
+                  in the same units as page width.&#160;</td></tr></table></td></tr><tr><td valign="top" class="lines"> Text Styles </td><td align="left" valign="top" class="lines"> Defines text formatting 
+            in the exported document.&#160; 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> <a name="ExportFormatTextStylesStyleName">Style 
+                  Name</a> </td><td valign="top" class="lines"> Microsoft Office style defined 
+                  for the docx format. Options are Normal, Heading 1, Heading 
+                  2, Heading 3, Heading 4, Header Footer, Caption, Main Title. 
+                  <p> You can also create your own additional styles by adding 
+                    Reference Values to the ELNExportTextStyles Reference Type.</p></td></tr><tr><td valign="top" class="lines"> Font Name </td><td valign="top" class="lines">Windows TTF to use in the document.</td></tr><tr><td valign="top" class="lines"> Font Size </td><td valign="top" class="lines">Font size for the style in units 
+                  supported by the corresponding Word style.</td></tr><tr><td valign="top" class="lines"> Text Color </td><td valign="top" class="lines">Color of the text.</td></tr><tr><td valign="top" class="lines"> Bold </td><td valign="top" class="lines"> Applies bold text formatting.</td></tr><tr><td valign="top" class="lines"> Italics </td><td valign="top" class="lines"> Applies italic text formatting.</td></tr><tr><td valign="top" class="lines"> Underline </td><td valign="top" class="lines"> Applies underline text formatting.</td></tr></table></td></tr><tr><td valign="top" class="lines"> Title Page </td><td align="left" valign="top" class="lines"> Defines the format of the 
+            Title Page in the published document. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Include Title Page </td><td valign="top" class="lines"> Determines if the document contains 
+                  a title page. If "Yes", the options below determine 
+                  formatting.</td></tr><tr><td valign="top" class="lines"> Top Text </td><td valign="top" class="lines">Text shown at the top of the Title 
+                  Page.&#160;</td></tr><tr><td valign="top" class="lines"> MiddleText </td><td valign="top" class="lines">Text shown at the middle of the 
+                  Title Page.&#160;</td></tr><tr><td valign="top" class="lines"> Bottom Text </td><td valign="top" class="lines">Text shown at the bottom of the 
+                  Title Page.&#160; </td></tr><tr><td valign="top" class="lines"> Top Text Style </td><td valign="top" class="lines">Office style applied to the Top 
+                  Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Middle Text Style </td><td valign="top" class="lines"> Office style applied to the Middle 
+                  Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Bottom Text Style </td><td valign="top" class="lines"> Office style applied to the Bottom 
+                  Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> paddingbottom </td><td valign="top" class="lines">Padding applied to the bottom of 
+                  the page.</td></tr><tr><td valign="top" class="lines"> paddingtop </td><td valign="top" class="lines">Padding applied to the top of the 
+                  page.</td></tr></table></td></tr><tr><td valign="top" class="lines"> Table of Contents </td><td align="left" valign="top" class="lines"> Defines the format of the 
+            Table of Contents in the exported document.&#160; 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Include Table of Contents </td><td valign="top" class="lines"> Determines if a Table of Contents 
+                  is generated. If "Yes", the options below determine 
+                  formatting.</td></tr><tr><td valign="top" class="lines"> ToC Title </td><td valign="top" class="lines">Title of the Table of Contents.</td></tr><tr><td valign="top" class="lines"> ToC Title Text Style </td><td valign="top" class="lines"> Office style applied to the ToC 
+                  style. Choices are the same as<a href="#ExportFormatTextStylesStyleName"> 
+                  Publish Format → Text Styles → Style Name</a>.</td></tr></table></td></tr><tr><td valign="top" class="lines"> Headers and Footers </td><td align="left" valign="top" class="lines"> Defines the format of Headers 
+            and Footers in the exported document.&#160; 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Show Header </td><td valign="top" class="lines"> Determines if Headers are shown. 
+                  If "Yes", the options below determine formatting.</td></tr><tr><td valign="top" class="lines"> Header Left Text </td><td valign="top" class="lines">Left-justified Header text.&#160;                </td></tr><tr><td valign="top" class="lines"> Header Middle Text </td><td valign="top" class="lines">Centered Header text.&#160;</td></tr><tr><td valign="top" class="lines"> Header Right Text </td><td valign="top" class="lines">Right-justified Header text.&#160;</td></tr><tr><td valign="top" class="lines"> Header Text Style </td><td valign="top" class="lines"> Office style applied to the Header 
+                  Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Show Footer </td><td valign="top" class="lines"> Determines if Footers are shown. 
+                  If "Yes", the options below determine formatting.</td></tr><tr><td valign="top" class="lines"> Footer Left Text </td><td valign="top" class="lines">Left-justified Footer text.&#160;&#160;                </td></tr><tr><td valign="top" class="lines"> Footer Middle Text </td><td valign="top" class="lines">Centered Footer text.&#160; </td></tr><tr><td valign="top" class="lines"> Footer Right Text </td><td valign="top" class="lines">Right-justified Footer text.&#160;                </td></tr><tr><td valign="top" class="lines"> Footer Text Style </td><td valign="top" class="lines"> Office style applied to the Footer 
+                  Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr></table></td></tr><tr><td valign="top" class="lines"> Sections </td><td align="left" valign="top"> Defines Section formatting in the exported 
+            document. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> New Page on Level 1 Sections </td><td valign="top" class="lines"> Determines if a page break is 
+                  added with Level 1 Word section formatting.</td></tr><tr><td valign="top" class="lines">Suppress Numbering</td><td valign="top" class="lines">When "Yes", export of a Worksheet will not render numbers for each Section.</td></tr><tr><td valign="top" class="lines"> Level 1 Text Style </td><td valign="top" class="lines"> Office style applied to the Level 
+                  1 Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Level 2 Text Style </td><td valign="top" class="lines"> Office style applied to the Level 
+                  2 Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Level 3 Text Style </td><td valign="top" class="lines"> Office style applied to the Level 
+                  3 Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr><tr><td valign="top" class="lines"> Level 4 Text Style </td><td valign="top" class="lines"> Office style applied to the Level 
+                  4 Text. Choices are the same as <a href="#ExportFormatTextStylesStyleName">Publish Format → Text Styles → Style Name</a>.</td></tr></table></td></tr><tr><td valign="top" class="lines"> PDF Options </td><td align="left" valign="top" class="lines"> Defines options compatible 
+            with the specified Adobe Acrobat PDF compliance standard.&#160; 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td valign="top" class="lines"> Add Bookmarks </td><td valign="top" class="lines">Determines if PDF Bookmarks are 
+                  shown.</td></tr><tr><td valign="top" class="lines"> Bookmark Mode </td><td valign="top" class="lines">Determines the PDF elements for 
+                  which Bookmarks are created. Choices are Level 1 Sections, All 
+                  Sections, All Sections, and Captions.</td></tr><tr><td valign="top" class="lines"> PDF Standard </td><td valign="top" class="lines">Adobe Acrobat PDF format compliance 
+                  standard. Choices are PDF 1.5, PDF/A-1a, and PDF/A-1b. See <a href="http://www.pdfa.org/2011/06/pdfa-faq">http://www.pdfa.org/2011/06/pdfa-faq</a>.</td></tr></table></td></tr><tr><td align="left" valign="top" class="lines"> Notes and Comments </td><td align="left" valign="top" class="lines"> Determines which Notes 
+            are shown. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Show Notes </td><td align="left" valign="top" class="lines"> "Yes" shows 
+                  only the top-level Notes.</td></tr><tr><td align="left" valign="top" class="lines"> Show Additional Comments                </td><td align="left" valign="top" class="lines"> "Yes" shows 
+                  the levels below the top-level Notes (such as Comments).</td></tr></table></td></tr><tr><td align="left" valign="top" class="lines">Images</td><td align="left" valign="top" class="lines"> Determines image behavior 
+            in the export. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Show Image Markup</td><td align="left" valign="top" class="lines">Determines if image 
+                  markups are shown.</td></tr></table></td></tr><tr><td align="left" valign="top" class="lines">Metadata</td><td align="left" valign="top" class="lines"> Determines metadata behavior 
+            in the markup. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Show Metadata</td><td align="left" valign="top" class="lines">Determines if metadata 
+                  are shown.</td></tr><tr><td align="left" valign="top" class="lines">Caption Title</td><td align="left" valign="top" class="lines">If metadata are shown, 
+                  this is the relevant Caption Title.</td></tr></table></td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Attachments</td>
+                <td valign="top" class="lines"> Determines the behavior of ELN Attachments, 
+      which include images uploaded into the Rich Text Control, files uploaded 
+      into the File Viewer Control, and Attachments added to ELN Worksheets. 
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines">Attachment Class </td><td align="left" valign="top" class="lines">Specify an Attachment Class (Reference Type) to determine how, when and where to store Attachment files. See <a href="AttachmentPolicy.htm">Attachment Policy</a> for more information. 
+            <p>Leaving the Attachment class "blank" (space) overrides the root property value allowing Users to choose from a list of available  Attachment classes. </p></td></tr><tr><td align="left" valign="top" class="lines">File Repository Id </td><td align="left" valign="top" class="lines">The File Repository to use for storage. 
+            <p>Leaving the File Repository ID "blank" (space) overrides the root property value allowing Users to choose from a list of available Repositories.</p></td></tr><tr><td align="left" valign="top" class="lines">File Repository Node </td><td align="left" valign="top" class="lines">The name of the node in the above File Repository Id. Example: "Sapphire Custom". If not defined, this defaults to the Sapphire Custom node. </td></tr></table><p>By default, the Network File Repository and ELN Custom node are referenced. Please note that by defining an Attachment Repository here (other than the default), the rules defined in the Attachment Policy will be overriden. </p><p>For backward compatibility, to achieve behavior similar to reference Attachments, create a repository in unmanaged mode and reference that repository from the ELN Policy. This will allow you to browse the repository.      </p></td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">ChemAxon Settings</td>
+                <td valign="top" class="lines"> Determines how the ChemAxon <a href="../eln/ELNControls/MarvinEditor_Control.htm">Marvin 
+      Editor Control</a> is licensed and deployed. 
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Marvin License Type</td><td align="left" valign="top" class="lines"> Configures the mode in 
+            which the Marvin Editor Control is used. 
+            <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Mode</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> None (Evaluation 
+                  Only)</td><td align="left" valign="top" class="lines"> The Marvin Editor 
+                  Control operates without a ChemAxon license or ChemAxon Web 
+                  Services in an "evaluation" mode. The Control indicates 
+                  that it cannot find a ChemAxon license by displaying "Valid 
+                  license cannot be found" in the upper left corner of the 
+                  editor. 
+                  <p>This is the mode preselected in the OOB configuration. </p></td></tr><tr><td align="left" valign="top" class="lines">MarvinJS Only</td><td align="left" valign="top" class="lines"> The Marvin Editor 
+                  Control operates in a "basic" mode without the additional 
+                  capabilities provided by Chem Axon Web Services (such as extended 
+                  file types, image rotation, etc.). 
+                  <p>In this mode, the "Marvin License File" property 
+                    (below) is made available to specify the location and name 
+                    of your license file if it differs from the default provided 
+                    in the OOB configuration.</p></td></tr><tr><td align="left" valign="top" class="lines">MarvinJS + WebServices</td><td align="left" valign="top" class="lines"> The Marvin Editor 
+                  Control attempts to connect to ChemAxon Web Services to gain 
+                  extended functionality. In this mode, ChemAxon Web Services 
+                  (webservices.war) must be deployed in the Application Server. 
+                  The Application Server must be running in a JDK 8 environment. 
+                  The ChemAxon Web Services will not deploy in an environment 
+                  lower than JDK 8. 
+                  <p>For users with ChemAxon licenses, detailed instructions regarding 
+                    Web Service deployment are available at <a href="http://www.chemaxon.com" target="_blank">www.chemaxon.com</a>. 
+                    At the time this document was written, only sections 1 and 
+                    2 of these instructions were applicable ("Prerequisites" 
+                    and "Deploying Web Application"), as the database, 
+                    authentication, and reagent libraries are not currently used.</p><p>The ChemAxon webservices.war file is provided in the LabVantage 
+                    distribution. When using these Web Services, the two license 
+                    files (one for MarvinJS, one for the Web Services) must be 
+                    placed in a specific folder as described in the ChemAxon installation 
+                    instructions (such as in %UserProfile%\chemaxon\licenses on 
+                    a Windows OS platform). Current testing indicates that the 
+                    Web Service license file can be given any name, but the MarvinJS 
+                    license file must be named "licenseMarvinJS.cxl".                  </p><p>The "WebServices Server Name" and "WebServices 
+                    Web App" properties (below) are made available to specify 
+                    the name of the host machine and Web Application if they differ 
+                    from the default provided in the OOB configuration.</p></td></tr></table></td></tr><tr><td align="left" valign="top" class="lines">Marvin License File</td><td align="left" valign="top" class="lines">The default value provided 
+            in the OOB configuration is LABVANTAGE_HOME/APPLICATION_HOME/chemaxon/licenseMarvinJS.cxl. 
+            In "MarvinJS Only" mode, you can change both the location 
+            and name of the license. If you do this, change this property to point 
+            to different location and filename.</td></tr><tr><td align="left" valign="top" class="lines">WebServices Server Name</td><td align="left" valign="top" class="lines">In the OOB configuration, 
+            this is left blank. A blank value defaults to the hostname of the 
+            machine hosting the Application Server.</td></tr><tr><td align="left" valign="top" class="lines">WebServices Web App</td><td align="left" valign="top" class="lines">The default is webservices.</td></tr></table></td>
+            </tr>
+            <tr>
+                <td valign="top" class="lines">Worksheet Name Uniqueness</td>
+                <td valign="top" class="lines">Determines whether Worksheet Name uniqueness is required across all Worksheets, globally, or within the same Workbook.
+      <table style="margin-left: 1em" border="0" cellspacing="5" cellpadding="2"><tr bgcolor="#DCDCDC"><td align="left" valign="top" class="linesblk"><b>Property</b></td><td align="left" valign="top" class="linesblk"><b>Description</b></td></tr><tr><td align="left" valign="top" class="lines"> Global</td><td align="left" valign="top" class="lines">Worksheet Name must be unique within the system.</td></tr><tr><td align="left" valign="top" class="lines">Per Workbook</td><td align="left" valign="top" class="lines">Worksheet Names within the same Workbook must be unique.</td></tr></table></td>
+            </tr>
+        </table>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>
