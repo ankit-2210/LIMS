@@ -1,0 +1,1 @@
+{|select u_eagles_employeeid, bgv, count(bgv) as B from u_eagles_emp_details group by u_eagles_employeeid, bgv having u_eagles_employeeid='[keyid1]'|}
